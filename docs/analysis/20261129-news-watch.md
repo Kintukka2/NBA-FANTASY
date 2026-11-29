@@ -1,0 +1,413 @@
+# News watch: 29 Nov 2026
+
+- Generated 2026-11-29 06:38 UTC by `council/news_watch.py`. This is **data, not a verdict**: each flag is a question for the research step.
+- **Scope:** 14 on our roster, 56 free agents and waiver players (the top 40 by rate, and injured ones worth 25+ FP/g last season or on projection), and 97 on other teams' rosters (injury flags only, except this week's and next week's opponents: Matt Wright's Foxies, Dr White Slong). News is ESPN's fantasy feed (RotoWire's notes); role, minutes and rest read the last 4 days.
+- **Flags:** 36 players. *injury*: ESPN's label or date disagrees with the news; *role*: into or out of the starting lineup; *minutes*: last 3 games 5+ min off the season, or a minutes limit; *rest*: a back-to-back in the next 7 days with a rest signal; *gap*: out with no date, or no news in 5 days.
+- **Rate** is the weighted, outlier-adjusted rate (`council/gamelog.py`). **Role rate** is FP per minute this season (outliers out) times his minutes in the new role. The plans use it only once the research confirms the role and records it in `council/news_overrides.csv`.
+
+## Overrides (`council/news_overrides.csv`)
+
+| Player | Kind | Value | Until | Source | State |
+|---|---|---|---|---|---|
+| Aday Mara | role | 27 | 2026-12-05 | [link](https://www.cbssports.com/fantasy/basketball/news/thunders-aday-mara-records-2216-double-double/) | in force |
+| Maxime Raynaud | return | 2026-12-02 | — | [link](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_04_00AM.pdf) | in force |
+| Dejounte Murray | return | 2026-11-30 | — | [link](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-23_11_45PM.pdf) | in force |
+| Charles Bassey | role | 24 | 2026-12-08 | [link](https://sports.yahoo.com/nba/articles/steve-kerr-addresses-warriors-look-221429191.html) | in force |
+| Paolo Banchero | return | 2026-12-01 | — | [link](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-24_05_30PM.pdf) | in force |
+| Buddy Hield | role | 30 | 2026-11-27 | [link](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-25_03_30AM.pdf) | expired: remove it |
+| Jusuf Nurkic | return | 2026-11-28 | — | [link](https://www.nba.com/jazz/news/jusuf-nurkic-injury-update-3) | expired: remove it |
+| Ja Morant | return | 2026-11-28 | — | [link](https://www.blazersedge.com/trail-blazers-news/118895/portland-trail-blazers-ja-morant-nba-injury-news-return-micah-nori-spurs-grizzlies) | expired: remove it |
+| Daniss Jenkins | role | 37 | 2026-11-27 | [link](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-24/daniss-jenkins-dishes-out-10-assists-vs-orlando) | expired: remove it |
+
+## Summary
+
+| Player | NBA | League | Flags | Rate | Role rate | ESPN status |
+|---|---|---|---|---:|---:|---|
+| **Kawhi Leonard** | TOR | us | injury | 43.3 † | — | out, ESPN est. 03 Dec |
+| **Jalen Smith** | CHI | us | role | 39.0 | — | active |
+| **Neemias Queta** | BOS | us | minutes, rest | 34.3 | 35.8 | active |
+| **Scottie Barnes** | TOR | us | rest | 56.9 | — | active |
+| **Trey Murphy III** | NO | us | rest | 38.2 | — | active |
+| **Paul George** | BOS | us | rest | 37.6 | — | active |
+| **Maxime Raynaud** | SAC | free agent | injury | 28.1 | — | out, ESPN est. 02 Dec |
+| **Dejounte Murray** | NO | free agent | injury, minutes, gap | 26.7 | 24.0 | out, ESPN est. 29 Nov |
+| **Buddy Hield** | CHI | free agent | role, minutes | 32.9 | 36.8 | active |
+| **Ousmane Dieng** | MIL | free agent | role | 32.3 | 4.4 | active |
+| **Tre Jones** | CHI | free agent | role, minutes | 29.9 | 45.4 | active |
+| **Isaiah Joe** | DET | free agent | role, minutes | 29.4 | 32.5 | active |
+| **Dominick Barlow** | PHI | free agent | role, rest | 28.8 | 34.5 | day-to-day, ESPN est. 01 Dec |
+| **Jakob Poeltl** | TOR | free agent | minutes | 36.7 | 36.5 | active |
+| **Coby White** | CHA | free agent | minutes | 34.6 | 31.5 | active |
+| **Caleb Wilson** | CHI | free agent | minutes, gap | 33.2 | 26.1 | out, ESPN est. 13 Dec |
+| **Collin Murray-Boyles** | TOR | free agent | minutes | 25.9 | 18.6 | day-to-day, ESPN est. 29 Nov |
+| **Zach Edey** | MEM | free agent | minutes, rest | 24.9 | 17.9 | day-to-day, ESPN est. 29 Nov |
+| **Rui Hachimura** | LAC | free agent | rest | 29.8 | — | active |
+| **Rudy Gobert** | MIN | free agent | rest | 29.5 | — | day-to-day, ESPN est. 29 Nov |
+| **Julian Reese** | NO | free agent | rest | 6.0 | — | day-to-day, ESPN est. 01 Dec |
+| **Tobias Harris** | SA | free agent | gap | 28.0 | — | out, ESPN est. 03 Dec |
+| **Jerami Grant** | MEM | free agent | gap | 23.1 | — | out, ESPN est. 12 Dec |
+| **Kon Knueppel** | CHA | free agent | gap | 4.0 † | — | out, ESPN est. 12 Dec |
+| **Paolo Banchero** | ORL | Dr White Slong | injury, gap | 56.8 † | — | out, ESPN est. 29 Nov |
+| **Evan Mobley** | CLE | Matt Wright's Foxies | injury, gap | 38.9 | — | out, ESPN est. 29 Nov |
+| **Joel Embiid** | PHI | Dr White Slong | rest | 47.6 | — | day-to-day, ESPN est. 01 Dec |
+| **Amen Thompson** | HOU | Matt Wright's Foxies | rest | 40.9 | — | active |
+| **Pascal Siakam** | IND | Matt Wright's Foxies | rest | 31.6 | — | active |
+| **Derrick White** | BOS | Dr White Slong | rest | 27.0 | — | active |
+| **Andrew Nembhard** | IND | Matt Wright's Foxies | rest | 26.6 | — | active |
+| **Jonathan Kuminga** | MIN | Dr White Slong | rest | 24.7 | — | active |
+| **RJ Barrett** | TOR | Dr White Slong | gap | 33.6 | — | out, ESPN est. 13 Dec |
+| **Karl-Anthony Towns** | NY | Melbourne poopoo | injury | 55.7 | — | active |
+| **Jaylen Brown** | PHI | Snow Time Lakers | injury | 42.8 | — | day-to-day, ESPN est. 01 Dec |
+| **Kyrie Irving** | DAL | Snow Time Lakers | injury | 38.9 | — | out, ESPN est. 30 Nov |
+
+† Small sample: the rate rests on 2 games or fewer this season (after any dropped outlier).
+
+## Our roster
+
+### Kawhi Leonard (TOR, SF/PF, us)
+
+- Rate **43.3** (small sample) · season 40.0 (2) · L7 — · L15 — · L30 — · projected 45.8
+- ESPN: out, ESPN est. 03 Dec (Left Knee Inflammation, updated 2026-11-24)
+- **Injury:** ESPN est. 03 Dec (Out, Left Knee Inflammation, updated 24 Nov), but the news said on 24 Nov: "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J."
+- News (24 Nov): Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.
+- News (20 Nov): Leonard (knee) could return in the next few weeks, per Shams Charania of ESPN.
+- **Research:** _pending_
+
+### Jalen Smith (CHI, PF/C, us)
+
+- Rate **39.0** · season 36.6 (16) → 38.3 (15) · L7 38.7 (3) · L15 42.2 (6) · L30 37.7 (11) → 40.5 (10) · projected 22.4
+- ESPN: active
+- **Role:** news on 28 Nov: "Smith is in the starting lineup for Saturday's game against the Pacers."
+- News (28 Nov): Smith is in the starting lineup for Saturday's game against the Pacers.
+- News (28 Nov): Smith is available for Saturday's game against the Pacers.
+- **Research:** _pending_
+
+### Neemias Queta (BOS, C, us)
+
+- Rate **34.3** · role rate 35.8 · season 29.3 (18) · L7 36.2 (4) · L15 36.8 (6) · L30 31.3 (14) · projected 27.2
+- ESPN: active
+- **Minutes:** 29.3 min over his last 3 games against 23.9 for the season (+5.4)
+- **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the second night of the 15–16 Nov back-to-back, playing the games either side
+- News (27 Nov): Queta posted 11 points (4-8 FG, 0-1 3Pt, 3-6 FT), 22 rebounds, three assists, two blocks and one steal in 33 minutes during Friday's 87-86 loss to the Hawks.
+- News (25 Nov): Queta ended Tuesday's 131-116 victory over Washington with 21 points (9-11 FG, 3-3 FT), five rebounds, two assists, two blocks and one steal across 25 minutes.
+- **Research:** _pending_
+
+### Scottie Barnes (TOR, SG/SF, us)
+
+- Rate **56.9** · season 49.5 (13) → 52.7 (12) · L7 64.5 (2) · L15 55.4 (5) · L30 52.4 (9) · projected 43.7
+- ESPN: active
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 17–18 Nov back-to-back, playing the games either side
+- News (28 Nov): Barnes produced 34 points (11-20 FG, 2-4 3Pt, 10-10 FT), one rebound, five assists and three blocks in 36 minutes during Friday's 124-100 victory over the Nets.
+- News (23 Nov): Barnes totaled 31 points (12-25 FG, 2-4 3Pt, 5-6 FT), five rebounds, eight assists, three steals and four blocks in 38 minutes during Monday's 116-111 loss to Milwaukee.
+- **Research:** _pending_
+
+### Trey Murphy III (NO, SG/SF, us)
+
+- Rate **38.2** · season 33.0 (12) · L7 39.5 (2) · L15 39.0 (3) · L30 37.1 (8) · projected 36.8
+- ESPN: active
+- **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the second night of the 20–21 Nov back-to-back, playing the games either side
+- News (28 Nov): Murphy accumulated 25 points (9-16 FG, 3-9 3Pt, 4-4 FT), two rebounds and six steals across 34 minutes during Friday's 105-104 win over the Clippers.
+- News (24 Nov): Murphy totaled nine points (4-14 FG, 1-6 3Pt), nine rebounds, two assists and two steals across 35 minutes during Monday's 123-119 overtime loss to the Suns.
+- **Research:** _pending_
+
+### Paul George (BOS, SF/PF, us)
+
+- Rate **37.6** · season 39.8 (16) · L7 38.0 (3) · L15 35.0 (6) · L30 39.2 (12) · projected 38.5
+- ESPN: active
+- **Rest:** back-to-back Sun 29–Mon 30 Nov; news on 27 Nov: "George is averaging 18.8 points, 5.1 rebounds, 3.7 assists, 2.0 steals and 3.5 threes over 30.1 minutes per game this month, but he figures to sit out for one leg of the Celtics' upcoming back-to-back set against the Spurs and Mavericks on Sunday and Monday, respectively."; sat the second night of the 01–02 Nov back-to-back, playing the games either side; sat the second night of the 10–11 Nov back-to-back, playing the games either side; sat the second night of the 21–22 Nov back-to-back, playing the games either side
+- News (27 Nov): George logged eight points (3-8 FG, 2-6 3Pt), three rebounds, one assist and two steals over 29 minutes during Friday's 87-86 loss to Atlanta.
+- News (25 Nov): George closed Tuesday's 131-116 victory over the Wizards with 28 points (11-20 FG, 6-9 3Pt), four rebounds, nine assists and one steal in 33 minutes.
+- **Research:** _pending_
+
+## Free agents and waivers
+
+### Maxime Raynaud (SAC, C, free agent)
+
+- Rate **28.1** · season — · L7 — · L15 — · L30 —
+- ESPN: out, ESPN est. 02 Dec (Right Knee Dislocated, updated 2026-11-25)
+- **Injury:** ESPN est. 02 Dec (Out, Right Knee Dislocated, updated 25 Nov), but the news said on 25 Nov: "He's recovering from a right patellar subluxation and remains without a timetable to return, and while it's encouraging that he's getting reps with Stockton, the big man can be considered week-to-week until the Kings offer another update on his status."
+- News (25 Nov): Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.
+- News (25 Nov): Raynaud (knee) was assigned to the G League's Stockton Kings on Wednesday, James Ham of ESPN 1320 Sacramento reports.
+- **Research:** _pending_
+
+### Dejounte Murray (NO, PG/SG, free agent)
+
+- Rate **26.7** · role rate 24.0 · season 30.6 (9) · L7 — · L15 — · L30 20.8 (5) · projected 39.0
+- ESPN: out, ESPN est. 29 Nov (Ankle, updated 2026-11-13)
+- **Injury:** ESPN est. 29 Nov (Out, Ankle, updated 13 Nov), but the news said on 13 Nov: "Shams Charania of ESPN noted Friday that the star guard won't be available for New Orleans for the time being, so Murray can be considered out indefinitely while the team tries to find him another home."
+- **Minutes:** 24.7 min over his last 3 games against 31.4 for the season (−6.8)
+- **Gap:** listed out, and no news in 5 days (ESPN est. 29 Nov)
+- News (13 Nov): Murray (ankle) is out for Friday's game against Memphis.
+- News (13 Nov): Murray (ankle) requested a trade from the Pelicans on Friday, per Shams Charania of ESPN.
+- **Research:** _pending_
+
+### Buddy Hield (CHI, SG/SF, free agent)
+
+- Rate **32.9** · role rate 36.8 · season 23.1 (17) · L7 43.5 (4) · L15 32.3 (9) · L30 28.2 (12) · projected 16.9
+- ESPN: active
+- **Role:** started 2 of his last 2 games after 2 of 15 before; 31.5 min in his starts, against 19.8 for the season
+- **Minutes:** 28.7 min over his last 3 games against 19.8 for the season (+8.9)
+- News (26 Nov): Hield posted nine points (3-7 FG, 3-6 3Pt), four rebounds, four assists and one steal over 27 minutes during Wednesday's 107-105 win over the Hornets.
+- News (23 Nov): Hield finished Sunday's 151-145 overtime loss to Denver with 33 points (13-19 FG, 7-13 3Pt), seven rebounds, six assists and one steal in 40 minutes.
+- **Research:** _pending_
+
+### Ousmane Dieng (MIL, SF, free agent)
+
+- Rate **32.3** · role rate 4.4 · season 12.2 (11) · L7 57.0 (1) · L15 28.0 (2) · L30 15.6 (7)
+- ESPN: active
+- **Role:** started 1 of his last 2 games after 0 of 9 before; 5.0 min in his starts, against 13.7 for the season
+- News (23 Nov): Dieng (finger) is available for Monday's game against the Raptors.
+- News (22 Nov): Dieng (finger) is questionable for Monday's game against the Raptors.
+- **Research:** _pending_
+
+### Tre Jones (CHI, PG, free agent)
+
+- Rate **29.9** · role rate 45.4 · season 25.5 (19) · L7 32.8 (4) · L15 29.9 (9) · L30 27.2 (14) · projected 25.8
+- ESPN: active
+- **Role:** started 1 of his last 2 games after 0 of 17 before; 36.0 min in his starts, against 20.3 for the season
+- **Role:** news on 28 Nov: "Jones is in the starting lineup ahead of Saturday's game against the Pacers."
+- **Minutes:** 27.7 min over his last 3 games against 20.3 for the season (+7.4)
+- News (28 Nov): Jones is in the starting lineup ahead of Saturday's game against the Pacers.
+- News (23 Nov): Jones finished with 16 points (4-12 G, 1-5 3Pt, 7-8 FT), four rebounds, nine assists, two steals and one block in 27 minutes during Monday's 122-108 victory over Cleveland.
+- **Research:** _pending_
+
+### Isaiah Joe (DET, SG, free agent)
+
+- Rate **29.4** · role rate 32.5 · season 21.1 (8) → 23.9 (7) · L7 36.3 (3) · L15 27.2 (5) · L30 27.2 (5) · projected 20.1
+- ESPN: active
+- **Role:** started 1 of his last 2 games after 0 of 6 before; 30.0 min in his starts, against 19.8 for the season
+- **Role:** news on 27 Nov: "Joe is not in the starting lineup for Friday's game against the Bucks."
+- **Minutes:** 27.7 min over his last 3 games against 22.0 for the season (+5.7)
+- News (27 Nov): Joe put up 22 points (7-14 FG, 5-12 3Pt, 3-3 FT), one rebound, three assists and a steal across 27 minutes during Friday's 113-98 win over the Bucks.
+- News (27 Nov): Joe is not in the starting lineup for Friday's game against the Bucks.
+- **Research:** _pending_
+
+### Dominick Barlow (PHI, PF/C, free agent)
+
+- Rate **28.8** · role rate 34.5 · season 29.2 (4) · L7 29.2 (4) · L15 29.2 (4) · L30 29.2 (4)
+- ESPN: day-to-day, ESPN est. 01 Dec (Back, updated 2026-11-29)
+- **Role:** started 1 of his last 2 games after 0 of 2 before; 18.0 min in his starts, against 15.2 for the season
+- **Role:** news on 27 Nov: "Barlow is in the starting lineup for Friday's game against Indiana, Austin Krell of Vertical 76 reports."
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 28 Nov: "Barlow is out for Saturday's game against the Rockets due to lower-back injury management."
+- News (28 Nov): Barlow is out for Saturday's game against the Rockets due to lower-back injury management.
+- News (28 Nov): Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers.
+- **Research:** _pending_
+
+### Jakob Poeltl (TOR, C, free agent)
+
+- Rate **36.7** · role rate 36.5 · season 28.7 (16) · L7 44.5 (2) · L15 33.8 (6) · L30 34.8 (12) · projected 31.7
+- ESPN: active
+- **Minutes:** 31.7 min over his last 3 games against 24.9 for the season (+6.8)
+- News (28 Nov): Poeltl ended with 17 points (7-12 FG, 3-4 FT), nine rebounds, two assists and three steals over 35 minutes during Friday's 124-100 win over the Nets.
+- News (24 Nov): Poeltl recorded 15 points (5-10 FG, 5-6 FT), 10 rebounds, three assists, one block and one steal in 28 minutes before fouling out of Monday's 116-111 loss to the Bucks.
+- **Research:** _pending_
+
+### Coby White (CHA, PG/SG, free agent)
+
+- Rate **34.6** · role rate 31.5 · season 25.0 (11) · L7 44.3 (3) · L15 36.5 (6) · L30 25.0 (11) · projected 32.9
+- ESPN: active
+- **Minutes:** 28.0 min over his last 3 games against 22.4 for the season (+5.6)
+- News (28 Nov): White posted 37 points (12-18 FG, 5-9 3Pt, 8-9 FT), three rebounds, four assists, three steals and one block across 31 minutes during Saturday's 118-116 loss to the Nets.
+- News (26 Nov): White finished with 11 points (3-13 FG, 0-5 3Pt, 5-5 FT), five rebounds, six assists, one block and one steal in 25 minutes during Wednesday's 107-105 loss to the Bulls.
+- **Research:** _pending_
+
+### Caleb Wilson (CHI, SF, free agent)
+
+- Rate **33.2** · role rate 26.1 · season 34.9 (10) · L7 — · L15 — · L30 31.4 (5) · projected 34.9
+- ESPN: out, ESPN est. 13 Dec (Right Hand, updated 2026-11-12)
+- **Minutes:** 23.0 min over his last 3 games against 30.7 for the season (−7.7)
+- **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
+- News (12 Nov): Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, Shams Charania of ESPN reports.
+- News (11 Nov): Wilson won't return to Wednesday's game against the Spurs due to a right hand injury. He'll finish with 15 points (5-7 FG, 2-2 3Pt, 3-3 FT), five rebounds and one steal in 15 minutes.
+- **Research:** _pending_
+
+### Collin Murray-Boyles (TOR, PF, free agent)
+
+- Rate **25.9** · role rate 18.6 · season 24.5 (16) · L7 28.0 (2) · L15 23.8 (5) · L30 26.2 (12) · projected 24.8
+- ESPN: day-to-day, ESPN est. 29 Nov (Left Knee Bruise, updated 2026-11-29)
+- **Minutes:** 18.0 min over his last 3 games against 23.7 for the season (−5.7)
+- News (28 Nov): Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.
+- News (28 Nov): Murray-Boyles amassed 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes during Friday's 124-100 win over the Nets.
+- **Research:** _pending_
+
+### Zach Edey (MEM, C, free agent)
+
+- Rate **24.9** · role rate 17.9 · season 24.2 (16) · L7 21.8 (4) · L15 26.5 (6) · L30 23.6 (13) · projected 33.2
+- ESPN: day-to-day, ESPN est. 29 Nov (Left Ankle Soreness, updated 2026-11-28)
+- **Minutes:** 14.7 min over his last 3 games against 19.8 for the season (−5.1)
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the first night of the 25–26 Oct back-to-back, playing the games either side; sat the second night of the 18–19 Nov back-to-back, playing the games either side
+- News (28 Nov): Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.
+- News (27 Nov): Edey (ankle) is available for Friday's game against the Timberwolves.
+- **Research:** _pending_
+
+### Rui Hachimura (LAC, SF/PF, free agent)
+
+- Rate **29.8** · season 26.4 (16) · L7 34.2 (4) · L15 28.8 (8) · L30 29.2 (13) · projected 24.0
+- ESPN: active
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 01–02 Nov back-to-back, playing the games either side
+- News (28 Nov): Hachimura had 14 points (5-12 FG, 4-8 3Pt), seven rebounds, four assists and one block across 38 minutes during Friday's 105-104 loss to the Pelicans.
+- News (26 Nov): Hachimura posted 14 points (5-13 FG, 1-5 3Pt, 3-5 FT), 12 rebounds and five assists in 37 minutes during Wednesday's 115-97 loss to the Grizzlies.
+- **Research:** _pending_
+
+### Rudy Gobert (MIN, C, free agent)
+
+- Rate **29.5** · season 26.8 (19) · L7 32.0 (4) · L15 26.1 (8) · L30 28.9 (14) · projected 34.3
+- ESPN: day-to-day, ESPN est. 29 Nov (Right Foot Soreness, updated 2026-11-29)
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 30–31 Oct back-to-back, playing the games either side
+- News (28 Nov): Gobert (foot) is questionable for Sunday's game against the Kings.
+- News (26 Nov): Gobert ended Wednesday's 113-106 victory over the Thunder with nine points (4-6 FG, 1-6 FT), seven rebounds and one steal across 32 minutes.
+- **Research:** _pending_
+
+### Julian Reese (NO, PF, free agent)
+
+- Rate **6.0** · season 4.3 (6) · L7 — · L15 1.0 (2) · L30 4.3 (6)
+- ESPN: day-to-day, ESPN est. 01 Dec (Right Knee, updated 2026-11-25)
+- **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the second night of the 13–14 Nov back-to-back, playing the games either side
+- News (16 Nov): The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.
+- News (24 Sep): Reese agreed to a two-way contract with the Pelicans on Thursday, Keith Smith of Spotrac.com reports.
+- **Research:** _pending_
+
+### Tobias Harris (SA, SF/PF, free agent)
+
+- Rate **28.0** · season — · L7 — · L15 — · L30 — · projected 30.1
+- ESPN: out, ESPN est. 03 Dec (Left Calf Strain, updated 2026-11-16)
+- **Gap:** listed out, and no news in 5 days (ESPN est. 03 Dec)
+- News (16 Nov): Harris (calf) is likely to be sidelined until early December, per Jeff Garcia of KENS 5 San Antonio.
+- News (10 Nov): Harris (calf) is out for Wednesday's game against Chicago, Jared Weiss of The Athletic reports.
+- **Research:** _pending_
+
+### Jerami Grant (MEM, PF, free agent)
+
+- Rate **23.1** · season 20.3 (15) → 21.6 (14) · L7 — · L15 18.2 (4) → 23.7 (3) · L30 19.6 (11) → 21.4 (10) · projected 27.0
+- ESPN: out, ESPN est. 12 Dec (Left Calf, updated 2026-11-23)
+- **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
+- News (22 Nov): Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.
+- News (22 Nov): Grant (calf) has been ruled out for Monday's game against the Hornets.
+- **Research:** _pending_
+
+### Kon Knueppel (CHA, SG/SF, free agent)
+
+- Rate **4.0** (small sample) · season -2.0 (1) · L7 — · L15 — · L30 -2.0 (1) · projected 35.2
+- ESPN: out, ESPN est. 12 Dec (Left Hamstring Strain, updated 2026-11-08)
+- **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
+- News (08 Nov): Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.
+- News (05 Nov): Knueppel (hamstring) is out for Friday's game against the Celtics.
+- **Research:** _pending_
+
+## Opponents: this week and next
+
+### Paolo Banchero (ORL, SF/PF, Dr White Slong)
+
+- Rate **56.8** (small sample) · season 47.0 (2) → 65.0 (1) · L7 — · L15 — · L30 — · projected 39.0
+- ESPN: out, ESPN est. 29 Nov (Right Ankle Sprain, updated 2026-10-24)
+- **Injury:** ESPN est. 29 Nov (Out, Right Ankle Sprain, updated 24 Oct), but the news said on 24 Oct: "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports."
+- **Gap:** listed out, and no news in 5 days (ESPN est. 29 Nov)
+- News (24 Oct): Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.
+- News (23 Oct): Banchero didn't check back in during the fourth quarter of Friday's 115-93 loss to the Timberwolves after being deemed doubtful to return. He finished with 14 points (5-11 FG, 0-2 3Pt, 2-4 FT), six rebounds, five assists and one steal across 26 minutes.
+- **Research:** _pending_
+
+### Evan Mobley (CLE, PF/C, Matt Wright's Foxies)
+
+- Rate **38.9** · season 39.9 (12) · L7 — · L15 — · L30 36.4 (8) · projected 43.3
+- ESPN: out, ESPN est. 29 Nov (Left Toe Sprain, updated 2026-11-16)
+- **Injury:** ESPN est. 29 Nov (Out, Left Toe Sprain, updated 16 Nov), but the news said on 16 Nov: "Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a left great toe sprain, and he'll be re-evaluated in the next 7-to-10 days."
+- **Gap:** listed out, and no news in 5 days (ESPN est. 29 Nov)
+- News (16 Nov): Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a left great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.
+- News (15 Nov): Mobley (toe) has been ruled out for Monday's game against the Bulls.
+- **Research:** _pending_
+
+### Joel Embiid (PHI, C, Dr White Slong)
+
+- Rate **47.6** · season 39.5 (15) · L7 52.0 (2) · L15 54.0 (4) · L30 37.7 (11) · projected 45.4
+- ESPN: day-to-day, ESPN est. 01 Dec (Right Foot Plantar Fasciitis, updated 2026-11-29)
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 28 Nov: "Embiid missed two games due to an illness before returning to the floor Friday to face the Pacers, but he is now in line for yet another absence to close out this back-to-back set."; sat the second night of the 24–25 Oct back-to-back, playing the games either side; sat the second night of the 30–31 Oct back-to-back, playing the games either side; sat the first night of the 15–16 Nov back-to-back, playing the games either side
+- News (28 Nov): Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.
+- News (28 Nov): Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.
+- **Research:** _pending_
+
+### Amen Thompson (HOU, SG/SF, Matt Wright's Foxies)
+
+- Rate **40.9** · season 37.7 (19) · L7 43.7 (3) · L15 41.4 (7) · L30 36.4 (14) · projected 40.0
+- ESPN: active
+- **Rest:** back-to-back Mon 30–Tue 01 Dec; sat the second night of the 15–16 Nov back-to-back, playing the games either side
+- News (28 Nov): Thompson finished with 20 points (8-11 FG, 0-1 3Pt, 4-5 FT), five rebounds, five assists and one steal across 26 minutes in Saturday's 131-93 victory over Philadelphia.
+- News (26 Nov): Thompson posted 18 points (7-14 FG, 4-9 FT), 10 rebounds, four assists and two blocks across 36 minutes during Wednesday's 116-104 win over Phoenix.
+- **Research:** _pending_
+
+### Pascal Siakam (IND, PF, Matt Wright's Foxies)
+
+- Rate **31.6** · season 36.5 (19) · L7 26.5 (4) · L15 30.5 (8) · L30 35.2 (14) · projected 41.1
+- ESPN: active
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 01–02 Nov back-to-back, playing the games either side
+- News (28 Nov): Siakam contributed 11 points (3-14 FG, 0-4 3Pt, 5-6 FT), two rebounds, two assists and one steal over 25 minutes during Friday's 111-87 loss to Philadelphia.
+- News (23 Nov): Siakam (hip) will play in Monday's game against the Thunder, Justin Martinez of The Oklahoman reports.
+- **Research:** _pending_
+
+### Derrick White (BOS, PG/SG, Dr White Slong)
+
+- Rate **27.0** · season 29.3 (18) · L7 23.7 (3) · L15 25.5 (6) · L30 29.0 (14) · projected 37.0
+- ESPN: active
+- **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the first night of the 21–22 Nov back-to-back, playing the games either side
+- News (27 Nov): White logged 13 points (4-8 FG, 2-5 3Pt, 3-4 FT), three rebounds, two steals and one block over 31 minutes during the Celtics' 87-86 loss to the Hawks on Friday.
+- News (25 Nov): White notched six points (2-10 FG, 2-6 3Pt), seven rebounds, five assists and one steal across 30 minutes during Tuesday's 131-116 victory over Washington.
+- **Research:** _pending_
+
+### Andrew Nembhard (IND, PG/SG, Matt Wright's Foxies)
+
+- Rate **26.6** · season 30.7 (16) · L7 24.2 (4) · L15 23.0 (6) · L30 29.8 (12) · projected 28.2
+- ESPN: active
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 25–26 Oct back-to-back, playing the games either side; sat the second night of the 01–02 Nov back-to-back, playing the games either side
+- News (27 Nov): Nembhard put up 14 points (5-10 FG, 2-6 3Pt, 2-2 FT), four rebounds, three assists and a steal in 25 minutes during Friday's 111-87 loss to the 76ers.
+- News (23 Nov): Nembhard produced 16 points (5-13 FG, 2-3 3Pt, 4-7 FT), two rebounds and eight assists in 32 minutes during Sunday's 113-106 loss to the Knicks.
+- **Research:** _pending_
+
+### Jonathan Kuminga (MIN, SF/PF, Dr White Slong)
+
+- Rate **24.7** · season 27.8 (19) · L7 23.5 (4) · L15 24.6 (7) · L30 25.2 (14) · projected 26.3
+- ESPN: active
+- **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 16–17 Nov back-to-back, playing the games either side
+- News (28 Nov): Kuminga racked up 19 points (8-14 FG, 1-4 3Pt, 2-4 FT), six rebounds, one assist and one steal over 40 minutes during Friday's 114-109 loss to the Grizzlies.
+- News (26 Nov): Kuminga amassed seven points (3-8 FG, 0-3 3Pt, 1-2 FT), five rebounds, one assist, one block and one steal over 32 minutes during Wednesday's 113-106 win over the Thunder.
+- **Research:** _pending_
+
+### RJ Barrett (TOR, SG/SF, Dr White Slong)
+
+- Rate **33.6** · season 36.4 (14) · L7 — · L15 31.5 (2) · L30 34.7 (10) · projected 32.6
+- ESPN: out, ESPN est. 13 Dec (Right Hamstring Strain, updated 2026-11-19)
+- **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
+- News (19 Nov): Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.
+- News (18 Nov): Barrett (hamstring) is out for Wednesday's game against the Wizards, Michael Grange of Sportsnet.ca reports.
+- **Research:** _pending_
+
+## Other rosters: injury flags only
+
+### Karl-Anthony Towns (NY, C, Melbourne poopoo)
+
+- Rate **55.7** · season 52.3 (18) · L7 58.3 (3) · L15 58.4 (7) · L30 53.8 (13) · projected 44.1
+- ESPN: active
+- **Injury:** not in ESPN's injury feed, but the news said on 27 Nov: "Towns is questionable for Friday's game against the Heat due to a right abdominal contusion."
+- News (27 Nov): Towns produced 19 points (7-12 FG, 1-4 3Pt, 4-6 FT), 10 rebounds, four assists and one block in 34 minutes during Friday's 108-105 loss to the Heat.
+- News (27 Nov): Towns (abdomen) is available for Friday's game against the Heat, Ira Winderman of the South Florida Sun Sentinel reports.
+- **Research:** _pending_
+
+### Jaylen Brown (PHI, SG/SF, Snow Time Lakers)
+
+- Rate **42.8** · season 38.5 (16) → 40.7 (15) · L7 22.5 (2) → 40.0 (1) · L15 36.5 (4) → 47.0 (3) · L30 38.8 (11) → 42.2 (10) · projected 38.6
+- ESPN: day-to-day, ESPN est. 01 Dec (Left Hamstring, updated 2026-11-29)
+- **Injury:** ESPN est. 01 Dec (Day-To-Day, Left Hamstring, updated 29 Nov), but the news said on 27 Nov: "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports."
+- News (27 Nov): Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports.
+- News (26 Nov): Brown (hamstring) is out for Friday's game against the Pacers.
+- **Research:** _pending_
+
+### Kyrie Irving (DAL, PG, Snow Time Lakers)
+
+- Rate **38.9** · season 39.9 (15) · L7 33.7 (3) · L15 42.0 (5) · L30 41.0 (11) · projected 44.2
+- ESPN: out, ESPN est. 30 Nov (Left Knee, updated 2026-11-28)
+- **Injury:** ESPN est. 30 Nov (Out, Left Knee, updated 28 Nov), but the news said on 27 Nov: "The Mavericks will give Irving a breather to manage his surgically repaired left knee."
+- News (27 Nov): Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.
+- News (27 Nov): Irving is listed as questionable for Friday's game against the Suns due to left knee injury management.
+- **Research:** _pending_
+
+## Sources
+
+- ESPN fantasy player news (`site.api.espn.com/apis/fantasy/v2/games/fba/news/players`), ESPN's NBA injury feed, ESPN box scores (cached in `council/.cache/box`), and league 423671879 (`kona_player_info`, `mTeam`, `proTeamSchedules_wl`), read 2026-11-29 06:38 UTC.
