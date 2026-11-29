@@ -71,7 +71,11 @@
 - **Injury:** ESPN est. 03 Dec (Out, Left Knee Inflammation, updated 24 Nov), but the news said on 24 Nov: "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J."
 - News (24 Nov): Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.
 - News (20 Nov): Leonard (knee) could return in the next few weeks, per Shams Charania of ESPN.
-- **Research:** _pending_
+- **Research:**
+  - No new timeline since 24 Nov. He is doing individual on-court workouts only, is out "at least another week", and the next update is due about Tue 1 Dec ([CP24, 24 Nov](https://www.cp24.com/news/sports/2026/11/24/kawhi-leonard-out-at-least-another-week-as-he-recovers-from-knee-swelling/)). Rajakovic said he does one on-court workout a day and is "reacting very well". He is not cleared for contact or team practice ([Yahoo/EssentiallySports, 27 Nov](https://sports.yahoo.com/nba/articles/latest-kawhi-leonard-footage-sparks-031329597.html)). He is Out for Sun 29 vs DEN ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)).
+  - Correction to the 26 Nov block: Toronto plays Tue 1 @HOU and Wed 2 @SA, a back-to-back, and then nothing until Mon 7 Dec vs CHA. So ESPN's 3 Dec means no game next week. The day after the ~1 Dec update is 2 Dec, Wed @SA, the second night of the back-to-back. Playing then would need clearance at the update with no contact work done. Form: season 40.0 (2), small sample; no L7/L15/L30 games; rate 43.3, small sample; projected 45.8.
+  - **Expected return:** out at least until the next update (about 1 Dec). No game timetable has been reported. *ESPN est.* 3 Dec, so his first Toronto game would be Mon 7 Dec vs CHA.
+  - **Verdict:** ESPN confirmed. No row: the rule's floor (2026-12-02) would count him for Wed 2 @SA, and nothing supports that while he has not been cleared for contact. Add that row only if the ~1 Dec update clears him.
 
 ### Jalen Smith (CHI, PF/C, us)
 
@@ -80,7 +84,10 @@
 - **Role:** news on 28 Nov: "Smith is in the starting lineup for Saturday's game against the Pacers."
 - News (28 Nov): Smith is in the starting lineup for Saturday's game against the Pacers.
 - News (28 Nov): Smith is available for Saturday's game against the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - This is not a role change. Smith has started all 15 of his appearances. Claxton started only Wed 25 vs CHA, which Smith missed with a GI illness. Smith was upgraded to available Sat 28 vs IND and started over Claxton ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-jalen-smith-getting-start-saturday/)). He had 12 reb in 30 min (24 FP) in the 108-107 win ([CBS box score, 28 Nov](https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261128_IND@CHI/)). No limit was mentioned, and he is off the report.
+  - Next week: Tue 1 vs NY and Thu 3 vs CLE, no back-to-back. Form: season 36.6 (16) → 38.3 (15), L7 38.7 (3), L15 42.2 (6), L30 37.7 (11) → 40.5 (10), rate 39.0, projected 22.4.
+  - **Verdict:** ESPN confirmed: active starting center. The flag is his usual start resuming after one illness game.
 
 ### Neemias Queta (BOS, C, us)
 
@@ -90,7 +97,11 @@
 - **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the second night of the 15–16 Nov back-to-back, playing the games either side
 - News (27 Nov): Queta posted 11 points (4-8 FG, 0-1 3Pt, 3-6 FT), 22 rebounds, three assists, two blocks and one steal in 33 minutes during Friday's 87-86 loss to the Hawks.
 - News (25 Nov): Queta ended Tuesday's 131-116 victory over Washington with 21 points (9-11 FG, 3-3 FT), five rebounds, two assists, two blocks and one steal across 25 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: his last four games (30, 30, 25 and 33 min) came with Mitchell Robinson out ill. Robinson has missed four straight and is **Questionable** for Sun 29 at SA ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf); [CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/celtics-mitchell-robinson-questionable-for-sunday-541376/)). Expected return for **Mitchell Robinson**: no timetable reported, *ESPN est.* 29 Nov. Queta had a career-high 22 reb in 33 min (43 FP) Fri 27 vs ATL ([Celtics.com, 27 Nov](https://www.nba.com/celtics/news/gamerecap-keys-20261127-atlbos)). With Robinson playing, he was at 23–27 min.
+  - Rest: Sun 29 @SA (4:00 PM ET) is the first night of the back-to-back and Mon 30 @DAL the second, next week. Nothing has been announced, and BOS had not filed its Mon 30 report (same report). He played both nights of 4 of 5 back-to-backs. He sat only 16 Nov (rest), when Robinson was available.
+  - Form: L7 36.2 (4) is 7.0 over his season 29.3 (18), because of the extra minutes (29.5 L7 against 23.9). L15 36.8 (6), L30 31.3 (14), rate 34.3, role rate 35.8.
+  - **Verdict:** ESPN confirmed: active starter for Sun 29. No role row, because Robinson could return Sun 29. No sit row. Mon 30 is a mild rest risk, higher if Robinson is back.
 
 ### Scottie Barnes (TOR, SG/SF, us)
 
@@ -99,7 +110,11 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 17–18 Nov back-to-back, playing the games either side
 - News (28 Nov): Barnes produced 34 points (11-20 FG, 2-4 3Pt, 10-10 FT), one rebound, five assists and three blocks in 36 minutes during Friday's 124-100 victory over the Nets.
 - News (23 Nov): Barnes totaled 31 points (12-25 FG, 2-4 3Pt, 5-6 FT), five rebounds, eight assists, three steals and four blocks in 38 minutes during Monday's 116-111 loss to Milwaukee.
-- **Research:** _pending_
+- **Research:**
+  - Healthy: 34 pts and 3 blk in 36 min (56 FP) Fri 27 vs BKN ([CBS/RotoWire, 28 Nov](https://cbssports.com/fantasy/basketball/news/raptors-scottie-barnes-explodes-for-34-points-friday)). He is not on the Sun 29 vs DEN report ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf); [Yahoo/RaptorsHQ, 28 Nov](https://sports.yahoo.com/nba/articles/barrett-miss-fifth-consecutive-game-232842380.html)).
+  - Rest: Toronto's back-to-back is Tue 1 @HOU (8:30 PM ET) and Wed 2 @SA (8:00 PM ET), its only games next week. He played both nights of 1–2 Nov. After a four-game groin absence, he sat 18 Nov, the second night of 17–18 Nov, for "groin injury management" ([CP24, 18 Nov](https://www.cp24.com/news/sports/2026/11/18/raptors-forward-barnes-out-against-wizards-barrett-questionable/)). He has played 36–38 min in each of the four games since. Nothing has been announced for Wed 2.
+  - Form: L7 64.5 (2), small sample, is 15.0 over his season 49.5 (13) → 52.7 (12), from 31 and 34 pts with 7 blk. L15 55.4 (5), L30 52.4 (9), rate 56.9.
+  - **Verdict:** ESPN confirmed: plays Sun 29 and Tue 1. Wed 2 @SA is a groin-management risk with nothing announced, so no sit row.
 
 ### Trey Murphy III (NO, SG/SF, us)
 
@@ -108,7 +123,11 @@
 - **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the second night of the 20–21 Nov back-to-back, playing the games either side
 - News (28 Nov): Murphy accumulated 25 points (9-16 FG, 3-9 3Pt, 4-4 FT), two rebounds and six steals across 34 minutes during Friday's 105-104 win over the Clippers.
 - News (24 Nov): Murphy totaled nine points (4-14 FG, 1-6 3Pt), nine rebounds, two assists and two steals across 35 minutes during Monday's 123-119 overtime loss to the Suns.
-- **Research:** _pending_
+- **Research:**
+  - Rest: no decision has been announced for the Sun 29 @POR / Mon 30 @SAC back-to-back. He is "completely off the report" after weeks of jumper's knee. Pelicans On SI wrote "it'll be interesting to see how they approach the upcoming back-to-back" ([Yahoo/Pelicans On SI, 27 Nov](https://sports.yahoo.com/nba/articles/two-orleans-pelicans-upgraded-injury-015115028.html)). He is not listed for Sun 29 ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)), and NOP had not filed its Mon 30 report. Fri 27 at LAC: 34 min, 25 pts, 6 stl (54 FP), no limit.
+  - Pattern: he played both nights of 23–24 Oct and 28–29 Oct. He sat Sat 21 Nov, the second night, "to ease him back" from bilateral patellar tendinopathy ([CBS/RotoWire, 23 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-trey-murphy-returning-to-starting-five/)). So Mon 30 @SAC (10:00 PM ET) is a knee-management risk, not a set pattern. NOP's only other game next week is Wed 2 vs LAL.
+  - Form: L7 39.5 (2), small sample, is 6.5 over his season 33.0 (12), on Friday's 6 steals. L15 39.0 (3), L30 37.1 (8), rate 38.2, projected 36.8.
+  - **Verdict:** nothing new found: he plays Sun 29. Mon 30 is an open rest risk with nothing announced, so no sit row.
 
 ### Paul George (BOS, SF/PF, us)
 
