@@ -394,7 +394,12 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 29 Nov)
 - News (16 Nov): Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a left great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.
 - News (15 Nov): Mobley (toe) has been ruled out for Monday's game against the Bulls.
-- **Research:** _pending_
+- **Research:**
+  - Injury/gap: he is out Sun 29 vs MIA (3:30 PM ET) with a left great toe sprain ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). That is his eighth straight missed game. "Saturday's report did not include a timeline for his return" ([Yahoo, 28 Nov](https://sports.yahoo.com/nba/articles/cavaliers-rule-evan-mobley-heat-220818325.html)). The 7–10-day re-evaluation window from 16 Nov ([Cavaliers, 16 Nov](https://www.nba.com/cavaliers/news/releases-evan-mobley-261116)) has passed with no result announced.
+  - Before the game on Wed 25, Atkinson said Mobley would move on to live one-on-one and two-on-two work. He gave no date, and as of Thu 26 he had not been cleared for full practice ([Cavaliers Nation, 26 Nov](https://cavaliersnation.com/2026/11/26/kenny-atkinson-provides-optimistic-update-on-evan-mobley-return/)). CLE's games next week are Tue 1 vs IND, Thu 3 @CHI and Sun 6 vs ORL.
+  - **Expected return:** no timetable reported. Following the floor rule, his first game is Sun 6 vs ORL, and he could be back sooner. *ESPN est.* 29 Nov.
+  - **Verdict:** ESPN corrected. Its 29 Nov estimate is already wrong, because he is ruled out today.
+  - Override proposed: return 2026-12-06
 
 ### Joel Embiid (PHI, C, Dr White Slong)
 
@@ -416,7 +421,10 @@
 - **Rest:** back-to-back Mon 30–Tue 01 Dec; sat the second night of the 15–16 Nov back-to-back, playing the games either side
 - News (28 Nov): Thompson finished with 20 points (8-11 FG, 0-1 3Pt, 4-5 FT), five rebounds, five assists and one steal across 26 minutes in Saturday's 131-93 victory over Philadelphia.
 - News (26 Nov): Thompson posted 18 points (7-14 FG, 4-9 FT), 10 rebounds, four assists and two blocks across 36 minutes during Wednesday's 116-104 win over Phoenix.
-- **Research:** _pending_
+- **Research:**
+  - Rest: he is healthy. He played 26 min in Sat 28's 131-93 rout of PHI (20 pts on 8-11 FG, 5 reb, 5 ast; 41 FP) ([ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910050)). HOU has no game Sun 29. HOU's report for Mon 30 vs LAL was still "not yet submitted" ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)).
+  - Unchanged since 26 Nov: his only second-night absence (16 Nov) was for left knee soreness, not rest ([ClutchPoints, 16 Nov](https://clutchpoints.com/nba/houston-rockets/rockets-news-amen-thompson-out-heat-game-concerning-injury-update)). No sit has been announced for Mon 30 vs LAL or Tue 1 vs TOR. His L7 of 43.7 (3) is 6.0 over his season 37.7, from efficient scoring (20+ points in 3 of his last 4 games).
+  - **Verdict:** ESPN confirmed. No game Sun 29, and no rest risk reported for next week's back-to-back.
 
 ### Pascal Siakam (IND, PF, Matt Wright's Foxies)
 
@@ -425,7 +433,10 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 01–02 Nov back-to-back, playing the games either side
 - News (28 Nov): Siakam contributed 11 points (3-14 FG, 0-4 3Pt, 5-6 FT), two rebounds, two assists and one steal over 25 minutes during Friday's 111-87 loss to Philadelphia.
 - News (23 Nov): Siakam (hip) will play in Monday's game against the Thunder, Justin Martinez of The Oklahoman reports.
-- **Research:** _pending_
+- **Research:**
+  - Rest: IND has no game Sun 29. Next week's back-to-back is Tue 1 @CLE and Wed 2 @ATL; the ATL game was moved up from 3 Dec ([Roundtable via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/pacers-rick-carlisle-gives-vague-011143066.html)). He was not on IND's injury report for Sat 28 (same source) and played both nights, 25 and 30 min. No sit has been announced. His only second-night absence was 2 Nov.
+  - Form: his L7 of 26.5 (4) is 10.0 under his season 36.5. The cause is shooting, not minutes or an injury. He went 3-14 for 11 pts in Fri's 111-87 loss to PHI (25 min) ([ESPN box, 27 Nov](https://www.espn.com/nba/boxscore/_/gameId/401909328)), then 6-14 for 14 pts, 5 reb and 4 ast in Sat's 108-107 loss @CHI (30 min) ([ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910048)).
+  - **Verdict:** ESPN confirmed. Active, with no rest announced for 1–2 Dec.
 
 ### Derrick White (BOS, PG/SG, Dr White Slong)
 
@@ -446,7 +457,10 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 25–26 Oct back-to-back, playing the games either side; sat the second night of the 01–02 Nov back-to-back, playing the games either side
 - News (27 Nov): Nembhard put up 14 points (5-10 FG, 2-6 3Pt, 2-2 FT), four rebounds, three assists and a steal in 25 minutes during Friday's 111-87 loss to the 76ers.
 - News (23 Nov): Nembhard produced 16 points (5-13 FG, 2-3 3Pt, 4-7 FT), two rebounds and eight assists in 32 minutes during Sunday's 113-106 loss to the Knicks.
-- **Research:** _pending_
+- **Research:**
+  - Rest: unchanged since 26 Nov. He played both nights of Fri 27–Sat 28, 26 and 38 min, with no injury listing ([ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910048)). IND has no game Sun 29, and no sit has been announced for Tue 1 @CLE or Wed 2 @ATL. Both of his earlier second-night absences (26 Oct, 2 Nov) were filed as injuries.
+  - Role: he still runs the point. Haliburton (left hamstring strain; no timetable reported, *ESPN est.* 13 Dec) was out Sat. Carlisle said "we're not there yet" ([Roundtable via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/pacers-rick-carlisle-gives-vague-011143066.html)). Nembhard had 9 ast in 38 min Sat but shot 3-15. That poor shooting explains his L7 of 24.2 (4), 6.5 under his season 30.7. McConnell (hamstring management) played 12 min Sat.
+  - **Verdict:** nothing new found. No rest announced, and his role is intact until Haliburton returns.
 
 ### Jonathan Kuminga (MIN, SF/PF, Dr White Slong)
 
@@ -499,7 +513,12 @@
 - **Injury:** ESPN est. 01 Dec (Day-To-Day, Left Hamstring, updated 29 Nov), but the news said on 27 Nov: "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports."
 - News (27 Nov): Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports.
 - News (26 Nov): Brown (hamstring) is out for Friday's game against the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - Trade confirmed: Boston traded Brown to Philadelphia. Charania (ESPN) reported the deal on 1 Jul, and it became official on 6 Jul. PHI received Brown. BOS received Paul George, a 2028 first, PHI's 2031 first (unprotected), a 2028 second (best of GSW/OKC/MIL) and a 2030 second (best of WAS/POR/PHX) ([NBA.com, 6 Jul](https://www.nba.com/news/reports-sixers-to-acquire-jaylen-brown-from-celtics); [CBS Boston, 2 Jul](https://www.cbsnews.com/boston/news/jaylen-brown-traded-boston-celtics-philadelphia-76ers/)).
+  - Injury: he re-aggravated the left hamstring Wed 25 vs MIA (17 min). The MRI showed no new injury or re-aggravation. He did not travel, so he missed Fri 27 @IND and Sat 28 @HOU. Nurse: "We'll just see when we get back" ([Inquirer, 27 Nov](https://www.inquirer.com/sixers/sixers-jaylen-brown-hamstring-injury-mri-20261127.html)). "The earliest Brown could return is Dec. 1, when the Sixers play the Memphis Grizzlies" ([Kris Rhim, ESPN via 6abc, 28 Nov](https://6abc.com/post/mri-76ers-star-jaylen-browns-left-hamstring-showed-no-new-injury/20092287/)). PHI's report for Tue is not out yet.
+  - PHI plays a back-to-back Tue 1 vs MEM and Wed 2 vs DEN, then Fri 4 @ATL. No source has said whether he would play both nights. His L7 of 22.5 (2) → 40.0 (1) is a small sample: the dropped game is the 17-min injury exit.
+  - **Expected return:** earliest Tue 1 Dec vs MEM; Nurse said no date is confirmed. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed. Its 1 Dec estimate matches the earliest reported game, so no row is needed.
 
 ### Kyrie Irving (DAL, PG, Snow Time Lakers)
 
