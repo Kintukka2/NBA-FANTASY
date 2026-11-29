@@ -345,7 +345,11 @@
 - **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the second night of the 13–14 Nov back-to-back, playing the games either side
 - News (16 Nov): The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.
 - News (24 Sep): Reese agreed to a two-way contract with the Pelicans on Thursday, Keith Smith of Spotrac.com reports.
-- **Research:** _pending_
+- **Research:**
+  - Rest: the flag does not apply. He is on G League duty: listed Out "G League - Two-Way" for Sun 29 @POR ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). On 14 Nov, the night he "sat", he was listed Available and simply did not play (unchanged since 26 Nov). His NBA minutes have been 3–9 a game, so there is no role to rest.
+  - Knee: he sat out the Squadron's 24 Nov game with a right knee contusion that "may not" mean a long absence ([RotoWire, 25 Nov](https://www.rotowire.com/basketball/headlines/julian-reese-injury-sidelined-due-to-injury-540924)). Nothing newer was found.
+  - **Expected return:** no timetable reported (minor knee contusion; he is with the G League anyway). *ESPN est.* 1 Dec.
+  - **Verdict:** nothing new found. A fringe two-way big on G League assignment, with no rest pattern and no streaming value.
 
 ### Tobias Harris (SA, SF/PF, free agent)
 
@@ -354,7 +358,10 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 03 Dec)
 - News (16 Nov): Harris (calf) is likely to be sidelined until early December, per Jeff Garcia of KENS 5 San Antonio.
 - News (10 Nov): Harris (calf) is out for Wednesday's game against Chicago, Jared Weiss of The Athletic reports.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out. Listed Out (left calf strain) for Fri 27 vs LAL ([Heavy, 27 Nov](https://heavy.com/sports/nba/san-antonio-spurs/spurs-great-news-showdown-lakers)) and for Sun 29 vs BOS ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf); [Air Alamo, 28 Nov](https://airalamo.com/spurs-celtics-injury-report-keldon-johnson-s-knee-could-open-the-door-for-carter-bryant)). The only progress reported is a first pregame on-court workout on 22 Nov (AP's Raul Dominguez, via [Heavy, 22 Nov](https://sports.yahoo.com/articles/spurs-good-news-tobias-harris-233454425.html)). No practice with contact has been reported. Haynes's "as early as early December, if everything goes as planned" ([ClutchPoints, 14 Nov](https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-tobias-harris-gets-crucial-injury-update-after-warriors-game)) and Mitch Johnson's "later than he wanted" ([Hoops Rumors, 18 Nov](https://www.hoopsrumors.com/2026/11/southwest-notes-harper-harris-johnson-sengun.html)) still stand.
+  - **Expected return:** early December at the earliest (Haynes); the team has given no date. *ESPN est.* 3 Dec, which would make Fri 4 @DAL (Cup quarterfinal) his first game. That is optimistic: no practice has been reported.
+  - **Verdict:** nothing new found (unchanged since 26 Nov, apart from two more Out listings). No row: there is no sourced date, and the 7-day rule (6 Dec) would be a guess.
 
 ### Jerami Grant (MEM, PF, free agent)
 
@@ -363,7 +370,11 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (22 Nov): Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.
 - News (22 Nov): Grant (calf) has been ruled out for Monday's game against the Hornets.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out. The team release says "grade 1 left calf strain ... will be reevaluated in two weeks" ([Grizzlies medical update, 23 Nov](https://www.nba.com/grizzlies/news/memphis-grizzlies-medical-update-49)), which puts the re-evaluation at about 7 Dec. He is listed Out for Sun 29 vs LAL ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). Nothing newer has been reported.
+  - **Expected return:** re-evaluation about 7 Dec, so 8 Dec at the earliest. That is a floor, not a clearance. MEM's first game after it depends on the Cup: the semifinal on 8/9 Dec if they win at POR on Sat 5, or else a consolation game on 9 or 10 Dec. *ESPN est.* 12 Dec. He is out for all of next week (30 Nov–6 Dec) either way.
+  - **Verdict:** ESPN corrected. The team's two-week re-evaluation (day after: 8 Dec) comes before ESPN's 12 Dec.
+  - Override proposed: return 2026-12-08
 
 ### Kon Knueppel (CHA, SG/SF, free agent)
 
@@ -372,7 +383,11 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (08 Nov): Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.
 - News (05 Nov): Knueppel (hamstring) is out for Friday's game against the Celtics.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out. On 8 Nov the Hornets announced a left hamstring strain and said he "will be reevaluated in four weeks" ([Yardbarker, 8 Nov](https://www.yardbarker.com/nba/articles/hornets_announce_hamstring_injuries_for_kon_knueppel_dennis_schroder/s1_13132_44534366)), so about 6 Dec. He is listed Out for Sat 28 vs BKN ([NBA injury report, 28 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_30PM.pdf)). No rehab update since 8 Nov was found. The G League practice stories date from before the setback (31 Oct).
+  - **Expected return:** re-evaluation about 6 Dec, so 7 Dec at the earliest. That is a floor, not a clearance (this is a re-aggravation). CHA's first game after it is Mon 7 Dec @TOR. *ESPN est.* 12 Dec. He is out for all of next week.
+  - **Verdict:** ESPN corrected. The team's four-week re-evaluation (day after: 7 Dec) comes before ESPN's 12 Dec.
+  - Override proposed: return 2026-12-07
 
 ## Opponents: this week and next
 
@@ -384,7 +399,11 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 29 Nov)
 - News (24 Oct): Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.
 - News (23 Oct): Banchero didn't check back in during the fourth quarter of Friday's 115-93 loss to the Timberwolves after being deemed doubtful to return. He finished with 14 points (5-11 FG, 0-2 3Pt, 2-4 FT), six rebounds, five assists and one steal across 26 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Injury/gap: no update since 24 Nov. He was Out (right high ankle sprain) for Sat 28 @WAS ([NBA injury report, 28 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_30PM.pdf)), with "still no timetable for his return" ([Yahoo, 28 Nov](https://sports.yahoo.com/nba/articles/final-injury-report-magic-wizards-180000038.html)). For Sun 29 @DET, ORL's official report was "not yet submitted" as of 29 Nov 1:45 AM ET; previews list him Out ([iHeart, 29 Nov](https://957wdae.iheart.com/content/2026-11-29-magic-vs-pistons-injury-report-nov-29/)). The last coach and player comments are still Sweeney's "no timeline right now" (18 Nov) and Banchero's "within the next couple of weeks" ([RealGM, 19 Nov](https://basketball.realgm.com/wiretap/288198/Paolo-Banchero-Hopes-To-Return-Within-Next-Couple-Of-Weeks)). No practice or contact work has been reported. Pages that give "29 Nov at DET" are repeating ESPN's estimate.
+  - **Expected return:** no timetable reported. The 1 Dec floor has not passed, so Wed 2 Dec @DAL stays his first possible game; ORL also plays Sun 6 @CLE. *ESPN est.* 29 Nov. If ORL lists him Out for Wed 2 with still no timetable, the rule moves the floor to 9 Dec, and that would take Sun 6 off Dr White Slong's projection too.
+  - **Verdict:** ESPN corrected (unchanged since 26 Nov). The existing row stays as it is: the floor has not passed.
+  - Override proposed: return 2026-12-01
 
 ### Evan Mobley (CLE, PF/C, Matt Wright's Foxies)
 
