@@ -169,7 +169,10 @@
 - **Minutes:** 27.7 min over his last 3 games against 20.3 for the season (+7.4)
 - News (28 Nov): Jones is in the starting lineup ahead of Saturday's game against the Pacers.
 - News (23 Nov): Jones finished with 16 points (4-12 G, 1-5 3Pt, 7-8 FT), four rebounds, nine assists, two steals and one block in 27 minutes during Monday's 122-108 victory over Cleveland.
-- **Research:** _pending_
+- **Research:**
+  - Role: he made his first start of the season Sat 28 vs IND because Josh Giddey (right ankle soreness; no timetable reported; *ESPN est.* 1 Dec) was ruled out. Jones played a career-high 36 min, with 19 pts and 8 ast (45 FP). The Sun-Times says it is uncertain how long Giddey will be out ([Chicago Sun-Times, 28 Nov](https://chicago.suntimes.com/bulls/2026/11/28/tre-jones-josh-giddey-chicago-bulls-indiana-pacers-tiago-splitter-dailyn-swain-buddy-hield-matas-buzelis-jordan-hawkins)). Splitter sat Giddey for "precautionary reasons", citing an "accumulation of soreness" in the ankle that had arthroscopic surgery in May ([Particle, 28 Nov](https://particle.news/story/giddey-ruled-out-with-sore-ankle-as-bulls-turn-to-g-league-call-up-and-rally-to-beat-pacers); [CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-josh-giddey-ruled-out-saturday/)).
+  - Minutes: the +7.4 comes from that one start (36 min) and 27 min vs CLE on 23 Nov. Off the bench he has played 12–27 min (20.3 for the season). Giddey's return ends the start. No source calls it ongoing. CHI plays Tue 1 vs NY and Thu 3 vs CLE (2 games on ESPN's schedule). Expect about 20–25 min off the bench if Giddey plays, or 30–36 min as a starter if he sits.
+  - **Verdict:** ESPN confirmed. The start fills in for Giddey for one game; it is not a new role. No row.
 
 ### Isaiah Joe (DET, SG, free agent)
 
@@ -180,7 +183,10 @@
 - **Minutes:** 27.7 min over his last 3 games against 22.0 for the season (+5.7)
 - News (27 Nov): Joe put up 22 points (7-14 FG, 5-12 3Pt, 3-3 FT), one rebound, three assists and a steal across 27 minutes during Friday's 113-98 win over the Bucks.
 - News (27 Nov): Joe is not in the starting lineup for Friday's game against the Bucks.
-- **Research:** _pending_
+- **Research:**
+  - Role: he started Tue 24 vs ORL with Cade Cunningham out (right knee tendinopathy; no timetable reported; *ESPN est.* 30 Nov). He was announced as the starter for Fri 27 vs MIL, but a late switch, with no reason given, put Javonte Green in his place. Joe came off the bench for 27 min and 22 pts ([NBC Sports, 27 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/isaiah-joe-scores-22-off-the-bench-in-win-vs-bucks)). Cunningham is out Sun 29 vs ORL ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). Bickerstaff wants to give Cunningham time so his knee does not become "back-and-forth" ([NBC Sports, 27 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/pistons-want-to-give-cunningham-time-to-recover)). Rotoworld says Joe should start until Cunningham returns ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/cade-cunningham-knee-remains-out-sunday-vs-orl)).
+  - Minutes: 26, 30 and 27 in his last 3 games, all with Duncan Robinson out (left quad strain; *ESPN est.* 29 Nov). Robinson is listed Doubtful for Sun 29 vs ORL ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)) and was called "close to returning" by Omari Sankofa ([Detroit Jock City, 24 Nov](https://detroitjockcity.com/pistons-injury-report-magic-latest-cunningham-duren-robinson-01m87k7thznw)). Cunningham's return ends the start, and Robinson's return is the bigger threat to his minutes. DET plays Mon 30 vs DEN, Wed 2 vs MEM and Sat 5 vs BOS (3 games). Expect about 24–28 min while both are out, and about 18–20 once they are back.
+  - **Verdict:** ESPN confirmed. The extra minutes depend on Cunningham's and Robinson's absences, and the start is not settled. No row.
 
 ### Dominick Barlow (PHI, PF/C, free agent)
 
@@ -191,7 +197,12 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 28 Nov: "Barlow is out for Saturday's game against the Rockets due to lower-back injury management."
 - News (28 Nov): Barlow is out for Saturday's game against the Rockets due to lower-back injury management.
 - News (28 Nov): Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - Role: he started Fri 27 at IND at power forward because Jaylen Brown (left hamstring; *ESPN est.* 1 Dec) was out. Barlow posted 12 pts, 8 reb, 2 stl and 2 blk in 18 min (46 FP) ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/76ers-dominick-barlow-wont-play-saturday/)). RotoWire (ESPN's feed, 28 Nov) says the start "could be temporary once Brown returns". Brown's MRI showed no new damage, he skipped the road trip, and Nurse said "we'll just see when we get back" ([Inquirer, 27 Nov](https://www.inquirer.com/sixers/sixers-jaylen-brown-hamstring-injury-mri-20261127.html)). His earliest return is Tue 1 vs MEM ([Yahoo, 27 Nov](https://sports.yahoo.com/nba/articles/jaylen-brown-injury-return-timeline-060641026.html)).
+  - Rest: he was held out Sat 28 at HOU, the second night of a back-to-back, for "lower back injury management" ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/dominick-barlow-back-out-saturday-vs-rockets)). The injury had cost him the first 16 games ([NBC Sports Philadelphia, 28 Nov](https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-rockets-injury-report-lebron-james-joel-embiid-jaylen-brown/770282/)). That was his only back-to-back since his 21 Nov debut. The team has said nothing about the Tue 1 vs MEM and Wed 2 vs DEN back-to-back. PHI also plays Fri 4 at ATL.
+  - **Expected return:** no timetable reported (day-to-day, injury management). PHI's next game is Tue 1 vs MEM. *ESPN est.* 1 Dec.
+  - Minutes: 11–18 min since his debut, with no stated cap. Expect about 14–18 min off the bench once Brown returns. He may sit one night of the Tue–Wed back-to-back.
+  - **Verdict:** ESPN confirmed. Day-to-day with an estimate of 1 Dec fits PHI's next game, and the start ends with Brown's return. No row: PHI has not announced a sit.
 
 ### Jakob Poeltl (TOR, C, free agent)
 
@@ -200,7 +211,11 @@
 - **Minutes:** 31.7 min over his last 3 games against 24.9 for the season (+6.8)
 - News (28 Nov): Poeltl ended with 17 points (7-12 FG, 3-4 FT), nine rebounds, two assists and three steals over 35 minutes during Friday's 124-100 win over the Nets.
 - News (24 Nov): Poeltl recorded 15 points (5-10 FG, 5-6 FT), 10 rebounds, three assists, one block and one steal in 28 minutes before fouling out of Monday's 116-111 loss to the Bucks.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: unchanged since 26 Nov: he is TOR's starting center. He started again Fri 27 vs BKN with 35 min, 17 pts, 9 reb and 3 stl (48 FP). RotoWire says he "continues to make the most of his opportunities in Toronto's starting lineup" and played 35 min although Murray-Boyles also played a lot ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/raptors-jakob-poeltl-flirts-with-double-double-friday/)). The +6.8 comes from three starts (32, 28 after fouling out, 35), not from blowouts.
+  - Collin Murray-Boyles (left knee contusion/bone bruise; *ESPN est.* 29 Nov) has come off the bench behind rookie Allen Graves and is questionable for Sun 29 vs DEN ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/collin-murray-boyles-knee-questionable-sunday); [NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). Barrett (*ESPN est.* 13 Dec) and Leonard (*ESPN est.* 3 Dec) are still out. If Murray-Boyles returns to the starting lineup, Poeltl's minutes would fall back to 18–20, as on 15–17 Nov.
+  - TOR plays Tue 1 at HOU and Wed 2 at SA (a back-to-back; he played both nights of 17–18 Nov), so 2 games next week. Expect about 28–33 min.
+  - **Verdict:** ESPN confirmed. No source says the minutes will last, and his rate (36.7) already equals the role rate (36.5). No row.
 
 ### Coby White (CHA, PG/SG, free agent)
 
@@ -209,7 +224,10 @@
 - **Minutes:** 28.0 min over his last 3 games against 22.4 for the season (+5.6)
 - News (28 Nov): White posted 37 points (12-18 FG, 5-9 3Pt, 8-9 FT), three rebounds, four assists, three steals and one block across 31 minutes during Saturday's 118-116 loss to the Nets.
 - News (26 Nov): White finished with 11 points (3-13 FG, 0-5 3Pt, 5-5 FT), five rebounds, six assists, one block and one steal in 25 minutes during Wednesday's 107-105 loss to the Bulls.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: he played 31 min Sat 28 vs BKN, with a season-high 37 pts (72 FP) in a close game the Hornets nearly won from 27 down. It was his first game over 30 min this season ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/hornets-coby-white-pours-in-season-high-37-points-in-loss/)). He has been on a minutes limit since returning from a left calf strain on 2 Nov. His minutes have risen from 20 (15 Nov) to 25–28 (17–25 Nov) and now 31. On 20 Nov he said of the limit: "I don't know. I'm here day-by-day and game-by-game" ([Hoops Rumors, 20 Nov](https://www.hoopsrumors.com/2026/11/hornets-notes-white-james-allen-steinbach.html)). No source reports the limit lifted.
+  - The rise reflects a steady ramp-up, not a teammate's absence. CHA plays Mon 30 vs WSH and Wed 2 at BOS (2 games on ESPN's schedule). Expect about 26–31 min.
+  - **Verdict:** ESPN confirmed: active, with no injury listing. No source gives a minutes figure, so no row.
 
 ### Caleb Wilson (CHI, SF, free agent)
 
