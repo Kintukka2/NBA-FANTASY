@@ -219,7 +219,11 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (12 Nov): Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, Shams Charania of ESPN reports.
 - News (11 Nov): Wilson won't return to Wednesday's game against the Spurs due to a right hand injury. He'll finish with 15 points (5-7 FG, 2-2 3Pt, 3-3 FT), five rebounds and one steal in 15 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out. The official report listed him out for Sat 28 vs IND with a right metacarpal fracture ([NBA injury report, 28 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_11_45PM.pdf)). The Sun-Times says he "isn't close to returning". He has started dribbling and some light form shooting at practice, and the coach said he is doing all he can tolerate ([Chicago Sun-Times, 28 Nov](https://chicago.suntimes.com/bulls/2026/11/28/josh-giddey-chicago-bulls-caleb-wilson-norman-powell-nba-cup-schedule)). The Bulls set a re-evaluation for three weeks after his 12 Nov surgery, so about 3 Dec ([Bulls, 12 Nov](https://www.nba.com/bulls/news/caleb-wilson-medical-update)). Charania reported four to six weeks ([ESPN, 12 Nov](https://www.espn.com/nba/story/_/id/50464091/sources-bulls-wilson-surgery-hand-4-6-weeks)).
+  - Minutes: the low last-3 figure comes from his 15-min injury exit on 11 Nov. It does not matter while he is out. Unchanged since 26 Nov.
+  - **Expected return:** four to six weeks from 12 Nov (10 to 24 Dec), with a re-evaluation about 3 Dec, a checkpoint and not a return date. He will not play next week (CHI: Tue 1 vs NY, Thu 3 vs CLE). *ESPN est.* 13 Dec.
+  - **Verdict:** ESPN confirmed. 13 Dec falls inside the reported range. I added no return row because a 4 Dec date would contradict "not close to returning".
 
 ### Collin Murray-Boyles (TOR, PF, free agent)
 
@@ -228,7 +232,11 @@
 - **Minutes:** 18.0 min over his last 3 games against 23.7 for the season (−5.7)
 - News (28 Nov): Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports.
 - News (28 Nov): Murray-Boyles amassed 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes during Friday's 124-100 win over the Nets.
-- **Research:** _pending_
+- **Research:**
+  - Injury (new): he is questionable for Sun 29 vs DEN with a left knee contusion / bone bruise ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf); [RotoWire, citing Lewenberg of TSN, 28 Nov](https://www.rotowire.com/basketball/headlines/collin-murray-boyles-injury-questionable-to-play-sunday-541389)). On Friday he also looked hurt in the neck and shoulder after a horse-collar foul ([Raptors Republic, 27 Nov](https://raptorsrepublic.com/2026/11/27/quick-reaction-nets-100-raptors-124/)).
+  - Minutes / role: he has not taken Poeltl's start. Poeltl started Fri 27 vs BKN and played 35 min ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/raptors-jakob-poeltl-flirts-with-double-double-friday/)), and Allen Graves has started the last three games ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/collin-murray-boyles-knee-questionable-sunday)). Murray-Boyles has come off the bench in both games since the concussion protocol, playing 24 and 25 min (19 pts, 7 reb, 34 FP on Friday) ([CBS/RotoWire, 23 Nov](https://www.cbssports.com/fantasy/basketball/news/raptors-collin-murray-boyles-manning-bench-role-in-return/)). Rotoworld says he "may eventually return to the starting unit" (NBC, 28 Nov). The 18.0-min figure includes his 5-min concussion exit on 18 Nov. Off the bench he plays about 24–25 min, close to his 23.7 season average.
+  - **Expected return:** no timetable reported. Questionable Sun 29. After that TOR plays Tue 1 @HOU and Wed 2 @SA. *ESPN est.* 29 Nov.
+  - **Verdict:** ESPN confirmed: day-to-day. He is a bench player at about 24–25 min. I added no role row: the sample is two games, and no source calls the bench role ongoing.
 
 ### Zach Edey (MEM, C, free agent)
 
@@ -238,7 +246,12 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the first night of the 25–26 Oct back-to-back, playing the games either side; sat the second night of the 18–19 Nov back-to-back, playing the games either side
 - News (28 Nov): Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.
 - News (27 Nov): Edey (ankle) is available for Friday's game against the Timberwolves.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: the drop is the injury and foul trouble. He played 9 min on 25 Nov before the ankle forced him out, then fouled out after 12:26 on Fri 27 @MIN ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/zach-edey-ankle-doubtful-sunday-vs-lakers); [SI box score, 27 Nov](https://www.si.com/nba/scoreboard/grizzlies-vs-timberwolves-11-27-2026-1766)). Neither game reflects a new limit. His standing cap of 25 min or fewer is unchanged since 26 Nov ([Hoops Rumors, 24 Nov](https://www.hoopsrumors.com/2026/11/grizzlies-notes-boozer-edey-lineups-jerome.html)), and his rate already reflects 21–23 min.
+  - Injury: he is doubtful for Sun 29 vs LAL with left ankle soreness, and Isaiah Stewart (hip) is questionable ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf); [RotoWire, 28 Nov](https://www.rotowire.com/basketball/headlines/zach-edey-injury-doubtful-to-play-sunday-541375)). This ankle has had two surgeries.
+  - Rest: Memphis plays a back-to-back on Tue 1 @PHI and Wed 2 @DET, and no sit has been announced. He sat one night of each earlier back-to-back (25 Oct, 19 Nov) and both nights of 13–14 Nov (ESPN box scores). The listed reason was "left ankle injury management" ([NBA injury report, 19 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-19_05_30PM.pdf)). Expect him to miss one of the two nights, and the sore ankle makes that more likely.
+  - **Expected return:** no timetable reported. He is unlikely to play Sun 29. His next chance is Tue 1 Dec @PHI. *ESPN est.* 29 Nov.
+  - **Verdict:** ESPN confirmed: day-to-day, but Sunday is unlikely. Plan for one game of the 1–2 Dec back-to-back at 25 min or fewer. I added no sit row because no source names the night.
 
 ### Rui Hachimura (LAC, SF/PF, free agent)
 
@@ -247,7 +260,10 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 01–02 Nov back-to-back, playing the games either side
 - News (28 Nov): Hachimura had 14 points (5-12 FG, 4-8 3Pt), seven rebounds, four assists and one block across 38 minutes during Friday's 105-104 loss to the Pelicans.
 - News (26 Nov): Hachimura posted 14 points (5-13 FG, 1-5 3Pt, 3-5 FT), 12 rebounds and five assists in 37 minutes during Wednesday's 115-97 loss to the Grizzlies.
-- **Research:** _pending_
+- **Research:**
+  - Rest: LAC plays a back-to-back on Tue 1 @PHX and Wed 2 vs MIN, and no sit has been announced. His one missed back-to-back night, 2 Nov, was left quad soreness, not rest ([NBA injury report, 2 Nov 8:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-02_08_00PM.pdf)). That is the Clippers' only back-to-back so far (ESPN box scores). He is not on the report for Sun 29 @GSW ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)).
+  - Role: he played 37 and 38 min in his last two starts. On Fri 27 vs NOP he had 14 pts (4-8 3Pt), 7 reb and 4 ast, his sixth straight game in double figures, for 34 FP ([ESPN player news, 28 Nov](https://www.espn.com/nba/player/_/id/4066648/rui-hachimura)).
+  - **Verdict:** nothing new found. He is a healthy starter at about 29–38 min, with no rest pattern.
 
 ### Rudy Gobert (MIN, C, free agent)
 
@@ -256,7 +272,11 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 30–31 Oct back-to-back, playing the games either side
 - News (28 Nov): Gobert (foot) is questionable for Sunday's game against the Kings.
 - News (26 Nov): Gobert ended Wednesday's 113-106 victory over the Thunder with nine points (4-6 FG, 1-6 FT), seven rebounds and one steal across 32 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Injury (new): he is questionable for Sun 29 @SAC with right foot inflammation/soreness. He was first listed late on 28 Nov, after playing 35 min (36 FP) on Fri 27 vs MEM ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf); [CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/timberwolves-rudy-gobert-iffy-for-sunday-541405/)). Beringer would start if he sits.
+  - Rest: MIN plays a back-to-back on Tue 1 @POR and Wed 2 @LAC, and no sit has been announced. He played both nights of 25–26 Oct and 16–17 Nov (ESPN box scores). His 31 Oct absence was low back spasms ([NBA injury report, 31 Oct 6:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_06_00PM.pdf)). The foot adds some risk to the back-to-back, but nothing has been reported.
+  - **Expected return:** no timetable reported. Day-to-day, game-time decision Sun 29. *ESPN est.* 29 Nov.
+  - **Verdict:** ESPN confirmed: day-to-day. He has no rest pattern on back-to-backs, so I added no sit row.
 
 ### Julian Reese (NO, PF, free agent)
 
