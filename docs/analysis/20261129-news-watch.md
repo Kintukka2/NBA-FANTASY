@@ -486,7 +486,12 @@
 - **Injury:** ESPN est. 30 Nov (Out, Left Knee, updated 28 Nov), but the news said on 27 Nov: "The Mavericks will give Irving a breather to manage his surgically repaired left knee."
 - News (27 Nov): Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.
 - News (27 Nov): Irving is listed as questionable for Friday's game against the Suns due to left knee injury management.
-- **Research:** _pending_
+- **Research:**
+  - He was listed questionable, then ruled out of Friday's 113-109 Cup win at PHX (27 Nov) with "left knee injury management". Dallas called it a breather for his surgically repaired knee, not a new injury. It was not a back-to-back: Dallas had been off since Tue 24 Nov. [RotoWire, 27 Nov](https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-wont-play-friday-541197); [Dallas Sports Journal, 27 Nov](https://dallassportsjournal.com/kyrie-irving-out-mavericks-suns-nba-cup/); [NBA injury report, 27 Nov 8:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_08_00PM.pdf)
+  - Dallas has no game Sat 28 or Sun 29. The next game is Mon 30 Nov vs BOS, and Dallas had not yet submitted its report for that game as of the 29 Nov 1:30 AM ET report. Week of 30 Nov: vs BOS Mon 30, vs ORL Wed 2 Dec, vs SA Fri 4 Dec, with no back-to-back. [NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf); [ESPN schedule](https://www.espn.com/nba/team/schedule/_/name/dal)
+  - Pattern: he also sat the second night of a back-to-back on 15 Nov (knee management) but played both nights of 21–22 Nov. No source says he will sit Monday or any game next week.
+  - **Expected return:** no timetable reported. This was a planned maintenance absence, and Mon 30 Nov vs BOS is his first chance to play. *ESPN est.* 30 Nov
+  - **Verdict:** ESPN confirmed. A one-game knee rest, and the estimate falls on Dallas's next game. Check Dallas's report for 30 Nov (due Sunday afternoon ET) before relying on him.
 
 ## Sources
 
