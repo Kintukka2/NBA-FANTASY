@@ -403,7 +403,11 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 28 Nov: "Embiid missed two games due to an illness before returning to the floor Friday to face the Pacers, but he is now in line for yet another absence to close out this back-to-back set."; sat the second night of the 24–25 Oct back-to-back, playing the games either side; sat the second night of the 30–31 Oct back-to-back, playing the games either side; sat the first night of the 15–16 Nov back-to-back, playing the games either side
 - News (28 Nov): Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.
 - News (28 Nov): Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.
-- **Research:** _pending_
+- **Research:**
+  - Illness is over. He returned Fri 27 at IND (28 min, 41 FP), then was Out Sat 28 at HOU for "Right Foot Plantar Fascia Injury Management", the second night of the back-to-back ([NBA injury report, 28 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_30PM.pdf); [NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/joel-embiid-ruled-out-against-rockets-on-saturday)). PHI is off until Tue 1 Dec vs MEM.
+  - Rest: that was PHI's fourth back-to-back, and he has sat one night of every one of them ([PhillyVoice, 28 Nov](https://phillyvoice.com/sixers-vs-rockets-injury-report-lebron-james-status-joel-embiid-jaylen-brown-hamstring-nba-76ers-news-analysis); [HoopsHype via Yahoo, 28 Nov](https://sports.yahoo.com/nba/articles/joel-embiid-lebron-james-jaylen-085659977.html)). Embiid said he hopes to play both nights of a back-to-back "sooner rather than later" (Sixers Wire, relayed by [World Today News, 28 Nov](https://www.world-today-news.com/76ers-star-joel-embiid-lebron-james-and-jaylen-brown-ruled-out-against-rockets/)). No sit has been announced for Tue 1 vs MEM or Wed 2 vs DEN. Expect him to miss one of the two (4 of 4 so far), but which one is unknown.
+  - **Expected return:** day-to-day (plantar fascia management). No timetable reported, and he is expected to play Tue 1 Dec vs MEM. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed. 1 Dec fits, but plan on him playing one game of the Tue 1–Wed 2 Dec back-to-back. There is no row without a team statement.
 
 ### Amen Thompson (HOU, SG/SF, Matt Wright's Foxies)
 
@@ -430,7 +434,10 @@
 - **Rest:** back-to-back Sun 29–Mon 30 Nov; sat the first night of the 21–22 Nov back-to-back, playing the games either side
 - News (27 Nov): White logged 13 points (4-8 FG, 2-5 3Pt, 3-4 FT), three rebounds, two steals and one block over 31 minutes during the Celtics' 87-86 loss to the Hawks on Friday.
 - News (25 Nov): White notched six points (2-10 FG, 2-6 3Pt), seven rebounds, five assists and one steal across 30 minutes during Tuesday's 131-116 victory over Washington.
-- **Research:** _pending_
+- **Research:**
+  - Rest: he is not on BOS's report for Sun 29 at SA ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). BOS's report for Mon 30 at DAL was "not yet submitted". His only miss this season, on 21 Nov, was the left AC joint sprain, not rest ([NBC Sports, 22 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-22/derrick-white-shoulder-off-injury-report-vs-gsw)). No sit has been reported for 29–30 Nov.
+  - Role: Jaylen Brown was not traded this week. He went to PHI in the offseason trade that brought Paul George to Boston ([NBC Boston, 23 Sep](https://www.nbcboston.com/news/local/ramp-to-camp-celtics-x-factor-paul-george-derrick-white/4019345/)), so White's role has had Brown gone all season. He started at PG Fri 27 vs ATL with Gonzalez, George, Tatum and Queta ([Hottakes citing Underdog NBA, 27 Nov](https://hottakes.com/articles/celtics-roll-out-chaotic-2k-style-starting-lineup-against-hawks-db4f416c-9fc8-4ecc-a548-26eb94012f9a)) and played 31 min. His dip comes from his shooting (28.6% from three in November), not from minutes.
+  - **Verdict:** nothing new found. His rest risk for Mon 30 at DAL is low, and his role is unchanged.
 
 ### Andrew Nembhard (IND, PG/SG, Matt Wright's Foxies)
 
@@ -448,7 +455,9 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 16–17 Nov back-to-back, playing the games either side
 - News (28 Nov): Kuminga racked up 19 points (8-14 FG, 1-4 3Pt, 2-4 FT), six rebounds, one assist and one steal over 40 minutes during Friday's 114-109 loss to the Grizzlies.
 - News (26 Nov): Kuminga amassed seven points (3-8 FG, 0-3 3Pt, 1-2 FT), five rebounds, one assist, one block and one steal over 32 minutes during Wednesday's 113-106 win over the Thunder.
-- **Research:** _pending_
+- **Research:**
+  - Rest: he is not on MIN's report for Sun 29 at SAC ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). He led MIN with 40 min Fri 27 vs MEM (19 pts). Anthony Edwards (knee arthroscopy, still no timeline: [Yahoo Sports, 19 Nov](https://sports.yahoo.com/articles/anthony-edwards-details-knee-rehab-204000385.html)) and LaMelo Ball (left ankle sprain, day-to-day per Finch: [Yahoo Sports, 27 Nov](https://sports.yahoo.com/nba/articles/timberwolves-lamelo-ball-ruled-grizzlies-204228406.html)) are out. His only back-to-back miss, on 17 Nov, was a shoulder contusion, not rest. Nothing has been said about Tue 1 at POR or Wed 2 at LAC.
+  - **Verdict:** nothing new found (unchanged since 26 Nov). His rest risk for 1–2 Dec is low, and his minutes stay high while Edwards and Ball are out.
 
 ### RJ Barrett (TOR, SG/SF, Dr White Slong)
 
@@ -457,7 +466,12 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (19 Nov): Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.
 - News (18 Nov): Barrett (hamstring) is out for Wednesday's game against the Wizards, Michael Grange of Sportsnet.ca reports.
-- **Research:** _pending_
+- **Research:**
+  - On 19 Nov the Raptors diagnosed a mild right hamstring strain and said he would be re-evaluated in two weeks, about Thu 3 Dec ([Yahoo Sports, 19 Nov](https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html)). He did individual work, including shooting drills, at practice on Thu 26 Nov ([Canadian Press via TSN, 26 Nov](https://www.tsn.ca/nba/article/raptors-thankful-for-rare-three-day-break-and-a-chance-to-reset-after-slow-start/)). He is Out Sun 29 vs DEN, his fifth straight miss ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)).
+  - TOR plays Tue 1 at HOU and Wed 2 at SA, both before the re-evaluation, and then not again until Mon 7 Dec vs CHA. He should miss all of next week (30 Nov–6 Dec). Mon 7 vs CHA is the first possible game if the re-evaluation goes well.
+  - **Expected return:** re-evaluation about 3 Dec (Raptors, 19 Nov), so Mon 7 Dec vs CHA at the earliest. This is a floor, not a confirmed return. *ESPN est.* 13 Dec.
+  - **Verdict:** ESPN corrected, slightly. 13 Dec may be late, since the re-evaluation makes 7 Dec possible. Either way he plays no game next week.
+  - Override proposed: return 2026-12-04
 
 ## Other rosters: injury flags only
 
@@ -468,7 +482,15 @@
 - **Injury:** not in ESPN's injury feed, but the news said on 27 Nov: "Towns is questionable for Friday's game against the Heat due to a right abdominal contusion."
 - News (27 Nov): Towns produced 19 points (7-12 FG, 1-4 3Pt, 4-6 FT), 10 rebounds, four assists and one block in 34 minutes during Friday's 108-105 loss to the Heat.
 - News (27 Nov): Towns (abdomen) is available for Friday's game against the Heat, Ira Winderman of the South Florida Sun Sentinel reports.
-- **Research:** _pending_
+- **Research:**
+  - The right abdominal contusion that made him questionable Fri 27 vs MIA cleared pregame checks, and he came off the report ([FantasyPros citing Ira Winderman, 27 Nov](https://www.fantasypros.com/nba/news/623032/karl-anthony-towns-abdomen-off-injury-report-friday.php)). He played 34 min (19 pts, 10 reb, 40 FP). He is not on NY's report for Sun 29 vs ATL ([NBA injury report, 29 Nov 1:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_01_30AM.pdf)). No restriction has been reported.
+  - **Expected return:** not missing games (played 27 Nov, not listed for 29 Nov). He is not in ESPN's injury feed, so there is no *ESPN est.*
+  - **Verdict:** ESPN confirmed. He is healthy enough to play and is not in ESPN's feed.
+
+**Summary**
+- Embiid has sat one night of all four PHI back-to-backs. Expect him to miss Tue 1 vs MEM or Wed 2 vs DEN, though nothing has been announced, so there is no sit row (*ESPN est.* 1 Dec, day-to-day).
+- RJ Barrett is re-evaluated about 3 Dec and misses all of next week. His first possible game is Mon 7 Dec vs CHA. The return row (2026-12-04) replaces *ESPN est.* 13 Dec.
+- Derrick White, Kuminga and Towns are not on Sunday's reports. Brown went to PHI in the offseason, not this week, so White's starting role is unchanged.
 
 ### Jaylen Brown (PHI, SG/SF, Snow Time Lakers)
 
