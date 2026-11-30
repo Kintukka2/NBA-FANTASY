@@ -120,12 +120,14 @@ The script has two guards:
 ## Injury Watch
 
 ```
-/injury-watch                  # out 7+ days; back-soon window 14 days
+/injury-watch                  # every injury, projected 10+ FP/g; back-soon window 14 days
 /injury-watch --soon 21        # a longer back-soon window
 ```
 
-`council/injury_watch.py` reads ESPN's injury feed and finds every player
-out longer than `--min-days` who has a real role. For each one it reads
+`council/injury_watch.py` reads ESPN's injury feed and takes every injured
+player ESPN projects at `--min-proj` (default 10) FP/g or more, whatever the
+expected absence, day-to-day included. `--min-days N` narrows it to absences
+ESPN expects to last more than N days. For each one it reads
 the team's recent box scores and splits every teammate's minutes, starts
 and FP into two groups:
 

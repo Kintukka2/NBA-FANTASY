@@ -23,18 +23,25 @@ Options. Pass any the user gives, e.g. `/injury-watch --soon 21`:
 
 | Option | Default | Meaning |
 |---|---|---|
-| `--min-days` | 7 | an absence counts when ESPN expects it to last longer than this |
+| `--min-proj` | 10 | an injured player counts when ESPN projects him at this many FP/g or more (his current or last season's average when there is no projection) |
+| `--min-days` | 0 | count only absences ESPN expects to last more than this many days; 0 counts every injury, day-to-day included |
 | `--soon` | 14 | window, in days, for "back soon" |
 | `--games` | 10 | how many recent team games to read |
 | `--pickup-fp` | 20 | FP/g a pickup must be scoring in the games without the absentee |
 | `--value` | 25 | FP/g that makes a returning player worth listing |
-| `--absent NAME ...` | — | treat these injured players as long absences whatever ESPN estimates |
+| `--absent NAME ...` | — | with `--min-days` above 0, count these injured players whatever ESPN estimates |
+
+By default every injury counts, short ones included, so a with/without split
+can rest on a single game. The report marks FP/g without the absentees that
+rests on 1 or 2 games with **†** (small sample). Say "small sample" beside
+those figures, and weigh a one-game opening against the absentee's reported
+timeline: a day-to-day absence rarely makes a pickup worth a move.
 
 ESPN's estimate is often a placeholder date a few days out, even when the
-team has set no timetable. If step 2's research finds a "no timetable" or
-"week-to-week" absence that ESPN puts inside `--min-days`, re-run with
-`--absent "<name>" ...` so that team is analysed. Then carry the research
-over to the new file.
+team has set no timetable. When running with `--min-days` above 0, and step
+2's research finds a "no timetable" or "week-to-week" absence that ESPN puts
+inside it, re-run with `--absent "<name>" ...` so that team is analysed. Then
+carry the research over to the new file.
 
 What the script reports:
 

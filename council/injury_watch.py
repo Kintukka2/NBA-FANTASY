@@ -4,8 +4,11 @@
 Stdlib only and read-only against ESPN. It uses the same two cookies as
 council/espn_sync.py.
 
-It looks at every NBA player out longer than --min-days (default 7) who has a
-real role. For each one it reads the team's last --games box scores and splits
+It looks at every player in ESPN's injury feed, whatever the expected length
+of the absence (day-to-day included), whom ESPN projects at --min-proj
+(default 10) FP a game or more; with no projection, his current or last
+season's average stands in. --min-days N narrows it back to absences ESPN
+expects to last more than N days. For each one it reads the team's last --games box scores and splits
 every teammate's minutes, league-scored FP and starts into two groups:
   - games without the absentees
   - games with them
@@ -32,7 +35,8 @@ beside it (CLAUDE.md).
 Usage:
   python council/injury_watch.py
   python council/injury_watch.py --out docs/analysis/20261027-injury-watch.md
-  python council/injury_watch.py --min-days 7 --soon 14 --games 10
+  python council/injury_watch.py --min-proj 10 --soon 14 --games 10
+  python council/injury_watch.py --min-days 7   # long absences only
 """
 import argparse
 import datetime as dt
@@ -50,7 +54,7 @@ from slump_watch import (ET, FANTASY, LEAGUE, SITE, SPLIT, TEAM_ID, box_points, 
 
 CACHE = ROOT / ".cache" / "box"
 POS = {0: "PG", 1: "SG", 2: "SF", 3: "PF", 4: "C"}
-ROLE_MIN = 15    # minutes a game that make an absence matter
+ROLE_MIN = 15    # minutes a game shown as an absentee's role ("Min left")
 PICKUP_MIN = 18  # minutes a game a pickup must be getting without the absentees
 GAIN_MIN = 3     # minutes gained that count as a bigger role
 
@@ -158,7 +162,10 @@ def league_label(r, teams):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--min-days", type=int, default=7, help="an absence counts when ESPN's return is further out (default 7)")
+    ap.add_argument("--min-proj", type=float, default=10,
+                    help="an injured player counts when ESPN projects him at this many FP/g or more (default 10)")
+    ap.add_argument("--min-days", type=int, default=0,
+                    help="count only absences ESPN expects to last more than this many days (default 0: every injury)")
     ap.add_argument("--soon", type=int, default=14, help="'back soon' window in days (default 14)")
     ap.add_argument("--games", type=int, default=10, help="recent team games to read (default 10)")
     ap.add_argument("--pickup-fp", type=float, default=20, help="FP/g without the absentees a pickup needs (default 20)")
@@ -203,13 +210,25 @@ def main():
         r = pool.get(pid) or {}
         return max([r[k]["min"] for k in ("current", "projected", "last") if r.get(k)] or [0])
 
+    def proj(pid):
+        """ESPN's projected FP/g, or his current or last season's when ESPN has no projection."""
+        r = pool.get(pid) or {}
+        if r.get("projected"):
+            return r["projected"]["fpg"]
+        return max([r[k]["fpg"] for k in ("current", "last") if r.get(k)] or [0])
+
+    def counts(i):
+        """Every injury when --min-days is 0; otherwise only absences ESPN expects to last longer."""
+        if args.min_days <= 0:
+            return True
+        return (back(i) is None or back(i) > args.min_days) and i["status"].lower() != "day-to-day"
+
     forced = {n.lower() for n in args.absent}
     unknown = forced - {i["player"].lower() for i in feed.values()}
     if unknown:
         sys.exit("Not in ESPN's injury feed: " + ", ".join(sorted(unknown)))
-    out_long = {pid: i for pid, i in feed.items() if role(pid) >= ROLE_MIN and (
-                i["player"].lower() in forced
-                or ((back(i) is None or back(i) > args.min_days) and i["status"].lower() != "day-to-day"))}
+    out_long = {pid: i for pid, i in feed.items() if proj(pid) >= args.min_proj and (
+                i["player"].lower() in forced or counts(i))}
     by_team = defaultdict(list)
     for pid, i in out_long.items():
         by_team[i["team_id"]].append(pid)
@@ -222,6 +241,7 @@ def main():
     our = sorted((r for r in pool.values() if r["owner"] == TEAM_ID and r["current"]), key=lambda r: r["current"]["fpg"])
     floor = our[min(4, len(our) - 1)]["current"]["fpg"] if our else 0
     fmt = lambda x: "—" if x is None else f"{x:.1f}"
+    small = lambda m: " †" if m["n_wo"] <= 2 else ""  # FP/g without the absentees rests on 1-2 games
     est = lambda i: "—" if not i["return"] else f'{i["return"]:%d %b}' + (
         f' {i["return"].year}' if i["return"].year != today.year and i["return"].month >= today.month else "")
     status = lambda r: {"ACTIVE": "", "": ""}.get(r["status"], f' ({r["status"].replace("_", " ").lower()}'
@@ -240,7 +260,7 @@ def main():
                     split_on = [pid]
                     note = f' Split on {feed[pid]["player"]} alone: the others still played in those games.'
                     break
-        also = [i for p, i in feed.items() if i["team_id"] == tid and p not in absent and role(p) >= ROLE_MIN
+        also = [i for p, i in feed.items() if i["team_id"] == tid and p not in absent and proj(p) >= args.min_proj
                 and n_wo and missing(p)]
         sec = [f"### {abbrev.get(tid, tid)}", "",
                "| Out | Injury | ESPN est. | Min left | Season FP/g | League |", "|---|---|---|---:|---:|---|"]
@@ -270,7 +290,7 @@ def main():
             for m in best:
                 sec.append(f'| {m["player"]}{status(m)} | {m["pos"]} | {m["n_wo"]} | {m["wo_min"]:.1f} | '
                            f'{"—" if m["gain"] is None else signed(m["gain"], True)} | {m["wo_starts"]} | '
-                           f'**{m["wo_fp"]:.1f}** | {fmt(m["base_fp"])} | ' + " | ".join(window_cells(m))
+                           f'**{m["wo_fp"]:.1f}**{small(m)} | {fmt(m["base_fp"])} | ' + " | ".join(window_cells(m))
                            + f' | {league_label(m, teams)} | {m["owned"]:.0f}% |')
                 if available(m) and m["wo_min"] >= PICKUP_MIN and m["wo_fp"] >= args.pickup_fp:
                     pickups.append({**m, "team": tid, "absent": split_on, "also": also})
@@ -285,8 +305,10 @@ def main():
 
     hdr = [f"# Injury Watch: {now:%d %b %Y}", "",
            f"- Generated {now:%Y-%m-%d %H:%M} UTC by `council/injury_watch.py`. This is **a report, not a council verdict**.",
-           f"- **Injuries:** {len(feed)} players in ESPN's injury feed. {len(out_long)} are out more than "
-           f"{args.min_days} days (ESPN est.) with a role of {ROLE_MIN}+ minutes, on {len(by_team)} teams"
+           f"- **Injuries:** {len(feed)} players in ESPN's injury feed. {len(out_long)} of them are projected at "
+           f"{args.min_proj:g}+ FP/g by ESPN"
+           + (f" and out more than {args.min_days} days (ESPN est.)" if args.min_days > 0 else ", whatever the expected absence")
+           + f", on {len(by_team)} teams"
            + (f"; {', '.join(sorted(args.absent))} included as long absences on reported timelines." if args.absent else "."),
            f"- **Method:** each team's last {args.games} finished games, re-scored from ESPN's box scores. Each "
            "teammate's minutes and FP are split into games without the absentees against games with them, or "
@@ -304,7 +326,8 @@ def main():
     body = ["## Pickups for us", "",
             f"Free agents and waiver players getting {PICKUP_MIN}+ minutes and {args.pickup_fp:g}+ FP/g since an absence "
             "opened their role, best first. Waiver players clear in 24 hours. *Also out* names short-term absences "
-            "in the same games, which inflate the gain until those players return.", "",
+            "in the same games, which inflate the gain until those players return. **†** marks FP/g without the "
+            "absentees that rests on 1 or 2 games (small sample).", "",
             "Our five lowest current FP/g: " + ", ".join(
                 f'{r["player"]} {r["current"]["fpg"]:.1f} (L7 {fmt(r["l7"] and r["l7"]["fpg"])})' for r in our[:5])
             + f". A pickup at or above **{floor:.1f}** beats all five.", ""]
@@ -317,7 +340,7 @@ def main():
                 opening += "; also out: " + ", ".join(f'{i["player"]} ({est(i)})' for i in m["also"])
             body.append(f'| **{m["player"]}**{status(m)} | {abbrev.get(m["team"])} | {opening} | {m["n_wo"]} | '
                         f'{m["wo_min"]:.1f} | {"—" if m["gain"] is None else signed(m["gain"], True)} | '
-                        f'**{m["wo_fp"]:.1f}** | {fmt(m["current"] and m["current"]["fpg"])} | '
+                        f'**{m["wo_fp"]:.1f}**{small(m)} | {fmt(m["current"] and m["current"]["fpg"])} | '
                         + " | ".join(window_cells(m)) + f' | '
                         f'{league_label(m, teams)} | {m["owned"]:.0f}% | {left[m["team"]][0]} / {left[m["team"]][1]} |')
     else:
@@ -363,7 +386,8 @@ def main():
     body += ["", "## Our injured players", ""]
     body += [f'- **{r["player"]}** ({abbrev.get(r["pro"])}): {i["status"]}, {i["injury"]}; ESPN est. back {est(i)}.'
              for r, i in mine] or ["None."]
-    body += ["", "## Who takes the minutes, team by team", ""] + sections
+    body += ["", "## Who takes the minutes, team by team", "",
+             "**†** marks FP/g without the absentees that rests on 1 or 2 games (small sample).", ""] + sections
 
     body += ["## Every injury", "", f"All {len(feed)} players in ESPN's injury feed, longest expected absence first.", "",
              "| Player | NBA | Status | Injury | ESPN est. | Days | League |", "|---|---|---|---|---|---:|---|"]
