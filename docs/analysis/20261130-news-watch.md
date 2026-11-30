@@ -269,7 +269,10 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 01–02 Nov back-to-back, playing the games either side
 - News (28 Nov): Hachimura had 14 points (5-12 FG, 4-8 3Pt), seven rebounds, four assists and one block across 38 minutes during Friday's 105-104 loss to the Pelicans.
 - News (26 Nov): Hachimura posted 14 points (5-13 FG, 1-5 3Pt, 3-5 FT), 12 rebounds and five assists in 37 minutes during Wednesday's 115-97 loss to the Grizzlies.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: he played 37, 38 and 33 min in his last three starts. Two of them were one-possession games: 105-104 vs NOP on 27 Nov and 105-103 @GS on 29 Nov. In the second he led LAC with 19 pts (8-15 FG, 3-6 3Pt), 7 reb and 2 stl for 40 FP. The starting five (Garland, Jones, Hachimura, Ingram, Lopez) has not changed since Ingram returned on 23 Nov, and Beal (right knee injury management) has been out the whole stretch ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910059); [ESPN box, 27 Nov](https://www.espn.com/nba/boxscore/_/gameId/401909335); [NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/rui-hachimura-has-19-points-three-threes-in-loss)). No coach comment on his minutes was found. Expect about 30–38 min as a starter. L7 36.5 (4) sits 9.3 over his season 27.2 (17), driven by the extra minutes and efficient shooting.
+  - Rest: LAC plays Tue 1 @PHX and Wed 2 vs MIN. No sit has been announced, and the teams have not yet filed for Tue 1 ([NBA injury report, 30 Nov 12:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_00AM.pdf)). The night he missed in his only earlier back-to-back, 2 Nov, was for left quad soreness, not rest ([NBA injury report, 2 Nov 8:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-02_08_00PM.pdf)). He was not on the 29 Nov report ([NBA injury report, 29 Nov 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf)).
+  - **Verdict:** nothing new found. He is a healthy starter with no rest pattern. The rest is unchanged since 29 Nov.
 
 ### Charles Bassey (GS, C, free agent)
 
@@ -278,7 +281,10 @@ Summary:
 - **Minutes:** 22.7 min over his last 3 games against 16.8 for the season (+5.9)
 - News (28 Nov): Bassey registered 12 points (6-9 FG), five rebounds and two assists across 23 minutes during Friday's 116-94 loss to Portland.
 - News (27 Nov): Bassey chipped in 10 points (4-9 FG, 0-1 3Pt, 2-2 FT), seven rebounds, one assist and two blocks in 22 minutes during Wednesday's 129-110 win over the Kings.
-- **Research:** _pending_
+- **Research:**
+  - Minutes and role: he started again on Sun 29 vs LAC (Melton, Podziemski, Lendeborg, Green, Bassey) and played 23 min: 17 pts (8-12 FG), 12 reb, 1 stl, 1 blk, 40 FP. Horford came off the bench for 16 min ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910059); [Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/warriors-walk-off-clippers-behind-051315897.html)). His last five starts ran 25, 26, 22, 23 and 23 min. The rise comes from the starting role Kerr gave him ("hopefully for the season") ([Yahoo, 24 Nov](https://sports.yahoo.com/nba/articles/steve-kerr-addresses-warriors-look-221429191.html)), not from blowouts. Porzingis is still out, listed "Not With Team" ([NBA injury report, 29 Nov 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf); no timetable reported; *ESPN est.* 2 Jan). L7 32.5 (4) is 8.5 over his season 24.0 (18) because of the starts.
+  - **Verdict:** ESPN confirmed (active). He is still starting at about 23 min. The role row (24 min, until 8 Dec) holds, with a refreshed note.
+  - Override proposed: role 24
 
 ### Zach Edey (MEM, C, free agent)
 
@@ -287,7 +293,11 @@ Summary:
 - **Minutes:** 14.7 min over his last 3 games against 19.8 for the season (−5.1)
 - News (29 Nov): Edey (ankle) has been ruled out for Sunday's game against the Lakers.
 - News (28 Nov): Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.
-- **Research:** _pending_
+- **Research:**
+  - Injury: he was out on Sun 29 vs LAL with left ankle soreness ([NBA injury report, 29 Nov 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf)), and Lawson Lovering (10-day hardship deal) started in his place ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910051)). Memphis will "continue to monitor" the ankle, and he is "not expected to play both legs" of the Tue 1 @PHI / Wed 2 @DET back-to-back ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/grizzlies-reveal-zach-edey-isaiah-201410881.html)). No source names the night he will sit. Memphis has not yet filed its report for Tue 1.
+  - Minutes: the drop is the injury exit (9 min on 25 Nov) and the foul-out (12 min on 27 Nov), not a new limit. His standing cap of 25 min or fewer is unchanged ([Hoops Rumors, 24 Nov](https://www.hoopsrumors.com/2026/11/grizzlies-notes-boozer-edey-lineups-jerome.html)).
+  - **Expected return:** no timetable reported. His first chance is Tue 1 Dec @PHI, and he will play at most one of 1–2 Dec. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed: out, next chance 1 Dec. Plan for one game of the back-to-back at 25 min or fewer. No sit row, because the night is not named.
 
 ### Rudy Gobert (MIN, C, free agent)
 
@@ -296,7 +306,10 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 30–31 Oct back-to-back, playing the games either side
 - News (29 Nov): Gobert (foot) is available for Sunday's game against the Kings.
 - News (28 Nov): Gobert (foot) is questionable for Sunday's game against the Kings.
-- **Research:** _pending_
+- **Research:**
+  - Foot: he was upgraded to available for Sun 29 @SAC despite right foot inflammation and soreness ([NBA injury report, 29 Nov 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf)). He started and played 26 min: 15 pts (6-9 FG, 3-8 FT), 11 reb, 2 blk, 40 FP. The low minutes came from 5 fouls and a 116-98 blowout in which MIN led by 24 ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910060); [Field Level Media, 30 Nov](https://fieldlevelmedia.com/nba/ayo-dosunmu-erupts-for-34-points-as-timberwolves-roll-over-kings/)). No further foot news was found.
+  - Rest: MIN plays Tue 1 @POR and Wed 2 @LAC, and no sit has been announced. MIN has not yet filed its report for Tue 1 ([NBA injury report, 30 Nov 12:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_00AM.pdf)). He played both nights of 25–26 Oct and 16–17 Nov. His 31 Oct absence was low back spasms, not rest ([NBA injury report, 31 Oct 6:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_06_00PM.pdf)). The foot adds some risk, but nothing has been reported.
+  - **Verdict:** ESPN confirmed (active). He played through the foot and has no rest pattern, so I added no sit row.
 
 ### Jaren Jackson Jr. (UTAH, PF/C, free agent)
 
@@ -305,7 +318,12 @@ Summary:
 - **Gap:** listed out, and no news in 5 days (ESPN est. 14 Dec)
 - News (27 Oct): Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.
 - News (26 Oct): Jackson has been ruled out for the rest of Monday's game against the Grizzlies due to a right knee injury.
-- **Research:** _pending_
+- **Research:**
+  - Gap: he is with UTAH (traded from Memphis in February 2026) and was still listed out with a right MCL tear for Sun 29 vs PHX ([NBA injury report, 29 Nov 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf)). On 29 Nov the Jazz said he is "rehabbing" ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/utah-jazz-add-1-absence-212347367.html)). No report of progress or on-court work was found.
+  - Timeline: on 27 Oct the Jazz said he would "be re-evaluated in six weeks", about 8 Dec, and no surgery is needed ([KSL Sports, 27 Oct](https://sports.ksl.com/nba/utah-jazz/jazz-injury-update-markkanen-jackson-jr/578523)). ESPN reported 6 to 8 weeks, which is about 8 to 22 Dec ([ESPN, 27 Oct](https://www.espn.com/nba/story/_/id/50300264/jazz-jaren-jackson-jr-knee-6-8-weeks-sources-say)).
+  - **Expected return:** re-evaluation about 8 Dec, with a return in 6 to 8 weeks (8–22 Dec). He will not play this week. *ESPN est.* 14 Dec.
+  - **Verdict:** ESPN corrected: the team's six-week re-evaluation puts the floor at 9 Dec. That is a floor, not a clearance, and 22 Dec is the outer end.
+  - Override proposed: return 2026-12-09
 
 ### Jerami Grant (MEM, PF, free agent)
 
