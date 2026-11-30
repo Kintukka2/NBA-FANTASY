@@ -112,7 +112,12 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 07 Dec)
 - News (13 Nov): Murray (ankle) is out for Friday's game against Memphis.
 - News (13 Nov): Murray (ankle) requested a trade from the Pelicans on Friday, per Shams Charania of ESPN.
-- **Research:** _pending_
+- **Research:**
+  - Injury and gap: unchanged since this morning. New Orleans lists him Out (left ankle sprain) for Mon 30 @SAC ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). No trade and no new reporting today. He is sitting until traded, and the Pelicans "aren't going to be in a hurry" (Rod Walker via [Bleacher Report, 22 Nov](https://bleacherreport.com/articles/25536410-dejounte-murray-hasnt-been-pelicans-arena-trade-request-latest-nba-rumors-suns-talks)).
+  - Minutes: the flag comes from his 8–11 Nov games and doesn't matter while he sits. Form: no games in L7 or L15, L30 20.8 (5), season 30.6 (9), rate 26.7.
+  - **Expected return:** no timetable reported; out until traded. NO plays only Mon 30 @SAC and Wed 2 vs LAL this week. *ESPN est.* 7 Dec.
+  - **Verdict:** nothing new found. Still out pending a trade; the 6 Dec floor has not passed, so the row stays.
+  - Override proposed: return 2026-12-06
 
 ### Ousmane Dieng (MIL, SF, free agent)
 
@@ -121,7 +126,11 @@
 - **Role:** started 1 of his last 2 games after 0 of 9 before; 5.0 min in his starts, against 13.7 for the season
 - News (29 Nov): Dieng had 13 points (5-7 FG, 3-5 3Pt), nine rebounds, nine assists, two blocks and one steal in 28 minutes during Saturday's 119-111 victory over the Thunder.
 - News (23 Nov): Dieng (finger) is available for Monday's game against the Raptors.
-- **Research:** _pending_
+- **Research:**
+  - Role: new today. Myles Turner (right MCL sprain) will be re-evaluated in six weeks ([ESPN, 30 Nov](https://www.espn.com/nba/story/_/id/50647144/bucks-myles-turner-6-weeks-sprained-mcl-right-knee); *ESPN est.* 12 Jan). Kel'el Ware is expected to start, and Rotoworld names Dieng the top backup big and "worth a look" ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks)). No source gives him minutes.
+  - Herro and Kuzma are off Milwaukee's report for Mon 30 vs SA. Jaime Jaquez Jr. (right ankle impingement) is questionable (*ESPN est.* 30 Nov), and Kasparas Jakucionis is out ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Dieng didn't play (coach's decision) in the three full-roster games on 23, 25 and 27 Nov.
+  - Form: L7 and L15 are 57.0 (1), a single game and a small sample. L30 15.6 (7), season 12.2 (11). His rate of 40.0 leans on that one game.
+  - **Verdict:** ESPN confirmed (active). Turner's six-week absence may open backup minutes, but nothing confirms them yet. Watch his minutes on Mon 30. No row.
 
 ### Tre Jones (CHI, PG, free agent)
 
@@ -132,7 +141,10 @@
 - **Minutes:** 27.7 min over his last 3 games against 20.3 for the season (+7.4)
 - News (28 Nov): Jones is in the starting lineup ahead of Saturday's game against the Pacers.
 - News (23 Nov): Jones finished with 16 points (4-12 G, 1-5 3Pt, 7-8 FT), four rebounds, nine assists, two steals and one block in 27 minutes during Monday's 122-108 victory over Cleveland.
-- **Research:** _pending_
+- **Research:**
+  - Role: new today. Josh Giddey (right ankle soreness) practised Monday and is listed probable for Tue 1 vs NY ([RotoWire, 30 Nov](https://www.rotowire.com/basketball/headlines/josh-giddey-injury-practices-monday-541694); [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/josh-giddey-ankle-probable-tuesday-vs-nyk); [NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Jones would "likely shift back to his usual bench role" (RotoWire, same). Giddey: probable for Tue 1; *ESPN est.* 1 Dec.
+  - Minutes: expect about 20–25 off the bench. The 36-min start on 28 Nov was a one-off for Giddey. Form: L7 37.3 (3), L15 32.4 (7), L30 26.2 (13), season 25.5 (19), rate 31.9. L7 runs 11.8 over his season average because of the start and extra minutes.
+  - **Verdict:** ESPN confirmed (active). The start ends when Giddey returns Tue 1. No row.
 
 ### Isaiah Joe (DET, SG, free agent)
 
@@ -142,7 +154,10 @@
 - **Minutes:** 30.0 min over his last 3 games against 23.4 for the season (+6.6)
 - News (29 Nov): Joe logged 23 points (7-12 FG, 4-7 3Pt, 5-6 FT), four assists, two rebounds and a steal in 33 minutes during Sunday's 108-101 loss to the Magic.
 - News (27 Nov): Joe put up 22 points (7-14 FG, 5-12 3Pt, 3-3 FT), one rebound, three assists and a steal across 27 minutes during Friday's 113-98 win over the Bucks.
-- **Research:** _pending_
+- **Research:**
+  - Role and minutes: the bench role is unchanged. Detroit is still short for Mon 30 vs DEN. Cade Cunningham (right knee tendinopathy) is ruled out for a fourth straight game, and Bickerstaff says they will be patient (no timetable reported; *ESPN est.* 2 Dec) ([Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/cade-cunninghams-lingering-injury-reveals-pistons-impressive-guard-depth/)). Jalen Duren (right hamstring strain) is out (no timetable reported; *ESPN est.* 2 Dec). Duncan Robinson (left quad strain; no timetable reported; *ESPN est.* 30 Nov) and Kevin Huerter (left calf contusion, new; *ESPN est.* 30 Nov) are questionable ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)).
+  - Heavy says Joe has "carried a heavier workload" without Cunningham (same link). Expect about 26–33 min on Mon 30, and about 18–22 once Cunningham and Robinson return. Form: L7 36.7 (3), L15 29.7 (6), L30 29.7 (6), season 23.4 (9) → 26.1 (8), rate 30.9. L7 runs 10.6 over the outlier-adjusted season average because of the extra minutes.
+  - **Verdict:** ESPN confirmed (active). The extra minutes continue Mon 30. The absences are game to game, so no row.
 
 ### Buddy Hield (CHI, SG/SF, free agent)
 
@@ -152,7 +167,11 @@
 - **Minutes:** 28.7 min over his last 3 games against 19.8 for the season (+8.9)
 - News (29 Nov): Hield ended Saturday's 108-107 victory over the Pacers with 19 points (7-15 FG, 5-11 3Pt), six rebounds, eight assists, one block and one steal across 32 minutes.
 - News (26 Nov): Hield posted nine points (3-7 FG, 3-6 3Pt), four rebounds, four assists and one steal over 27 minutes during Wednesday's 107-105 win over the Hornets.
-- **Research:** _pending_
+- **Research:**
+  - Role: new today. Norman Powell (mild right hamstring strain) is ruled out for Tue 1 vs NY, his fifth straight missed game, and Hield is named for more minutes while Powell sits ([RotoWire, 30 Nov](https://www.rotowire.com/basketball/headlines/norman-powell-injury-ruled-out-for-tuesday-541730); [NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Powell: next chance Thu 3 vs CLE, no timetable reported, *ESPN est.* 3 Dec.
+  - Minutes: 27, 27 and 32 in his last three starts. Giddey's return (probable Tue 1) pushes Tre Jones to the bench, not Hield, who started alongside Giddey on 22, 23 and 25 Nov. Form: L7 36.3 (3), L15 33.0 (7), L30 29.4 (11), season 23.1 (17), rate 30.9, role rate 36.8. L7 runs 13.2 over his season average because he is starting.
+  - **Verdict:** ESPN confirmed (active). He starts Tue 1 in Powell's place. The role row runs through Tue 1 only, because Powell may return Thu 3.
+  - Override proposed: role 30
 
 ### Dominick Barlow (PHI, PF/C, free agent)
 
@@ -210,7 +229,11 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (12 Nov): Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, Shams Charania of ESPN reports.
 - News (11 Nov): Wilson won't return to Wednesday's game against the Spurs due to a right hand injury. He'll finish with 15 points (5-7 FG, 2-2 3Pt, 3-3 FT), five rebounds and one steal in 15 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out, and the Bulls have ruled him out for Tue 1 Dec vs NY with a "right metacarpal fracture" ([NBA injury report, 30 Nov 4:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_04_30PM.pdf)). Nothing else is new since this morning. The Sun-Times says he "isn't close to returning" but has started dribbling and light form shooting ([Chicago Sun-Times, 28 Nov](https://chicago.suntimes.com/bulls/2026/11/28/josh-giddey-chicago-bulls-caleb-wilson-norman-powell-nba-cup-schedule)). The Bulls set a re-evaluation three weeks after his 12 Nov surgery, which is about 3 Dec ([Bulls, 12 Nov](https://www.nba.com/bulls/news/caleb-wilson-medical-update)).
+  - Minutes: the drop comes from his 15-minute injury exit on 11 Nov. It does not matter while he is out.
+  - **Expected return:** 4 to 6 weeks from 12 Nov, which is 10 to 24 Dec ([ESPN, 12 Nov](https://www.espn.com/nba/story/_/id/50464091/sources-bulls-wilson-surgery-hand-4-6-weeks)). The ~3 Dec re-evaluation is only a checkpoint. He will not play this week. *ESPN est.* 13 Dec.
+  - **Verdict:** ESPN confirmed. 13 Dec falls inside the reported range. Nothing new apart from the Tue 1 out listing.
 
 ### Zach Edey (MEM, C, free agent)
 
@@ -220,7 +243,12 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the first night of the 25–26 Oct back-to-back, playing the games either side; sat the second night of the 18–19 Nov back-to-back, playing the games either side
 - News (29 Nov): Edey (ankle) has been ruled out for Sunday's game against the Lakers.
 - News (28 Nov): Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.
-- **Research:** _pending_
+- **Research:**
+  - Injury (new): Memphis ruled him out for Tue 1 Dec @PHI with "Left Ankle Injury Management" ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). The 4:45 PM report did not yet include MEM. On Monday morning ESPN had moved him to day-to-day with *ESPN est.* 1 Dec, but the official report replaces that. On 29 Nov Memphis said he is "not expected to play both legs" of the Tue 1 @PHI / Wed 2 @DET back-to-back ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/grizzlies-reveal-zach-edey-isaiah-201410881.html)). That makes Wed 2 @DET his likely return, but no source has confirmed it.
+  - Minutes: unchanged since this morning. The drop came from an injury exit (9 min on 25 Nov) and a foul-out (12 min on 27 Nov). His standing cap of about 25 min or fewer still applies ([Hoops Rumors, 24 Nov](https://www.hoopsrumors.com/2026/11/grizzlies-notes-boozer-edey-lineups-jerome.html)).
+  - **Expected return:** no timetable reported. Out Tue 1, so his first chance is Wed 2 Dec @DET (not confirmed). *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN corrected. He is out Tue 1, which the 1 Dec estimate does not reflect. Plan for Wed 2 at most, at 25 min or fewer.
+  - Override proposed: sit 2026-12-01
 
 ### Rudy Gobert (MIN, C, free agent)
 
@@ -229,7 +257,9 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 30–31 Oct back-to-back, playing the games either side
 - News (30 Nov): Gobert closed with 15 points (6-9 FG, 3-8 FT), 11 rebounds, two assists and one block across 26 minutes during Sunday's 116-98 win over Sacramento.
 - News (29 Nov): Gobert (foot) is available for Sunday's game against the Kings.
-- **Research:** _pending_
+- **Research:**
+  - Rest/foot: unchanged since this morning. He played through right foot soreness on Sun 29 @SAC: 26 min and 40 FP, with the minutes cut by 5 fouls and a 116-98 blowout ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910060)). MIN had still not filed its report for Tue 1 @POR at 5:00 PM ET ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)), and no rest has been announced for 1–2 Dec. His 31 Oct absence was low back spasms, not rest ([NBA injury report, 31 Oct 6:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_06_00PM.pdf)). He played both nights of the 25–26 Oct and 16–17 Nov back-to-backs.
+  - **Verdict:** ESPN confirmed (active). He has no rest pattern and no reported sit, so no row. Check the foot on MIN's first report for Tue 1.
 
 ### Jaren Jackson Jr. (UTAH, PF/C, free agent)
 
@@ -238,7 +268,11 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 14 Dec)
 - News (27 Oct): Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.
 - News (26 Oct): Jackson has been ruled out for the rest of Monday's game against the Grizzlies due to a right knee injury.
-- **Research:** _pending_
+- **Research:**
+  - Gap: unchanged since this morning. He was still out with a right MCL tear on Sun 29 vs PHX ([NBA injury report, 29 Nov 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_30PM.pdf)), and the Jazz say he is "rehabbing" ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/utah-jazz-add-1-absence-212347367.html)). UTA had not filed its report for Tue 1 @GSW at 5:00 PM ET. On 27 Oct the Jazz said he would be re-evaluated in six weeks, about 8 Dec ([KSL Sports, 27 Oct](https://sports.ksl.com/nba/utah-jazz/jazz-injury-update-markkanen-jackson-jr/578523)). ESPN reported 6 to 8 weeks ([ESPN, 27 Oct](https://www.espn.com/nba/story/_/id/50300264/jazz-jaren-jackson-jr-knee-6-8-weeks-sources-say)).
+  - **Expected return:** re-evaluation about 8 Dec, with a return between 8 and 22 Dec. He will not play this week. *ESPN est.* 14 Dec.
+  - **Verdict:** ESPN corrected, unchanged since this morning. The existing row stands: 9 Dec is a floor, not a clearance.
+  - Override proposed: return 2026-12-09
 
 ### Jerami Grant (MEM, PF, free agent)
 
@@ -247,7 +281,16 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (22 Nov): Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.
 - News (22 Nov): Grant (calf) has been ruled out for Monday's game against the Hornets.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out. MEM has ruled him out for Tue 1 Dec @PHI with a left calf strain ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Otherwise nothing is new since this morning. The team says "grade 1 left calf strain ... will be reevaluated in two weeks" ([Grizzlies medical update, 23 Nov](https://www.nba.com/grizzlies/news/memphis-grizzlies-medical-update-49)), and that re-evaluation is due "next week" ([Heavy, 29 Nov](https://heavy.com/sports/nba/memphis-grizzlies/injury-report-vs-lakers-november-29/)).
+  - **Expected return:** re-evaluation about 7 Dec, so 8 Dec at the earliest (a floor, not a clearance). He is out all this week. *ESPN est.* 12 Dec.
+  - **Verdict:** ESPN corrected, unchanged since this morning. The existing row stands.
+
+Summary:
+- New: Zach Edey is out Tue 1 Dec @PHI ("left ankle injury management", NBA report 30 Nov 5:00 PM ET), replacing ESPN's day-to-day / 1 Dec. Wed 2 @DET is his likely return but unconfirmed. Sit row added.
+- Wilson (*ESPN est.* 13 Dec) and Grant (row: 8 Dec) are officially out for Tue 1. JJJ's 9 Dec row stands, and UTA has not filed for Tue 1.
+- Gobert is still active. MIN has not filed its Tue 1 @POR report, and no rest has been announced for 1–2 Dec.
+  - Override proposed: return 2026-12-08
 
 ### Scotty Pippen Jr. (MEM, PG/SG, free agent)
 
