@@ -72,7 +72,11 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 07 Dec)
 - News (24 Nov): Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports.
 - News (20 Nov): Leonard (knee) could return in the next few weeks, per Shams Charania of ESPN.
-- **Research:** _pending_
+- **Research:**
+  - No new team update since 24 Nov, when he was limited to individual on-court workouts, out "at least another week", with the next update due about 1 Dec ([CP24, 24 Nov](https://www.cp24.com/news/sports/2026/11/24/kawhi-leonard-out-at-least-another-week-as-he-recovers-from-knee-swelling/)). He is not cleared for contact or team practice ([Lindy's Sports via Yahoo, 26 Nov](https://sports.yahoo.com/nba/articles/raptors-share-kawhi-leonard-amid-150300807.html)).
+  - New: Toronto has filed him Out for Tue 1 @HOU, now labelled "left knee injury management" ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). TOR plays Wed 2 @SA and then not until Mon 7 vs CHA. Form: season 40.0 (2), small sample; no L7, L15 or L30 games; rate 43.3, small sample.
+  - **Expected return:** no game timetable reported; the 1 Dec re-evaluation is still pending. *ESPN est.* 7 Dec, so his first possible game is Mon 7 vs CHA.
+  - **Verdict:** ESPN confirmed. He is out Tue 1, and Wed 2 would need contact clearance he has not had.
 
 ### Jalen Smith (CHI, PF/C, us)
 
@@ -81,7 +85,10 @@
 - **Role:** news on 28 Nov: "Smith is in the starting lineup for Saturday's game against the Pacers."
 - News (28 Nov): Smith is in the starting lineup for Saturday's game against the Pacers.
 - News (28 Nov): Smith is available for Saturday's game against the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since this morning. This is not a role change. Smith has started all 15 of his appearances, and Nic Claxton started only Wed 25, when Smith was ill. He started Sat 28 vs IND ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-jalen-smith-getting-start-saturday/)).
+  - New: he is not on Chicago's report for Tue 1 vs NY, which lists only Awaka, Giddey (probable), Leonard Miller, Powell, Sellers and Caleb Wilson ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Form: season 36.6 (16) → 38.3 (15), L7 27.5 (2), small sample (noise), L15 42.4 (5), L30 39.1 (10) → 42.3 (9), rate 35.8.
+  - **Verdict:** ESPN confirmed: active starting center for Tue 1 and Thu 3.
 
 ### Saddiq Bey (NO, SF/PF, us)
 
@@ -90,7 +97,11 @@
 - **Role:** news on 29 Nov: "Bey is listed in the starting lineup for Sunday's game at Portland."
 - News (30 Nov): Bey recorded six points (1-11 FG, 0-4 3Pt, 4-6 FT), seven rebounds, five assists and one steal across 30 minutes during Sunday's 112-109 loss to Portland.
 - News (29 Nov): Bey is listed in the starting lineup for Sunday's game at Portland.
-- **Research:** _pending_
+- **Research:**
+  - A one-off start. Bey started Sun 29 at POR only because Zion Williamson sat ([CBS/RotoWire, 29 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-saddiq-bey-starting-sans-williamson/)), went 1-11 FG, and is "expected to return to his bench role once Williamson is cleared" (ESPN news, 30 Nov).
+  - New: Zion is not on New Orleans' report for Mon 30 @SAC, so he is expected to play. Trey Murphy, Herbert Jones (right knee tendinitis), Yves Missi and Dejounte Murray are all Out ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Those absences leave more minutes for Bey, Jordan Poole and Bryce McGowens ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/trey-murphy-knee-out-monday-vs-kings)).
+  - Form: season 28.3 (21) → 29.7 (20), L7 22.0 (3), 6.3 under the season from poor shooting (1-11 Sun) and 25 bench minutes Fri 27. L15 26.1 (7) → 30.5 (6), L30 30.2 (16) → 32.2 (15), rate 28.0.
+  - **Verdict:** ESPN confirmed: active. The start depended on Zion sitting. He likely comes off the bench Mon 30 but gets wing minutes with Murphy and Jones out. No row.
 
 ### Scottie Barnes (TOR, SG/SF, us)
 
@@ -99,7 +110,11 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 17–18 Nov back-to-back, playing the games either side
 - News (29 Nov): Barnes totaled 41 points (16-29 FG, 2-5 3Pt, 7-8 FT), 10 rebounds, four assists and a block in 37 minutes during Sunday's 118-105 win over the Nuggets.
 - News (28 Nov): Barnes produced 34 points (11-20 FG, 2-4 3Pt, 10-10 FT), one rebound, five assists and three blocks in 36 minutes during Friday's 124-100 victory over the Nets.
-- **Research:** _pending_
+- **Research:**
+  - Healthy: 41 pts and 10 reb in 37:39 (70 FP) Sun 29 vs DEN. Rajakovic said nothing about workload ([Yardbarker, 29 Nov](https://yardbarker.com/nba/articles/raptors_hc_darko_rajakovic_drops_unicorn_praise_on_scottie_barnes_after_41_point_explosion/s1_13132_44638958)).
+  - New: he is not on Toronto's report for Tue 1 @HOU, which lists only Barrett, Allen Graves (questionable) and Leonard ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Nothing has been said about Wed 2 @SA. He sat 18 Nov, the second night of 17–18 Nov, for groin injury management right after a four-game groin absence ([CP24, 18 Nov](https://www.cp24.com/news/sports/2026/11/18/raptors-forward-barnes-out-against-wizards-barrett-questionable/)). He played both nights of 1–2 Nov.
+  - Form: season 51.0 (14) → 54.0 (13), L7 66.3 (3), 15.3 over the season, from three straight 30-point games with Leonard and Barrett out. L15 57.8 (6), L30 53.3 (9), rate 58.6.
+  - **Verdict:** ESPN confirmed: plays Tue 1. Wed 2 carries some groin-management risk, but nothing is announced, so there is no sit row.
 
 ## Free agents and waivers
 
