@@ -399,7 +399,17 @@ Summary:
 - **Gap:** listed out, and no news in 5 days (ESPN est. 01 Dec)
 - News (16 Nov): Mobley will receive treatment and participate in rehab after the team confirmed a diagnosis of a left great toe sprain, and he'll be re-evaluated in the next 7-to-10 days.
 - News (15 Nov): Mobley (toe) has been ruled out for Monday's game against the Bulls.
-- **Research:** _pending_
+- **Research:**
+  - He was Out Sun 29 vs MIA (left great toe sprain), his eighth straight miss ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf)). On 29 Nov Atkinson said he is progressing "rapidly" and had a "good on-court workout" on 28 Nov, but there is "still no contact." He gave no return date ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-210049149.html)). CLE's report for Tue 1 vs IND is not yet submitted.
+  - With no contact work as of 28 Nov, Tue 1 vs IND looks too soon. Thu 3 @CHI is possible, and Sun 6 vs ORL is the floor.
+  - **Expected return:** no timetable reported. The floor rule (7 days after the latest out listing, Sun 29) gives Sun 6 Dec vs ORL, and he could be back sooner. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN corrected. 1 Dec is too early while he is still not in contact work. The 6 Dec row holds, with its source moved to the 29 Nov report.
+
+**Summary:**
+1. Morant played Sun 29 (started, 28 min, 45 FP) with no announced limit. Lillard (calf) and Avdija (quad contusion) are hurt, so his usage stays high.
+2. Embiid: no announced sit for Tue 1 vs MEM or Wed 2 vs DEN, but he has sat one night of all 4 back-to-backs (3 of them the second night). Kuminga played 32 min Sun 29 with no rest signal.
+3. Barrett (floor 4 Dec, no game until Mon 7) and Mobley (floor 6 Dec, Atkinson 29 Nov: "still no contact") keep their rows. Neither is likely to play before the weekend.
+  - Override proposed: return 2026-12-06
 
 ### Ja Morant (POR, PG, Dr White Slong)
 
@@ -409,7 +419,10 @@ Summary:
 - **Minutes:** news on 29 Nov: "However, it wouldn't be shocking to see the 27-year-old point guard operate under a minutes restriction in his return to action."
 - News (29 Nov): Morant recorded 24 points (9-17 FG, 2-6 3Pt, 4-4 FT), 10 assists, three rebounds, one steal and a block in 28 minutes during Sunday's 112-109 win over the Pelicans.
 - News (29 Nov): Morant will start Sunday's game against the Pelicans.
-- **Research:** _pending_
+- **Research:**
+  - He played Sun 29 vs NO. He was questionable, then listed Available ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf)). He started and had 24 pts and 10 ast in 28 min (45 FP) after missing 15 games with a left hamstring strain ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/ja-morant-scores-24-points-in-return-vs-pelicans)). Portland never announced a minutes limit. Rotoworld's restriction talk before the game was speculation. 28 min is close to his pre-injury 25.8 min/g.
+  - Role: he is back as the starting PG, and that is ongoing. Lillard (calf tightness) missed his second straight game ([Yahoo/AP, 29 Nov](https://sports.yahoo.com/nba/articles/morant-returns-24-points-portlands-020536575.html)). Avdija left with a right quad contusion and will be re-evaluated ([ESPN, 29 Nov](https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury)). If either keeps missing games, Morant's usage stays high. POR plays Tue 1 vs MIN, Thu 3 and Sat 5, with no back-to-back.
+  - **Verdict:** ESPN confirmed (active). He played without a stated limit, and his rate of 43.2 needs no row.
 
 ### Joel Embiid (PHI, C, Dr White Slong)
 
@@ -418,7 +431,11 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 28 Nov: "Embiid missed two games due to an illness before returning to the floor Friday to face the Pacers, but he is now in line for yet another absence to close out this back-to-back set."; sat the second night of the 24–25 Oct back-to-back, playing the games either side; sat the second night of the 30–31 Oct back-to-back, playing the games either side; sat the first night of the 15–16 Nov back-to-back, playing the games either side
 - News (28 Nov): Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.
 - News (28 Nov): Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since 29 Nov. He sat Sat 28 @HOU for plantar fascia management on the second night of that back-to-back. He has now sat one night of all 4 PHI back-to-backs: 3 second nights and 1 first night ([PhillyVoice, 28 Nov](https://phillyvoice.com/sixers-vs-rockets-injury-report-lebron-james-status-joel-embiid-jaylen-brown-hamstring-nba-76ers-news-analysis)). New on 29 Nov: Embiid said of playing back-to-backs, "It's gonna happen at some point… I'm feeling really good" (USA Today via [Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/going-happen-joel-embiid-says-124500658.html)). Nurse says it depends on the medical staff's approval. PHI's report for Tue 1 vs MEM is not yet submitted ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)).
+  - Rest: nobody has announced a sit for Tue 1 vs MEM or Wed 2 vs DEN. Expect him to miss one of the two, more likely Wed 2 (the second night, 3 of 4 times), but that is unconfirmed. PHI's third game this week is Fri 4.
+  - **Expected return:** day-to-day (plantar fascia management), no timetable reported. He is expected to play Tue 1 vs MEM. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed. With no team statement, there is no sit row.
 
 ### Amen Thompson (HOU, SG/SF, Matt Wright's Foxies)
 
@@ -463,7 +480,10 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 16–17 Nov back-to-back, playing the games either side
 - News (28 Nov): Kuminga racked up 19 points (8-14 FG, 1-4 3Pt, 2-4 FT), six rebounds, one assist and one steal over 40 minutes during Friday's 114-109 loss to the Grizzlies.
 - News (26 Nov): Kuminga amassed seven points (3-8 FG, 0-3 3Pt, 1-2 FT), five rebounds, one assist, one block and one steal over 32 minutes during Wednesday's 113-106 win over the Thunder.
-- **Research:** _pending_
+- **Research:**
+  - He played Sun 29 @SAC (MIN won 116-98) for 32 min and 30 FP, and he was not on MIN's report ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf); [VAVEL, 29 Nov](https://www.vavel.com/en-us/nba/2026/11/29/1281389-timberwolves-vs-kings-live-score-updates-stats-and-play-by-play-in-nba-regular-season.html)). Edwards, Ball, DiVincenzo and Clark remain out, so his 32–40 min load holds.
+  - Rest: nothing has been said about Tue 1 @POR or Wed 2 @LAC. His only back-to-back miss (17 Nov) was a shoulder contusion, not rest. MIN's report for 1 Dec is not yet submitted.
+  - **Verdict:** nothing new found. His rest risk for 1–2 Dec is low.
 
 ### RJ Barrett (TOR, SG/SF, Dr White Slong)
 
@@ -472,7 +492,12 @@ Summary:
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (19 Nov): Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.
 - News (18 Nov): Barrett (hamstring) is out for Wednesday's game against the Wizards, Michael Grange of Sportsnet.ca reports.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since 29 Nov. He was Out Sun 29 vs DEN, his fifth straight miss ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf)). Nothing new has been reported since the 19 Nov diagnosis (mild right hamstring strain, update in two weeks, about Thu 3 Dec: [Yahoo Sports, 19 Nov](https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html)) and the individual shooting work on 26 Nov ([CP via TSN, 26 Nov](https://www.tsn.ca/nba/article/raptors-thankful-for-rare-three-day-break-and-a-chance-to-reset-after-slow-start/)).
+  - TOR plays Tue 1 @HOU and Wed 2 @SA, both before the re-evaluation, and then not again until Mon 7 Dec vs CHA. He plays no game this week.
+  - **Expected return:** re-evaluation about 3 Dec, so Mon 7 Dec vs CHA at the earliest. That is a floor, not a confirmed return. *ESPN est.* 13 Dec.
+  - **Verdict:** ESPN corrected, slightly. The 4 Dec row (floor) still holds.
+  - Override proposed: return 2026-12-04
 
 ## Other rosters: injury flags only
 
