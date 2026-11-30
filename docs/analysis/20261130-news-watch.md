@@ -29,13 +29,14 @@
   - **Ja Morant** played Sun with no minutes limit: 24 pts and 10 ast in 28 min ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/ja-morant-scores-24-points-in-return-vs-pelicans)).
   - **Giannis Antetokounmpo** had a warm-up scare (Achilles discomfort) and then scored 63 FP off the bench. He says there's "no issue" ([ClutchPoints, 29 Nov](https://clutchpoints.com/nba/miami-heat/heat-news-what-giannis-antetokounmpo-told-erik-spoelstra-off-the-bench-vs-cavs)). Miami plays next on Tue 1.
   - **Joel Embiid** has sat one night of all 4 back-to-backs; expect him to miss Tue 1 or Wed 2 (*ESPN est.* 1 Dec).
-  - **Paolo Banchero** is "right on schedule", but not sprinting yet. His floor row is 1 Dec, so Wed 2 is possible but doubtful (*ESPN est.* 6 Dec).
+  - **Paolo Banchero** is "right on schedule", but not sprinting yet. No timetable reported; *ESPN est.* 6 Dec. His 1 Dec floor row is removed.
   - **RJ Barrett** misses the week (row 4 Dec).
   - **Jonathan Kuminga** has low rest risk.
 - **Others:** Stephen Curry is targeting Mon 7 Dec. Anthony Davis is back for Washington Mon. Tyler Herro, Moussa Diabate and Jaylen Brown (earliest Tue 1) are back or close.
 - **Overrides:**
   - **Added:** Jaren Jackson Jr. (return floor 9 Dec).
-  - **Re-sourced, same values:** Raynaud, Dejounte Murray, Bassey, Barrett, Mobley, Grant, Knueppel, Banchero.
+  - **Re-sourced, same values:** Raynaud, Dejounte Murray, Bassey, Barrett, Mobley, Grant, Knueppel.
+  - **Removed:** Banchero's 1 Dec floor. ESPN moved him to 6 Dec and he is not sprinting yet.
   - **Not added:** a sit row for Embiid (nothing announced) and a Pippen floor (it would be earlier than ESPN's date).
 - **Re-run the matchup:** yes. Done: the plan uses these rows.
 
