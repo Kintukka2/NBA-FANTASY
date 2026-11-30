@@ -121,7 +121,12 @@
 - **Injury:** not in ESPN's injury feed, but the news said on 29 Nov: "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks."
 - News (29 Nov): Anunoby (calf) is available for Sunday's game against the Hawks.
 - News (29 Nov): Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.
-- **Research:** _pending_
+- **Research:**
+  - Injury: he returned Sun 29 vs ATL after missing four games with a left calf strain. The official report listed him Available ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf)), and Mike Brown said "No minutes restrictions" ([NY Daily News via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/knicks-og-anunoby-returns-four-225900241.html)). He played 32 min for 10 pts, 5 reb, 5 stl and 2 blk, 44 FP ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/og-anunoby-calf-plays-32-minutes-in-return)).
+  - Rest: NY plays a back-to-back, Tue 1 @CHI and Wed 2 @MIL, then Sun 6 vs WSH. Rotoworld says it is unclear whether he plays both nights (same NBC item). The team has said nothing, so there is no sit row. Josh Hart (left calf tightness) sat Sun 29 with Shamet starting for him: no timetable reported, *ESPN est.* 1 Dec.
+  - Form: L7 44.0 (1) is a single game, so a small sample and noise. It is 13.1 over his 30.9 season average, driven by 5 steals and 2 blocks in unrestricted minutes. L15 38.5 (4), L30 30.9 (11), rate 37.5.
+  - **Expected return:** already back. He played 29 Nov with no restriction, and ESPN lists him active (no *ESPN est.* needed).
+  - **Verdict:** ESPN confirmed. He is active with no restriction. The "questionable" news line was superseded the same day.
 
 ### Maxime Raynaud (SAC, C, free agent)
 
@@ -130,7 +135,11 @@
 - **Injury:** ESPN est. 02 Dec (Out, Right Knee Dislocated, updated 25 Nov), but the news said on 25 Nov: "He's recovering from a right patellar subluxation and remains without a timetable to return, and while it's encouraging that he's getting reps with Stockton, the big man can be considered week-to-week until the Kings offer another update on his status."
 - News (25 Nov): Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.
 - News (25 Nov): Raynaud (knee) was assigned to the G League's Stockton Kings on Wednesday, James Ham of ESPN 1320 Sacramento reports.
-- **Research:** _pending_
+- **Research:**
+  - Still out: Sacramento listed him Out for Sun 29 vs MIN with a right patella subluxation ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf)). The Kings have given no update since his full practice with Stockton on 25 Nov, 5v5 included ([Kings On SI, 25 Nov](https://www.si.com/nba/kings/onsi/kings-maxime-raynaud-gets-promising-injury-update-after-17-game-absence)). RotoWire still calls him week-to-week ([CBS/RotoWire, 25 Nov](https://www.cbssports.com/fantasy/basketball/news/kings-maxime-raynaud-recalled-to-nba-540983/)). SAC's report for Mon 30 vs NO was still not submitted at 12:30 AM ET ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). Otherwise unchanged since 29 Nov.
+  - **Expected return:** no timetable reported. The floor is Wed 2 @PHX, 7 days after the 25 Nov week-to-week note, and it has not passed yet. SAC then plays Sun 6 @DEN. *ESPN est.* 2 Dec.
+  - **Verdict:** ESPN confirmed as a floor. He is out with no timetable, so the 2 Dec row stays.
+  - Override proposed: return 2026-12-02
 
 ### Dejounte Murray (NO, PG/SG, free agent)
 
@@ -141,7 +150,12 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 07 Dec)
 - News (13 Nov): Murray (ankle) is out for Friday's game against Memphis.
 - News (13 Nov): Murray (ankle) requested a trade from the Pelicans on Friday, per Shams Charania of ESPN.
-- **Research:** _pending_
+- **Research:**
+  - Injury and gap: New Orleans listed him Out for Sun 29 @POR with a left ankle sprain ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf)). There has been no trade and no new reporting since 27 Nov. He is sitting until he is traded, and the Pelicans "aren't going to be in a hurry" (Rod Walker via [Bleacher Report, 22 Nov](https://bleacherreport.com/articles/25536410-dejounte-murray-hasnt-been-pelicans-arena-trade-request-latest-nba-rumors-suns-talks)). His market is "lukewarm at best," and the Suns are the only known suitor ([Hoops Rumors, 17 Nov](https://www.hoopsrumors.com/2026/11/pelicans-rumors-murray-zion-murphy-pierre.html)). NO's report for Mon 30 was not submitted at 12:30 AM ET.
+  - Minutes: the flag comes from his 8–11 Nov games and doesn't matter while he sits. Form: L30 20.8 (5), no games in L7 or L15, season 30.6 (9), rate 26.7 (role rate 24.0).
+  - **Expected return:** no timetable reported; he is out until traded. NO plays only Mon 30 @SAC and Wed 2 vs LAL this week, so the 6 Dec floor keeps him out all week. *ESPN est.* 7 Dec.
+  - **Verdict:** nothing new found. He is still out pending a trade. The 6 Dec floor has not passed and is in line with ESPN's 7 Dec, so the row stays.
+  - Override proposed: return 2026-12-06
 
 ### Ousmane Dieng (MIL, SF, free agent)
 
@@ -150,7 +164,11 @@
 - **Role:** started 1 of his last 2 games after 0 of 9 before; 5.0 min in his starts, against 13.7 for the season
 - News (29 Nov): Dieng had 13 points (5-7 FG, 3-5 3Pt), nine rebounds, nine assists, two blocks and one steal in 28 minutes during Saturday's 119-111 victory over the Thunder.
 - News (23 Nov): Dieng (finger) is available for Monday's game against the Raptors.
-- **Research:** _pending_
+- **Research:**
+  - Role: his 28-min, 57-FP night on Sat 28 vs OKC came off the bench. Herro, Kuzma, Jaquez and Jakucionis were all out, and Turner left in the 3rd quarter after 15 min with a right knee sprain ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/ousmane-dieng-finishes-with-13-9-9-1-2-stat-line); [Behind the Buck Pass, 29 Nov](https://behindthebuckpass.com/win-thunder-bucks-plenty-trade-season-nears)). All four are off Milwaukee's report for Mon 30 vs SA, which lists only Turner as out ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/herro-jaquez-kuzma-removed-from-injury-report); [NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). The flagged start (13 Nov, 5 min) was a one-off, and he did not play (coach's decision) in the three full-roster games on 23, 25 and 27 Nov.
+  - Turner out: Kel'el Ware (30 pts, 13 reb Sat) "should move into the starting lineup" ([NBC Sports, 29 Nov](https://nbcsports.com/fantasy/basketball/player-news/2026-11-29/myles-turner-knee-out-monday-vs-san-antonio)). No source gives Dieng more minutes, and Rotoworld says "there's no need to add Dieng" (NBC, 28 Nov above). Myles Turner (right knee sprain): no timetable reported, severity still being assessed, *ESPN est.* 2 Dec.
+  - Form: L7 and L15 are both 57.0 (1), a single game, so a small sample. That is 44.8 over his 12.2 season average, explained by the absences above. L30 15.6 (7). His 40.0 rate leans on that one game, and the 4.4 role rate comes from the 5-min start.
+  - **Verdict:** ESPN confirmed (active). The 28 Nov role ends when the four return Mon 30, and Turner's minutes go to Ware rather than Dieng. No row.
 
 ### Buddy Hield (CHI, SG/SF, free agent)
 
@@ -160,7 +178,11 @@
 - **Minutes:** 28.7 min over his last 3 games against 19.8 for the season (+8.9)
 - News (29 Nov): Hield ended Saturday's 108-107 victory over the Pacers with 19 points (7-15 FG, 5-11 3Pt), six rebounds, eight assists, one block and one steal across 32 minutes.
 - News (26 Nov): Hield posted nine points (3-7 FG, 3-6 3Pt), four rebounds, four assists and one steal over 27 minutes during Wednesday's 107-105 win over the Hornets.
-- **Research:** _pending_
+- **Research:**
+  - Role: he has started the last four games in place of Norman Powell ([Chicago Sun-Times, 29 Nov](https://chicago.suntimes.com/bulls/2026/11/29/buddy-hield-bryson-graham-chicago-bulls-tiago-splitter-normal-powell-josh-giddey)). Rotoworld calls him worth rostering "until Powell returns" ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/buddy-hield-hits-five-three-pointers-scores-19)). Chicago did not play Sun 29.
+  - Powell: nothing since the Bulls said on 22 Nov he would be re-evaluated "later this week" ([Bulls, 22 Nov](https://www.nba.com/bulls/news/norman-powell-medical-update)), and he missed a fourth straight game Sat 28. Norman Powell (right hamstring strain): no timetable reported, *ESPN est.* 1 Dec. Chicago's report for Tue 1 vs NY was not submitted at 12:30 AM ET ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). Josh Giddey (right ankle soreness): day-to-day, no timetable reported, *ESPN est.* 1 Dec.
+  - Minutes: 27, 27 and 32 in his last three games, all starts, and that holds while Powell sits. Chicago plays only Tue 1 vs NY and Thu 3 vs CLE. Form: L7 43.5 (4) is 20.4 over his 23.1 season average because he is starting. L15 32.6 (8), L30 28.2 (12), rate 32.9, role rate 36.8.
+  - **Verdict:** ESPN confirmed (active). The starting role continues while Powell is out. No row until Chicago's Tue 1 report (due Mon 30 afternoon ET) settles Powell; if it lists him out, add `Buddy Hield,role,30,2026-12-01`.
 
 ### Isaiah Joe (DET, SG, free agent)
 
