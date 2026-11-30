@@ -192,7 +192,11 @@
 - **Minutes:** 30.0 min over his last 3 games against 23.4 for the season (+6.6)
 - News (29 Nov): Joe logged 23 points (7-12 FG, 4-7 3Pt, 5-6 FT), four assists, two rebounds and a steal in 33 minutes during Sunday's 108-101 loss to the Magic.
 - News (27 Nov): Joe put up 22 points (7-14 FG, 5-12 3Pt, 3-3 FT), one rebound, three assists and a steal across 27 minutes during Friday's 113-98 win over the Bucks.
-- **Research:** _pending_
+- **Research:**
+  - Role: he came off the bench again on Sun 29 vs ORL. Javonte Green made his second straight start (the starters were Green, Jenkins, Thompson, Huerter and Collins). Joe led Detroit with 23 pts in 33 min (42 FP), his third straight 20-point game ([Detroit Free Press via Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/bench-cant-save-pistons-rough-014518754.html)). His 24 Nov start was a one-off, and the bench role is ongoing.
+  - Minutes: he played 26, 30, 27 and 33 in his last four games, all without Cade Cunningham (right knee tendinopathy; no timetable reported; *ESPN est.* 30 Nov), Duncan Robinson (left quad strain; no timetable reported; *ESPN est.* 30 Nov) and Jalen Duren (right hamstring strain; no timetable reported; *ESPN est.* 30 Nov) ([same](https://sports.yahoo.com/nba/articles/bench-cant-save-pistons-rough-014518754.html)). Cunningham's status for Mon 30 vs DEN, the second night of a back-to-back, is still to be decided ([RotoWire, 28 Nov](https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-missing-third-consecutive-game-sunday-541386)). DET had not filed its Monday report ([NBA injury report, 30 Nov 12:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_15AM.pdf)). Robinson and Duren did rehab work with the Motor City Cruise on Sat 28 ([Heavy, 28 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-injury-update-pistons-cruise/)).
+  - Expect about 26–33 min while those three are out, and about 18–22 once Cunningham and Robinson are back. DET plays Mon 30 vs DEN, Wed 2 vs MEM and Sat 5 vs BOS.
+  - **Verdict:** ESPN confirmed. The bench role is ongoing. The extra minutes depend on three absences that could end at any game, so no row.
 
 ### Tre Jones (CHI, PG, free agent)
 
@@ -203,7 +207,11 @@
 - **Minutes:** 27.7 min over his last 3 games against 20.3 for the season (+7.4)
 - News (28 Nov): Jones is in the starting lineup ahead of Saturday's game against the Pacers.
 - News (23 Nov): Jones finished with 16 points (4-12 G, 1-5 3Pt, 7-8 FT), four rebounds, nine assists, two steals and one block in 27 minutes during Monday's 122-108 victory over Cleveland.
-- **Research:** _pending_
+- **Research:**
+  - Role: unchanged since 29 Nov. He started Sat 28 vs IND for Josh Giddey (right ankle soreness; no timetable reported; *ESPN est.* 1 Dec) and posted a career-high 19 pts with 8 ast in 36 min (45 FP) ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/tre-jones-records-19-points-eight-assists-vs-ind)). Splitter said Giddey sat for "precautionary reasons", an accumulation of soreness in the ankle that had surgery in May ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-josh-giddey-ruled-out-saturday/)). The Sun-Times said the length of his absence is uncertain ([Chicago Sun-Times, 28 Nov](https://chicago.suntimes.com/bulls/2026/11/28/tre-jones-josh-giddey-chicago-bulls-indiana-pacers-tiago-splitter-dailyn-swain-buddy-hield-matas-buzelis-jordan-hawkins)).
+  - No Giddey update since then. ESPN's feed moved him from out to day-to-day, due back 1 Dec ([Hoops Nightly, 28 Nov](https://hoopsnightly.com/injuries/2860-josh-giddey-day-to-day)). CHI had not filed its report for Tue 1 ([NBA injury report, 30 Nov 12:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_15AM.pdf)).
+  - Minutes: about 30–36 as a starter if Giddey sits Tue 1 vs NY, or about 20–25 off the bench if he plays. CHI also plays Thu 3 vs CLE.
+  - **Verdict:** nothing new found. The start fills in for Giddey, and no source calls it ongoing. No row.
 
 ### Dominick Barlow (PHI, PF/C, free agent)
 
@@ -214,7 +222,12 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 28 Nov: "Barlow is out for Saturday's game against the Rockets due to lower-back injury management."
 - News (28 Nov): Barlow is out for Saturday's game against the Rockets due to lower-back injury management.
 - News (28 Nov): Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - Role: unchanged since 29 Nov. He started Fri 27 at IND at power forward for Jaylen Brown (left hamstring; earliest return Tue 1 vs MEM; *ESPN est.* 1 Dec) and posted 12 pts, 8 reb, 2 stl and 2 blk in 18 min ([CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/76ers-dominick-barlow-wont-play-saturday/)). Brown's MRI showed no new damage, and Tue 1 vs MEM is the earliest he could return ([ESPN, 27 Nov](https://www.espn.com/nba/story/_/id/50616033/mri-76ers-star-brown-hamstring-showed-no-new-injury)). Nothing newer on Brown: PHI was off Sun 29 and had not filed its report for Tue 1 ([NBA injury report, 30 Nov 12:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_15AM.pdf)).
+  - Rest: he was held out Sat 28 at HOU, the second night of a back-to-back, for "lower-back injury management" ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/dominick-barlow-back-out-saturday-vs-rockets)). PHI has said nothing about the Tue 1 vs MEM and Wed 2 vs DEN back-to-back. PHI also plays Fri 4 at ATL.
+  - **Expected return:** no timetable reported (day-to-day, injury management). His next game is Tue 1 vs MEM. *ESPN est.* 1 Dec.
+  - Minutes: about 14–18 off the bench once Brown is back. He may sit one night of the Tue–Wed back-to-back, as he did on the only other one.
+  - **Verdict:** ESPN confirmed. Nothing new since 29 Nov. No row, because PHI has not announced a sit.
 
 ### Coby White (CHA, PG/SG, free agent)
 
@@ -223,7 +236,11 @@
 - **Minutes:** 28.0 min over his last 3 games against 22.4 for the season (+5.6)
 - News (28 Nov): White posted 37 points (12-18 FG, 5-9 3Pt, 8-9 FT), three rebounds, four assists, three steals and one block across 31 minutes during Saturday's 118-116 loss to the Nets.
 - News (26 Nov): White finished with 11 points (3-13 FG, 0-5 3Pt, 5-5 FT), five rebounds, six assists, one block and one steal in 25 minutes during Wednesday's 107-105 loss to the Bulls.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: he is not on CHA's report for Mon 30 vs WSH. The report lists only Kon Knueppel and Dennis Schroder (both left hamstring strains) and two-way players as out ([NBA injury report, 30 Nov 12:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_15AM.pdf)). For Knueppel, the Hornets set a re-evaluation for about 6 Dec, the override gives 7 Dec, and *ESPN est.* is 12 Dec. Schroder has no timetable reported (*ESPN est.* 12 Dec).
+  - He played 31 min Sat 28 vs BKN, his first game over 30 this season, with 37 pts (72 FP) ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/coby-white-scores-season-high-37-points-vs-nets)). Recaps from 29 Nov mention no limit, and Lee said nothing about his workload ([Roundtable via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/hornets-fall-nets-118-116-065513953.html)). No source reports the limit lifted. White said on 20 Nov that he is going "day-by-day" ([Hoops Rumors, 20 Nov](https://www.hoopsrumors.com/2026/11/hornets-notes-white-james-allen-steinbach.html)). His minutes have ramped up steadily: 20, then 25–28, then 31.
+  - Expect about 26–31 min. CHA plays Mon 30 vs WSH and Wed 2 at BOS (2 games).
+  - **Verdict:** ESPN confirmed: active, with no listing. Nothing new since 29 Nov, and no source gives a minutes figure, so no row.
 
 ### Caleb Wilson (CHI, SF, free agent)
 
@@ -233,7 +250,16 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (12 Nov): Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, Shams Charania of ESPN reports.
 - News (11 Nov): Wilson won't return to Wednesday's game against the Spurs due to a right hand injury. He'll finish with 15 points (5-7 FG, 2-2 3Pt, 3-3 FT), five rebounds and one steal in 15 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out, unchanged since 29 Nov. The Sun-Times says he "isn't close to returning" but has resumed dribbling and light form shooting ([Chicago Sun-Times, 28 Nov](https://chicago.suntimes.com/bulls/2026/11/28/josh-giddey-chicago-bulls-caleb-wilson-norman-powell-nba-cup-schedule)). The Bulls set a re-evaluation for three weeks after his 12 Nov surgery, so about 3 Dec ([Bulls, 12 Nov](https://www.nba.com/bulls/news/caleb-wilson-medical-update)). No newer update was found, and CHI had not filed its report for Tue 1.
+  - Minutes: the low last-3 figure comes from his 15-min injury exit on 11 Nov, so it does not matter while he is out.
+  - **Expected return:** four to six weeks from 12 Nov, so 10 to 24 Dec ([ESPN, 12 Nov](https://www.espn.com/nba/story/_/id/50464091/sources-bulls-wilson-surgery-hand-4-6-weeks)). The re-evaluation about 3 Dec is a checkpoint, not a return. He will not play Tue 1 vs NY or Thu 3 vs CLE. *ESPN est.* 13 Dec.
+  - **Verdict:** ESPN confirmed. 13 Dec falls inside the reported range. No return row: a 4 Dec date would contradict "not close to returning".
+
+Summary:
+- No availability changes and no override rows for this batch. Joe stays on the bench (Green started again Sun 29) but plays 26–33 min while Cunningham, Robinson and Duren are out; Cunningham's status for Mon 30 vs DEN, the back-to-back's second night, is still to be decided.
+- Jones' start and Barlow's start both depend on one teammate: Giddey and Brown are each day-to-day with *ESPN est.* 1 Dec, and neither team has filed its Tue 1 report. Barlow may also sit one night of PHI's Tue–Wed back-to-back.
+- Coby White is off Monday's injury report and played 31 min Sat, but no source says his limit is lifted. Wilson's ~3 Dec re-evaluation is a checkpoint only, and he is out this week (*ESPN est.* 13 Dec).
 
 ### Rui Hachimura (LAC, SF/PF, free agent)
 
