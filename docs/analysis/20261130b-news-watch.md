@@ -450,7 +450,11 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 28 Nov: "Davis (illness) has been ruled out for Saturday's game against Orlando."
 - News (29 Nov): Davis (illness) is not listed on the injury report for Monday's game against the Hornets.
 - News (28 Nov): Davis (illness) has been ruled out for Saturday's game against Orlando.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since this morning: he missed Sat 28 vs ORL with an illness and was taken off the report for Mon 30 @CHA ([CBS Sports, 29 Nov](https://www.cbssports.com/fantasy/basketball/news/wizards-anthony-davis-off-injury-report/)).
+  - New: the latest official report still leaves him off. For WAS@CHA, Washington lists only Beekman, Champagnie, Okpara, Vukcevic and Watkins ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Form: season 50.4 (17) → 52.6 (16), L7 66.0 (1), a single game (small sample, noise), L15 50.7 (6), L30 55.2 (11), rate 56.8.
+  - **Expected return:** plays Mon 30 @CHA (off the report). *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. The illness cost him one game.
 
 ### Stephen Curry (GS, PG, Lauri Birds)
 
@@ -459,7 +463,11 @@ Summary:
 - **Injury:** ESPN est. 07 Dec (Out, Right Abdomen, updated 30 Nov), but the news said on 30 Nov: "Curry hasn't played since Nov. 11 due to an oblique abdominal tear, though he's progressing in his recovery and may need to miss just one more game."
 - News (30 Nov): Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.
 - News (29 Nov): Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since this morning: he is targeting Mon 7 Dec @NO, with Thu 10 Dec vs DEN as the fallback, and the team re-evaluates him Wed 2 Dec ([ESPN, 29 Nov](https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans); [NBC Sports Bay Area, 27 Nov](https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-injury-update-steve-kerr-3/1983466/)).
+  - New: Nick Friedell (The Athletic) reports he should join full practices at the end of the week and could return "as soon as next Monday" vs NO, probably on a restriction at first ([CBS/RotoWire, 30 Nov 3:31 PM ET](https://www.cbssports.com/fantasy/basketball/news/warriors-stephen-curry-inching-closer-to-return/)). GSW had not yet submitted its report for Tue 1 vs UTA ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). He has no game in our week (30 Nov–6 Dec). Form: season 44.4 (10) → 49.2 (9), no L7 or L15 games, L30 41.0 (5) → 51.0 (4), rate 49.2.
+  - **Expected return:** Mon 7 Dec @NO at the earliest (fallback 10 Dec), pending the 2 Dec re-evaluation. *ESPN est.* 7 Dec.
+  - **Verdict:** ESPN confirmed. The Athletic's report backs the 7 Dec estimate, so no row is needed.
 
 ### Tyler Herro (MIL, PG/SG, Snow Time Lakers)
 
@@ -468,7 +476,11 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 28 Nov: "Herro (foot) has been ruled out for Saturday's game against the Thunder."
 - News (29 Nov): Herro (foot) is not listed on the injury report ahead of Monday's game against the Spurs.
 - News (28 Nov): Herro (foot) has been ruled out for Saturday's game against the Thunder.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since this morning: right foot soreness kept him out Sat 28 vs OKC, and he is cleared for Mon 30 vs SA ([CBS/RotoWire, 29 Nov](https://www.cbssports.com/fantasy/basketball/news/bucks-tyler-herro-available-for-monday/)). He returns to the starting lineup ([FantasyPros, 29 Nov](https://www.fantasypros.com/nba/news/623465/tyler-herro-foot-off-injury-report-monday.php)).
+  - New: he is still off the report. For SAS@MIL, Milwaukee lists Jakucionis, Jaquez (questionable), Turner and its two-way and G League players ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Form: season 37.9 (19) → 39.8 (18), L7 46.3 (3), 6.5 over the season on 35–37 minutes and a scoring run. L15 40.7 (7) → 47.0 (6), L30 36.9 (14) → 39.5 (13), rate 43.6.
+  - **Expected return:** plays Mon 30 vs SA. *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. He missed one game.
 
 ### Moussa Diabate (CHA, PF/C, Team Nic Kerr)
 
@@ -477,7 +489,11 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 28 Nov: "Diabate (illness) is questionable to play Saturday's game against the Nets."
 - News (29 Nov): Diabate is not listed on the injury report for Monday's game against the Wizards.
 - News (28 Nov): Diabate (illness) did not play in Saturday's 118-116 loss to Brooklyn.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since this morning: he was a late illness scratch Sat 28 vs BKN and was taken off the report for Mon 30 vs WAS ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/diabate-illness-removed-from-injury-report)).
+  - New: he is still off the report. Charlotte lists only Knueppel, Schroder and three two-way players ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Form: season 37.4 (15), L7 46.5 (2), small sample, 9.1 over the season on 35–38 starting minutes. L15 43.8 (5), L30 37.8 (9), rate 41.8.
+  - **Expected return:** plays Mon 30 vs WAS, expected to start at center. *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. The illness cost him one game.
 
 ### Zion Williamson (NO, PF/C, Melbourne poopoo)
 
@@ -486,7 +502,11 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 29 Nov: "Williamson (thigh) is out for Sunday's game against the Trail Blazers."
 - News (30 Nov): Williamson (thigh) isn't listed on the injury report for Monday's game against the Kings.
 - News (29 Nov): Williamson (thigh) is out for Sunday's game against the Trail Blazers.
-- **Research:** _pending_
+- **Research:**
+  - Not covered this morning. He sat Sun 29 @POR, the first night of the back-to-back, with a "left thigh contusion; injury management" ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/zion-williamson-thigh-downgraded-to-out-sunday)). His trainer called it the staff's decision ([Roundtable via Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/pelicans-zion-williamson-scratch-trainer-003638795.html)).
+  - New: he is not on the report for Mon 30 @SAC and is expected to play ([CBS/RotoWire, 30 Nov 3:30 PM ET](https://www.cbssports.com/fantasy/basketball/news/pelicans-zion-williamson-not-listed-on-injury-report-541721/)). The official report agrees: NOP lists Dia, Jones, Missi, Murphy, Murray and Reese as out ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). With Murphy, Jones and Murray out, his usage should rise. Form: season 41.3 (18), L7 38.5 (2), small sample, L15 38.6 (5), L30 40.1 (13), rate 39.2.
+  - **Expected return:** plays Mon 30 @SAC. *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. Sunday was a one-night rest on a back-to-back.
 
 ### OG Anunoby (NY, SF/PF, Lauri Birds)
 
@@ -495,7 +515,11 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 29 Nov: "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks."
 - News (30 Nov): Anunoby ended with 10 points (4-10 FG, 0-2 3Pt, 2-2 FT), five rebounds, one assist, two blocks and five steals across 32 minutes during Sunday's 132-108 loss to the Hawks.
 - News (29 Nov): Anunoby (calf) is available for Sunday's game against the Hawks.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since this morning: he returned Sun 29 vs ATL with no minutes restriction and scored 44 FP in 32 minutes ([NY Daily News via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/knicks-og-anunoby-returns-four-225900241.html); [NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/og-anunoby-calf-plays-32-minutes-in-return)).
+  - New: he is not on the report for Tue 1 @CHI. NYK lists only Drummond (out) and Josh Hart (questionable, left calf tightness; no timetable reported, *ESPN est.* 1 Dec) ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Nothing has been said about Wed 2 @MIL, so there is no sit row. Form: season 30.9 (16), L7 44.0 (1), a single game (small sample, noise; 13.1 over the season on 5 steals and 2 blocks), L15 38.5 (4), L30 32.0 (10), rate 37.8.
+  - **Expected return:** already back and active. *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. He plays Tue 1. Wed 2, the second night, is unannounced.
 
 ### Damian Lillard (POR, PG, Matt Wright's Foxies)
 
@@ -504,7 +528,11 @@ Summary:
 - **Injury:** ESPN est. 01 Dec (Day-To-Day, Right Calf Soreness, updated 30 Nov), but the news said on 26 Nov: "Over that stretch, the veteran guard is averaging 22.6 points, 4.3 assists, 3.6 treys and 3.1 boards, showing that he still has plenty left in the tank after missing the entire 2025-26 campaign while recovering from an Achilles tear."
 - News (28 Nov): Lillard (calf) is out for Sunday's game against the Pelicans.
 - News (27 Nov): Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.
-- **Research:** _pending_
+- **Research:**
+  - Not covered this morning. Right calf tightness and soreness kept him out Fri 27 vs GS and Sun 29 vs NO ([NBC Sports, 27 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/damian-lillard-calf-out-friday-vs-warriors); [Yahoo/AP, 29 Nov](https://sports.yahoo.com/nba/articles/morant-returns-24-points-portlands-020536575.html)). Micah Nori calls it day-to-day and not a long-term concern ([Blazers Edge, 27 Nov](https://www.blazersedge.com/trail-blazers-news/118955/damian-lillard-injury-update-portland-trail-blazers-golden-state-warriors-calf)).
+  - New: on Monday his status moved from out to day-to-day for Tue 1 vs MIN, neither ruled in nor out ([Hoops Nightly, 30 Nov](https://hoopsnightly.com/injuries/2933-damian-lillard-day-to-day)). POR had not yet submitted its Tue 1 report ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). POR also plays Thu 3 and Sat 5. Form: season 31.4 (18), L7 40.0 (2), small sample, 8.6 over the season on a 49-FP game 25 Nov. L15 31.3 (6), L30 32.3 (14), rate 32.3.
+  - **Expected return:** no timetable reported (day-to-day, status for Tue 1 vs MIN pending). *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed. Day-to-day with a 1 Dec estimate matches the reports. With no ruling for Tuesday yet, there is no row.
 
 ## Sources
 
