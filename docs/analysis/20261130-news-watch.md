@@ -492,7 +492,10 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 28 Nov: "Herro (foot) has been ruled out for Saturday's game against the Thunder."
 - News (29 Nov): Herro (foot) is not listed on the injury report ahead of Monday's game against the Spurs.
 - News (28 Nov): Herro (foot) has been ruled out for Saturday's game against the Thunder.
-- **Research:** _pending_
+- **Research:**
+  - Injury: he sat Sat 28 vs OKC, the second night of a back-to-back, with right foot soreness/inflammation ([RotoWire, 28 Nov](https://www.rotowire.com/basketball/headlines/tyler-herro-injury-wont-play-against-okc-541353)). He is off the report for Mon 30 vs SA and "will return to action Monday" ([CBS/RotoWire, 29 Nov 5:46 PM ET](https://www.cbssports.com/fantasy/basketball/news/bucks-tyler-herro-available-for-monday/)). The official report for SAS@MIL lists only Myles Turner for Milwaukee ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)).
+  - **Expected return:** cleared for Mon 30 Nov vs SA. *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. The foot issue cost him one game; he is active for Monday.
 
 ### Jaylen Brown (PHI, SG/SF, Snow Time Lakers)
 
@@ -501,7 +504,11 @@ Summary:
 - **Injury:** ESPN est. 01 Dec (Day-To-Day, Left Hamstring, updated 29 Nov), but the news said on 27 Nov: "Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports."
 - News (27 Nov): Brown (hamstring) underwent an MRI that showed no signs of a new injury or re-aggravation, but he didn't travel with the 76ers on their current road trip and will therefore miss the next two games, Kris Rhim of ESPN reports.
 - News (26 Nov): Brown (hamstring) is out for Friday's game against the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since 29 Nov. The MRI showed no new injury. He did not travel and missed Fri 27 @IND and Sat 28 @HOU. "The earliest Brown could return is Dec. 1" vs MEM ([Kris Rhim, ESPN, 28 Nov](https://www.espn.com/nba/story/_/id/50616033/mri-76ers-star-brown-hamstring-showed-no-new-injury)). Nurse: "We'll just see when we get back" ([Inquirer, 27 Nov](https://www.inquirer.com/sixers/sixers-jaylen-brown-hamstring-injury-mri-20261127.html)).
+  - PHI moved him from Out to day-to-day with expected return 1 Dec on the 29 Nov 12:07 AM ET update ([Hoops Nightly, 29 Nov](https://hoopsnightly.com/injuries/2870-jaylen-brown-day-to-day)). PHI has not yet submitted its report for Tue 1 vs MEM ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). Tue 1 vs MEM and Wed 2 vs DEN are a back-to-back; no source says whether he plays both.
+  - **Expected return:** earliest Tue 1 Dec vs MEM; not confirmed. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed. The 1 Dec estimate matches the earliest reported game.
 
 ### Moussa Diabate (CHA, PF/C, Team Nic Kerr)
 
@@ -510,7 +517,10 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 28 Nov: "Diabate (illness) is questionable to play Saturday's game against the Nets."
 - News (29 Nov): Diabate is not listed on the injury report for Monday's game against the Wizards.
 - News (28 Nov): Diabate (illness) did not play in Saturday's 118-116 loss to Brooklyn.
-- **Research:** _pending_
+- **Research:**
+  - Illness: he was the submitted starter Sat 28 vs BKN. Charlotte made him questionable about 10 minutes before tip, Ryan Kalkbrenner started instead, and Diabate played 0 minutes ([Underdog NBA on X, 28 Nov](https://x.com/UnderdogNBA/status/2126857887846989890)). He is off the report for Mon 30 vs WAS, and Kalkbrenner returns to the bench ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/diabate-illness-removed-from-injury-report)). The official WAS@CHA report lists only Knueppel, Schroder and two-way players for Charlotte ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)).
+  - **Expected return:** cleared for Mon 30 Nov vs WAS, expected to start at center. *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. The illness was a one-game scratch; he is active Monday.
 
 ## Sources
 
