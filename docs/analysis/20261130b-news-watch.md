@@ -379,7 +379,10 @@ Summary:
 - **Minutes:** news on 27 Nov: "After entering the day as questionable, Reaves is set to return from a multi-game absence caused by the heel issue and could be facing a minutes restriction."
 - News (30 Nov): Reaves registered 27 points (5-13 FG, 3-6 3Pt, 14-16 FT), eight rebounds, six assists and one steal in 37 minutes during Sunday's 103-95 victory over the Grizzlies.
 - News (28 Nov): Reaves finished with 21 points (8-15 FG, 5-9 3Pt), eight rebounds and one assist across 36 minutes during Friday's 99-96 loss to the Spurs.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: the 27 Nov restriction warning is out of date. Redick said before the Fri 27 return vs SA that Reaves had no minutes restriction ([Basketnews, 28 Nov](https://basketnews.com/news-260357-.html); [Benjamin Royer on X, 27 Nov](https://x.com/thebenroyer/status/2126482792296886723)). He then played 36 and 37 min (27 and 29 Nov).
+  - He is not on LAL's report for Mon 30 @HOU. Quentin Grimes (finger splint) is the only Laker listed as Available ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Expect his normal 35+ min.
+  - **Verdict:** ESPN confirmed (active). There is no restriction, so no row is needed.
 
 ### LeBron James (PHI, SF/PF, Cream Abdul-Yammar)
 
@@ -388,7 +391,11 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 30 Nov: "James sat out Saturday's loss to Houston, the second leg of a back-to-back set, though he's trending toward playing Tuesday."; sat the first night of the 24–25 Oct back-to-back, playing the games either side; sat the second night of the 30–31 Oct back-to-back, playing the games either side; sat the second night of the 15–16 Nov back-to-back, playing the games either side
 - News (30 Nov): James (back) participated in Monday's practice, and head coach Nick Nurse said he thinks the veteran forward will play in Tuesday's game against the Grizzlies, Noah Levick of NBC Sports Philadelphia reports.
 - News (28 Nov): James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.
-- **Research:** _pending_
+- **Research:**
+  - New today: he practised Mon 30 and is off PHI's report for Tue 1 vs MEM. Only Brown, Wade, Hukporti and Barlow (probable) are listed ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf); [PhillyVoice, 30 Nov](https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/)). Nurse said he "may" play Tue 1, the first night of the back-to-back ([ClutchPoints, citing Chris Hine of the Inquirer, 30 Nov](https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-lebron-james-joel-embiid-jaylen-brown-injury-updates-back-to-back-vs-grizzlies-nuggets)).
+  - Rest: Nurse did not rule him out for Wed 2 vs DEN, but he has not played on consecutive days this season. He sat one night of each of his four back-to-backs, three of them the second night ([PhillyVoice, 30 Nov](https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/); [RotoWire, 30 Nov](https://www.rotowire.com/basketball/headlines/lebron-james-injury-practices-monday-expected-to-play-tuesday-541669)). A Wed 2 sit is likely but not announced.
+  - **Expected return:** back management, no timetable reported. He is expected to play Tue 1 vs MEM. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed. No sit row, because nobody has announced a sit.
 
 ### Joel Embiid (PHI, C, Dr White Slong)
 
@@ -397,7 +404,11 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 30 Nov: "Embiid sat out Saturday's loss to the Rockets, the second leg of a back-to-back set, though the veteran center appears to be trending in the right direction ahead of Tuesday's contest."; sat the second night of the 24–25 Oct back-to-back, playing the games either side; sat the second night of the 30–31 Oct back-to-back, playing the games either side; sat the first night of the 15–16 Nov back-to-back, playing the games either side
 - News (30 Nov): Embiid (foot) participated in Monday's practice, and head coach Nick Nurse said he thinks the big man will play in Tuesday's game against Memphis, Noah Levick of NBC Sports Philadelphia reports.
 - News (28 Nov): Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - New today: he practised Mon 30, Nurse expects him to play Tue 1 vs MEM, and he is off PHI's 1 Dec report ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf); [PhillyVoice, 30 Nov](https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/); [ClutchPoints, 30 Nov](https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-lebron-james-joel-embiid-jaylen-brown-injury-updates-back-to-back-vs-grizzlies-nuggets)).
+  - Rest: Nurse did not rule him out for Wed 2 vs DEN. Still, Embiid has sat one night of all four PHI back-to-backs, three of them the second night. He said on 29 Nov that playing both nights is "gonna happen at some point" ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/going-happen-joel-embiid-says-124500658.html)). A Wed 2 sit is likely but not announced. PHI's third game this week is Fri 4.
+  - **Expected return:** plantar fasciitis management, no timetable reported. He is expected to play Tue 1 vs MEM. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed. No sit row, because nobody has announced a sit.
 
 ### Jonathan Kuminga (MIN, SF/PF, Dr White Slong)
 
@@ -406,7 +417,10 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 16–17 Nov back-to-back, playing the games either side
 - News (30 Nov): Kuminga had 14 points (5-14 FG, 2-6 3Pt, 2-2 FT), four rebounds, three assists, one block and one steal over 32 minutes during Sunday's 116-98 win over Sacramento.
 - News (28 Nov): Kuminga racked up 19 points (8-14 FG, 1-4 3Pt, 2-4 FT), six rebounds, one assist and one steal over 40 minutes during Friday's 114-109 loss to the Grizzlies.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since this morning. MIN's report for Tue 1 @POR was still NOT YET SUBMITTED at 5:00 PM ET ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). There is no rest news for Tue 1 @POR or Wed 2 @LAC. His only back-to-back miss (17 Nov) was a shoulder contusion, not rest ([NBA injury report, 29 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf)).
+  - Edwards (knee, no timetable) is still out, so his load of 32–40 min holds. Ball (ankle, day-to-day) could return Tue, which would take a few shots but not his minutes.
+  - **Verdict:** nothing new found. His rest risk for 1–2 Dec is low.
 
 ### RJ Barrett (TOR, SG/SF, Dr White Slong)
 
@@ -415,7 +429,17 @@ Summary:
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (19 Nov): Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.
 - News (18 Nov): Barrett (hamstring) is out for Wednesday's game against the Wizards, Michael Grange of Sportsnet.ca reports.
-- **Research:** _pending_
+- **Research:**
+  - New today: he is Out for Tue 1 @HOU with a right hamstring strain ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Otherwise nothing has changed since the 19 Nov diagnosis (mild strain, re-evaluation in two weeks, about Thu 3 Dec: [Yahoo Sports, 19 Nov](https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html)).
+  - TOR plays Tue 1 @HOU and Wed 2 @SA, both before the re-evaluation, then nothing until Mon 7 vs CHA (ESPN schedule). He plays no game this week.
+  - **Expected return:** re-evaluation about 3 Dec, so Mon 7 vs CHA at the earliest. That is a floor, not a clearance. *ESPN est.* 13 Dec.
+  - **Verdict:** ESPN corrected, slightly. The existing 4 Dec row (a floor) still holds.
+
+Summary:
+1. Embiid (Dr White Slong) and LeBron (Cream) practised Mon 30 and are off PHI's Tue 1 vs MEM report (5:00 PM ET), so both should play Tue 1. Wed 2 vs DEN is likely a sit for both (neither has played consecutive days this season), but nobody has announced it, so there is no sit row.
+2. Reaves has no minutes restriction (Redick, 27 Nov), is off LAL's Mon 30 @HOU report and is playing 36–37 min. Kuminga is unchanged, with low rest risk; MIN's 1 Dec report is not yet submitted.
+3. Barrett is Out Tue 1 @HOU per the official report. The existing return 2026-12-04 row (a floor, first possible game Mon 7 vs CHA) stands, and he plays no game this week.
+  - Override proposed: return 2026-12-04
 
 ## Other rosters: injury flags only
 
