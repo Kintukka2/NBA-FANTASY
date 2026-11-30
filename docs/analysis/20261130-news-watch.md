@@ -427,7 +427,10 @@ Summary:
 - **Rest:** back-to-back Mon 30–Tue 01 Dec; sat the second night of the 15–16 Nov back-to-back, playing the games either side
 - News (28 Nov): Thompson finished with 20 points (8-11 FG, 0-1 3Pt, 4-5 FT), five rebounds, five assists and one steal across 26 minutes in Saturday's 131-93 victory over Philadelphia.
 - News (26 Nov): Thompson posted 18 points (7-14 FG, 4-9 FT), 10 rebounds, four assists and two blocks across 36 minutes during Wednesday's 116-104 win over Phoenix.
-- **Research:** _pending_
+- **Research:**
+  - Rest: he is not on HOU's official report for Mon 30 vs LAL. Only Adams (right knee), Copeland and Phillips are listed ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). HOU's Tue 1 vs TOR report is not yet submitted. The Rockets' rest note for the back-to-back names VanVleet, "expected to miss" Tue vs TOR, not Thompson. That could add to Thompson's ball-handling on Tue ([Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/november-30th-injury-report-houston-000031416.html)).
+  - Unchanged since 29 Nov: his only second-night absence (16 Nov) was for left knee soreness, not rest ([ClutchPoints, 16 Nov](https://clutchpoints.com/nba/houston-rockets/rockets-news-amen-thompson-out-heat-game-concerning-injury-update)). He has no rest pattern, and no sit has been announced.
+  - **Verdict:** ESPN confirmed. He is healthy, and no rest has been reported for 30 Nov–1 Dec.
 
 ### Pascal Siakam (IND, PF, Matt Wright's Foxies)
 
@@ -436,7 +439,10 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 01–02 Nov back-to-back, playing the games either side
 - News (28 Nov): Siakam contributed 11 points (3-14 FG, 0-4 3Pt, 5-6 FT), two rebounds, two assists and one steal over 25 minutes during Friday's 111-87 loss to Philadelphia.
 - News (23 Nov): Siakam (hip) will play in Monday's game against the Thunder, Justin Martinez of The Oklahoman reports.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since 29 Nov. IND played no game Sun 29 or Mon 30. The back-to-back is Tue 1 @CLE and Wed 2 @ATL (the ATL game was moved up from 3 Dec) ([Roundtable via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/pacers-rick-carlisle-gives-vague-011143066.html)). IND's Tue 1 report is not yet submitted ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). No sit has been announced.
+  - His only second-night absence was 2 Nov. He played both nights of 22–23 Nov through hip soreness and both nights of 27–28 Nov. His L7 of 26.5 (4) is 10.0 under his season 36.5, from poor shooting (3-14, then 6-14), not minutes.
+  - **Verdict:** nothing new found. Active, and no rest has been reported for 1–2 Dec.
 
 ### Andrew Nembhard (IND, PG/SG, Matt Wright's Foxies)
 
@@ -445,7 +451,10 @@ Summary:
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 25–26 Oct back-to-back, playing the games either side; sat the second night of the 01–02 Nov back-to-back, playing the games either side
 - News (27 Nov): Nembhard put up 14 points (5-10 FG, 2-6 3Pt, 2-2 FT), four rebounds, three assists and a steal in 25 minutes during Friday's 111-87 loss to the 76ers.
 - News (23 Nov): Nembhard produced 16 points (5-13 FG, 2-3 3Pt, 4-7 FT), two rebounds and eight assists in 32 minutes during Sunday's 113-106 loss to the Knicks.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since 29 Nov. No sit has been announced for Tue 1 @CLE or Wed 2 @ATL, and IND's report is not yet submitted ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). Both of his earlier second-night absences (26 Oct, 2 Nov) were filed as injuries, not rest. He played both nights of 27–28 Nov (26 and 38 min) ([ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910048)).
+  - He still runs the point while Haliburton is out. Haliburton has a left hamstring strain, with no timetable reported (*ESPN est.* 13 Dec). Carlisle said "we're not there yet" ([Roundtable via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/pacers-rick-carlisle-gives-vague-011143066.html)).
+  - **Verdict:** nothing new found. No rest has been reported, and his role holds until Haliburton returns.
 
 ### Jonathan Kuminga (MIN, SF/PF, Dr White Slong)
 
@@ -474,7 +483,10 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 28 Nov: "Davis (illness) has been ruled out for Saturday's game against Orlando."
 - News (29 Nov): Davis (illness) is not listed on the injury report for Monday's game against the Hornets.
 - News (28 Nov): Davis (illness) has been ruled out for Saturday's game against Orlando.
-- **Research:** _pending_
+- **Research:**
+  - He is on WSH ("Wizards' Anthony Davis") and missed Sat 28 vs ORL with an illness. He is not listed for Mon 30 @CHA ([CBS Sports, 29 Nov](https://www.cbssports.com/fantasy/basketball/news/wizards-anthony-davis-off-injury-report/)). The official report agrees: WSH lists only Beekman, Champagnie, Okpara, Vukcevic and Watkins ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). FanDuel's "out 30 Nov" page conflicts with both and looks stale.
+  - **Expected return:** Mon 30 Nov @CHA (off the report); *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. He is back from a one-game illness. His L7 of 55.5 (2) is a small sample.
 
 ### Stephen Curry (GS, PG, Lauri Birds)
 
@@ -483,7 +495,16 @@ Summary:
 - **Injury:** ESPN est. 07 Dec (Out, Right Abdomen, updated 30 Nov), but the news said on 29 Nov: "Curry hasn't suffered any setbacks in his recovery from an oblique abdominal tear sustained Nov. 11 and is expected to ramp up his activity in the coming days."
 - News (29 Nov): Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.
 - News (27 Nov): Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports
-- **Research:** _pending_
+- **Research:**
+  - The 27 Nov re-evaluation found "good progress" with individual on-court work. He is out through at least Tue 1 Dec vs UTA and will be re-evaluated again Wed 2 Dec ([NBC Sports Bay Area, 27 Nov](https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-injury-update-steve-kerr-3/1983466/); [Bleacher Report, 29 Nov](https://bleacherreport.com/articles/25532560-stephen-curry-injury-update-latest-warriors-stars-return-timeline-star-makes-good-progress)).
+  - On Sun 29, Curry named Mon 7 Dec @NO as his target, with Thu 10 Dec vs DEN as the fallback. He is "pretty much full go" except physical contact on defense, and he wants to feel "bulletproof" first ([HEAVY via Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/stephen-curry-reveals-2-potential-043707495.html); [ESPN, 29 Nov](https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans)). GS has five off days after Tue 1, so he plays no more games this week (30 Nov–6 Dec).
+  - **Expected return:** targeting 7 Dec @NO (fallback 10 Dec vs DEN), re-evaluated 2 Dec; *ESPN est.* 7 Dec.
+  - **Verdict:** ESPN confirmed. ESPN's 7 Dec matches his own target, so no row is needed.
+
+Summary:
+- Davis (WSH) is off the injury report and plays Mon 30 @CHA after a one-game illness. Curry is out all of this week, targeting 7 Dec @NO (fallback 10 Dec), with a re-evaluation Wed 2 Dec. That matches ESPN's estimate.
+- No rest has been announced for Thompson (HOU 30 Nov–1 Dec) or for Siakam or Nembhard (IND 1–2 Dec). None of the three has a pattern of resting on back-to-backs; each earlier second-night absence was an injury.
+- HOU expects VanVleet to sit Tue 1 vs TOR, which could add to Thompson's usage that night. No override rows.
 
 ### Tyler Herro (MIL, PG/SG, Snow Time Lakers)
 
