@@ -351,7 +351,11 @@ Summary:
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (22 Nov): Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.
 - News (22 Nov): Grant (calf) has been ruled out for Monday's game against the Hornets.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out, unchanged since 29 Nov. The team release says "grade 1 left calf strain ... will be reevaluated in two weeks" ([Grizzlies medical update, 23 Nov](https://www.nba.com/grizzlies/news/memphis-grizzlies-medical-update-49)). He was Out for Sun 29 vs LAL ([NBA injury report, 29 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_30PM.pdf)), and is "set for re-evaluation next week" ([Heavy, 29 Nov](https://heavy.com/sports/nba/memphis-grizzlies/injury-report-vs-lakers-november-29/)). MEM's report for Tue 1 @PHI was not yet submitted at 30 Nov 12:30 AM ET.
+  - **Expected return:** re-evaluation about 7 Dec, so 8 Dec at the earliest (a floor, not a clearance). He is out all of this week. *ESPN est.* 12 Dec.
+  - **Verdict:** ESPN corrected. The two-week re-evaluation (day after: 8 Dec) comes before ESPN's 12 Dec. The existing row stands.
+  - Override proposed: return 2026-12-08
 
 ### Scotty Pippen Jr. (MEM, PG/SG, free agent)
 
@@ -360,7 +364,10 @@ Summary:
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (24 Nov): Pippen (back) is out for Wednesday's game against the Clippers.
 - News (16 Nov): Pippen (back) is progressing in his recovery but is still considered week-to-week.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out with a lumbar disc herniation, and still "week-to-week" ([Heavy, 29 Nov](https://heavy.com/sports/nba/memphis-grizzlies/injury-report-vs-lakers-november-29/)). He was Out for Sun 29 vs LAL ([NBA injury report, 29 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_30PM.pdf)). He has not played since 29 Oct, and no rehab or practice news was found. The 24 Nov note that he could miss time into mid-December is the basis for ESPN's estimate, and nothing contradicts it.
+  - **Expected return:** no timetable reported (week-to-week). *ESPN est.* 12 Dec. The week-to-week floor (7 days after the 29 Nov out listing) would be 6 Dec, earlier than ESPN's date. The 26 Nov run dropped this kind of floor for that reason, so no row.
+  - **Verdict:** ESPN confirmed. He is out all of this week, and no source gives a date earlier than ESPN's.
 
 ### Kon Knueppel (CHA, SG/SF, free agent)
 
@@ -369,7 +376,11 @@ Summary:
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (08 Nov): Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.
 - News (05 Nov): Knueppel (hamstring) is out for Friday's game against the Celtics.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out, unchanged since 29 Nov. The Hornets said on 8 Nov he "will be reevaluated in four weeks" ([Yardbarker, 8 Nov](https://www.yardbarker.com/nba/articles/hornets_announce_hamstring_injuries_for_kon_knueppel_dennis_schroder/s1_13132_44534366)), so about 6 Dec. He is Out (left hamstring strain) for Mon 30 vs WAS ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). No update since 9 Nov was found. The G League practice items are from 29–30 Oct, before the setback.
+  - **Expected return:** re-evaluation about 6 Dec, so 7 Dec at the earliest (a floor, not a clearance, since this is a re-aggravation). CHA's first game after that is Mon 7 Dec @TOR. *ESPN est.* 12 Dec.
+  - **Verdict:** ESPN corrected. The four-week re-evaluation (day after: 7 Dec) comes before ESPN's 12 Dec. The existing row stands.
+  - Override proposed: return 2026-12-07
 
 ## Opponents: this week and next
 
@@ -380,7 +391,10 @@ Summary:
 - **Injury:** not in ESPN's injury feed, but the news said on 29 Nov: "Antetokounmpo is questionable to play in Sunday's game against the Cavaliers due to a left Achilles issue, Tim Reynolds of Associated Press reports."
 - News (29 Nov): Antetokounmpo (Achilles) racked up 36 points (13-23 FG, 10-11 FT), nine rebounds, four assists, two steals and one block across 32 minutes during Sunday's 124-119 win over Cleveland.
 - News (29 Nov): Antetokounmpo (Achilles) entered Sunday's game against the Cavaliers with 8:47 remaining in the first quarter, Zachary Weinberger of ClutchPoints.com reports.
-- **Research:** _pending_
+- **Research:**
+  - Injury: the official report listed him Available (right groin tendinitis) for Sun 29 @CLE ([NBA injury report, 29 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_30PM.pdf)). The Heat pulled him from the starting five before tip with "left Achilles discomfort" and listed him questionable. He came off the bench at 8:47 of the 1st and scored 36 points in 32 minutes (63 FP). After the game Giannis said "There's no issue — I just needed more time to warm up," and that he hadn't slept enough. Spoelstra said Giannis "promised me" he was fine ([ClutchPoints, 29 Nov](https://clutchpoints.com/nba/miami-heat/heat-news-what-giannis-antetokounmpo-told-erik-spoelstra-off-the-bench-vs-cavs)). No imaging or further update was reported.
+  - This week: MIA's next game is Tue 1 Dec vs ATL. Its report was not yet submitted as of 30 Nov 12:30 AM ET ([NBA injury report, 30 Nov 12:30 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_12_30AM.pdf)). Nothing points to a missed game, but check his Tue 1 report status.
+  - **Verdict:** ESPN confirmed (active). It was a pregame warm-up scare, and he played 32 minutes.
 
 ### Paolo Banchero (ORL, SF/PF, Dr White Slong)
 
@@ -389,7 +403,16 @@ Summary:
 - **Injury:** ESPN est. 06 Dec (Out, Right Ankle Sprain, updated 29 Nov), but the news said on 29 Nov: "He was initially expected to miss between four and six weeks, and, barring any setbacks, it appears likely he'll return within that window."
 - News (29 Nov): Banchero (ankle) has been participating in on-court work and remains "right on schedule," Jason Beede of the Orlando Sentinel reports.
 - News (29 Nov): Banchero (ankle) has been ruled out for Sunday's game against Detroit.
-- **Research:** _pending_
+- **Research:**
+  - Injury: he was Out for Sun 29 @DET, his 17th straight miss ([NBA injury report, 29 Nov 5:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_30PM.pdf)). On 28 Nov he told Beede he is "right on schedule": "I'm on the court, moving, shooting." The next step is "getting my explosiveness back," to sprint and cut. The Magic have never set a timeline ([Orlando Sentinel via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/magic-star-paolo-banchero-schedule-182500068.html)). The original 4–6 weeks from 24 Oct (Shams Charania, 24 Oct, in [ESPN player news](https://www.espn.com/nba/player/_/id/4432573/paolo-banchero)) runs out about 4 Dec. No practice or contact work has been reported yet.
+  - **Expected return:** no timetable reported. The 1 Dec floor has not passed, so Wed 2 Dec @DAL stays his first possible game. That date looks doubtful, since he is not yet sprinting. Sun 6 @CLE fits the end of the 4–6-week window. *ESPN est.* 6 Dec. If ORL lists him Out for Wed 2 with still no timetable, the rule moves the floor to 9 Dec, which would take Sun 6 off Dr White Slong's projection.
+  - **Verdict:** ESPN corrected (unchanged since 26 Nov). The existing floor row stands, and the news is positive but gives no date.
+
+Summary:
+1. Giannis (Dr White Slong) is not injured in any way that costs games. A left Achilles warm-up scare moved him to the bench Sun 29, he played 32 minutes for 63 FP, and he called it "no issue". MIA plays next Tue 1 vs ATL, so check that report.
+2. Banchero: "right on schedule" (on court, shooting, not yet sprinting), with no date. The 1 Dec floor row stays, so Wed 2 @DAL looks doubtful and Sun 6 @CLE is plausible (*ESPN est.* 6 Dec). An Out listing for Wed 2 would move the floor to 9 Dec.
+3. Grant (row 8 Dec), Knueppel (row 7 Dec) and Pippen (no timetable, *ESPN est.* 12 Dec, no row) are all out for the whole 30 Nov–6 Dec week. Nothing has changed since 29 Nov.
+  - Override proposed: return 2026-12-01
 
 ### Evan Mobley (CLE, PF/C, Matt Wright's Foxies)
 
