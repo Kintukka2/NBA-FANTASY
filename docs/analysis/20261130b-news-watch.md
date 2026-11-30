@@ -197,7 +197,11 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 28 Nov: "Barlow is out for Saturday's game against the Rockets due to lower-back injury management."
 - News (28 Nov): Barlow is out for Saturday's game against the Rockets due to lower-back injury management.
 - News (28 Nov): Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers.
-- **Research:** _pending_
+- **Research:**
+  - Rest/injury: the official report lists him **probable** for Tue 1 vs MEM ("low back injury management") ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf); [PhillyVoice, 30 Nov](https://www.phillyvoice.com/sixers-vs-grizzlies-injury-report-lebron-james-status-joel-embiid-jaylen-brown-nuggets-jokic-nick-nurse-nba-rumors/)). PHI has said nothing about Wed 2 vs DEN, the second night of the back-to-back. On the only earlier back-to-back he sat the second night, Sat 28 at HOU, for injury management ([NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/dominick-barlow-back-out-saturday-vs-rockets)).
+  - Role: new today. Jaylen Brown is **out** Tue 1 (left hamstring injury management; no timetable reported; *ESPN est.* 1 Dec, already too early). He missed Monday's practice ([CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/76ers-jaylen-brown-doesnt-practice-monday/)). Dean Wade (hamstring; no timetable reported; *ESPN est.* 1 Dec) is also out Tue. That is the same setup as his 27 Nov start (18 min, 46 FP), but no source has confirmed a start for Tuesday. Expect about 15–20 min.
+  - **Expected return:** probable for Tue 1 vs MEM; day-to-day, with no timetable reported. *ESPN est.* 1 Dec.
+  - **Verdict:** ESPN confirmed: probable Tue, as ESPN expects. No sit row, because PHI has not announced one for Wed 2, and no role row, because no start is confirmed.
 
 ### Coby White (CHA, PG/SG, free agent)
 
@@ -206,7 +210,10 @@
 - **Minutes:** 28.0 min over his last 3 games against 22.4 for the season (+5.6)
 - News (28 Nov): White posted 37 points (12-18 FG, 5-9 3Pt, 8-9 FT), three rebounds, four assists, three steals and one block across 31 minutes during Saturday's 118-116 loss to the Nets.
 - News (26 Nov): White finished with 11 points (3-13 FG, 0-5 3Pt, 5-5 FT), five rebounds, six assists, one block and one steal in 25 minutes during Wednesday's 107-105 loss to the Bulls.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: he is not on the report for Mon 30 vs WSH. Only Knueppel (override 7 Dec; *ESPN est.* 12 Dec) and Schroder (no timetable reported; *ESPN est.* 12 Dec) are out, plus two-way players ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). Monday previews list him as a projected starter ([Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/hornets-host-wizards-adam-caporns-182824528.html)).
+  - New today: a DraftKings analyst writes that he "appears to be no longer under any restrictions" and projects him for 30+ min ([DK Network, 30 Nov](https://dknetwork.draftkings.com/2026/11/30/fantasy-basketball-value-picks-top-draftkings-nba-dfs-bargain-plays-for-monday-11-30-26/)). That is the writer's own reading, not a statement from the team, and no Hornets source has said the limit is lifted. L7 44.3 (3) against 25.0 for the season comes from minutes rising from 20 to 31 and his 72-FP game on 28 Nov.
+  - **Verdict:** ESPN confirmed: active. The rest is unchanged since this morning. No row, because no team source gives a minutes figure.
 
 ### Jakob Poeltl (TOR, C, free agent)
 
@@ -215,7 +222,11 @@
 - **Minutes:** 30.0 min over his last 3 games against 25.0 for the season (+5.0)
 - News (28 Nov): Poeltl ended with 17 points (7-12 FG, 3-4 FT), nine rebounds, two assists and three steals over 35 minutes during Friday's 124-100 win over the Nets.
 - News (24 Nov): Poeltl recorded 15 points (5-10 FG, 5-6 FT), 10 rebounds, three assists, one block and one steal in 28 minutes before fouling out of Monday's 116-111 loss to the Bucks.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: he started Sun 29 vs DEN (118-105 win) and played 27 min with 4 fouls: 6 pts and 7 reb (29 FP). Collin Murray-Boyles came off the bench for 27 min and 18 pts ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910057)). The +5 min comes from his starts (32, 28, 35, 27), not from blowouts. L7 39.3 (3) against 28.7 for the season reflects the same starter's minutes.
+  - New today: rookie Allen Graves, who has started TOR's last four games, is **questionable** Tue 1 at HOU (left hip pointer; *ESPN est.* 1 Dec). Rotoworld says his absence "may open the door for Collin Murray-Boyles to return to the starting lineup" ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/allen-graves-hip-questionable-tuesday-vs-hou)). Murray-Boyles would most likely take Graves's forward spot, which is a lesser threat to Poeltl than the 15–17 Nov setup, when Murray-Boyles started at center. Poeltl is not on the report, and RJ Barrett (override 4 Dec; *ESPN est.* 13 Dec) and Kawhi Leonard (no new timetable; *ESPN est.* 7 Dec) stay out ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf); [TSN, 30 Nov](https://www.tsn.ca/nba/article/raptors-rookie-graves-hip-questionable-tuesday-vs-rockets/)).
+  - TOR plays a back-to-back, Tue 1 at HOU and Wed 2 at SA. He has no rest signal. Expect about 25–32 min.
+  - **Verdict:** ESPN confirmed: active. The minutes rest on his starting role, and no source says how long it will last. No row.
 
 ### De'Andre Hunter (SAC, SF/PF, waivers)
 
@@ -224,7 +235,10 @@
 - **Minutes:** 39.3 min over his last 3 games against 34.2 for the season (+5.1)
 - News (27 Nov): Hunter closed with 15 points (5-10 FG, 3-6 3Pt, 2-4 FT), seven rebounds, three assists and one steal across 39 minutes during Wednesday's 129-110 loss to the Warriors.
 - News (24 Nov): Hunter ended Monday's 123-107 loss to the Spurs with 15 points (7-12 FG, 1-3 3Pt, 0-1 FT), seven rebounds, eight assists and one steal across 38 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: Sun 29 vs MIN he started and played 30 min, shooting 1-14 for 4 pts (−7 FP) in a 116-98 loss. MIN led by 17 after three quarters ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910060); [Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/kings-lacked-offensive-production-trio-201236681.html)). No source ties the game to his hip: the drop to 30 min came from the blowout. Before it he had four straight games of 37 min or more. The scripts drop that game as an outlier, so L7 is 38.0 (2, small sample).
+  - He is not on the report for Mon 30 vs NOP. Zach LaVine (right knee, third straight absence; no timetable reported, and his next chance is Wed 2 at PHX; *ESPN est.* 2 Dec) and Maxime Raynaud (override 2 Dec; *ESPN est.* 2 Dec) are out ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf); [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/zach-lavine-knee-remains-out-monday-vs-pelicans)). Yahoo calls him "one of the more popular trade candidates." Expect about 34–39 min.
+  - **Verdict:** ESPN confirmed: active. The low game was a blowout and a cold shooting night, not an injury. No row.
 
 ### Rui Hachimura (LAC, SF/PF, free agent)
 
@@ -234,7 +248,10 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 01–02 Nov back-to-back, playing the games either side
 - News (30 Nov): Hachimura logged 19 points (8-15 FG, 3-6 3Pt), seven rebounds, two assists and two steals in 33 minutes during Sunday's 105-103 loss to the Warriors.
 - News (28 Nov): Hachimura had 14 points (5-12 FG, 4-8 3Pt), seven rebounds, four assists and one block across 38 minutes during Friday's 105-104 loss to the Pelicans.
-- **Research:** _pending_
+- **Research:**
+  - Minutes and rest: unchanged since this morning. LAC was off Mon. Its report for Tue 1 at PHX was "NOT YET SUBMITTED" at 5:00 PM ET ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). No practice news or rest plan for the Tue 1–Wed 2 back-to-back was found. His one earlier absence on a back-to-back, 2 Nov, was for left quad soreness, not rest ([NBA injury report, 2 Nov 8:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-02_08_00PM.pdf)). Bradley Beal is still out (no timetable reported; *ESPN est.* 6 Dec).
+  - L7 36.5 (4) against 27.2 for the season comes from 33–38 min as a starter in close games and efficient shooting ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/rui-hachimura-has-19-points-three-threes-in-loss)).
+  - **Verdict:** nothing new found. He is a healthy starter with no rest pattern. No row.
 
 ### Caleb Wilson (CHI, SF, free agent)
 
