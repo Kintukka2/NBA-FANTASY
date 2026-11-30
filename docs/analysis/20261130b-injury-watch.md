@@ -10,6 +10,205 @@
 - **Games** is games left this week (30 Nov–06 Dec) / next week (07 Dec–13 Dec).
 - **ESPN est.** is ESPN's estimated return. The skill adds the reported timeline beside it.
 
+## Shortlist
+
+These five pickups are for this week's matchup vs Dr White Slong (Mon 30 Nov–Sun 6 Dec). No game has tipped yet: it is 5 PM ET on Monday.
+
+- **Open lineup slots:** Mon 30: 5 (Murphy, George, Cunningham and Duren are out tonight), Tue 1: 6, Wed 2: 0, Thu 3: 8, Fri 4: 10, Sat 5: 5, Sun 6: 7. A Wednesday game adds nothing.
+  - Monday gains a sixth slot if Jamal Murray (questionable) sits.
+- **Adds:** **6 left** (`matchup.py`: 1 used of 7 this matchup).
+- **Rates:** from `council/form.py` (30 Nov 22:10 UTC). Our five-lowest floor is **33.5** (tonight's injury watch). Only Dieng's Rate clears it, and his rests on one game.
+- **Statuses:** from the official report ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)).
+  - The 5:15 PM ET report, the latest posted, adds only Miami ([NBA injury report, 30 Nov 5:15 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15PM.pdf)).
+  - For Tuesday, MIN, POR, LAC, PHX, UTAH, GS and HOU had still not submitted.
+- **Open-day teams:** Thu 3 has only WSH, MIA, CLE, CHI, UTAH and POR; Fri 4 only PHI, ATL, SA and DAL; Sat 5 only BOS, DET, MEM and POR ([ESPN scoreboard, 3 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203), [4 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204), [5 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205)).
+  - CLE and UTAH (Tue, Thu, Sun), POR (Tue, Thu, Sat) and HOU (Mon, Tue, Sun) each have three open-day games.
+
+Add deadlines are each US day's first tip-off, in Melbourne time (`matchup.py`):
+
+| Day | First tip-off | Add by (Melbourne) |
+|---|---|---|
+| Mon 30 | WSH@CHA, DEN@DET 7:00 PM ET | Tue 1 Dec 11:00 AM |
+| Tue 1 | IND@CLE, MEM@PHI 7:00 PM ET | Wed 2 Dec 11:00 AM |
+| Wed 2 | MEM@DET, DEN@PHI 7:00 PM ET | Thu 3 Dec 11:00 AM |
+| Thu 3 | WSH@MIA 7:30 PM ET | Fri 4 Dec 11:30 AM |
+| Fri 4 | PHI@ATL 7:00 PM ET | Sat 5 Dec 11:00 AM |
+| Sat 5 | BOS@DET 7:30 PM ET | Sun 6 Dec 11:30 AM |
+| Sun 6 | PHX@HOU 3:30 PM ET | Mon 7 Dec 7:30 AM |
+
+- **Ousmane Dieng** (MIL, SF, free agent, 1%): Mon + Sun. He has the best Rate here, but it rests on one game.
+  - **Opening:**
+    - Myles Turner has a sprained right MCL, to be re-evaluated in six weeks. The injury "suggests Turner won't require surgery" ([Hoops Rumors, citing the Bucks, 30 Nov](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html)). Chris Haynes: out "at least six weeks" ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks)). *ESPN est.* 12 Jan.
+    - Jaime Jaquez Jr. (right ankle impingement) is questionable Monday, with no timetable reported; *ESPN est.* 30 Nov. Kasparas Jakucionis (left ankle tenosynovitis) is out, with no timetable reported; *ESPN est.* 02 Dec (official report, above).
+  - **Role:**
+    - Rotoworld calls him Milwaukee's "top backup big man" and says he is "worth a look", with Ware starting (NBC Sports, above).
+    - Hoops Rumors instead names Pete Nance and Jericho Sims for bigger roles (Hoops Rumors, above).
+    - No minutes figure has been reported.
+    - Sat 28 vs OKC: 57 FP in 28 min off the bench after Turner left ([ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910049)). It is his only game in the last 15 days (`gamelog.py`).
+  - **Numbers:**
+    - Season 12.2 (11), L7 57.0 (1), L15 57.0 (1), L30 15.6 (7). **Rate 40.0.** Minutes 13.7 for the season, 28.0 over L7.
+    - **L7 +44.8:** one game, a **small sample** and noise. That game drives his Rate. His season and L30 are the steadier read.
+  - **Games this week:** 3 (**Mon 30 vs SA**, Wed 2 vs NY, **Sun 6 @UTAH**). For Monday, add by Tue 1 Dec 11:00 AM Melbourne.
+  - **Script view:** `matchup.py` ranks him the best single add (+36.0 against keeping Jenkins) and the best stream for Monday and Sunday (+40 each).
+
+- **Peyton Watson** (CLE, SF, free agent, 38%): Tue + Thu + Sun, all open days.
+  - **Opening:**
+    - Evan Mobley (left great toe sprain) has been cleared for full basketball activities and "is expected to progress toward a return to play" over the next one to two weeks ([Hoops Rumors, citing the Cavaliers, 30 Nov](https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html)). *ESPN est.* 10 Dec.
+    - The same post names Watson and Jaylon Tyson as the forwards who "have played increased roles" with Mobley out.
+    - Nae'Qwan Tomlin (low back stress reaction) is out, with no timetable reported; *ESPN est.* 15 Dec.
+  - **Role:** he has started all 16 of his games (`matchup.py`). He is not on Cleveland's report for Tue 1 vs IND (official report, above).
+  - **Recent:** 35, 43, 31 and 18 FP in his last four games, in 27–29 min (`gamelog.py`). Sun vs MIA: 18 FP in 27 min ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910054)).
+  - **Numbers:** Season 26.1 (16), L7 30.7 (3), L15 28.6 (5), L30 25.7 (11). **Rate 28.5**; ESPN proj. 29.3. Minutes 27.6 for the season, 27.7 over L7.
+  - **Games this week:** 3 (**Tue 1 vs IND, Thu 3 @CHI, Sun 6 vs ORL**), all on open days. For Tuesday, add by Wed 2 Dec 11:00 AM Melbourne.
+  - **Why:** he has the most open-day games of the five, on steady starter minutes. `matchup.py`'s best two-add chain is Dieng through Wed 2, then Watson from Thu 3 (+52.9 against keeping Jenkins).
+
+- **Buddy Hield** (CHI, SG/SF, free agent, 8%): Tue + Thu, both open days.
+  - **Opening:**
+    - Norman Powell has a "mild right hamstring strain". He is ruled out for Tue 1 vs NY, his fifth straight game, and his "next chance to suit up will come Thursday against Cleveland." Hield and Jordan Hawkins are named for more minutes ([CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-ruled-out-for-tuesday/)).
+    - Tiago Splitter says Powell is "getting better" but is not yet practising with the team ([Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html)). No timetable reported; *ESPN est.* 03 Dec.
+    - Caleb Wilson (right metacarpal fracture) is out Tuesday. He has not started contact drills, and Splitter gave no timeline (same Yahoo article). No timetable reported beyond the original four to six weeks; *ESPN est.* 13 Dec.
+  - **Role:**
+    - Josh Giddey practised Monday and is probable for Tuesday (same Yahoo article; official report, above). His return costs Tre Jones the start, not Hield.
+    - Hield started beside Giddey on 22, 23 and 25 Nov in his run of four straight starts for Powell (this morning's research).
+  - **Numbers:** Season 23.1 (17), L7 36.3 (3), L15 33.0 (7), L30 29.4 (11). **Rate 30.9**; ESPN proj. 16.9. Minutes 19.8 for the season, 28.7 over L7.
+    - **L7 +13.3:** starter minutes (27, 27 and 32 in his last three).
+    - His 65-FP game of 22 Nov has rolled out of the L7, which was 43.5 (4) this morning.
+  - **Games this week:** 2 (**Tue 1 vs NY, Thu 3 vs CLE**). Thursday's start depends on Powell staying out. For Tuesday, add by Wed 2 Dec 11:00 AM Melbourne.
+
+- **Isaiah Joe** (DET, SG, free agent, 15%): Mon + Sat.
+  - **Opening:**
+    - Cade Cunningham (right knee tendinopathy) is out Monday vs DEN, his fourth straight game (official report, above).
+    - Bickerstaff: "it's important he gets right. We have a long season ahead of us." Cunningham's next chance is Wed 2 vs MEM. Heavy expects Joe and Daniss Jenkins to "get more playing time at point guard" while he is out ([Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-hamstring-cunningham-out-nuggets/)).
+    - No timetable reported; *ESPN est.* 02 Dec.
+  - **Threats:** Duncan Robinson (left quadriceps strain) and Kevin Huerter (left calf contusion) are questionable Monday (official report, above). Neither has a timetable reported; *ESPN est.* 30 Nov for both.
+  - **Recent:** 31, 37 and 42 FP in 30, 27 and 33 min on 24, 27 and 29 Nov (`gamelog.py`; [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910055)).
+  - **Numbers:**
+    - Season 23.4 (9) → 26.1 (8), L7 36.7 (3), L15 29.7 (6), L30 29.7 (6). **Rate 30.9**; ESPN proj. 20.1. Minutes 21.2 for the season, 30.0 over L7.
+    - **L7 +13.2:** minutes with Cunningham out.
+  - **Games this week:** 3 (**Mon 30 vs DEN**, Wed 2 vs MEM, **Sat 5 vs BOS**). For Monday, add by Tue 1 Dec 11:00 AM Melbourne.
+    - Saturday's minutes shrink if Cunningham or Robinson is back by then.
+
+- **Daniel Gafford** (DAL, C, free agent, 37%): Mon + Fri. He is the best Friday add.
+  - **His own status:** he was upgraded to **probable** for Monday vs BOS with the right shoulder stinger. He was questionable this morning (official report, above). *ESPN est.* 30 Nov.
+  - **Opening:** Dereck Lively II (right foot surgery) is out Monday (official report, above). SI expects a G League stint first ([Mavericks On SI, 29 Nov](https://si.com/nba/mavericks/onsi/dallas-mavericks-latest-roster-move-sign-things-come-moussa-cisse-)). No timetable reported; *ESPN est.* 02 Dec.
+  - **Role:** he has started every game this season ([Dallas Sports Journal, 29 Nov](https://dallassportsjournal.com/dallas-mavericks-injury-report-daniel-gafford-caleb-martin-kyrie-irving-boston-celtics/)).
+  - **Numbers:**
+    - Season 28.6 (19), L7 30.0 (2), small sample (noise), L15 29.5 (6), L30 26.6 (13). **Rate 28.9**; ESPN proj. 29.3. Minutes 22.4 for the season, 24.0 over L7.
+    - His last two: 36 FP in 27 min on 24 Nov and 24 FP in 21 min on 27 Nov (`gamelog.py`).
+  - **Games this week:** 3 (**Mon 30 vs BOS**, Wed 2 vs ORL, **Fri 4 vs SA**). Friday has 10 open slots and only four teams playing.
+    - Add by Tue 1 Dec 11:00 AM Melbourne for Monday, or by Sat 5 Dec 11:00 AM for Friday only.
+
+Not shortlisted:
+
+- **Jakob Poeltl** (TOR, Rate 34.5, a free agent since the 30 Nov sync, 41%): Tuesday at HOU is his only open-day game, since Wednesday is full. That makes him a one-day stream (`matchup.py`'s best Tuesday add, +35).
+  - **Opening:** RJ Barrett (right hamstring strain) and Kawhi Leonard are out Tuesday (official report, above).
+    - Barrett: re-evaluation about 3 Dec ([Yahoo Sports, 19 Nov](https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html)); *ESPN est.* 13 Dec.
+    - Leonard: see *Absentees*.
+  - **Form:** season 28.7 (17), L7 39.3 (3), L15 33.1 (7), L30 33.7 (12).
+- **Tre Jones** (CHI, Rate 31.9): Giddey's return Tuesday (probable) sends him back to the bench.
+  - **Form:** L7 37.3 (3), from the 36-min start on 28 Nov, against a season of 25.5.
+- **Coby White** (CHA, Rate 34.6): CHA plays only Mon and Wed, so only Monday counts.
+  - **Form:** L7 44.3 (3), against a season of 25.0.
+- **Caleb Martin** (DAL, Rate 30.1): doubtful Monday (left ankle sprain; no timetable reported; *ESPN est.* 30 Nov). A Friday-only bet.
+  - **Form:** L7 38.5 (2), a small sample.
+- **Dominick Barlow** (PHI, Rate 29.4, from 4 games): probable Tuesday (low back injury management); Tue + Fri.
+  - Joel Embiid and LeBron James are not on PHI's Tuesday report, which leaves him less room (official report, above).
+- **Rui Hachimura** (LAC, Rate 31.6): Tue + Sun, but as a healthy starter, not an injury opening. LAC had not filed for Tuesday.
+- **Sidy Cissoko** (POR, Rate 23.8) and **Meleek Thomas** (CLE, Rate 25.5): three open-day games each, but low rates.
+  - POR had not filed for Tuesday. Lillard and Avdija are day-to-day (`injuries.py`).
+- **Tari Eason** (HOU, Rate 26.3): Mon, Tue and Sun, but no injury opening.
+- **Luke Kornet** (SA, Rate 17.7): Wembanyama and Harper sit only Monday, on "injury management" listings.
+- **Kris Murray** (MEM, Rate 21.5): Tue + Sat, with Zach Edey out Tuesday.
+- **Aday Mara** (OKC, waivers, Rate 39.6): out Monday (right shin contusion). His next chance is Wed vs BKN ([CBS Sports/RotoWire, 29 Nov](https://www.cbssports.com/fantasy/basketball/news/thunders-aday-mara-wont-play-monday/)). No timetable reported; *ESPN est.* 02 Dec.
+  - Waivers take 24 hours, and only Sun 6 vs LAL is an open day.
+- **Kel'el Ware** is ours now (added 30 Nov), so he is not a pickup. See *Absentees*.
+
+## Research
+
+New since this morning's research (about 06:00 UTC). The official report is the 5:00 PM ET one ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)). The 5:15 PM ET report, the latest posted (5:30 PM returned 403), only adds Miami. *ESPN est.* figures are from `injuries.py` (30 Nov, about 22:15 UTC).
+
+**Absentees**
+
+- **Cade Cunningham (us, DET):** out Monday vs DEN with right knee tendinopathy, his fourth straight absence (official report).
+  - **Team:** Bickerstaff: "we're trying our best to make sure we protect him... it's important he gets right." His next chance is Wed 2 vs MEM ([Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-hamstring-cunningham-out-nuggets/)).
+  - **Timeline:** no timetable reported. *ESPN est.* 02 Dec, moved from 30 Nov.
+  - **Form:** season 48.8 (15), no game in his L7, L15 39.0 (3), L30 52.8 (9). Rate 46.5.
+  - **This week:** DET plays Mon 30 (out), Wed 2 (a full day) and Sat 5 vs BOS (an open day).
+- **Jalen Duren (us, DET):** out Monday with the right hamstring strain (official report).
+  - **Progress:** "There is a chance" he returns this week, per ClutchPoints' Brett Siegel. He has practised with the Pistons and the Motor City Cruise, and he was assigned to the G League again Monday ([Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-hamstring-cunningham-out-nuggets/)).
+  - **Timeline:** no timetable reported. *ESPN est.* 02 Dec, moved from 30 Nov.
+  - **Form:** season 33.5 (2) → 44.0 (1), **small sample**. Rate 44.1 (small sample).
+- **Trey Murphy III (us, NO):** out Monday at SAC with bilateral patellar tendinopathy (official report). This is back-to-back management after his 30 points in 35 min on Sunday.
+  - RotoWire: it "wouldn't be surprising to see him continue to sit out at least one half of back-to-back sets for the foreseeable future" ([CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-trey-murphy-wont-play-monday-541722/)).
+  - **Timeline:** expected back Wed 2 vs LAL, which is not a back-to-back. No longer timetable reported. *ESPN est.* 02 Dec.
+  - **Form:** season 34.5 (13), L7 44.0 (3), L15 42.5 (4), L30 39.5 (8). Rate 41.3.
+  - **Pickup angle:** Jordan Poole (Rate 29.2) gains minutes Monday ([NBC Sports, 30 Nov](https://nbcsports.com/fantasy/basketball/player-news/2026-11-30/trey-murphy-knee-out-monday-vs-kings)). NO plays only Mon and Wed.
+- **Paul George (us, BOS):** out Monday at DAL for rest, on the back-to-back's second night. He "should return to action Wednesday" ([CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-resting-monday/)).
+  - **Timeline:** Wed 2 (reported). *ESPN est.* 02 Dec.
+- **Jamal Murray (us, DEN):** questionable Monday at DET with "left knee injury management" on the second night of a back-to-back (official report; [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-christian-braun-questionable-vs-det)).
+  - Adelman on resting players: "If we make that decision, obviously tomorrow would make sense" ([Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/nuggets-notes-jokic-mondays-game-t-jones-brazile.html)).
+  - **Timeline:** a game-time decision. *ESPN est.* 30 Nov.
+- **Kawhi Leonard (us, IR, TOR):** out Tue 1 at HOU with "left knee injury management" (official report).
+  - The re-evaluation due about 1 Dec has no reported result ([CP24, 24 Nov](https://www.cp24.com/news/sports/2026/11/24/kawhi-leonard-out-at-least-another-week-as-he-recovers-from-knee-swelling/)).
+  - **Timeline:** no timetable reported. *ESPN est.* 07 Dec, moved from 03 Dec. TOR's only other game this week is Wed 2 at SA, a full day, so he cannot help this week.
+- **Myles Turner (MIL, free agent):** **changed.** An MRI showed a sprained right MCL, to be re-evaluated in six weeks; out "at least six weeks" ([Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html); [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks)).
+  - **Timeline:** a re-evaluation in six weeks (reported). *ESPN est.* 12 Jan, moved from 02 Dec.
+  - **For us:** Kel'el Ware (ours since 30 Nov) "seems likely to take Turner's place in the starting lineup over the next several weeks" (Hoops Rumors, above).
+    - Ware's form: season 26.9 (21), L7 41.8 (4), L15 34.4 (8), L30 27.0 (16). Rate 34.2. No minutes figure has been reported.
+- **Evan Mobley (CLE, rostered):** **changed.** Cleared for full basketball activities and "expected to progress toward a return to play" over one to two weeks ([Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html)).
+  - **Timeline:** one to two weeks from 30 Nov (reported). *ESPN est.* 10 Dec, moved from 01 Dec.
+  - **Flag for the news watch:** our `return` row (2026-12-06) is now earlier than the Cavaliers' window. It lets him count on Sun 6 vs ORL. The day the window opens would be 2026-12-07.
+- **Norman Powell, Caleb Wilson and Josh Giddey (CHI):** see the Hield entry.
+  - Powell: next chance Thu 3; *ESPN est.* 03 Dec.
+  - Wilson: no timetable beyond four to six weeks; *ESPN est.* 13 Dec.
+  - Giddey: probable Tuesday; *ESPN est.* 01 Dec.
+- **Victor Wembanyama and Dylan Harper (SA, rostered):** out Monday at MIL, listed for "low back injury management" and "left hip external rotator injury management" (official report; [Air Alamo, 30 Nov](https://airalamo.com/spurs-bucks-injury-report-wembanyama-and-harper-are-out-and-bryant-has-minutes-to-earn)).
+  - **Timeline:** no timetable reported. *ESPN est.* 02 Dec for both. SA plays Wed 2 vs TOR and Fri 4 at DAL.
+- **Tobias Harris (SA, free agent):** out Monday (left calf strain; official report). See *Back soon*.
+- **Dereck Lively II (DAL, free agent):** out Monday (official report). No timetable reported; *ESPN est.* 02 Dec.
+- **Caleb Martin (DAL, free agent):** doubtful Monday with the left ankle sprain (official report). No timetable reported; *ESPN est.* 30 Nov.
+- **Zach Edey (MEM, free agent):** out Tue 1 at PHI with "left ankle injury management" (official report).
+  - Memphis said on 29 Nov he is not expected to play both nights of the Tue–Wed back-to-back ([Yahoo Sports, 29 Nov](https://sports.yahoo.com/nba/articles/grizzlies-reveal-zach-edey-isaiah-201410881.html)).
+  - **Timeline:** no timetable reported. Wed 2 at DET is the likely return, unconfirmed. *ESPN est.* 01 Dec.
+- **Jaylen Brown (PHI, rostered):** out Tue 1 vs MEM ("left hamstring injury management"; official report). No timetable reported; *ESPN est.* 02 Dec, moved from 01 Dec.
+- **Josh Hart (NY, Dr White Slong):** questionable Tue 1 at CHI with left calf tightness (official report). No timetable reported; *ESPN est.* 01 Dec.
+- **LaMelo Ball (MIN), Damian Lillard and Deni Avdija (POR), all rostered:** ESPN lists all three day-to-day. MIN and POR had not filed for Tue 1. No timetable reported; *ESPN est.* 01 Dec for all three.
+  - These are the openings for Terrence Shannon Jr. (Rate 23.3), Sidy Cissoko (Rate 23.8) and Scoot Henderson (Rate 23.3).
+- **Jaime Jaquez Jr. (MIL, free agent):** questionable Monday (right ankle impingement; official report). No timetable reported; *ESPN est.* 30 Nov.
+
+**Pickups for us**
+
+- **Ousmane Dieng (MIL; Mon 30, Sun 6):** **New.** Turner's six-week injury (above) opens backup-big minutes. Rotoworld calls him the "top backup big man" ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks)).
+  - **Form:** season 12.2 (11), L7 57.0 (1), L15 57.0 (1), L30 15.6 (7). Rate 40.0, which rests on one game (a **small sample**).
+- **Peyton Watson (CLE; Tue 1, Thu 3, Sun 6):** **New.** Mobley is out one to two more weeks ([Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html)).
+  - **Form:** season 26.1 (16), L7 30.7 (3), L15 28.6 (5), L30 25.7 (11). Rate 28.5.
+- **Buddy Hield (CHI; Tue 1, Thu 3):** **Changed.** He starts Tuesday with Powell ruled out. Thursday depends on Powell ([CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-ruled-out-for-tuesday/)).
+  - **Form:** season 23.1 (17), L7 36.3 (3), L15 33.0 (7), L30 29.4 (11). Rate 30.9, down from 32.9 as his 65-FP game of 22 Nov left the L7.
+- **Isaiah Joe (DET; Mon 30, Sat 5):** Unchanged. Cunningham and Duren are out Monday; Robinson and Huerter are questionable (official report).
+  - **Form:** season 23.4 (9) → 26.1 (8), L7 36.7 (3), L15 29.7 (6), L30 29.7 (6). Rate 30.9.
+- **Daniel Gafford (DAL; Mon 30, Fri 4):** **Changed.** Upgraded to probable Monday (official report).
+  - **Form:** season 28.6 (19), L7 30.0 (2) (small sample), L15 29.5 (6), L30 26.6 (13). Rate 28.9.
+- **Jakob Poeltl (TOR; Tue 1):** **New** to the pool. Dropped in the 30 Nov sync. A Tuesday-only stream at Rate 34.5 (see *Not shortlisted*).
+- **Kel'el Ware:** this morning's top pickup is now ours. Turner's six-week MCL sprain makes the start his for the whole matchup.
+
+**Back soon**
+
+- **Kevin Porter Jr. (ORL, free agent):** ESPN moved him to day-to-day ("Not Injury Related"). His first possible game is Wed 2 at DAL ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/kevin-porter-jr-reconditioning-remains-out)). No role or minutes have been reported.
+  - **Timeline:** Wed 2 at the earliest (reported). *ESPN est.* 02 Dec.
+  - **Schedule:** only Sun 6 at CLE helps us. Rate 44.1, from last season only.
+- **Norman Powell (CHI, free agent, 74%):** next chance Thu 3 vs CLE ([CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-ruled-out-for-tuesday/)), but not yet practising ([Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html)).
+  - **Timeline:** no timetable reported. *ESPN est.* 03 Dec.
+  - **Value:** Thursday is an open day (8 slots), and `matchup.py` ranks him the best Thursday add (+32). Rate 32.1. Not a safe add until CHI lists him available.
+- **Tobias Harris (SA, free agent):** out Monday (official report). Earlier reports: "soon" ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/tobias-harris-calf-ramping-up-intensity)) and early December ([FantasyPros, 17 Nov](https://www.fantasypros.com/nba/news/620699/tobias-harris-calf-could-return-early-december.php)).
+  - **Timeline:** early December (reported). *ESPN est.* 04 Dec.
+  - **Schedule:** Fri 4 at DAL is his one open-day chance. Rate 28.0, from last season only.
+- **Duncan Robinson (DET, free agent):** questionable Monday (official report). No timetable reported; *ESPN est.* 30 Nov.
+  - **Value:** Rate 28.5. His return cuts Isaiah Joe's minutes.
+- **Aday Mara (OKC, waivers):** out Monday, next chance Wed 2 (see *Not shortlisted*). No timetable reported; *ESPN est.* 02 Dec. Rate 39.6.
+  - His `role` row (27 min through 5 Dec) stands.
+- **Zach Edey (MEM, free agent):** out Tuesday; Wed 2 at DET is likely (see *Absentees*). *ESPN est.* 01 Dec.
+  - **Schedule:** Sat 5 at POR is an open day. Rate 24.9, below our floor.
+
 ## Pickups for us
 
 Free agents and waiver players getting 18+ minutes and 20+ FP/g since an absence opened their role, best first. Waiver players clear in 24 hours. *Also out* names short-term absences in the same games, which inflate the gain until those players return. **†** marks FP/g without the absentees that rests on 1 or 2 games (small sample).
@@ -710,3 +909,4 @@ All 112 players in ESPN's injury feed, longest expected absence first.
 ## Sources
 
 - ESPN NBA injury feed and box scores (`site.api.espn.com`); ESPN fantasy API, league 423671879 (`kona_player_info`, `mTeam`, `mRoster`, `proTeamSchedules_wl`), read 2026-11-30 21:56 UTC.
+- **Research links:** [NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) · [NBA injury report, 30 Nov 5:15 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15PM.pdf) · [ESPN scoreboard, 3 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203) · [4 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261204) · [5 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261205) · [Hoops Rumors, citing the Bucks, 30 Nov](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks) · [ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910049) · [Hoops Rumors, citing the Cavaliers, 30 Nov](https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910054) · [CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-ruled-out-for-tuesday/) · [Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html) · [Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-hamstring-cunningham-out-nuggets/) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910055) · [Mavericks On SI, 29 Nov](https://si.com/nba/mavericks/onsi/dallas-mavericks-latest-roster-move-sign-things-come-moussa-cisse-) · [Dallas Sports Journal, 29 Nov](https://dallassportsjournal.com/dallas-mavericks-injury-report-daniel-gafford-caleb-martin-kyrie-irving-boston-celtics/) · [Yahoo Sports, 19 Nov](https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html) · [CBS Sports/RotoWire, 29 Nov](https://www.cbssports.com/fantasy/basketball/news/thunders-aday-mara-wont-play-monday/) · [CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-trey-murphy-wont-play-monday-541722/) · [NBC Sports, 30 Nov](https://nbcsports.com/fantasy/basketball/player-news/2026-11-30/trey-murphy-knee-out-monday-vs-kings) · [CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-resting-monday/) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-christian-braun-questionable-vs-det) · [Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/nuggets-notes-jokic-mondays-game-t-jones-brazile.html) · [CP24, 24 Nov](https://www.cp24.com/news/sports/2026/11/24/kawhi-leonard-out-at-least-another-week-as-he-recovers-from-knee-swelling/) · [Air Alamo, 30 Nov](https://airalamo.com/spurs-bucks-injury-report-wembanyama-and-harper-are-out-and-bryant-has-minutes-to-earn) · [Yahoo Sports, 29 Nov](https://sports.yahoo.com/nba/articles/grizzlies-reveal-zach-edey-isaiah-201410881.html) · [NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/kevin-porter-jr-reconditioning-remains-out) · [NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/tobias-harris-calf-ramping-up-intensity) · [FantasyPros, 17 Nov](https://www.fantasypros.com/nba/news/620699/tobias-harris-calf-could-return-early-december.php)

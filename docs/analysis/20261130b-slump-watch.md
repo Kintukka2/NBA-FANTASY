@@ -22,6 +22,178 @@
 | Snow Time Lakers | 0 | Jalen Johnson 45.4/50.0 · Jayson Tatum 46.5/48.1 · Kyrie Irving 39.9/44.2 |
 | Team Nic Kerr | 0 | Luka Doncic 60.7/60.6 · Domantas Sabonis 44.9/46.7 · Tyrese Maxey 42.2/45.1 |
 
+## Since the last Slump Watch
+
+Compared with [20261130-slump-watch.md](20261130-slump-watch.md), this morning's run (05:27 UTC, through scoring period 41). No NBA game has finished since then: tonight's run (21:55 UTC) reads scoring period 42, Monday 30 Nov, and Monday's games tip at 7 PM ET. The rostered pool went from 111 players to 110.
+
+- **Our roster:** the 30 Nov sync (19:24 UTC) recorded one move: **Anthony Black dropped, Kel'el Ware added** (`council/roster.csv`).
+  - The same sync changed `council/taken.txt` for other teams: De'Andre Hunter and Jakob Poeltl left their rosters, and OG Anunoby rejoined one.
+- **Headline:** unchanged at **4 players on 3 teams**.
+- **Joined the flagged list:** nobody. **Left it:** nobody. All four gaps are unchanged: Brandon Ingram −15.0, LaMelo Ball −12.1, Josh Giddey −11.6, De'Aaron Fox −11.1. Only the rolling windows moved, with no game played:
+  - **Ball:** L15 31.0 (7) → 28.5 (6), L30 36.7 (14) → 35.5 (13). His L7 is unchanged at 36.0 (2).
+  - **Giddey:** L7 51.0 (3) → 32.0 (2), L15 38.1 (7) → 40.0 (6), L30 37.3 (13) → 38.7 (12).
+    - His 89-FP game of 22 Nov is no longer in the L7 (`gamelog.py`). The report's last-7-days line now reads 2 GP, 28.0 min and 9.0 ast.
+  - **Fox and Ingram:** unchanged.
+- **Gaps that moved 3+ FP/g:** none. Every player in both reports' flagged, near-the-line and trade tables has the same gap as this morning.
+- **Drivers:** unchanged. Ball and Giddey are *minutes*, Fox is *efficiency* and Ingram is *both*.
+- **Flagged and not active on ESPN:** LaMelo Ball went **Out → Day-to-day** (ESPN est. back 01 Dec, unchanged). Josh Giddey is still Day-to-day (ESPN est. 01 Dec).
+- **Near the line:** 18 names this morning, 18 tonight.
+  - **Joined (1):** Kel'el Ware (us), −6.9 (#8, minutes, L7 41.8). He was a free agent this morning.
+  - **Left (1):** John Collins (DET), −8.0 this morning. `form.py` lists him as a free agent, which answers this morning's question about where he was rostered.
+  - **Same gap, L7 moved:**
+    - Desmond Bane, L7 30.0 → 28.7;
+    - Shai Gilgeous-Alexander, 49.3 → 49.0;
+    - Derrick White, 26.8 → 28.0 (rank #6 → #7);
+    - Josh Hart, 43.0 → 41.0 (rank #9 → #10);
+    - Ivica Zubac, 32.5 → 33.7;
+    - Alex Sarr, 21.7 → 13.0;
+    - Trae Young, 42.0 → 44.5.
+  - **Our other near-the-line players** are unchanged: Jalen Duren (−8.7) and Kawhi Leonard (−5.8).
+- **Last 7 days lists:**
+  - *Flagged, but within 10 of projection over the last 7 days:* Josh Giddey (L7 51.0 in 3) → **none**. His L7 is now 32.0 (2).
+  - *Not flagged, but 10+ under projection over the last 7 days:* 13 names this morning, 11 tonight.
+    - **Joined (1):** Nikola Jokic (Lauri Birds), L7 48.7 in 3 against a projection of 67.2, an L7 gap of −18.5. This morning his L7 was 61.0 (4).
+    - **Left (3):**
+      - Anthony Black, whom we dropped. He is on waivers, with an L7 of 10.0 (2) (`form.py`).
+      - Kyrie Irving (Snow Time Lakers). His L7 is now 27.0 in 1 game (`form.py`), under the list's 2-game minimum.
+      - Derrick White (Dr White Slong). His L7 went from 26.8 (4) to 28.0 (3), now within 10 of his 37.0 projection.
+    - **Still listed (10):**
+      - moved: Alex Sarr 21.7 (3) → 13.0 (2); Pascal Siakam 26.5 (4) → 23.0 (3); Onyeka Okongwu 21.7 (3) → 23.0 (2); Jalen Brunson 32.5 (4) → 32.7 (3);
+      - unchanged: Tyrese Maxey 29.0 (4), Jaylen Brown 22.5 (2), Michael Porter Jr. 26.2 (4), James Harden 29.7 (3), Ty Jerome 32.0 (4), Brandon Miller 26.7 (3).
+- **Under 2026, not under projection:** the same five names.
+  - Nikola Jokic: L7 61.0 (4) → 48.7 (3), L15 60.9 (8) → 60.0 (7), L30 64.2 (14) → 64.8 (13).
+  - Alex Sarr: L7 21.7 (3) → 13.0 (2), L30 27.5 (14) → 29.5 (13).
+  - Tyrese Maxey: his L30 went from 40.4 (15) → 42.3 (14) to 40.1 (14) → 42.2 (13).
+  - Jalen Duren and James Harden are unchanged.
+- **ESPN status** (the timelines are under *Research*):
+  - **In the report:**
+    - LaMelo Ball: Out → **Day-to-day**.
+    - **Jamal Murray (us), in the pending offer:** Active → **Day-to-day** (ESPN est. back 30 Nov).
+  - **From `injuries.py` (30 Nov, about 22:15 UTC), for other players the report names:**
+    - Cade Cunningham (us, headline): Out, ESPN est. 30 Nov → **02 Dec**.
+    - Jalen Duren (us, near the line): Out, ESPN est. 30 Nov → **02 Dec**.
+    - Kawhi Leonard (us, near the line): Out, ESPN est. 03 Dec → **07 Dec**.
+    - Evan Mobley (Matt Wright's Foxies, headline): Out, ESPN est. 01 Dec → **10 Dec**.
+    - Josh Hart (Dr White Slong, near the line): Out → **Day-To-Day**, left calf, ESPN est. 01 Dec.
+    - Damian Lillard (Matt Wright's Foxies, near the line): Out → **Day-To-Day**, right calf soreness, ESPN est. 01 Dec.
+    - Joel Embiid (Dr White Slong, near the line): Day-To-Day → **off ESPN's injury list** (`form.py`: active).
+    - Jaylen Brown (Snow Time Lakers, Last 7 days): Day-To-Day, ESPN est. 01 Dec → **02 Dec**.
+    - Unchanged: Stephen Curry (Lauri Birds, headline), Out, ESPN est. 07 Dec. Kyrie Irving is still off the list.
+  - **Ours, not in the report:** Trey Murphy III (Out, knee) and Paul George (Out, rest) are new to ESPN's list, both with ESPN est. 02 Dec. Both sit on Monday 30 (see *Research*).
+- **Our pending trades:** 3 offers this morning, **1** tonight.
+  - **Still open:** Donovan Mitchell (Dr White Slong, our opponent this week) for Jamal Murray. Dr White Slong proposed it, and it expires 30 Nov 22:32 UTC.
+    - Murray's figures moved without a game: L7 51.0 (4) → 38.0 (3), L15 46.2 (8) → 45.9 (7), L30 49.6 (14) → 48.5 (13).
+    - His gap is unchanged at +4.4, and his ESPN status went Active → Day-to-day (ESPN est. back 30 Nov).
+    - Mitchell's figures are unchanged.
+  - **Gone (2):** both offers we made to Lauri Birds, which were due 02 Dec: Ausar Thompson, and Kevin Durant, each for Jalen Smith and Anthony Black.
+    - Black left our roster in the 30 Nov sync, and tonight's `mPendingTransactions` read no longer lists either offer.
+
+## Research
+
+New since this morning's research (about 06:00 UTC). Bullets marked *unchanged* still hold as written this morning. The official report cited is the 5:00 PM ET one ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf)).
+
+- The 5:15 PM ET report, the latest posted (5:30 PM returned 403), changes only one thing: it adds Miami. It lists **Giannis Antetokounmpo** (Dr White Slong, headline table) **questionable** for Tue 1 vs ATL with left posterior tibialis tightness ([NBA injury report, 30 Nov 5:15 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15PM.pdf)). No timetable reported; ESPN lists him active, with no estimate.
+- For Tuesday, MIN, POR, LAC, PHX, UTAH, GS and HOU had still not submitted.
+
+**Flagged:**
+
+- **De'Aaron Fox (SA, Matt Wright's Foxies):** unchanged except for Monday's lineup.
+  - **New:** San Antonio has ruled out Victor Wembanyama ("low back injury management") and Dylan Harper ("left hip external rotator injury management") for Monday at MIL. Fox is not on the report ([NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf); [Air Alamo, 30 Nov](https://airalamo.com/spurs-bucks-injury-report-wembanyama-and-harper-are-out-and-bryant-has-minutes-to-earn)).
+    - Mitch Johnson had floated Harper returning to the starting five as early as Monday ([Hoops Rumors, citing the San Antonio Express-News' Jeff McDonald, 29 Nov](https://www.hoopsrumors.com/2026/11/southwest-notes-williamson-harris-cisse-harper.html)). That now waits until at least Wed 2 vs TOR.
+    - Harper and Wembanyama: no timetable reported; *ESPN est.* 02 Dec for both.
+  - *Unchanged:* in Sunday's 126-105 win over BOS he had 2 pts (1-4, 0-2 3PT), 0 reb, 3 ast and 3 TO in 26 min, 0 FP (`gamelog.py`) ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910052)).
+  - *Unchanged:* after Friday's game, RotoWire wrote that Fox "doesn't seem able to find a role he's comfortable in when he's not the primary ball-handler" ([CBS Sports/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/spurs-deaaron-fox-quiet-in-return-to-lineup/)).
+  - *Unchanged:* he is not injured. He came back on Friday from a bruised right shin ([Hoops Rumors, 28 Nov](https://www.hoopsrumors.com/2026/11/injury-notes-harper-fox-fears-black-davis-adams.html)).
+  - From `form.py`: season 27.1 (18), L7 7.5 (2), small sample, L15 12.4 (5), L30 22.9 (13), Rate 16.5, projected 38.2.
+    - His L7 is 19.6 under his season, on two games, a small sample: 15 FP on Friday and 0 on Sunday.
+    - The cause is production, not minutes: 28.0 over L7 against 28.9 for the season.
+- **Brandon Ingram (LAC, Melbourne poopoo):** unchanged.
+  - His minutes in four games back are 27, 26, 32 and 30 (`gamelog.py`), and no minutes limit has been reported. Sunday at GS: 8 pts (4-13) and 23 FP in 30 min ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910059)).
+  - LAC had not submitted its report for Tue 1 at PHX by 5:00 PM ET (official report above).
+  - From `form.py`: season, L7, L15 and L30 are all 23.5 (4); Rate 24.4; projected 38.5. His L7 equals his season because all four games fall in it.
+- **LaMelo Ball (MIN, Cream Abdul-Yammar):** ESPN moved him from Out to **Day-to-day** (tonight's report; `injuries.py`). He missed Friday and Sunday with the left ankle sprain.
+  - MIN won Sunday's game at SAC without him ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910060)). MIN had not submitted its report for Tue 1 at POR by 5:00 PM ET (official report above).
+  - **Expected return:** no timetable reported. His earliest game is Tue 1 Dec at POR ([CBS Sports, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/timberwolves-lamelo-ball-remains-out-sunday/)); *ESPN est.* 01 Dec.
+  - From `form.py`: season 34.4 (19), L7 36.0 (2), small sample, L15 28.5 (6), L30 35.5 (13), Rate 34.0, projected 46.4. His L7 is within 5 of his season.
+- **Josh Giddey (CHI, Cream Abdul-Yammar):** he practised with the team on Monday after missing Saturday with right ankle soreness ([Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html)).
+  - Chicago lists him **probable** for Tue 1 vs NY (official report above).
+  - **Expected return:** Tue 1 Dec vs NY (probable on the official report); *ESPN est.* 01 Dec.
+  - From `form.py`: season 34.6 (18), L7 32.0 (2), small sample, L15 40.0 (6), L30 38.7 (12), Rate 36.8, projected 46.2.
+    - His L7 is now within 5 of his season.
+    - This morning's +16.4 note no longer applies: the 89-FP game of 22 Nov has rolled out of the window (`gamelog.py`).
+
+**Our players in the report:**
+
+- **Kel'el Ware (MIL, added 30 Nov, new near the line at −6.9):** his gap is a *minutes* gap: 19.8 min for the season, against a projection built for a starter. The starting job is now his for weeks.
+  - **Myles Turner's injury:** an MRI showed a sprained right MCL. Turner will be re-evaluated in six weeks, and the injury "suggests Turner won't require surgery" ([Hoops Rumors, citing the Bucks, 30 Nov](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html)).
+    - Chris Haynes: out "at least six weeks". Rotoworld: Ware should start "until Turner is back" ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks)).
+    - Turner: re-evaluation in six weeks (reported); *ESPN est.* 12 Jan.
+    - No minutes figure has been reported for Ware.
+  - From `form.py`: season 26.9 (21), L7 41.8 (4), L15 34.4 (8), L30 27.0 (16), Rate 34.2, projected 33.8.
+    - His L7 is +14.8 over his season, from minutes (24.0 over L7, 19.8 for the season).
+    - It holds 67 FP in 31 min on 28 Nov, after Turner left ([ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910049)), and 47 FP in 22 min on 25 Nov (`gamelog.py`).
+  - MIL plays Mon 30 vs SA, Wed 2 vs NY and Sun 6 at UTAH.
+- **Cade Cunningham (DET, Out):** ruled out for Monday vs DEN with right knee tendinopathy, his fourth straight absence (official report above).
+  - Bickerstaff: "It's one of those things that we're trying our best to make sure we protect him... But it's important he gets right. We have a long season ahead of us." His next chance is Wed 2 vs MEM ([Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-hamstring-cunningham-out-nuggets/)).
+  - *Unchanged:* "Cunningham's return remains uncertain" ([The Detroit News via Yahoo Sports, 29 Nov](https://sports.yahoo.com/nba/articles/pistons-taking-cautionary-approach-amid-160248108.html)).
+  - **Expected return:** no timetable reported; *ESPN est.* 02 Dec, moved from 30 Nov.
+  - From `form.py`: season 48.8 (15), no game in his L7, L15 39.0 (3), L30 52.8 (9), Rate 46.5, projected 50.4.
+- **Jalen Duren (DET, Out):** ruled out for Monday with the right hamstring strain (official report above).
+  - Heavy, citing ClutchPoints' Brett Siegel: "There is a chance" he returns this week. He has practised with the Pistons and the Motor City Cruise, and he was assigned to the G League again on Monday ([Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-hamstring-cunningham-out-nuggets/)).
+  - *Unchanged:* "the Pistons are poised to welcome Duren back soon" ([The Detroit News via Yahoo Sports, 29 Nov](https://sports.yahoo.com/nba/articles/pistons-taking-cautionary-approach-amid-160248108.html)).
+  - **Expected return:** no timetable reported; *ESPN est.* 02 Dec, moved from 30 Nov. DET plays Wed 2 vs MEM and Sat 5 vs BOS.
+  - From `form.py`: season 33.5 (2) → 44.0 (1), small sample; Rate 44.1, small sample. He has no game in his L7, L15 or L30.
+- **Kawhi Leonard (TOR, Out, IR):** Toronto has ruled him out for Tue 1 at HOU with "left knee injury management" (official report above).
+  - The re-evaluation due about 1 Dec has no reported result ([RotoWire, citing ESPN's Marc J. Spears, 24 Nov](https://rotowire.com/basketball/headlines/kawhi-leonard-injury-to-be-re-evaluated-in-one-week-540857)).
+  - **Expected return:** no timetable reported; *ESPN est.* 07 Dec, moved from 03 Dec. TOR plays Tue 1 at HOU and Wed 2 at SA, then Mon 7 vs CHA.
+  - From `form.py`: season 40.0 (2), small sample; Rate 43.3, small sample. He has no game in his L7, L15 or L30.
+- **Jamal Murray (DEN, in the Mitchell offer, Day-to-day):** **questionable** for Monday at DET with "left knee injury management", on the second night of a back-to-back (official report above; [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-christian-braun-questionable-vs-det)).
+  - Aaron Gordon has the same listing, and Braun and DeRozan are questionable too.
+  - David Adelman on resting players: "If we make that decision, obviously tomorrow would make sense" ([Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/nuggets-notes-jokic-mondays-game-t-jones-brazile.html)).
+  - Tyus Jones would start if Murray sits (NBC Sports, above).
+  - **Expected return:** a game-time decision for Monday. DEN's Wed 2 and Sun 6 games are not back-to-backs. *ESPN est.* 30 Nov.
+  - *Unchanged:* in Sunday's 118-105 loss at TOR he had 18 pts (7-19, 0-5 3PT), 3 reb, 4 ast, 2 stl and 2 TO in 34 min, 28 FP ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910057); `gamelog.py`).
+  - From `form.py`: season 48.3 (18) → 50.7 (17), L7 38.0 (3), L15 45.9 (7), L30 48.5 (13), Rate 44.5, projected 43.9.
+    - His L7 is 10.3 under his season.
+    - The window holds 29 FP on 24 Nov, 57 on 27 Nov and Sunday's 28. His 90-FP game of 22 Nov has rolled out (`gamelog.py`).
+    - His minutes are steady (35.0 over L7, 36.7 for the season), so the cause is shooting.
+- **Trey Murphy III and Paul George (ours, not in the report):** both sit Monday on the second night of a back-to-back, and both are expected back Wednesday.
+  - **Murphy:** out at SAC with bilateral patellar tendinopathy (official report above). He played 35 min and scored 30 on Sunday.
+    - RotoWire: he "will take a seat for the second half of New Orleans' back-to-back set". It "wouldn't be surprising to see him continue to sit out at least one half of back-to-back sets for the foreseeable future" ([CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-trey-murphy-wont-play-monday-541722/)).
+    - **Expected return:** Wed 2 vs LAL, which is not a back-to-back. No longer timetable has been reported. *ESPN est.* 02 Dec.
+  - **George:** out at DAL for rest. He "should return to action Wednesday" ([CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-resting-monday/); [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/paul-george-rest-out-monday-vs-mavericks)).
+    - **Expected return:** Wed 2 (reported); *ESPN est.* 02 Dec.
+
+**Our pending trade (the player we would receive):**
+
+- **Donovan Mitchell (CLE, Dr White Slong, offered for Murray):** unchanged. The offer expires 30 Nov 22:32 UTC.
+  - In Sunday's 124-119 loss to MIA he had 27 pts (9-21), 9 ast, 5 stl, 4 reb and 6 TO in 35 min, 55 FP ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910054); `gamelog.py`).
+  - He is not on Cleveland's report for Tue 1 vs IND (official report above).
+  - From `form.py`: season 44.3 (19), L7 54.7 (3), L15 50.5 (6), L30 44.7 (14), Rate 49.7, projected 46.5.
+    - His L7 is +10.4 over his season, from 49, 60 and 55 FP (`gamelog.py`).
+    - The cause is production on slightly more minutes: 35.3 over L7, 33.3 for the season.
+
+**On the lists:**
+
+- **Nikola Jokic (DEN, Lauri Birds), new to the Last 7 days list:**
+  - His L7 of 48.7 (3) holds 37 FP in 33 min on 24 Nov, 60 on 27 Nov and 49 in 39 min on Sunday at TOR (`gamelog.py`; [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910057)). His 98-FP game of 22 Nov has rolled out.
+  - He is not injured. He is not on Denver's report for Monday at DET (official report above).
+  - From `form.py`: season 63.4 (18) → 65.7 (17), L7 48.7 (3), L15 60.0 (7), L30 64.8 (13), Rate 58.9, projected 67.2.
+    - His L7 is 14.8 under his season, on normal minutes (36.0 over L7, 36.9 for the season).
+    - The cause is the 37-FP night and the rolling window. I found no other reason.
+- **Alex Sarr (WSH, Team Nic Kerr):** his L7 is now 13.0 (2), a small sample (noise): 15 FP on 24 Nov and 11 in 29 min on 28 Nov (`gamelog.py`).
+  - Washington fired coach Brian Keefe on Saturday, and Adam Caporn is the interim coach ([Hoops Rumors, citing Marc Stein, 30 Nov](https://www.hoopsrumors.com/2026/11/steins-latest-keefe-jenkins-lavine-cisse-bates-highsmith.html)).
+  - From `form.py`: season 28.6 (19), L15 25.4 (7), L30 29.5 (13), Rate 23.4, projected 36.6.
+- **Ty Jerome (MEM, Melbourne poopoo):** *unchanged.* In Sunday's 103-95 loss to LAL he had 11 pts (4-15, 1-7 3PT) and 11 FP in 27 min ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910051); `gamelog.py`).
+  - From `form.py`: season 37.7 (16), L7 32.0 (4), L15 32.4 (5), L30 35.4 (11), Rate 33.9.
+    - His L7 is 5.7 under his season.
+    - The causes are his last two games' shooting and slightly fewer minutes: 27.0 over L7, 29.5 for the season.
+- **Jalen Brunson (NY, Melbourne poopoo):** In Sunday's 132-108 home loss to ATL he had 20 pts (8-17) and 32 FP in 31 min ([ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910056); `gamelog.py`).
+  - From `form.py`: season 40.4 (20), L7 32.7 (3), L15 39.5 (8), L30 42.0 (14), Rate 38.1.
+    - His L7 is 7.7 under his season, on normal minutes (35.7 over L7, 34.5 for the season).
+    - It holds Sunday's 32 in a blowout and a 20-FP game on 25 Nov. I found no other reason.
+  - New York is not on Monday's slate. NY's report for Tue 1 at CHI lists only Andre Drummond (out) and Josh Hart (questionable, left calf tightness; no timetable reported; *ESPN est.* 01 Dec) (official report above).
+
 ## By team
 
 **Rank** is the player's rank on their fantasy roster by projection. **Min** is current / projected minutes. **Rate** is current FP/min as a share of projected FP/min. The driver line splits the gap into category shortfalls, in FP/g.
@@ -141,3 +313,4 @@ With **Dr White Slong**, proposed to us, expires 30 Nov 22:32 UTC.
 
 - ESPN fantasy API, league 423671879: `mRoster`, `mTeam`, `mSettings`, `mStatus` and `mPendingTransactions` views, read 2026-11-30 21:55 UTC.
 - ESPN NBA scoreboard and box scores (`site.api.espn.com`) for the live-game guard and the box-score check.
+- **Research links:** [NBA injury report, 30 Nov 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) · [NBA injury report, 30 Nov 5:15 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15PM.pdf) · [Air Alamo, 30 Nov](https://airalamo.com/spurs-bucks-injury-report-wembanyama-and-harper-are-out-and-bryant-has-minutes-to-earn) · [Hoops Rumors, citing the San Antonio Express-News' Jeff McDonald, 29 Nov](https://www.hoopsrumors.com/2026/11/southwest-notes-williamson-harris-cisse-harper.html) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910052) · [CBS Sports/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/spurs-deaaron-fox-quiet-in-return-to-lineup/) · [Hoops Rumors, 28 Nov](https://www.hoopsrumors.com/2026/11/injury-notes-harper-fox-fears-black-davis-adams.html) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910059) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910060) · [CBS Sports, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/timberwolves-lamelo-ball-remains-out-sunday/) · [Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html) · [Hoops Rumors, citing the Bucks, 30 Nov](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks) · [ESPN box, 28 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910049) · [Heavy, 30 Nov](https://heavy.com/sports/nba/detroit-pistons/jalen-duren-hamstring-cunningham-out-nuggets/) · [The Detroit News via Yahoo Sports, 29 Nov](https://sports.yahoo.com/nba/articles/pistons-taking-cautionary-approach-amid-160248108.html) · [RotoWire, citing ESPN's Marc J. Spears, 24 Nov](https://rotowire.com/basketball/headlines/kawhi-leonard-injury-to-be-re-evaluated-in-one-week-540857) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-christian-braun-questionable-vs-det) · [Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/nuggets-notes-jokic-mondays-game-t-jones-brazile.html) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910057) · [CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-trey-murphy-wont-play-monday-541722/) · [CBS Sports/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-resting-monday/) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/paul-george-rest-out-monday-vs-mavericks) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910054) · [Hoops Rumors, citing Marc Stein, 30 Nov](https://www.hoopsrumors.com/2026/11/steins-latest-keefe-jenkins-lavine-cisse-bates-highsmith.html) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910051) · [ESPN box, 29 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910056)
