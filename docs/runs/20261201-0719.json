@@ -1,0 +1,613 @@
+{
+ "key": "20261201-0719",
+ "date": "20261201",
+ "when_utc": "2026-12-01T07:19:00+00:00",
+ "roster": [
+  {
+   "player": "Cade Cunningham",
+   "team": "DET",
+   "slot": "roster"
+  },
+  {
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "slot": "roster"
+  },
+  {
+   "player": "Jalen Duren",
+   "team": "DET",
+   "slot": "roster"
+  },
+  {
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "slot": "roster"
+  },
+  {
+   "player": "Kawhi Leonard",
+   "team": "TOR",
+   "slot": "IR"
+  },
+  {
+   "player": "Paul George",
+   "team": "BOS",
+   "slot": "roster"
+  },
+  {
+   "player": "Yaxel Lendeborg",
+   "team": "GS",
+   "slot": "roster"
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "slot": "roster"
+  },
+  {
+   "player": "Trey Murphy III",
+   "team": "NO",
+   "slot": "roster"
+  },
+  {
+   "player": "Daniss Jenkins",
+   "team": "DET",
+   "slot": "roster"
+  },
+  {
+   "player": "Saddiq Bey",
+   "team": "NO",
+   "slot": "roster"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "team": "UTAH",
+   "slot": "roster"
+  },
+  {
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "slot": "roster"
+  },
+  {
+   "player": "Coby White",
+   "team": "CHA",
+   "slot": "roster"
+  }
+ ],
+ "overrides": [
+  {
+   "player": "Aday Mara",
+   "kind": "role",
+   "value": "27",
+   "until": "2026-12-05",
+   "source": "https://www.cbssports.com/fantasy/basketball/news/thunders-aday-mara-records-2216-double-double/",
+   "note": "\"Fixture in the starting lineup with Chet Holmgren (knee) sidelined\" (CBS/RotoWire 20 Nov); 26, 27, 29 min in last 3 (bench or start), 26.4 min L5 (Yahoo 19 Nov); Holmgren out 8-10 weeks from 30 Oct. Remove when Holmgren returns."
+  },
+  {
+   "player": "Maxime Raynaud",
+   "kind": "return",
+   "value": "2026-12-02",
+   "until": "",
+   "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf",
+   "note": "Out Sun 29 Nov vs MIN, right patella subluxation (official report 29 Nov 11:45 PM ET); no Kings timetable, \"week-to-week\" (RotoWire/CBS 25 Nov). Floor: 7 days after that 25 Nov note, not yet passed. Full practice with Stockton 25 Nov incl. 5v5 (Kings On SI). SAC's 30 Nov report not yet submitted at 12:30 AM ET. Remove the row if SAC lists him available for 30 Nov vs NO."
+  },
+  {
+   "player": "Charles Bassey",
+   "kind": "role",
+   "value": "24",
+   "until": "2026-12-08",
+   "source": "https://sports.yahoo.com/nba/articles/steve-kerr-addresses-warriors-look-221429191.html",
+   "note": "Replaces the existing row. Kerr 24 Nov on Bassey starting: 'give it a look, can't predict how long, but hopefully for the season'; started again Sun 29 vs LAC, 23 min, 40 FP, Horford off the bench 16 min (ESPN box 29 Nov); last five starts 25/26/22/23/23 min. Remove if he returns to the bench."
+  },
+  {
+   "player": "Kon Knueppel",
+   "kind": "return",
+   "value": "2026-12-07",
+   "until": "",
+   "source": "https://www.yardbarker.com/nba/articles/hornets_announce_hamstring_injuries_for_kon_knueppel_dennis_schroder/s1_13132_44534366",
+   "note": "Left hamstring strain (re-aggravated 4 Nov); Hornets 8 Nov: re-evaluated in four weeks (about 6 Dec); day after. Floor, not a clearance. Out Mon 30 vs WAS (NBA injury report 30 Nov 12:30 AM ET). CHA's next game Mon 7 Dec @TOR. Replaces ESPN's 12 Dec."
+  },
+  {
+   "player": "Dejounte Murray",
+   "kind": "return",
+   "value": "2026-12-06",
+   "until": "",
+   "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf",
+   "note": "Floor: Out Sun 29 Nov @POR (official report 29 Nov 11:45 PM ET, left ankle sprain) and Out Mon 30 @SAC (report 30 Nov 5:00 PM ET); sitting until traded (Rod Walker via Bleacher Report 22 Nov); no trade reported through 30 Nov. 7 days after the 29 Nov out listing, not yet passed; NO plays only 30 Nov @SAC and 2 Dec vs LAL this week, so he is out all week. Remove if traded."
+  },
+  {
+   "player": "Buddy Hield",
+   "kind": "role",
+   "value": "30",
+   "until": "2026-12-01",
+   "source": "https://www.rotowire.com/basketball/headlines/norman-powell-injury-ruled-out-for-tuesday-541730",
+   "note": "Norman Powell (hamstring) ruled out Tue 1 Dec vs NY (RotoWire 30 Nov; official report 30 Nov 5:00 PM ET). Hield has started the last four games in his place (27, 27, 32 min in the last three). Powell's next chance is Thu 3 Dec vs CLE, so the row ends 1 Dec."
+  },
+  {
+   "player": "Zach Edey",
+   "kind": "sit",
+   "value": "2026-12-01",
+   "until": "",
+   "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf",
+   "note": "Out Tue 1 Dec @PHI, left ankle injury management (NBA injury report 30 Nov 5:00 PM ET). Yahoo 29 Nov: not expected to play both legs of 1-2 Dec; Wed 2 @DET likely but unconfirmed."
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "kind": "return",
+   "value": "2026-12-09",
+   "until": "",
+   "source": "https://sports.ksl.com/nba/utah-jazz/jazz-injury-update-markkanen-jackson-jr/578523",
+   "note": "Torn right MCL (26 Oct), no surgery; Jazz 27 Oct: re-evaluated in six weeks (about 8 Dec); day after. Floor, not a clearance; ESPN's 6-8 weeks runs to about 22 Dec. Out Sun 29 vs PHX (NBA injury report 29 Nov 8:30 PM ET). Replaces ESPN's 14 Dec."
+  },
+  {
+   "player": "Jerami Grant",
+   "kind": "return",
+   "value": "2026-12-08",
+   "until": "",
+   "source": "https://www.nba.com/grizzlies/news/memphis-grizzlies-medical-update-49",
+   "note": "Grade 1 left calf strain; Grizzlies release 23 Nov: re-evaluated in two weeks (about 7 Dec); day after. Floor, not a clearance. Out Sun 29 vs LAL (NBA injury report 29 Nov 5:30 PM ET; Heavy 29 Nov: re-evaluation next week). Replaces ESPN's 12 Dec."
+  },
+  {
+   "player": "Kel'el Ware",
+   "kind": "role",
+   "value": "29",
+   "until": "2026-12-15",
+   "source": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/mil-starts-rollins-herro-ament-kuzma-ware",
+   "note": "Starting C with Myles Turner (sprained right MCL) re-evaluated in six weeks (ESPN 30 Nov); 'should be the Bucks' starting center for the foreseeable future' (NBC/Rotoworld 30 Nov). 29 min in his Mon 30 start vs SA, 31 min Sat 28 after Turner's exit: small sample, box-score minutes, no coach figure. Remove if Turner returns or Ware goes back to the bench."
+  },
+  {
+   "player": "Jock Landale",
+   "kind": "return",
+   "value": "2026-12-07",
+   "until": "",
+   "source": "https://www.rotowire.com/basketball/headlines/jock-landale-injury-listed-out-for-tuesday-541749",
+   "note": "Floor: Out Tue 1 Dec @MIA (official report 1 Dec 2:00 AM ET, right great toe sprain), seventh straight absence (hip, then toe); no team timeline, RotoWire 30 Nov 'week-to-week until further notice'. 7 days after the 30 Nov note."
+  },
+  {
+   "player": "RJ Barrett",
+   "kind": "return",
+   "value": "2026-12-04",
+   "until": "",
+   "source": "https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html",
+   "note": "Mild right hamstring strain, re-evaluated in two weeks from 19 Nov (about 3 Dec); day after. TOR has no game 3-6 Dec, so first possible game Mon 7 Dec vs CHA. Out Tue 1 Dec @HOU (official report 1 Dec 2:15 AM ET). Floor, not a confirmed return; replaces ESPN's 13 Dec."
+  },
+  {
+   "player": "Evan Mobley",
+   "kind": "return",
+   "value": "2026-12-07",
+   "until": "",
+   "source": "https://yardbarker.com/nba/articles/struggling_pacers_to_get_tyrese_haliburton_back_for_visit_to_skidding_cavs/s1_17045_44643788",
+   "note": "Replaces the 06 Dec floor. Left great toe sprain; cleared for basketball activities Mon 30 Nov and 'at least a week from returning' (Field Level Media via Yardbarker, 30 Nov); Cavaliers: one to two weeks (Hoops Rumors 30 Nov, https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html). Out Tue 1 Dec vs IND (NBA injury report 1 Dec 2:00 AM ET). Floor, not a clearance: 7 days after 30 Nov, so he misses Sun 6 vs ORL. ESPN est. 10 Dec."
+  }
+ ],
+ "reports": [
+  {
+   "kind": "matchup",
+   "file": "20261201-matchup7.md",
+   "title": "Matchup 7: Come-in Cider vs Dr White Slong",
+   "generated": "2026-12-01T07:19:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "news-watch",
+   "file": "20261201-news-watch.md",
+   "title": "News watch: 01 Dec 2026",
+   "generated": "2026-12-01T07:13:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "injury-watch",
+   "file": "20261201-injury-watch.md",
+   "title": "Injury Watch: 01 Dec 2026",
+   "generated": "2026-12-01T07:13:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "slump-watch",
+   "file": "20261201-slump-watch.md",
+   "title": "Slump Watch: 01 Dec 2026",
+   "generated": "2026-12-01T07:13:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "trade-watch",
+   "file": "20261201-trade-watch.md",
+   "title": "Trade watch: 01 Dec 2026",
+   "generated": "2026-12-01T07:13:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "rookies",
+   "file": "20261201-rookies.md",
+   "title": "Rookies against projection",
+   "generated": "2026-12-01T07:13:00+00:00",
+   "versions": []
+  }
+ ],
+ "matchup": {
+  "title": "Matchup 7: Come-in Cider vs Dr White Slong",
+  "score": [
+   105,
+   90
+  ],
+  "adds": {
+   "used": 2,
+   "limit": 7,
+   "left": 5
+  },
+  "projection": [
+   1044,
+   1249
+  ],
+  "moves": [
+   {
+    "day": "Tue 01 Dec",
+    "drop": "Saddiq Bey",
+    "add": "Rui Hachimura",
+    "team": "LAC",
+    "by_et": "",
+    "by_mel": "Wed 02 01:00PM",
+    "drop_after": null,
+    "add_before": {
+     "day": "Tue 01 Dec",
+     "opp": null,
+     "tip_mel": "Wed 02 01:00PM"
+    },
+    "lock_mel": "Wed 02 11:00AM"
+   }
+  ],
+  "best": {
+   "adds": 1,
+   "gain": "+70.3"
+  },
+  "holding": null,
+  "plan_title": "Plan (1 Dec, after the news watch): five adds, all that are left",
+  "plan_md": "\n**Where things stand:**\n- **Matchup 7** vs Dr White Slong: **105 to 90** after Monday (up 15).\n- **Roster move recorded (ESPN sync):** Neemias Queta dropped, Coby White added. That leaves 2 adds used, **5 left** (the script's *Adds* line).\n- **With no moves:** our lineup 938, theirs 1,159, for a final of about **1,043 to 1,249**.\n- **Pending trades:** none of them holds up any move below (standing rule).\n\n**Research that shapes the plan** (news watch, 1 Dec; [NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)):\n- **Coby White:** Charlotte plays only Wed @BOS this week, then nothing until Mon 7 @TOR. After Wednesday his slot is empty Thu to Sun.\n- **Kel'el Ware** starts at center \"for the foreseeable future\" ([NBC/Rotoworld, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/mil-starts-rollins-herro-ament-kuzma-ware)). New role row of 29 min, which gives a role rate of 41.3 \u2021 (rate 37.8).\n- **Rui Hachimura** is not on the Clippers' Tuesday report. He plays Tue @PHX, Wed vs MIN and Sun @MIN.\n- **Buddy Hield** starts while Norman Powell is out (right hamstring; no timetable reported; *ESPN est.* 3 Dec). Powell has not rejoined practice, so a Thu vs CLE return looks doubtful.\n- **Caleb Martin** (DAL, Fri) was out Mon vs BOS with a left ankle sprain ([CBS, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/mavericks-caleb-martin-officially-out-monday/)). No timetable reported; *ESPN est.* 2 Dec, two days before Friday.\n- **Isaiah Joe** started Monday: 31 min, 72 FP. He keeps 28\u201332 min while Cade Cunningham sits (no timetable reported; *ESPN est.* 2 Dec).\n- **Dr White Slong:**\n  - **Joel Embiid** plays Tue. A beat writer thinks he \"appears likely\" to sit Wed vs DEN. That is not announced, so their projection still counts the game (about 44).\n  - **Josh Hart** is questionable Tue (left calf tightness; no timetable reported; *ESPN est.* 1 Dec).\n  - **RJ Barrett** is out all week (*ESPN est.* 13 Dec).\n\n**The plans scored** (`council/matchup.py --from D --end D --swap ...` on each day's roster):\n\n| Plan | **Tue 1** \u00b7 adds by **Wed 11:00 AM** | **Wed 2** \u00b7 by **Thu 11:00 AM** | **Thu 3** \u00b7 by **Fri 11:30 AM** | **Fri 4** \u00b7 by **Sat 11:00 AM** | **Sat 5** \u00b7 by **Sun 11:30 AM** | **Sun 6** \u00b7 by **Mon 7:30 AM** | Week | Final |\n|---|---|---|---|---|---|---|---:|---|\n| **The plan (5 adds)** | Drop **Bey** now (no game until Wed vs LAL) \u2192 add **Hachimura** | \u2014 | Drop **Coby White** after his game @BOS \u2192 add **Hield** | Drop **Hield** after his game vs CLE \u2192 add **Caleb Martin** | Drop **Martin** after his game vs SA \u2192 add **Isaiah Joe** | Drop **Joe** after his game vs BOS \u2192 add **Gobert** | **1,137** | **about 1,242 to 1,249** |\n| Keep White (5 adds) | Drop **Bey** now (no game until Wed vs LAL) \u2192 add **Hachimura** | \u2014 | Drop **Jenkins** after his game vs MEM \u2192 add **Hield** | Drop **Hield** after his game vs CLE \u2192 add **Caleb Martin** | Drop **Martin** after his game vs SA \u2192 add **Isaiah Joe** | Drop **Joe** after his game vs BOS \u2192 add **Gobert** | 1,112 | about 1,217 to 1,249 |\n| No moves | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 938 | about 1,043 to 1,249 |\n\nBy day (our lineup):\n\n| Plan | Tue 1 | Wed 2 | Thu 3 | Fri 4 | Sat 5 | Sun 6 |\n|---|---:|---:|---:|---:|---:|---:|\n| The plan | 211 | 401 | 114 | 30 | 186 | 195 |\n| Keep White | 211 | 401 | 114 | 30 | 161 | 195 |\n| No moves | 179 | 394 | 83 | 0 | 149 | 133 |\n\n**Verdict:**\n- **Bey \u2192 Hachimura now:**\n  - It gains +32 Tuesday (we have 6 open slots) and +7 Wednesday, and Hachimura plays again Sunday.\n  - Bey's only other game, Wed vs LAL, falls on a day when all 10 of our slots are full.\n- **White's slot turns over Thu to Sun:**\n  - Hield adds +31 Thursday.\n  - Martin adds +30 Friday, a day none of ours play.\n  - Joe adds +37 Saturday.\n  - Gobert plays Sunday. With Hachimura, that is +62 over no moves.\n- **Why White and not Jenkins:**\n  - Dropping White keeps Jenkins' Saturday game vs BOS, which is +25 this week.\n  - It costs White for the season: rate 34.8 and L7 43.2 on 28.8 min, against Jenkins' 25.5.\n  - Free agents near White's level are plentiful (Joe 37.4, Hachimura 31.6, Hield 30.9, Gobert 30.4).\n  - With the projection 7 behind, the +25 now matters more. The script agrees: keeping White all week scores +185.3 against +216.2.\n- **We close to 7 behind.** If Embiid rests Wednesday as the beat writer expects, the projection flips to about +37 for us.\n- **No add stays spare.** An injury after Thursday can only be covered by skipping a later step.\n- **Against the script's search:** its 5-add search (+216.2 on rates) takes Powell Thursday, but he has not practiced. It also takes Dieng and Mara on Sunday, and both roles depend on teammates being out. The plan keeps its first move, Bey \u2192 Hachimura, and uses steadier roles after that.\n- **Plan line:** 1 adds.\n\n**Steps, Melbourne time** (adds close at each US day's first tip-off):\n1. **Now:** drop **Saddiq Bey** now (no game until Wed vs LAL), then add **Rui Hachimura** before **11:00 AM Wed 2**. Hachimura tips @PHX at 1:00 PM Wed 2.\n2. **Thursday:**\n   - Drop **Coby White** after his game @BOS (tips 11:30 AM Thu 3), then add **Buddy Hield** before **11:30 AM Fri 4**.\n   - If Chicago lists Powell available for Thursday, add **Peyton Watson** instead (CLE @CHI).\n   - To keep White, drop **Daniss Jenkins** after his game vs MEM (tips 11:00 AM Thu 3) instead. That costs about 25.\n3. **Friday:**\n   - Drop **Hield** after his game vs CLE (tips 12:00 PM Fri 4), then add **Caleb Martin** before **11:00 AM Sat 5**.\n   - If Martin's ankle rules him out, add **Dominick Barlow** (PHI @ATL) or **Julian Champagnie** (SA @DAL).\n4. **Saturday:** drop **Martin** after his game vs SA (tips 1:30 PM Sat 5), then add **Isaiah Joe** before **11:30 AM Sun 6**.\n5. **Sunday:** drop **Joe** after his game vs BOS (tips 11:30 AM Sun 6), then add **Rudy Gobert** before **7:30 AM Mon 7**.\n\n**Risks:**\n- **Powell** may return Thursday, sending Hield back to the bench.\n- **Martin's ankle** may keep him out Friday.\n- **No spare add.**\n- **Dr White Slong** has 9 players going Tuesday against our 5. We lead the count Wednesday and Saturday.\n\n**Form** (`council/form.py`, 1 Dec):\n\n| Player | Rate | Season | L7 | L15 | L30 | ESPN proj. |\n|---|---:|---:|---:|---:|---:|---:|\n| Rui Hachimura | 31.6 | 27.2 (17) | 36.5 (4) | 31.0 (8) | 30.8 (13) | 24.0 |\n| Buddy Hield | 30.9 | 23.1 (17) | 36.3 (3) | 33.0 (7) | 29.4 (11) | 16.9 |\n| Caleb Martin | 30.1 | 22.4 (15) | 38.5 (2), small sample | 33.0 (6) | 23.5 (13) | 12.4 |\n| Isaiah Joe | 37.4 | 28.3 (10) \u2192 31.2 (9) | 45.5 (4) | 35.7 (7) | 35.7 (7) | 20.1 |\n| Rudy Gobert | 30.4 | 27.4 (20) | 32.0 (4) | 29.0 (8) | 29.0 (14) | 34.3 |\n| Peyton Watson | 28.5 | 26.1 (16) | 30.7 (3) | 28.6 (5) | 25.7 (11) | 29.3 |\n| Coby White | 34.8 | 26.2 (12) | 43.2 (4) | 37.0 (7) | 26.2 (12) | 32.9 |\n| Daniss Jenkins | 25.5 | 28.1 (20) | 21.8 (4) | 27.1 (8) | 29.4 (14) | \u2014 |\n| Saddiq Bey | 24.5 | 27.5 (22) | 19.2 (4) | 24.2 (8) | 29.1 (17) | 25.9 |\n| Kel'el Ware | 41.3 \u2021 (rate 37.8) | 28.8 (22) | 47.2 (5) | 38.2 (9) | 29.5 (17) | 33.8 |\n\n**Why the L7s are 5+ off the season:**\n- **Ware, +18.4:** 25.0 min against 20.2; now the starter.\n- **Joe, +17.2:** 30.2 min against 22.2, with Cunningham and Duren out.\n- **White, +17.0:** 28.8 min against 23.1; the minutes limit looks over.\n- **Martin, +16.1:** same minutes; 2 games (small sample).\n- **Hield, +13.3:** starting for Powell (28.7 min against 19.8).\n- **Hachimura, +9.3:** 34.2 min against 30.3, in close games.\n- **Bey, \u22128.2:** poor shooting on the same minutes.\n- **Jenkins, \u22126.3:** more minutes (32.5 against 30.9) but fewer FP. No other cause found.\n",
+  "swaps": []
+ },
+ "news-watch": {
+  "flags": [
+   {
+    "player": "Kawhi Leonard",
+    "team": "TOR",
+    "league": "us",
+    "flags": "injury, gap",
+    "rate": "43.3 \u2020",
+    "status": "out, ESPN est. 07 Dec"
+   },
+   {
+    "player": "Kel'el Ware",
+    "team": "MIL",
+    "league": "us",
+    "flags": "role, minutes",
+    "rate": "37.8",
+    "status": "active"
+   },
+   {
+    "player": "Jalen Smith",
+    "team": "CHI",
+    "league": "us",
+    "flags": "role",
+    "rate": "35.8",
+    "status": "active"
+   },
+   {
+    "player": "Saddiq Bey",
+    "team": "NO",
+    "league": "us",
+    "flags": "role",
+    "rate": "24.5",
+    "status": "active"
+   },
+   {
+    "player": "Coby White",
+    "team": "CHA",
+    "league": "us",
+    "flags": "minutes",
+    "rate": "34.8",
+    "status": "active"
+   },
+   {
+    "player": "Scottie Barnes",
+    "team": "TOR",
+    "league": "us",
+    "flags": "rest",
+    "rate": "58.6",
+    "status": "active"
+   },
+   {
+    "player": "Dejounte Murray",
+    "team": "NO",
+    "league": "free agent",
+    "flags": "injury, minutes, gap",
+    "rate": "26.7",
+    "status": "out, ESPN est. 07 Dec"
+   },
+   {
+    "player": "Jock Landale",
+    "team": "ATL",
+    "league": "free agent",
+    "flags": "injury",
+    "rate": "19.6",
+    "status": "out, ESPN est. 04 Dec"
+   },
+   {
+    "player": "Isaiah Joe",
+    "team": "DET",
+    "league": "free agent",
+    "flags": "role, minutes",
+    "rate": "37.4",
+    "status": "active"
+   },
+   {
+    "player": "Tre Jones",
+    "team": "CHI",
+    "league": "free agent",
+    "flags": "role, minutes",
+    "rate": "31.9",
+    "status": "active"
+   },
+   {
+    "player": "Buddy Hield",
+    "team": "CHI",
+    "league": "free agent",
+    "flags": "role, minutes",
+    "rate": "30.9",
+    "status": "active"
+   },
+   {
+    "player": "Dominick Barlow",
+    "team": "PHI",
+    "league": "free agent",
+    "flags": "role, rest",
+    "rate": "29.4",
+    "status": "day-to-day, ESPN est. 01 Dec"
+   },
+   {
+    "player": "Ousmane Dieng",
+    "team": "MIL",
+    "league": "free agent",
+    "flags": "minutes",
+    "rate": "36.9",
+    "status": "active"
+   },
+   {
+    "player": "Rui Hachimura",
+    "team": "LAC",
+    "league": "free agent",
+    "flags": "minutes, rest",
+    "rate": "31.6",
+    "status": "active"
+   },
+   {
+    "player": "Caleb Wilson",
+    "team": "CHI",
+    "league": "free agent",
+    "flags": "minutes, gap",
+    "rate": "31.1",
+    "status": "out, ESPN est. 13 Dec"
+   },
+   {
+    "player": "Ryan Rollins",
+    "team": "MIL",
+    "league": "free agent",
+    "flags": "minutes",
+    "rate": "30.1",
+    "status": "active"
+   },
+   {
+    "player": "Zach Edey",
+    "team": "MEM",
+    "league": "free agent",
+    "flags": "minutes",
+    "rate": "24.9",
+    "status": "out, ESPN est. 02 Dec"
+   },
+   {
+    "player": "Rudy Gobert",
+    "team": "MIN",
+    "league": "free agent",
+    "flags": "rest",
+    "rate": "30.4",
+    "status": "active"
+   },
+   {
+    "player": "T.J. McConnell",
+    "team": "IND",
+    "league": "free agent",
+    "flags": "rest",
+    "rate": "21.0",
+    "status": "day-to-day, ESPN est. 01 Dec"
+   },
+   {
+    "player": "Jaren Jackson Jr.",
+    "team": "UTAH",
+    "league": "free agent",
+    "flags": "gap",
+    "rate": "33.5",
+    "status": "out, ESPN est. 14 Dec"
+   },
+   {
+    "player": "Jerami Grant",
+    "team": "MEM",
+    "league": "free agent",
+    "flags": "gap",
+    "rate": "22.5",
+    "status": "out, ESPN est. 12 Dec"
+   },
+   {
+    "player": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "league": "free agent",
+    "flags": "gap",
+    "rate": "18.5",
+    "status": "out, ESPN est. 12 Dec"
+   },
+   {
+    "player": "Kon Knueppel",
+    "team": "CHA",
+    "league": "free agent",
+    "flags": "gap",
+    "rate": "4.0 \u2020",
+    "status": "out, ESPN est. 12 Dec"
+   },
+   {
+    "player": "Paolo Banchero",
+    "team": "ORL",
+    "league": "Dr White Slong",
+    "flags": "injury",
+    "rate": "56.8 \u2020",
+    "status": "out, ESPN est. 06 Dec"
+   },
+   {
+    "player": "Ja Morant",
+    "team": "POR",
+    "league": "Dr White Slong",
+    "flags": "role, minutes",
+    "rate": "43.2",
+    "status": "active"
+   },
+   {
+    "player": "Austin Reaves",
+    "team": "LAL",
+    "league": "Cream Abdul-Yammar",
+    "flags": "minutes",
+    "rate": "32.3",
+    "status": "active"
+   },
+   {
+    "player": "LeBron James",
+    "team": "PHI",
+    "league": "Cream Abdul-Yammar",
+    "flags": "rest",
+    "rate": "47.9",
+    "status": "active"
+   },
+   {
+    "player": "Joel Embiid",
+    "team": "PHI",
+    "league": "Dr White Slong",
+    "flags": "rest",
+    "rate": "44.2",
+    "status": "active"
+   },
+   {
+    "player": "Jonathan Kuminga",
+    "team": "MIN",
+    "league": "Dr White Slong",
+    "flags": "rest",
+    "rate": "25.8",
+    "status": "active"
+   },
+   {
+    "player": "RJ Barrett",
+    "team": "TOR",
+    "league": "Dr White Slong",
+    "flags": "gap",
+    "rate": "34.3",
+    "status": "out, ESPN est. 13 Dec"
+   },
+   {
+    "player": "Stephen Curry",
+    "team": "GS",
+    "league": "Lauri Birds",
+    "flags": "injury",
+    "rate": "49.2",
+    "status": "out, ESPN est. 07 Dec"
+   },
+   {
+    "player": "OG Anunoby",
+    "team": "NY",
+    "league": "Lauri Birds",
+    "flags": "injury",
+    "rate": "37.8",
+    "status": "active"
+   }
+  ],
+  "changed_md": "\nChanges since last night's run (30 Nov, about 22:00 UTC). Today's official report: [NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf), plus the [2:15 AM ET update](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf).\n\n- **Roster move recorded (ESPN sync):** Neemias Queta dropped, Coby White added (1 Dec).\n- **Override rows changed:** new rows for Kel'el Ware (role 29 through 15 Dec) and Jock Landale (back 7 Dec). Evan Mobley's return moves from 6 to 7 Dec: he is \"at least a week from returning\" ([Field Level Media via Yardbarker, 30 Nov](https://yardbarker.com/nba/articles/struggling_pacers_to_get_tyrese_haliburton_back_for_visit_to_skidding_cavs/s1_17045_44643788)), the Cavaliers say one to two weeks, and *ESPN est.* is 10 Dec. RJ Barrett's row keeps its date with a refreshed note. Hield's role row and Edey's sit row end after Tuesday.\n- **Our players:**\n  - **Kel'el Ware:** NBC/Rotoworld calls him Milwaukee's starting center \"for the foreseeable future\". Myles Turner (sprained right MCL) is re-evaluated in six weeks (*ESPN est.* 12 Jan). New row: role 29 min through 15 Dec, giving a role rate of 41.3 \u2021 against a rate of 37.8. The 29 min comes from two box scores (small sample), not from a coach.\n  - **Kawhi Leonard:** out Tue @HOU (left knee injury management). His latest timeline is still 24 Nov: individual workouts, no contact. No timetable reported; *ESPN est.* 7 Dec. His first realistic game is Mon 7 vs CHA.\n  - **Coby White:** 31 min in each of his last two games, so the minutes limit looks over, but no Hornets source confirms it. Charlotte plays only Wed @BOS this week, then Mon 7 @TOR.\n  - **Saddiq Bey:** back on the bench Monday but still played 29 min, with Trey Murphy III and Herbert Jones out. His L7 dip is shooting.\n  - **Scottie Barnes** and **Jalen Smith** are not on Tuesday's report. Toronto's Wed @SA report is not filed yet, and nothing has been said about resting Barnes.\n  - **Cade Cunningham** (no timetable reported; *ESPN est.* 2 Dec) and **Jalen Duren** (no timetable reported; *ESPN est.* 2 Dec) are not yet listed for Wed vs MEM.\n- **Targets:**\n  - **Rui Hachimura** is not on the Clippers' Tue @PHX report. Both of his absences this season were for quad soreness, so he has no pattern of resting on back-to-backs.\n  - **Buddy Hield** starts Tue vs NY. Norman Powell (right hamstring; no timetable reported; *ESPN est.* 3 Dec) has not rejoined practice, so a Thu vs CLE return looks doubtful. The row stays Tue-only until Chicago's Wednesday report.\n  - **Isaiah Joe:** started Mon with 31 min and 72 FP. He keeps 28\u201332 min while Cunningham sits.\n  - **Ousmane Dieng:** 31 min Mon with Jaquez out. Jaquez could return Wed, which would cut that.\n  - **Ryan Rollins** \"appears locked into\" the starting lineup (34 min Mon).\n  - **Jock Landale:** new floor row, back 7 Dec (right great toe sprain, week-to-week; *ESPN est.* 4 Dec).\n  - **Zach Edey** sits Tue (row); Wed @DET is likely but unconfirmed (*ESPN est.* 2 Dec).\n  - **Dominick Barlow** is probable Tue but at risk Wed: he sat the second night of his only earlier back-to-back.\n- **Dr White Slong (this week's opponent):**\n  - **Joel Embiid** plays Tue. NBC Sports Philadelphia's Noah Levick thinks it \"appears likely\" he sits Wed vs DEN. Nothing is announced, so there is no row, but their projection counts that game.\n  - **Josh Hart:** questionable Tue @CHI with left calf tightness (no timetable reported; *ESPN est.* 1 Dec).\n  - **Paolo Banchero:** no timetable reported (*ESPN est.* 6 Dec). Wed @DAL looks doubtful; Sun @CLE fits.\n  - **RJ Barrett:** out all week (row: back 4 Dec, and Toronto has no game 3\u20136 Dec; *ESPN est.* 13 Dec).\n  - **Ja Morant** plays with Lillard out. **Jonathan Kuminga** keeps 32\u201340 min, with Edwards (no timetable reported; *ESPN est.* 21 Dec) and Ball (no timetable reported; *ESPN est.* 2 Dec) out.\n"
+ },
+ "slump-watch": {
+  "flagged": [
+   {
+    "player": "LaMelo Ball",
+    "fantasy": "Cream Abdul-Yammar",
+    "gap": "-12.1"
+   },
+   {
+    "player": "Josh Giddey",
+    "fantasy": "Cream Abdul-Yammar",
+    "gap": "-11.6"
+   },
+   {
+    "player": "De'Aaron Fox",
+    "fantasy": "Matt Wright's Foxies",
+    "gap": "-11.2"
+   },
+   {
+    "player": "Brandon Ingram",
+    "fantasy": "Melbourne poopoo",
+    "gap": "-15.0"
+   }
+  ],
+  "headline": "4 rostered players are 10+"
+ },
+ "injury-watch": {
+  "shortlist": [
+   "Open lineup slots:",
+   "Adds:",
+   "Rates:",
+   "Statuses:",
+   "Open-day teams",
+   "Peyton Watson",
+   "Opening:",
+   "Role:",
+   "Recent:",
+   "Numbers:",
+   "Games this week:",
+   "Script view:",
+   "Risk:",
+   "Dominick Barlow",
+   "His own status:",
+   "Buddy Hield",
+   "Isaiah Joe",
+   "Monday:",
+   "Opening and threats:",
+   "Cade Cunningham (ours):",
+   "Jalen Duren (ours):",
+   "Kevin Huerter (left calf contusion) and Paul Reed (right wrist sprain):",
+   "Duncan Robinson:",
+   "Aday Mara",
+   "Expected return:",
+   "Rui Hachimura",
+   "Form:",
+   "Ousmane Dieng",
+   "Ryan Rollins",
+   "Tre Jones",
+   "Caleb Martin",
+   "Julian Champagnie",
+   "Sidy Cissoko",
+   "Terrence Shannon Jr.",
+   "John Collins",
+   "Charles Bassey",
+   "Jalen Slawson"
+  ],
+  "injuries": 112
+ },
+ "trade-watch": {
+  "trades": [
+   {
+    "date": "08 Nov",
+    "player": "Nique Clifford",
+    "move": "SAC \u2192 OKC"
+   }
+  ]
+ },
+ "files": [
+  "20261201-matchup7.md",
+  "20261201-news-watch.md",
+  "20261201-injury-watch.md",
+  "20261201-slump-watch.md",
+  "20261201-trade-watch.md",
+  "20261201-rookies.md"
+ ]
+}

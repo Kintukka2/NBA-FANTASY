@@ -10,6 +10,7 @@
 Changes since last night's run (30 Nov, about 22:00 UTC). Today's official report: [NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf), plus the [2:15 AM ET update](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf).
 
 - **Roster move recorded (ESPN sync):** Neemias Queta dropped, Coby White added (1 Dec).
+- **Override rows changed:** new rows for Kel'el Ware (role 29 through 15 Dec) and Jock Landale (back 7 Dec). Evan Mobley's return moves from 6 to 7 Dec: he is "at least a week from returning" ([Field Level Media via Yardbarker, 30 Nov](https://yardbarker.com/nba/articles/struggling_pacers_to_get_tyrese_haliburton_back_for_visit_to_skidding_cavs/s1_17045_44643788)), the Cavaliers say one to two weeks, and *ESPN est.* is 10 Dec. RJ Barrett's row keeps its date with a refreshed note. Hield's role row and Edey's sit row end after Tuesday.
 - **Our players:**
   - **Kel'el Ware:** NBC/Rotoworld calls him Milwaukee's starting center "for the foreseeable future". Myles Turner (sprained right MCL) is re-evaluated in six weeks (*ESPN est.* 12 Jan). New row: role 29 min through 15 Dec, giving a role rate of 41.3 ‡ against a rate of 37.8. The 29 min comes from two box scores (small sample), not from a coach.
   - **Kawhi Leonard:** out Tue @HOU (left knee injury management). His latest timeline is still 24 Nov: individual workouts, no contact. No timetable reported; *ESPN est.* 7 Dec. His first realistic game is Mon 7 vs CHA.
