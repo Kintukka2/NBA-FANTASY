@@ -5,6 +5,34 @@
 - **Flags:** 32 players. *injury*: ESPN's label or date disagrees with the news; *role*: into or out of the starting lineup; *minutes*: last 3 games 5+ min off the season, or a minutes limit; *rest*: a back-to-back in the next 7 days with a rest signal; *gap*: out with no date, or no news in 5 days.
 - **Rate** is the weighted, outlier-adjusted rate (`council/gamelog.py`). **Role rate** is FP per minute this season (outliers out) times his minutes in the new role. The plans use it only once the research confirms the role and records it in `council/news_overrides.csv`.
 
+## What changed for us
+
+Changes since last night's run (30 Nov, about 22:00 UTC). Today's official report: [NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf), plus the [2:15 AM ET update](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf).
+
+- **Roster move recorded (ESPN sync):** Neemias Queta dropped, Coby White added (1 Dec).
+- **Our players:**
+  - **Kel'el Ware:** NBC/Rotoworld calls him Milwaukee's starting center "for the foreseeable future". Myles Turner (sprained right MCL) is re-evaluated in six weeks (*ESPN est.* 12 Jan). New row: role 29 min through 15 Dec, giving a role rate of 41.3 ‡ against a rate of 37.8. The 29 min comes from two box scores (small sample), not from a coach.
+  - **Kawhi Leonard:** out Tue @HOU (left knee injury management). His latest timeline is still 24 Nov: individual workouts, no contact. No timetable reported; *ESPN est.* 7 Dec. His first realistic game is Mon 7 vs CHA.
+  - **Coby White:** 31 min in each of his last two games, so the minutes limit looks over, but no Hornets source confirms it. Charlotte plays only Wed @BOS this week, then Mon 7 @TOR.
+  - **Saddiq Bey:** back on the bench Monday but still played 29 min, with Trey Murphy III and Herbert Jones out. His L7 dip is shooting.
+  - **Scottie Barnes** and **Jalen Smith** are not on Tuesday's report. Toronto's Wed @SA report is not filed yet, and nothing has been said about resting Barnes.
+  - **Cade Cunningham** (no timetable reported; *ESPN est.* 2 Dec) and **Jalen Duren** (no timetable reported; *ESPN est.* 2 Dec) are not yet listed for Wed vs MEM.
+- **Targets:**
+  - **Rui Hachimura** is not on the Clippers' Tue @PHX report. Both of his absences this season were for quad soreness, so he has no pattern of resting on back-to-backs.
+  - **Buddy Hield** starts Tue vs NY. Norman Powell (right hamstring; no timetable reported; *ESPN est.* 3 Dec) has not rejoined practice, so a Thu vs CLE return looks doubtful. The row stays Tue-only until Chicago's Wednesday report.
+  - **Isaiah Joe:** started Mon with 31 min and 72 FP. He keeps 28–32 min while Cunningham sits.
+  - **Ousmane Dieng:** 31 min Mon with Jaquez out. Jaquez could return Wed, which would cut that.
+  - **Ryan Rollins** "appears locked into" the starting lineup (34 min Mon).
+  - **Jock Landale:** new floor row, back 7 Dec (right great toe sprain, week-to-week; *ESPN est.* 4 Dec).
+  - **Zach Edey** sits Tue (row); Wed @DET is likely but unconfirmed (*ESPN est.* 2 Dec).
+  - **Dominick Barlow** is probable Tue but at risk Wed: he sat the second night of his only earlier back-to-back.
+- **Dr White Slong (this week's opponent):**
+  - **Joel Embiid** plays Tue. NBC Sports Philadelphia's Noah Levick thinks it "appears likely" he sits Wed vs DEN. Nothing is announced, so there is no row, but their projection counts that game.
+  - **Josh Hart:** questionable Tue @CHI with left calf tightness (no timetable reported; *ESPN est.* 1 Dec).
+  - **Paolo Banchero:** no timetable reported (*ESPN est.* 6 Dec). Wed @DAL looks doubtful; Sun @CLE fits.
+  - **RJ Barrett:** out all week (row: back 4 Dec, and Toronto has no game 3–6 Dec; *ESPN est.* 13 Dec).
+  - **Ja Morant** plays with Lillard out. **Jonathan Kuminga** keeps 32–40 min, with Edwards (no timetable reported; *ESPN est.* 21 Dec) and Ball (no timetable reported; *ESPN est.* 2 Dec) out.
+
 ## Overrides (`council/news_overrides.csv`)
 
 | Player | Kind | Value | Until | Source | State |
@@ -336,7 +364,10 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (22 Nov): Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.
 - News (22 Nov): Grant (calf) has been ruled out for Monday's game against the Hornets.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still out, with nothing new since 30 Nov. MEM lists him Out (left calf strain) for Tue 1 Dec @PHI ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)). MEM has not yet filed for Wed 2 @DET. The team said "grade 1 left calf strain ... will be reevaluated in two weeks" ([Grizzlies medical update, 23 Nov](https://www.nba.com/grizzlies/news/memphis-grizzlies-medical-update-49)), and that re-evaluation is due "next week" ([Heavy, 29 Nov](https://heavy.com/sports/nba/memphis-grizzlies/injury-report-vs-lakers-november-29/)).
+  - **Expected return:** re-evaluation about 7 Dec, so 8 Dec at the earliest (a floor, not a clearance). He is out all this week. *ESPN est.* 12 Dec.
+  - **Verdict:** ESPN corrected, unchanged since 30 Nov. The existing 8 Dec row stands.
 
 ### Scotty Pippen Jr. (MEM, PG/SG, free agent)
 
@@ -345,7 +376,10 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (24 Nov): Pippen (back) is out for Wednesday's game against the Clippers.
 - News (16 Nov): Pippen (back) is progressing in his recovery but is still considered week-to-week.
-- **Research:** _pending_
+- **Research:**
+  - Gap: unchanged since 30 Nov. He is listed Out (lumbar disc herniation) for Tue 1 Dec @PHI ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)) and is still "week-to-week" ([Heavy, 29 Nov](https://heavy.com/sports/nba/memphis-grizzlies/injury-report-vs-lakers-november-29/)). He has not played since 29 Oct, and no practice or rehab news was found.
+  - **Expected return:** no timetable reported (week-to-week). *ESPN est.* 12 Dec. No source supports a date, so no row.
+  - **Verdict:** ESPN confirmed. He is out all of this week, and no source gives a date.
 
 ### Kon Knueppel (CHA, SG/SF, free agent)
 
@@ -354,7 +388,10 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 12 Dec)
 - News (08 Nov): Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.
 - News (05 Nov): Knueppel (hamstring) is out for Friday's game against the Celtics.
-- **Research:** _pending_
+- **Research:**
+  - Gap: unchanged since 30 Nov. He was Out (left hamstring strain) for Mon 30 vs WAS ([NBA injury report, 30 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_11_45PM.pdf)). A Mon 30 preview says "there have been no recent updates on Kon Knueppel's potential return" ([Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/where-watch-hornets-vs-wizards-164352250.html)). The Hornets said he "will be reevaluated in four weeks" ([Yardbarker, 8 Nov](https://www.yardbarker.com/nba/articles/hornets_announce_hamstring_injuries_for_kon_knueppel_dennis_schroder/s1_13132_44534366)).
+  - **Expected return:** re-evaluation about 6 Dec, so 7 Dec at the earliest (a floor, not a clearance). That rules out Wed 2 @BOS and the rest of this week. *ESPN est.* 12 Dec.
+  - **Verdict:** ESPN corrected (unchanged). The existing 7 Dec row stands.
 
 ## Opponents: this week and next
 
@@ -365,7 +402,10 @@
 - **Injury:** ESPN est. 06 Dec (Out, Right Ankle Sprain, updated 29 Nov), but the news said on 29 Nov: "He was initially expected to miss between four and six weeks, and, barring any setbacks, it appears likely he'll return within that window."
 - News (29 Nov): Banchero (ankle) has been participating in on-court work and remains "right on schedule," Jason Beede of the Orlando Sentinel reports.
 - News (29 Nov): Banchero (ankle) has been ruled out for Sunday's game against Detroit.
-- **Research:** _pending_
+- **Research:**
+  - Injury: nothing new since 30 Nov. The latest is still "right on schedule": on court and shooting, but not yet sprinting or cutting ([Orlando Sentinel via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/magic-star-paolo-banchero-schedule-182500068.html)). 1 Dec pieces only repeat that quote with no date ([SI, 30 Nov–1 Dec](https://www.si.com/nba/magic/onsi/paolo-banchero-gives-positive-update-about-progress-01m8qazykjkg)). ORL has not filed its Wed 2 @DAL report ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)). Preview sites that list him "Out" for Wed 2 are only projecting, since no team report exists yet.
+  - **Expected return:** no timetable reported. The original 4–6-week window (Shams Charania, 24 Oct, per ESPN's news feed) ends about 5 Dec, so Wed 2 @DAL is doubtful and Sun 6 @CLE fits. *ESPN est.* 6 Dec.
+  - **Verdict:** ESPN confirmed. No source gives an earlier or later date.
 
 ### Ja Morant (POR, PG, Dr White Slong)
 
@@ -375,7 +415,10 @@
 - **Minutes:** news on 29 Nov: "However, it wouldn't be shocking to see the 27-year-old point guard operate under a minutes restriction in his return to action."
 - News (29 Nov): Morant recorded 24 points (9-17 FG, 2-6 3Pt, 4-4 FT), 10 assists, three rebounds, one steal and a block in 28 minutes during Sunday's 112-109 win over the Pelicans.
 - News (29 Nov): Morant will start Sunday's game against the Pelicans.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: no limit. He played 28 min in his return on Sun 29 (24 pts, 10 ast, 9 TO). A 30 Nov preview of Tue 1 vs MIN reports no restriction, only Nori's "JA — Too Many" note about the turnovers ([JOX FM/AP, 30 Nov](https://www.joxfm.com/2026/11/30/ja-morant-wants-more-efficiency-as-blazers-host-wolves/)). He is not on POR's Tue 1 report, so he is fully available ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)).
+  - Role: he is the starting PG, and that is ongoing. Lillard is now **Out** Tue 1 vs MIN (right calf tightness/soreness), his third straight game missed. Avdija (right quad contusion) and R. Williams III (illness) are Questionable ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)), so Morant stays the main playmaker.
+  - **Verdict:** ESPN confirmed (active). There is no stated minutes figure, so no role row. The rate of 43.2 stands.
 
 ### Austin Reaves (LAL, PG/SG, Cream Abdul-Yammar)
 
@@ -384,7 +427,10 @@
 - **Minutes:** news on 27 Nov: "After entering the day as questionable, Reaves is set to return from a multi-game absence caused by the heel issue and could be facing a minutes restriction."
 - News (30 Nov): Reaves registered 27 points (5-13 FG, 3-6 3Pt, 14-16 FT), eight rebounds, six assists and one steal in 37 minutes during Sunday's 103-95 victory over the Grizzlies.
 - News (28 Nov): Reaves finished with 21 points (8-15 FG, 5-9 3Pt), eight rebounds and one assist across 36 minutes during Friday's 99-96 loss to the Spurs.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: unchanged since 30 Nov. Redick said before the 27 Nov return that Reaves had no minutes restriction ([Basketnews, 28 Nov](https://basketnews.com/news-260357-.html)). New: he played 40 min in Mon 30's 110-105 loss @HOU but shot 6-19 for 18 points, four assists and three threes (20 FP) ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/austin-reaves-hits-three-triples-scores-18-points); [NBA.com box score, 30 Nov](https://www.nba.com/game/lal-vs-hou-0022600315/box-score)). That makes 36, 37 and 40 min since his return. The low FP came from poor shooting, not from minutes.
+  - LAL plays next on Wed 2 @NOP. LAL's report for that game was not yet submitted at 2:15 AM ET 1 Dec ([NBA injury report, 1 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf)).
+  - **Verdict:** ESPN confirmed (active). He has no restriction and a full workload, so no row is needed.
 
 ### LeBron James (PHI, SF/PF, Cream Abdul-Yammar)
 
@@ -393,7 +439,10 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 30 Nov: "James sat out Saturday's loss to Houston, the second leg of a back-to-back set, though he's trending toward playing Tuesday."; sat the first night of the 24–25 Oct back-to-back, playing the games either side; sat the second night of the 30–31 Oct back-to-back, playing the games either side; sat the second night of the 15–16 Nov back-to-back, playing the games either side
 - News (30 Nov): James (back) has been cleared to play Tuesday against Memphis.
 - News (30 Nov): James (back) participated in Monday's practice, and head coach Nick Nurse said he thinks the veteran forward will play in Tuesday's game against the Grizzlies, Noah Levick of NBC Sports Philadelphia reports.
-- **Research:** _pending_
+- **Research:**
+  - Tue 1 vs MEM: he is cleared. PHI lists only Barlow (probable), Brown, Edwards, Hukporti and Wade, and James is not among them ([NBA injury report, 1 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf)). Nurse expects him to play the first leg ([NBC Sports Philadelphia, Noah Levick, 30 Nov](https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/)).
+  - Rest on Wed 2 vs DEN: beat writer Levick wrote that "it appears likely" James and Embiid will sit Wednesday. That is his own read: Nurse has not announced it (same source; [Basketnews, 30 Nov](https://basketnews.com/news-260486-76ers-coach-delivers-major-lebron-james-joel-embiid-injury-update.html)). James has not played both nights of any back-to-back this season. PHI's 2 Dec report was not yet submitted at 2:15 AM ET.
+  - **Verdict:** ESPN confirmed. A sit on Wed 2 is likely but has not been announced, so there is no sit row. Recheck PHI's 2 Dec report on Wed afternoon ET.
 
 ### Joel Embiid (PHI, C, Dr White Slong)
 
@@ -402,7 +451,10 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; news on 30 Nov: "He sat out the second half of a back-to-back Saturday against Houston due to right foot plantar fasciitis management but will be back out there Tuesday after a few days off."; sat the second night of the 24–25 Oct back-to-back, playing the games either side; sat the second night of the 30–31 Oct back-to-back, playing the games either side; sat the first night of the 15–16 Nov back-to-back, playing the games either side
 - News (30 Nov): Embiid (foot) isn't listed on the injury report ahead of Tuesday's game against Memphis.
 - News (30 Nov): Embiid (foot) participated in Monday's practice, and head coach Nick Nurse said he thinks the big man will play in Tuesday's game against Memphis, Noah Levick of NBC Sports Philadelphia reports.
-- **Research:** _pending_
+- **Research:**
+  - Tue 1 vs MEM: he is not on PHI's report, and Nurse expects him to play ([NBA injury report, 1 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf); [NBC Sports Philadelphia, 30 Nov](https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/)).
+  - Rest on Wed 2 vs DEN: the beat writer says a sit "appears likely", but the team has not confirmed it (same source). Embiid has sat one night of all four PHI back-to-backs, three of them the second night. He said on 29 Nov that playing both nights is "gonna happen at some point" ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/going-happen-joel-embiid-says-124500658.html)). PHI's third game this week is Fri 4.
+  - **Verdict:** ESPN confirmed. A Wed 2 sit is likely but has not been announced, so there is no sit row. Recheck PHI's 2 Dec report on Wed afternoon ET.
 
 ### Jonathan Kuminga (MIN, SF/PF, Dr White Slong)
 
@@ -411,7 +463,10 @@
 - **Rest:** back-to-back Tue 01–Wed 02 Dec; sat the second night of the 16–17 Nov back-to-back, playing the games either side
 - News (30 Nov): Kuminga had 14 points (5-14 FG, 2-6 3Pt, 2-2 FT), four rebounds, three assists, one block and one steal over 32 minutes during Sunday's 116-98 win over Sacramento.
 - News (28 Nov): Kuminga racked up 19 points (8-14 FG, 1-4 3Pt, 2-4 FT), six rebounds, one assist and one steal over 40 minutes during Friday's 114-109 loss to the Grizzlies.
-- **Research:** _pending_
+- **Research:**
+  - He is not on MIN's report for Tue 1 @POR. MIN lists Beringer (available), Ball, Clark, DiVincenzo and Edwards (out) ([NBA injury report, 1 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf); [Timberwolves PR on X, 30 Nov](https://x.com/Twolves_PR/status/2127534575740235985)). There is no rest news for Wed 2 @LAC, and MIN's 2 Dec report was not yet submitted. Unchanged since 30 Nov: his only back-to-back miss (17 Nov) was a shoulder contusion, not rest.
+  - His starting load of 32–40 min holds while Edwards (knee surgery, no timetable reported, *ESPN est.* 21 Dec) and Ball (left ankle sprain, out Tue 1 for his third straight game, no timetable reported, *ESPN est.* 2 Dec) are out ([Basketnews, 30 Nov](https://basketnews.com/news-260504-timberwolves-provide-latest-lamelo-ball-injury-status-update.html)).
+  - **Verdict:** nothing new found. His rest risk for 1–2 Dec is low.
 
 ### RJ Barrett (TOR, SG/SF, Dr White Slong)
 
@@ -420,7 +475,12 @@
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (19 Nov): Barrett has been diagnosed with a right hamstring strain and will be re-evaluated in two weeks, Brett Siegel of ClutchPoints.com reports.
 - News (18 Nov): Barrett (hamstring) is out for Wednesday's game against the Wizards, Michael Grange of Sportsnet.ca reports.
-- **Research:** _pending_
+- **Research:**
+  - He is still Out for Tue 1 @HOU with a right hamstring strain ([NBA injury report, 1 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf)). Otherwise there has been no news since the 19 Nov diagnosis: a mild strain, to be re-evaluated in two weeks, about Thu 3 Dec ([Yahoo Sports, 19 Nov](https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html); [NBA.com, 19 Nov](https://www.nba.com/news/raptors-updates-barrett-murray-boyles)).
+  - TOR plays Tue 1 @HOU and Wed 2 @SA, both before the re-evaluation, then not again until Mon 7 vs CHA. He plays no game this week.
+  - **Expected return:** re-evaluation about 3 Dec, so Mon 7 vs CHA at the earliest. That is a floor, not a clearance. *ESPN est.* 13 Dec.
+  - **Verdict:** ESPN corrected, slightly. Unchanged since 30 Nov: the existing 4 Dec row (a floor) still holds.
+  - Override proposed: return 2026-12-04
 
 ## Other rosters: injury flags only
 
@@ -431,7 +491,12 @@
 - **Injury:** ESPN est. 07 Dec (Out, Right Abdomen, updated 30 Nov), but the news said on 30 Nov: "Curry hasn't played since Nov. 11 due to an oblique abdominal tear, though he's progressing in his recovery and may need to miss just one more game."
 - News (30 Nov): Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.
 - News (29 Nov): Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since 30 Nov. He is aiming for Mon 7 Dec @NO, with Thu 10 Dec vs DEN as the fallback, and the team re-evaluates him Wed 2 Dec ([ESPN, 29 Nov](https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans)). Nick Friedell (The Athletic) reports he should join full practices at the end of the week and may start on a restriction ([CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/warriors-stephen-curry-inching-closer-to-return/)).
+  - New: the official report lists him out for Tue 1 vs UTA with a right oblique tear ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)). That is his ninth straight miss. GS then has no game until 7 Dec, which leaves room for practices; Curry says he can do everything except physical defensive contact ([Roundtable via Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/steph-curry-targets-dec-7-194026068.html)). He has no game left in our week (to 6 Dec).
+  - Form: season 44.4 (10) → 49.2 (9), no L7 or L15 games, L30 41.0 (5) → 51.0 (4), rate 49.2.
+  - **Expected return:** Mon 7 Dec @NO at the earliest (fallback 10 Dec vs DEN), pending the 2 Dec re-evaluation. *ESPN est.* 7 Dec.
+  - **Verdict:** ESPN confirmed. The reported 7 Dec target matches ESPN's estimate, so no row is needed.
 
 ### OG Anunoby (NY, SF/PF, Lauri Birds)
 
@@ -440,8 +505,14 @@
 - **Injury:** not in ESPN's injury feed, but the news said on 29 Nov: "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks."
 - News (30 Nov): Anunoby ended with 10 points (4-10 FG, 0-2 3Pt, 2-2 FT), five rebounds, one assist, two blocks and five steals across 32 minutes during Sunday's 132-108 loss to the Hawks.
 - News (29 Nov): Anunoby (calf) is available for Sunday's game against the Hawks.
-- **Research:** _pending_
+- **Research:**
+  - Unchanged since 30 Nov. He returned Sun 29 vs ATL with no minutes restriction and scored 44 FP in 32 minutes ([NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/og-anunoby-calf-plays-32-minutes-in-return)). Afterwards he said "Not much caution… I felt pretty good as time went on" ([Roundtable via Yahoo, 1 Dec](https://sports.yahoo.com/nba/articles/og-anunoby-optimistic-injury-knicks-022624349.html)).
+  - New: he is not on the report for Tue 1 @CHI. NYK lists Drummond as out (concussion; no timetable reported, *ESPN est.* 2 Dec), Josh Hart as questionable (left calf tightness; no timetable reported, *ESPN est.* 1 Dec) and Clarkson as questionable (plantar fasciitis; no timetable reported, *ESPN est.* 1 Dec) ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)). NYK has not yet submitted its report for Wed 2 @MIL. No source says he will sit either night of the back-to-back, so there is no sit row.
+  - Form: season 30.9 (16), L7 44.0 (1) (small sample: one game is noise; it is 13.1 over the season on 5 steals and 2 blocks), L15 38.5 (4), L30 32.0 (10), rate 37.8.
+  - **Expected return:** already back and active. *ESPN est.* none (listed active).
+  - **Verdict:** ESPN confirmed. He is cleared for Tue 1. Wed 2, the second night of the back-to-back, is unannounced.
 
 ## Sources
 
 - ESPN fantasy player news (`site.api.espn.com/apis/fantasy/v2/games/fba/news/players`), ESPN's NBA injury feed, ESPN box scores (cached in `council/.cache/box`), and league 423671879 (`kona_player_info`, `mTeam`, `proTeamSchedules_wl`), read 2026-12-01 07:13 UTC.
+- **Research links:** [NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf) · [2:15 AM ET update](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_15AM.pdf) · [link](https://www.cbssports.com/fantasy/basketball/news/thunders-aday-mara-records-2216-double-double/) · [link](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45PM.pdf) · [link](https://sports.yahoo.com/nba/articles/steve-kerr-addresses-warriors-look-221429191.html) · [link](https://www.yardbarker.com/nba/articles/hornets_announce_hamstring_injuries_for_kon_knueppel_dennis_schroder/s1_13132_44534366) · [link](https://www.rotowire.com/basketball/headlines/norman-powell-injury-ruled-out-for-tuesday-541730) · [link](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf) · [link](https://sports.ksl.com/nba/utah-jazz/jazz-injury-update-markkanen-jackson-jr/578523) · [link](https://www.nba.com/grizzlies/news/memphis-grizzlies-medical-update-49) · [link](https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html) · [CP24, 24 Nov](https://www.cp24.com/news/sports/2026/11/24/kawhi-leonard-out-at-least-another-week-as-he-recovers-from-knee-swelling/) · [Lindy's Sports via Yahoo, 26 Nov](https://sports.yahoo.com/nba/articles/raptors-share-kawhi-leonard-amid-150300807.html) · [NBC Sports/Rotoworld, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/mil-starts-rollins-herro-ament-kuzma-ware) · [ESPN, 30 Nov](https://www.espn.com/nba/story/_/id/50647144/bucks-myles-turner-6-weeks-sprained-mcl-right-knee) · [ClutchPoints, 30 Nov](https://clutchpoints.com/nba/milwaukee-bucks/bucks-news-kelel-ware-channels-inner-victor-wembanyama-in-spurs-stunner) · [CBS/RotoWire, 28 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-jalen-smith-getting-start-saturday/) · [CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-saddiq-bey-struggles-with-shot-monday/) · [Yardbarker/AP, 1 Dec](https://www.yardbarker.com/nba/articles/zion_williamson_pelicans_finish_strong_to_fend_off_kings/s1_17045_44645031) · [NBC Sports/Rotoworld, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/coby-white-drops-game-high-32-points-vs-wizards) · [DK Network, 30 Nov](https://dknetwork.draftkings.com/2026/11/30/fantasy-basketball-value-picks-top-draftkings-nba-dfs-bargain-plays-for-monday-11-30-26/) · [CP24, 18 Nov](https://www.cp24.com/news/sports/2026/11/18/raptors-forward-barnes-out-against-wizards-barrett-questionable/) · [Yardbarker, 29 Nov](https://yardbarker.com/nba/articles/raptors_hc_darko_rajakovic_drops_unicorn_praise_on_scottie_barnes_after_41_point_explosion/s1_13132_44638958) · [Bleacher Report, 22 Nov](https://bleacherreport.com/articles/25536410-dejounte-murray-hasnt-been-pelicans-arena-trade-request-latest-nba-rumors-suns-talks) · [RotoWire, 30 Nov](https://www.rotowire.com/basketball/headlines/jock-landale-injury-listed-out-for-tuesday-541749) · [Yahoo Sports, 1 Dec](https://sports.yahoo.com/nba/articles/john-collins-erupts-leads-detroit-024340165.html) · [NBC Sports, 27 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/pistons-want-to-give-cunningham-time-to-recover) · [Hoops Wire](https://hoopswire.com/cade-cunningham-injury-update-expert-weighs-in-on-potential-return-timeline/) · [RotoWire, 30 Nov](https://www.rotowire.com/basketball/headlines/josh-giddey-injury-practices-monday-541694) · [SI/Bulls On SI, 30 Nov](https://www.si.com/nba/bulls/onsi/bulls-injury-updates-josh-giddey-s-status-caleb-wilson-shooting-again-more-30) · [Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/bulls-tiago-splitter-provides-injury-000304171.html) · [NBC Sports, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/dominick-barlow-back-out-saturday-vs-rockets) · [Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/76ers-receive-another-jaylen-brown-013852234.html) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/ousmane-dieng-records-17-7-7-1-line-vs-spurs) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks) · [HoopsNightly preview, 1 Dec](https://hoopsnightly.com/games/2026-12-02-nyk-at-mil) · [FOX Sports ABQ, 1 Dec](https://foxsportsabq.iheart.com/content/2026-12-01-clippers-vs-suns-injury-report-dec-1/) · [NBA injury report, 2 Nov 8:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-02_08_00PM.pdf) · [ESPN, 12 Nov](https://www.espn.com/nba/story/_/id/50464091/sources-bulls-wilson-surgery-hand-4-6-weeks) · [ESPN box, 30 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910066) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/ryan-rollins-posts-21-8-8-1-line-five-triples) · [Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/bucks-center-myles-turner-least-194112144.html) · [NBA injury report, 30 Nov 7:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_45PM.pdf) · [CBS, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/bucks-jaime-jaquez-ruled-out-monday/) · [Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/grizzlies-reveal-zach-edey-isaiah-201410881.html) · [Hoops Rumors, 24 Nov](https://www.hoopsrumors.com/2026/11/grizzlies-notes-boozer-edey-lineups-jerome.html) · [NBA injury report, 31 Oct 6:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_06_00PM.pdf) · [CBS, 8 Apr](https://www.cbssports.com/fantasy/basketball/news/timberwolves-rudy-gobert-may-be-rested/) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/t-j-mcconnell-hamstring-questionable-tuesday) · [ESPN, 27 Oct](https://www.espn.com/nba/story/_/id/50300264/jazz-jaren-jackson-jr-knee-6-8-weeks-sources-say) · [Heavy, 29 Nov](https://heavy.com/sports/nba/memphis-grizzlies/injury-report-vs-lakers-november-29/) · [NBA injury report, 30 Nov 11:45 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_11_45PM.pdf) · [Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/where-watch-hornets-vs-wizards-164352250.html) · [Orlando Sentinel via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/magic-star-paolo-banchero-schedule-182500068.html) · [SI, 30 Nov–1 Dec](https://www.si.com/nba/magic/onsi/paolo-banchero-gives-positive-update-about-progress-01m8qazykjkg) · [JOX FM/AP, 30 Nov](https://www.joxfm.com/2026/11/30/ja-morant-wants-more-efficiency-as-blazers-host-wolves/) · [Basketnews, 28 Nov](https://basketnews.com/news-260357-.html) · [NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/austin-reaves-hits-three-triples-scores-18-points) · [NBA.com box score, 30 Nov](https://www.nba.com/game/lal-vs-hou-0022600315/box-score) · [NBC Sports Philadelphia, Noah Levick, 30 Nov](https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-injuries-lebron-james-joel-embiid-sixers-vs-grizzlies/770704/) · [Basketnews, 30 Nov](https://basketnews.com/news-260486-76ers-coach-delivers-major-lebron-james-joel-embiid-injury-update.html) · [Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/going-happen-joel-embiid-says-124500658.html) · [Timberwolves PR on X, 30 Nov](https://x.com/Twolves_PR/status/2127534575740235985) · [Basketnews, 30 Nov](https://basketnews.com/news-260504-timberwolves-provide-latest-lamelo-ball-injury-status-update.html) · [NBA.com, 19 Nov](https://www.nba.com/news/raptors-updates-barrett-murray-boyles) · [ESPN, 29 Nov](https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans) · [CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/warriors-stephen-curry-inching-closer-to-return/) · [Roundtable via Yahoo, 30 Nov](https://sports.yahoo.com/nba/articles/steph-curry-targets-dec-7-194026068.html) · [NBC Sports, 29 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/og-anunoby-calf-plays-32-minutes-in-return) · [Roundtable via Yahoo, 1 Dec](https://sports.yahoo.com/nba/articles/og-anunoby-optimistic-injury-knicks-022624349.html)
