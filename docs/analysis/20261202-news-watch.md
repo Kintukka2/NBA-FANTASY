@@ -214,7 +214,11 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Minutes:** 25.3 min over his last 3 games against 19.6 for the season (+5.7)
 - News (29 Nov): Hield ended Saturday's 108-107 victory over the Pacers with 19 points (7-15 FG, 5-11 3Pt), six rebounds, eight assists, one block and one steal across 32 minutes.
 - News (26 Nov): Hield posted nine points (3-7 FG, 3-6 3Pt), four rebounds, four assists and one steal over 27 minutes during Wednesday's 107-105 win over the Hornets.
-- **Research:** _pending_
+- **Research:**
+  - Role: he started Tue 1 vs NY with Norman Powell still out ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/bulls-start-giddey-hield-okoro-buzelis-smith)), but played only 17 min: 6 pts (2-4 FG, 2 3PM), 1 reb, 0 ast, 0 fouls, −19, 9 FP. Jordan Hawkins played 31 min off the bench in the 17-point comeback: 18 pts, 5 3PM, +25 ([ESPN box score, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910071)). He had no foul trouble and no injury, so the cut looks like the coach riding the hot hand. One game, so far a one-off.
+  - Powell (mild right hamstring strain; no timetable reported, the Bulls said only "re-evaluated later this week" on 22 Nov ([Bulls, 22 Nov](https://www.nba.com/bulls/news/norman-powell-medical-update)); *ESPN est.* 3 Dec) missed his fifth straight game ([AP via Yahoo, 1 Dec](https://sports.yahoo.com/nba/articles/matas-buzelis-jalen-smith-score-035334064.html)). He had not practised as of Mon 30 ([CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-doesnt-practice-monday/)). CHI's report for Thu 3 vs CLE is not yet submitted ([NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf)). Thu 3 is CHI's only game through Sun 6, and Powell's return ends Hield's start.
+  - Form: L7 28.7 (3), L15 30.0 (8), L30 27.7 (12), season 22.3 (18), rate 27.1, role rate 32.5, projected 16.9. L7 is 6.4 over his season average because he is starting (27, 32, then 17 min in his last three).
+  - **Verdict:** ESPN confirmed (active). The 1 Dec role row has expired. Powell's Thu status is open and Hield played 17 min last game, so no source supports a minutes figure and there is no new row.
 
 ### Aday Mara (OKC, C, free agent)
 
@@ -223,7 +227,12 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Minutes:** news on 01 Dec: "The rookie big man figures to resume a starting role and force Micah Peavy to the bench, but Mara could face a minutes restriction in his return to the floor."
 - News (01 Dec): Mara (shin) is available for Wednesday's game against Brooklyn, Justin Martinez of The Oklahoman reports.
 - News (29 Nov): Mara (shin) has been ruled out for Monday's game against the Nets.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: he is off OKC's injury report for Wed 2 vs BKN. OKC lists only Holmgren, Sorber, Wallace, Jalen Williams and Jaylin Williams as out ([NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf); [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/aday-mara-shin-removed-from-injury-report)). The "minutes restriction" is RotoWire's guess ("could face") and cites no team source. The Oklahoman's report gives only his availability ([CBS/RotoWire, 1 Dec](https://www.cbssports.com/fantasy/basketball/news/thunders-aday-mara-removed-from-injury-report/)), and Daigneault has given no limit ([Yahoo Sports, 24 Nov](https://sports.yahoo.com/articles/mark-daigneault-provides-nba-injury-190008603.html)). He is expected to take the start back from Micah Peavy.
+  - Role: unchanged. Holmgren is still out (8–10 weeks from 30 Oct, *ESPN est.* 2 Jan). OKC plays Wed 2 vs BKN and Sun 6 vs LAL this week.
+  - **Expected return:** cleared for Wed 2 vs BKN after missing five games with a right shin contusion ([SI/Thunder On SI, 1 Dec](https://www.si.com/nba/thunder/onsi/injury-report-okc-thunder-get-aday-mara-back-versus-nets)). ESPN lists him active.
+  - Form: L7 none, L15 50.0 (2, **small sample**), L30 35.5 (10), season 29.5 (16), rate 40.6.
+  - **Verdict:** ESPN confirmed (active). The existing role row (27 min to 5 Dec) stands but covers only Wed 2. Check his Wed minutes before extending it to Sun 6. No new row.
 
 ### Ousmane Dieng (MIL, SF, free agent)
 
@@ -233,7 +242,11 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Note:** when Jaime Jaquez Jr. is out (now: **day-to-day, ESPN est. 02 Dec**): 57 FP in 28 min (Sat 28 Nov) and 43 FP in 31 min (Mon 30 Nov), the two games Jaquez missed with his right ankle. In his 10 games before that he averaged 7.7 FP in about 12 min. Myles Turner (right MCL) was also out in both, so part of the gain is his absence. *(Recorded 02 Dec; ESPN box scores, 28 and 30 Nov (council/gamelog.py).)*
 - News (01 Dec): Dieng closed with 17 points (6-10 FG, 3-6 3Pt, 2-4 FT), seven rebounds, seven assists and one steal in 31 minutes during Monday's 132-125 win over the Spurs.
 - News (29 Nov): Dieng had 13 points (5-7 FG, 3-5 3Pt), nine rebounds, nine assists, two blocks and one steal in 28 minutes during Saturday's 119-111 victory over the Thunder.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: unchanged since 1 Dec (MIL was idle Tue). His extra minutes came with Jaquez and Turner out ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/ousmane-dieng-records-17-7-7-1-line-vs-spurs)). Jaquez (right ankle impingement) is now **questionable** for Wed 2 vs NY ([NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf)). RotoWire says there is "a chance he'll be able to get back out there," which would leave "fewer minutes available for Ousmane Dieng and Nate Ament" ([RotoWire, 1 Dec](https://www.rotowire.com/basketball/headlines/jaime-jaquez-injury-questionable-for-wednesday-541939)). A FanDuel "out" note (1 Dec 3:34 AM UTC) predates the official questionable tag and is stale.
+  - Note: the absence it names is in doubt for Wed 2. Jaquez: no timetable reported, *ESPN est.* 2 Dec. Turner (right MCL, re-evaluated in six weeks ([ESPN, 30 Nov](https://www.espn.com/nba/story/_/id/50647144/bucks-myles-turner-6-weeks-sprained-mcl-right-knee)); *ESPN est.* 12 Jan) stays out, so Dieng keeps backup-big minutes either way. MIL plays Wed 2 vs NY and Sun 6 @UTA.
+  - Form: L7 50.0 (2) and L15 50.0 (2) are a **small sample**. L30 21.0 (7), season 14.8 (12), rate 37.3, role rate 20.7. L7 is 35 over his season average because he played 28 and 31 min with Jaquez and Turner out.
+  - **Verdict:** ESPN confirmed (active). His minutes hinge on Jaquez's Wed status and no source gives a number, so no row.
 
 ### Caleb Wilson (CHI, SF, free agent)
 
@@ -243,7 +256,12 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Gap:** listed out, and no news in 5 days (ESPN est. 13 Dec)
 - News (12 Nov): Wilson is undergoing surgery for a fractured right hand and will miss at least four to six weeks, Shams Charania of ESPN reports.
 - News (11 Nov): Wilson won't return to Wednesday's game against the Spurs due to a right hand injury. He'll finish with 15 points (5-7 FG, 2-2 3Pt, 3-3 FT), five rebounds and one steal in 15 minutes.
-- **Research:** _pending_
+- **Research:**
+  - Gap: still **out** Tue 1 vs NY (right metacarpal fracture) ([NBA injury report, 1 Dec 5:00 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf)). Unchanged since 1 Dec: he is shooting without a brace but has done no contact work, and he is re-evaluated 3 Dec ([Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/bulls-tiago-splitter-provides-injury-000304171.html)). No result yet, and CHI's Thu report is not yet submitted.
+  - Minutes: the drop comes from his 15-min injury exit on 11 Nov. It does not matter while he is out.
+  - **Expected return:** 4–6 weeks from his 12 Nov surgery, so 10–24 Dec ([ESPN, 12 Nov](https://www.espn.com/nba/story/_/id/50464091/sources-bulls-wilson-surgery-hand-4-6-weeks)). He will miss Thu 3 vs CLE, CHI's only game this week. *ESPN est.* 13 Dec.
+  - Form: L30 27.2 (4), season 34.9 (10), rate 31.1; no games in L7 or L15.
+  - **Verdict:** ESPN confirmed. 13 Dec sits inside the reported range. No row.
 
 ### Mikal Bridges (NY, SG/SF, free agent)
 
@@ -252,7 +270,11 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Minutes:** 33.3 min over his last 3 games against 27.9 for the season (+5.4)
 - News (25 Nov): Bridges posted 19 points (9-15 FG, 1-4 3Pt), eight rebounds, two assists and one block over 37 minutes during Wednesday's 121-102 victory over Cleveland.
 - News (21 Nov): Bridges contributed 12 points (5-8 FG, 2-3 3Pt), two rebounds, three assists and one steal across 28 minutes during Saturday's 97-96 victory over the Trail Blazers.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: 34, 29 and 37 in his last three games. Tue 1 at CHI: 37 min, a season-high 22 pts (10-14 FG, 2 3PM), 4 reb, 7 ast, 46 FP in a close game ([ESPN box score, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910071)). Out for NY: Josh Hart (left calf tightness, no timetable reported, *ESPN est.* 2 Dec), Jordan Clarkson (right plantar fasciitis, no timetable reported, *ESPN est.* 2 Dec) and Andre Drummond (concussion) ([Yahoo Sports, 1 Dec](https://sports.yahoo.com/nba/articles/knicks-blow-17-point-lead-040514512.html); [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-hart-calf-remains-out-tuesday-vs-bulls)). Anunoby (calf) missed 25 Nov but is back (35 min Tue).
+  - Will it last: only while Hart is out. NY's report for Wed 2 @MIL, the second night of a back-to-back, is not yet submitted ([NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf)). ESPN's feed says Hart sat "the front end of this back-to-back," so he may return Wed ([ESPN injuries, 1 Dec](https://www.espn.com/nba/injuries)). NY then plays Sun 6 vs WSH. No coach figure on Bridges' minutes.
+  - Form: L7 36.5 (4), L15 28.6 (8), L30 25.5 (15), season 22.7 (21), rate 30.2, role rate 27.2, projected 32.8. L7 is 13.8 over his season average because of the extra minutes with Anunoby and then Hart out, plus hot shooting (10-14 Tue).
+  - **Verdict:** ESPN confirmed (active). The gain rests on Hart's absence and no source gives minutes, so no row.
 
 ### Zach Edey (MEM, C, free agent)
 
