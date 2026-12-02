@@ -9,7 +9,7 @@
 
 Changes since yesterday's run (1 Dec, about 07:20 UTC). Today's official reports: [NBA injury report, 2 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_00AM.pdf), plus the [2:15 AM ET update](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf).
 
-- **Roster moves recorded (ESPN sync, 2 Dec):** Saddiq Bey dropped, Rui Hachimura added; Jaylin Jenkins dropped, Dominick Barlow added. No moves since.
+- **Roster moves recorded (ESPN sync, 2 Dec):** Saddiq Bey dropped, Rui Hachimura added; Daniss Jenkins dropped, Dominick Barlow added. No moves since.
 - **Override rows changed:**
   - Removed, all expired: Maxime Raynaud's return row, Buddy Hield's role row and Zach Edey's sit row.
   - New: Scotty Pippen Jr., back 8 Dec at the earliest. He has a lumbar disc herniation and is week-to-week (no timetable reported; *ESPN est.* 12 Dec).
