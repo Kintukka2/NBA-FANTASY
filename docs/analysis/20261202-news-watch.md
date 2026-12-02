@@ -28,9 +28,12 @@ Changes since yesterday's run (1 Dec, about 07:20 UTC). Today's official reports
   - **Dominick Barlow** started Tue for Jaylen Brown and scored 43 FP in 30 min.
     - Brown (left hamstring) could return "at some point this week", Wed vs DEN or Fri @ATL, per ESPN's Kris Rhim ([Heavy via Yahoo, 2 Dec](https://sports.yahoo.com/nba/articles/jaylen-brown-76ers-return-timeline-010057447.html); *ESPN est.* 2 Dec).
     - Philadelphia has not said whether Barlow plays Wednesday, the second night of a back-to-back. No role row.
+  - **Cade Cunningham** (right knee tendinopathy) is questionable Wed vs MEM after missing four straight games ([RotoWire, 1 Dec](https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-questionable-to-suit-up-wednesday-541922); no timetable reported; *ESPN est.* 2 Dec). Kevin Huerter and Paul Reed are questionable too.
+  - **Jalen Duren** is out Wed (right hamstring strain; no timetable reported; *ESPN est.* 13 Dec). He moves to IR when Kawhi Leonard returns (left knee inflammation; no timetable reported; *ESPN est.* 7 Dec).
+  - **Trey Murphy III** is probable Wed vs LAL (bilateral patellar tendinopathy; *ESPN est.* 2 Dec).
   - **Coby White** is off the Wed @BOS report. Dennis Schröder and Knueppel are out, so his minutes hold. This is Charlotte's only game this week, and the plan drops him after it.
 - **Targets:**
-  - **Isaiah Joe:** Cade Cunningham is questionable Wed vs MEM ([RotoWire, 1 Dec](https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-questionable-to-suit-up-wednesday-541922); *ESPN est.* 2 Dec). Kevin Huerter and Paul Reed are questionable too. Jalen Duren is out with a right hamstring strain (no timetable reported; *ESPN est.* 13 Dec). Joe's Saturday minutes depend on Cunningham.
+  - **Isaiah Joe:** all four games in his L7 of 45.5 came after Cunningham's last game (Sun 22 Nov): 31, 37, 42 and 72 FP in 27–33 min. In his three games before that he played 16–26 min. If Cunningham returns Wed, Joe's Saturday value falls (`council/gamelog.py`).
   - **Aday Mara** is cleared for Wed vs BKN ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/aday-mara-shin-removed-from-injury-report)). The talk of a minutes limit is RotoWire's guess. His role row (27 min) runs through 5 Dec.
   - **Matas Buzelis** started Tue. **Tre Jones** is back on the bench now that Josh Giddey has returned.
   - **Buddy Hield** played only 17 min Tue (9 FP); Jaden Hawkins played 31. Norman Powell (right hamstring; no timetable reported; *ESPN est.* 3 Dec) has missed five straight games.
