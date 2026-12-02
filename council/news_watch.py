@@ -416,6 +416,14 @@ def main():
               ("Opponents: this week and next", lambda r: r["owner"] in opponents),
               ("Other rosters: injury flags only", lambda r: r["owner"] not in (None, TEAM_ID) and r["owner"] not in opponents)]
     rows.sort(key=lambda x: (min(order[k] for k, _ in x[1]), -(x[0].get("wrate") or 0)))
+    import notes as notebook  # council/notes.csv: findings the user recorded
+    notes = notebook.load(today)
+    absent_map = notebook.absent_from(feed, overrides(today), today)
+    norm_r = {notebook.norm(r["player"]): r for r in pool.values()}
+    note_tag = lambda n: (f'{abbrev.get(norm_r[notebook.norm(n)]["pro"], "")}, {label(norm_r[notebook.norm(n)])}'
+                          if notebook.norm(n) in norm_r else "")
+    out += notebook.section(notes, [x[0]["player"] for x in rows], absent_map, note_tag)
+
     out += ["## Summary", "", "| Player | NBA | League | Flags | Rate | Role rate | ESPN status |",
             "|---|---|---|---|---:|---:|---|"]
     for title, keep in groups:
@@ -446,6 +454,9 @@ def main():
                                                 if r["id"] in feed else ""))
             for kind, signal in sorted(flags, key=lambda f: order[f[0]]):
                 out.append(f"- **{kind.title()}:** {signal}")
+            mine = notebook.about_player(notes, r["player"])
+            for n_ in mine:
+                out.append("- **Note:** " + notebook.text(n_, absent_map))
             for x in items[r["id"]][:2]:
                 out.append(f'- News ({x["date"].astimezone(ET):%d %b}): {x["headline"]}')
             out.append("- **Research:** _pending_")
@@ -458,6 +469,7 @@ def main():
                                                                                          "updated", "note")}
                                   if r["id"] in feed else {"status": "active"}),
                          "flags": [{"kind": k, "signal": s} for k, s in flags],
+                         "notes": [notebook.text(n_, absent_map) for n_ in mine],
                          "games": [{"date": str(g[0]), "min": g[1], "fp": g[2]} for g in log[-5:]],
                          "news": [{"date": f'{x["date"]:%Y-%m-%d %H:%M}Z', "headline": x["headline"],
                                    "story": x["story"]} for x in items[r["id"]][:6]]})

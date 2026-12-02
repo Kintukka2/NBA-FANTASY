@@ -388,6 +388,17 @@ def main():
     out += ([f"- **What-if:** roster swaps {', '.join(s.replace('=', ' → ') for s in args.swap)}."] if args.swap else [])
     out += ([f"- **From {args.start}:** only days from this US date are counted."] if args.start else []) + [""]
 
+    import notes as notebook  # council/notes.csv: findings the user recorded
+    absent_map = notebook.absent_from(feed, news, today)
+    norm_r = {notebook.norm(r["player"]): r for r in pool.values()}
+    def note_tag(n):
+        r = norm_r.get(notebook.norm(n))
+        if not r:
+            return ""
+        who = "us" if r.get("owner") == TEAM_ID else (owner(r) or ("free agent" if r["league"] == "FREEAGENT" else "waivers"))
+        return f'{abbrev.get(r["pro"], "")}, {who}'
+    out += notebook.section(notebook.load(today), [r["player"] for r in ours + theirs + fa], absent_map, note_tag)
+
     out += ["## The rest of the week", "",
             "Lineups count only games that have not tipped; the rest are in the score.", "",
             f"| Day (US) | {args.tz.split('/')[-1]} | Ours playing | Open slots | Our lineup | Theirs playing | Their lineup |",

@@ -71,6 +71,9 @@ If something goes wrong:
 Every flag is a question, not a finding. Spawn research agents with the
 Agent tool (`general-purpose`), in parallel, in one message:
 
+- **Notes:** a flagged player's block, and the batch JSON (`notes`), carry
+  any finding the user recorded in `council/notes.csv`. Ask the agents to
+  check whether a triggered note's absence still holds.
 - **Batches:** up to 5 flagged players per agent, at most 4 agents.
   If more players are flagged, run a second round.
 - **Priority:**

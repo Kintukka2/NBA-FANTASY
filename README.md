@@ -74,6 +74,9 @@ council/      members.json          personas, skills, sources, vote weights
               news_watch.py         ESPN player news against injury labels and box scores: injury,
                                     role, minutes, rest and gap flags, and the role rate
               news_overrides.csv    researched return dates, rest days and roles that matchup.py applies
+              notes.py, notes.csv   findings the user recorded about players (e.g. a big game while a
+                                    teammate sat), brought back by the injury watch, news watch, matchup
+                                    and form reports when that teammate is out again
               trade_watch.py        NBA trades: the role a traded player vacated and who takes it, the gap
                                     he can fill on his new team (injuries, depth), waived rotation players
               run_report.py         the HTML run page for a skill run and the archive of runs (docs/runs/)

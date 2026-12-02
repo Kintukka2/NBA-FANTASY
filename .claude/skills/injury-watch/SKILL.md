@@ -111,6 +111,11 @@ After the report header, add a `## Shortlist` of three to six players:
   for them, and a note on what a stash costs us. When our IR slot is taken,
   a stash costs a bench spot.
 
+**Notes first.** The report's `## Notes` section, and the team sections, list
+findings the user recorded in `council/notes.csv` (CLAUDE.md). A *triggered*
+note means its teammate is out now. Put the player it names on the shortlist
+when the absence fits, quoting the note.
+
 For each player, give the opening, its window (reported and ESPN), FP/g
 without the absentee, L7 / L15 / L30, minutes, and games this week and
 next. The shortlist identifies the
