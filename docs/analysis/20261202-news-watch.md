@@ -374,7 +374,11 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Minutes:** 34.0 min over his last 3 games against 25.1 for the season (+8.9)
 - News (01 Dec): Rollins had 21 points (8-18 FG, 5-8 3Pt), seven rebounds, eight assists and one steal in 33 minutes during Monday's 132-125 win over the Spurs.
 - News (29 Nov): Rollins amassed 28 points (9-17 FG, 7-12 3Pt, 3-4 FT), four rebounds, six assists and one steal over 38 minutes during Saturday's 119-111 win over the Thunder.
-- **Research:** _pending_
+- **Research:**
+  - Minutes: unchanged since 1 Dec. He started Mon 30 vs SA and played 34 min (21 pts, 8 reb, 8 ast, 5 threes, 49 FP) with Herro and Kuzma back ([ESPN box, 30 Nov](https://www.espn.com/nba/boxscore/_/gameId/401910066)). NBC/RotoWire says he "appears locked into the starting lineup" ([NBC Sports, 30 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/ryan-rollins-posts-21-8-8-1-line-five-triples)). MIL was idle Tue 1.
+  - New: Jaime Jaquez Jr. (right ankle impingement) is **questionable** for Wed 2 vs NY. Herro is not on the report ([NBA injury report, 2 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_00AM.pdf); [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york)). Nate Ament has started in Jaquez's place, so Jaquez's return would more likely cost Ament and Dieng than Rollins his start. No source gives Rollins a minutes figure, and his starts on 23 and 25 Nov lasted only 22 and 19 min.
+  - Form: L7 37.5 (4) is 11.6 over his 25.9 (20) season average. The reason is minutes: 30, 38 and 34 in his last three games against 25.1 for the season. L15 30.9 (7), L30 26.8 (14), rate 32.0, role rate 35.1 (at 34 min).
+  - **Verdict:** ESPN confirmed (active). He is starting, but no source puts his minutes at 34 once Jaquez is back, so no role row. MIL plays Wed 2 vs NY and Sun 6 @UTA this week.
 
 ## Other rosters: injury flags only
 
@@ -385,7 +389,12 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Injury:** ESPN est. 07 Dec (Out, Right Abdomen, updated 30 Nov), but the news said on 30 Nov: "Curry hasn't played since Nov. 11 due to an oblique abdominal tear, though he's progressing in his recovery and may need to miss just one more game."
 - News (30 Nov): Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.
 - News (29 Nov): Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.
-- **Research:** _pending_
+- **Research:**
+  - New: Kerr said on 2 Dec that Curry (oblique) is expected to practice fully on Fri 4 and Sat 5, and "the hope is that he'll be able to return against the Pelicans if all goes well" ([NBC Sports/Rotoworld via Danny Emerman, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/kerr-curry-oblique-expected-to-practice-friday)). No outcome of the 2 Dec re-evaluation has been reported yet. He missed Tue 1 vs UTA as listed, his ninth straight absence ([NBA injury report, 1 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00AM.pdf)).
+  - Still holds: he is targeting Mon 7 Dec @NO, with Thu 10 Dec vs DEN as the fallback ([ESPN, 29 Nov](https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans)). A minutes restriction is likely at first ([CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/warriors-stephen-curry-inching-closer-to-return/)). GS has no game until 7 Dec, so he has no game left in our week (to 6 Dec).
+  - Form: season 44.4 (10) → 49.2 (9), no L7 or L15 games, L30 41.0 (5) → 51.0 (4), rate 49.2.
+  - **Expected return:** Mon 7 Dec @NO if his Fri and Sat practices go well (fallback 10 Dec vs DEN). *ESPN est.* 7 Dec.
+  - **Verdict:** ESPN confirmed. Kerr's 2 Dec update supports the 7 Dec target, which matches ESPN's estimate, so no row is needed.
 
 ### Dylan Harper (SA, PG/SG, Melbourne poopoo)
 
@@ -394,7 +403,11 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 - **Injury:** not in ESPN's injury feed, but the news said on 30 Nov: "Harper has been ruled out for Monday's game against Milwaukee due to left hip external rotator management."
 - News (01 Dec): Harper (hip) has been removed from the injury report ahead of Wednesday's game against the Raptors.
 - News (30 Nov): Harper has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.
-- **Research:** _pending_
+- **Research:**
+  - Injury flag: the Mon 30 absence @MIL was the second night of a back-to-back, listed as left hip external rotator management, and the Spurs treated it as rest. He is off the injury report for Wed 2 vs TOR ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/dylan-harper-hip-removed-from-injury-report); [NBA injury report, 2 Dec 2:00 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_00AM.pdf)). Jeff McDonald writes that he is "slated to return" Wed ([San Antonio Express-News via Yahoo, 2 Dec](https://sports.yahoo.com/nba/articles/spurs-face-raptors-key-starter-010915202.html)).
+  - Role: Stephon Castle (right hip injury management) is out Wed, "which may allow Dylan Harper to return to the starting unit" ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/stephon-castle-hip-ruled-out-vs-toronto)). Julian Champagnie is questionable (left hamstring tightness). No source gives a minutes figure, and he played 24 and 27 min off the bench in his two games back. SA has no back-to-back left this week (Wed 2 vs TOR, Fri 4 @DAL), so the rest pattern should not cost him a game.
+  - Form: L7 33.0 (2) is a **small sample**. L15 31.0 (3), L30 36.2 (11), season 36.0 (17), rate 33.0. His L7 is within 5 FP/g of his season average.
+  - **Verdict:** ESPN confirmed (active). The Mon absence was a one-night rest of the hip and he is cleared for Wed, so no row.
 
 ## Sources
 
