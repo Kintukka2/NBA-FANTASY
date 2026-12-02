@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT))
 from injuries import injuries as injury_feed  # noqa: E402
 from gamelog import FIXED, drops_note  # noqa: E402
 from injury_watch import LOG_NOTES, player_pool  # noqa: E402
-from slump_watch import FANTASY, LEAGUE, TEAM_ID, get, live_games, season_cell, signed, window_cells, windows_note  # noqa: E402
+from slump_watch import ET, FANTASY, LEAGUE, TEAM_ID, get, live_games, season_cell, signed, window_cells, windows_note  # noqa: E402
 
 
 def norm(s):
@@ -124,6 +124,14 @@ def main():
             dropped.append(f'- **{r["player"]}:** {drops_note(r)}.')
     if dropped:
         out += ["", "## Outlier games dropped", ""] + dropped
+    import notes as notebook  # council/notes.csv: findings the user recorded
+    from news_watch import overrides as news_overrides
+    today = now.astimezone(ET).date()
+    absent_map = notebook.absent_from(feed, news_overrides(today), today)
+    sec = notebook.section(notebook.load(today), [r["player"] for r in rows], absent_map,
+                           lambda n: next((f'{abbrev.get(r["pro"], "FA")}, {league(r)}' for r in rows
+                                           if notebook.norm(r["player"]) == notebook.norm(n)), ""))
+    out += ([""] + sec[:-1]) if sec else []
     out += ["", "## Sources", "",
             f"- ESPN fantasy API, league 423671879 (`kona_player_info` with ESPN's season, last-7, last-15 and "
             f"last-30-day splits, `mTeam`, `proTeamSchedules_wl`) and ESPN's NBA injury feed, read "

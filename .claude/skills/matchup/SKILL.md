@@ -130,6 +130,10 @@ news from the last few days.
      scores.
 3. **Any role change** the script can't see: a new starter, a trade, a
    suspension.
+4. **Triggered notes** (the report's `## Notes`, from `council/notes.csv`):
+   check that the absence holds for the days in question, and weigh the note
+   when you choose streamers. An untriggered note about a streamer warns that
+   his numbers came while the named teammate was out.
 
 Put the findings in a `### Notes` list under the relevant table. Every
 bullet carries a markdown link, and the same link goes under `## Sources`.

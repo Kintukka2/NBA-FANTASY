@@ -140,6 +140,23 @@ user is needed. When the user mentions a move, run the sync rather than
 editing the file by hand. A planned move is not on ESPN, so it is not
 recorded.
 
+**Notes: what the user spots is kept.** When the user points out a finding worth
+remembering, such as "Dieng scored 57 and 43 with Jaquez out", record it:
+
+- Check it against the box scores first (`python council/gamelog.py "<player>"`),
+  and state any confound, such as another starter out in the same games.
+- Add it with `python council/notes.py add "<player>" --when-out "<teammate>"
+  --note "..." --source "..."`. Leave out `--when-out` for a note that always
+  applies, and add `--until` when it should lapse.
+- Commit `council/notes.csv` and confirm the note in the reply.
+- The injury watch, news watch, matchup and form reports print a **Notes**
+  section. A note is *triggered* when its teammate is out: in ESPN's injury
+  feed, any status, or held out by a news override.
+- Quote every triggered note in the reply, and weigh it in shortlists, plans and
+  research briefs.
+- Remove a note (`notes.py list`, then `notes.py remove N`) when the user says
+  it no longer holds.
+
 **Pending trades never block a drop.** Never cite a pending trade offer as a
 reason to keep a player or to avoid dropping one, in a reply, a report, a plan
 or a ballot. Streaming plans treat players in pending offers like any other.

@@ -223,6 +223,12 @@ def main():
             return True
         return (back(i) is None or back(i) > args.min_days) and i["status"].lower() != "day-to-day"
 
+    from news_watch import overrides as news_overrides
+    import notes as notebook
+    notes = notebook.load(today)  # council/notes.csv: findings the user recorded
+    absent_map = notebook.absent_from(feed, news_overrides(today), today)
+    seen = []  # replacements shown, for the Notes section
+
     forced = {n.lower() for n in args.absent}
     unknown = forced - {i["player"].lower() for i in feed.values()}
     if unknown:
@@ -274,6 +280,11 @@ def main():
         if also:
             sec += ["", "Also out in those games, so part of the gain is theirs: " + ", ".join(
                 f'{i["player"]} ({i["injury"].lower()}; ESPN est. {est(i)})' for i in also) + "."]
+        out_names = {notebook.norm(feed[p]["player"]) for p in absent}
+        hit = [r for r in notes if not r["expired"] and r["trigger"] and notebook.norm(r["trigger"]) in out_names]
+        if hit:
+            sec += ["", "Notes (`council/notes.csv`), triggered by these absences:", ""] + [
+                notebook.bullet(r, absent_map) for r in hit]
         sec.append("")
         best = sorted((m for m in mates if m["wo_min"] >= 12 and (m["gain"] is None or m["gain"] >= GAIN_MIN)),
                       key=lambda m: -m["wo_fp"])[:5]
@@ -285,6 +296,7 @@ def main():
                        + ", ".join(f'{r["player"]} ({r["pos"]}, {r["current"]["min"]:.1f} min, '
                                    f'{r["current"]["fpg"]:.1f} FP/g, {league_label(r, teams)})' for r in inline) + ".")
         elif best:
+            seen += [m["player"] for m in best]
             sec += ["| Replacement | Pos | Games | Min without | Δ min | Starts | FP/g without | Baseline FP/g | L7 | L15 | L30 | League | Owned |",
                     "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|"]
             for m in best:
@@ -399,6 +411,12 @@ def main():
              f"- ESPN NBA injury feed and box scores (`site.api.espn.com`); ESPN fantasy API, league 423671879 "
              f"(`kona_player_info`, `mTeam`, `mRoster`, `proTeamSchedules_wl`), read {now:%Y-%m-%d %H:%M} UTC.", ""]
 
+    by_norm = {notebook.norm(r["player"]): r for r in pool.values()}
+    tag = lambda n: (f'{abbrev.get(by_norm[notebook.norm(n)]["pro"], "")}, {league_label(by_norm[notebook.norm(n)], teams)}'
+                     if notebook.norm(n) in by_norm else "")
+    shown = (seen + [m["player"] for m in pickups] + [r["player"] for r in soon + unplayed]
+             + [r["player"] for r in pool.values() if r["owner"] == TEAM_ID])
+    body = notebook.section(notes, shown, absent_map, tag) + body
     report = "\n".join(hdr + body)
     if args.out:
         Path(args.out).write_text(report)
