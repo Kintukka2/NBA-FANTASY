@@ -18,6 +18,210 @@ Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note
 
 - **Ousmane Dieng** (MIL, Free agent), when Jaime Jaquez Jr. is out (now: **day-to-day, ESPN est. 02 Dec**): 57 FP in 28 min (Sat 28 Nov) and 43 FP in 31 min (Mon 30 Nov), the two games Jaquez missed with his right ankle. In his 10 games before that he averaged 7.7 FP in about 12 min. Myles Turner (right MCL) was also out in both, so part of the gain is his absence. *(Recorded 02 Dec; ESPN box scores, 28 and 30 Nov (council/gamelog.py).)*
 
+## Shortlist
+
+Pickups for the rest of this week's matchup vs Dr White Slong, Wed 2 to Sun 6 Dec. Tuesday's games are final, and it is 2:20 AM ET on Wednesday.
+
+- **Score and projection:** 317 to 381, down 64. The projected final is **1041 to 1170** before any move (`matchup.py`, 2 Dec 07:18 UTC).
+- **Open lineup slots** (`matchup.py`): Wed 2: **1**, Thu 3: **8**, Fri 4: **9**, Sat 5: **8**, Sun 6: **6**. A Wednesday game adds almost nothing.
+- **Adds:** **3 left** (`matchup.py`: 4 used of 7 this matchup).
+- **The plan checks out:**
+  - `matchup.py --rotate "Coby White@2026-12-03"` picks the same chain as the best three-add plan: **Buzelis Thu → Joe Sat → Mara Sun, +111.2** over keeping White's slot (463 in our lineup, Thu–Sun).
+  - With two adds, its best is Camara Thu → Mara Sun (+93.5). With one, it is Camara (+52.9).
+  - The script notes that dropping White "also costs his 3 games next week".
+- **Statuses** are from the official report ([NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf)).
+  - At 2:15 AM ET, MEM, NY, PHI, MIN, LAC, TOR, IND, ATL and PHX had not filed for Wednesday. No Thursday team had filed.
+- **Form** is from `form.py` (2 Dec 07:19 UTC). **†** marks a figure that rests on 1 or 2 games (small sample).
+- **Our five-lowest floor** is **33.5** (today's injury watch).
+
+| Plan | Wed 2 · adds by Thu 11:00 AM | Thu 3 · by Fri 11:30 AM | Fri 4 · by Sat 11:00 AM | Sat 5 · by Sun 11:30 AM | Sun 6 · by Mon 7:30 AM | Lineup | Final |
+|---|---|---|---|---|---|---:|---|
+| **Current plan (3 adds)** | — | Drop White after his game @BOS → add Buzelis | — | Drop Buzelis after his game vs CLE → add Joe | Drop Joe after his game vs BOS → add Mara | 463 Thu–Sun (+111.2) | 1041–1170 before moves; the plan adds +111.2 to ours |
+| If Cade's return costs Joe his Saturday, and Martin is healthy | — | Drop White after his game @BOS → add Buzelis | Drop Buzelis after his game vs CLE → add C. Martin | — | Drop Martin after his game vs SA → add Mara | 455 Thu–Sun (+103.7, run with Joe sat on Sat 5) | +103.7 to ours |
+| Two adds, one spare | — | Drop White after his game @BOS → add Camara | — | — | Drop Camara after his game vs MEM → add Mara | +93.5 | +93.5 to ours |
+
+Steps for the current plan:
+
+1. Drop **Coby White** after his game against **BOS** (tips Thu 3 Dec 11:30 AM Melbourne), then add **Matas Buzelis** before Fri 4 Dec 11:30 AM.
+2. Drop **Matas Buzelis** after his game against **CLE** (tips Fri 4 Dec 12:00 PM Melbourne), then add **Isaiah Joe** before Sun 6 Dec 11:30 AM.
+3. Drop **Isaiah Joe** after his game against **BOS** (tips Sun 6 Dec 11:30 AM Melbourne), then add **Aday Mara** before Mon 7 Dec 7:30 AM.
+
+Decide steps 2 and 3 after Wednesday's games, which show whether Cade Cunningham, Jaime Jaquez Jr. and Mara play.
+
+- **Matas Buzelis** (CHI, SF/PF, free agent, 69%): **Thursday's add (Thu 3 vs CLE).**
+  - **Opening and window:**
+    - **Norman Powell** (mild right hamstring strain) missed Tuesday, his fifth straight game ([AP via TSN, 1 Dec](https://www.tsn.ca/nba/article/buzelis-smith-each-score-26-as-bulls-beat-knicks-for-fourth-straight-win/)).
+      - He was "getting better" but not yet practising on 30 Nov ([Roundtable Sports via Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html)).
+      - No timetable reported; *ESPN est.* 03 Dec. CHI has not filed for Thursday.
+    - **Caleb Wilson** (right hand): four to six weeks from 11 Nov, with no contact drills yet (same Yahoo piece); *ESPN est.* 13 Dec.
+    - **Leonard Miller** (right hamstring soreness): out Tuesday ([NBA injury report, 1 Dec 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_30PM.pdf)). No timetable reported; *ESPN est.* 03 Dec.
+  - **Without them:** 35.0 FP/g in 5 games, 33.2 min (+4.2), 5 starts (today's injury watch).
+    - He has started all 20 of his games (`matchup.py`), so Powell's return would trim his minutes, not take his start.
+    - Giddey's return on Tuesday cost Hield minutes (17), not Buzelis (32) ([ESPN box, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910071)).
+  - **Tuesday:** 26 pts (9-15), 5 reb, 3 ast and 2 blk in 32 min, 52 FP, including the go-ahead three (AP via TSN, above; `gamelog.py`).
+  - **Numbers:** season 27.4 (20), L7 36.7 (3), L15 34.6 (8), L30 29.9 (14). **Rate 33.3**; ESPN proj. 32.5. Minutes 28.7 for the season, 33.7 over L7.
+    - His L7 is 9.3 over his season, from minutes with Powell out and Tuesday's 52.
+  - **Games:** 1 this week (Thu 3 vs CLE), 3 next week. `matchup.py`'s best Thursday add (+33).
+
+- **Isaiah Joe** (DET, SG, free agent, 22%): **Saturday's add (Sat 5 vs BOS).** This is the step most at risk.
+  - **Opening and window:**
+    - **Cade Cunningham (ours)** was upgraded to **questionable** for Wed 2 vs MEM (right knee tendinopathy) ([Hoops Rumors, citing the Free Press' Omari Sankofa II, 1 Dec](https://www.hoopsrumors.com/2026/12/pistons-notes-joe-cunningham-huerter-reed-collins-reserves.html)). No timetable reported; *ESPN est.* 02 Dec.
+    - **Jalen Duren (ours)** is out. No timetable reported; *ESPN est.* 13 Dec.
+    - **Kevin Huerter** (left calf contusion) and **Paul Reed** (right wrist sprain) are questionable. No timetable reported; *ESPN est.* 02 Dec for both.
+  - **Without them:** 72.0 FP/g in 1 game †, 31 min (+6.0).
+    - Joe started two of Cunningham's four absences, and "that's likely the spot that Cunningham will take if he's cleared" ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/cade-cunningham-knee-questionable-wednesday)).
+    - Huerter's return would also cut into Joe's minutes (same page).
+  - **Recent:** 41, 31, 37, 42 and 72 FP since his return from a 10-game hip absence (`gamelog.py`). He has led Detroit in scoring in three of the last four games (Hoops Rumors, above).
+  - **Numbers:** season 28.3 (10) → 31.2 (9), L7 45.5 (4), L15 35.7 (7), L30 35.7 (7). **Rate 37.4**; ESPN proj. 20.1. Minutes 22.2 for the season, 30.2 over L7.
+    - His L15 equals his L30, because all seven games since his return fall in both.
+    - His L7 is 17.2 over his season, from minutes with Cunningham out.
+  - **Games:** 2 this week (Wed 2 vs MEM, a full day for us; **Sat 5 vs BOS**), 1 next week. `matchup.py`'s best Saturday add (+37).
+    - Wednesday's box shows his role before the Saturday deadline (Sun 6 Dec 11:30 AM Melbourne).
+    - Even off the bench, his season average (28.3 in 22.2 min) is close to the next-best Saturday options (Camara +26, Collins +26 in `matchup.py`).
+
+- **Aday Mara** (OKC, C, free agent, 25%): **Sunday's add (Sun 6 vs LAL).** His return removes the plan's biggest risk.
+  - **His own status:** off the injury report for Wed 2 vs BKN after five games out with a right shin contusion ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/aday-mara-shin-removed-from-injury-report); official report above). Nikola Topic returns too ([Inside the Thunder (SI), read 2 Dec](https://www.si.com/nba/thunder/onsi/injury-report-okc-thunder-get-aday-mara-back-versus-nets)).
+    - No minutes limit has been reported.
+    - Rotoworld says Micah Peavy "may be headed back to the bench", which points to Mara starting (NBC, above).
+  - **Opening and window:**
+    - **Chet Holmgren** (small right patellar tendon tear) was expected back in eight to 10 weeks from 30 Oct ([AP via NBA.com, 31 Oct](https://www.nba.com/news/chet-holmgren-out-8-10-weeks-with-patellar-tendon-tear)); *ESPN est.* 02 Jan.
+    - **Jaylin Williams** (low back spasms) is out on Wednesday (official report). No timetable reported; *ESPN est.* 09 Dec.
+  - **Without them:** not in the script's split, since he missed OKC's last five games. His last game was 65 FP in 29 min on 20 Nov (`gamelog.py`).
+  - **Numbers:** season 29.5 (16), L7 — (no games), L15 50.0 (2) †, L30 35.5 (10). **Rate 40.6**; no ESPN projection. Minutes 22.4 for the season.
+    - Our `role` row (27 min) gives a role rate of **35.5 ‡** through 05 Dec, so Sunday uses the Rate.
+  - **Games:** 2 this week (Wed 2 vs BKN, a full day; **Sun 6 vs LAL**), 2 next week. `matchup.py`'s best Sunday add (+41).
+
+- **Toumani Camara** (POR, SF/PF, free agent, 29%): **the Saturday fallback.** He has two open-day games, Thu 3 vs UTAH and Sat 5 vs MEM.
+  - **Opening and window:** Damian Lillard (right calf) did not play on Tuesday ([ESPN box, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910074)). No timetable reported; *ESPN est.* 03 Dec.
+  - **Without him:** 28.5 FP/g in 2 games †, 35.5 min (+3.2), 2 starts.
+  - **Tuesday:** 26 pts (10-16, 6-10 3PT) in 38 min, 43 FP (same box; `gamelog.py`).
+  - **Numbers:** season 24.9 (21), L7 30.8 (4), L15 23.8 (9), L30 23.0 (16). **Rate 26.4**; ESPN proj. 23.8. Minutes 30.6 for the season, 33.2 over L7.
+    - His L7 is 5.8 over his season, from shooting: 49 and 43 FP in two of his last three games, 14 in the other.
+    - His Rate is under our floor.
+  - **Games:** 2 this week (Thu 3, Sat 5), 1 next week. `matchup.py`: +26 on Saturday, and its best one-add and two-add plans.
+
+- **Ousmane Dieng** (MIL, SF, free agent, 7%): **the Sunday alternative to Mara (Sun 6 @UTAH).** A triggered note applies.
+  - **Triggered note** (`council/notes.csv`): with Jaime Jaquez Jr. out, Dieng scored "57 FP in 28 min (Sat 28 Nov) and 43 FP in 31 min (Mon 30 Nov)". In his 10 games before that he averaged 7.7 FP in about 12 min. "Myles Turner (right MCL) was also out in both, so part of the gain is his absence."
+  - **Opening and window:**
+    - **Jaquez** is **questionable** for Wed 2 vs NY with a right ankle impingement, after missing two games (official report; [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york)). No timetable reported; *ESPN est.* 02 Dec.
+    - **Turner** is to be re-evaluated in six weeks ([Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html)); *ESPN est.* 12 Jan. That part of the confound lasts all week.
+  - **Without them:** 43.0 FP/g in 1 game †, 31 min (+14.5).
+    - Rotoworld: Dieng "would likely lose minutes" if Jaquez returns, "since he was out of the rotation before the absence" (NBC, above).
+  - **Numbers:** season 14.8 (12), L7 50.0 (2) †, L15 50.0 (2) †, L30 21.0 (7). **Rate 37.3**, which leans on those two games. No ESPN projection. Minutes 15.2 for the season, 29.5 over L7.
+    - His L7 is 35.2 over his season, from minutes with Jaquez out, on two games (small sample).
+  - **Games:** 2 this week (Wed 2 vs NY, a full day; **Sun 6 @UTAH**), 2 next week. `matchup.py`: +37 on Sunday.
+    - He is worth the Sunday spot only if Jaquez misses Wednesday and Mara does not play there.
+
+- **Kevin Porter Jr.** (ORL, PG/SG, free agent, 38% yesterday): **back soon. A Sunday watch and a stash.**
+  - **Status:** off ESPN's injury list and not on Orlando's report for Wed 2 at DAL. He is expected to make his team debut there, "ramping up slowly" and needing a few games to reach full conditioning ([Hoops Rumors, citing the Orlando Sentinel's Jason Beede, 1 Dec](https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html); official report above).
+  - **Role waiting:** Paolo Banchero (Dr White Slong) is out with a right high ankle sprain (official report). He is "right on schedule" ([Hoops Rumors, citing the Orlando Sentinel, 29 Nov](https://www.hoopsrumors.com/2026/11/injury-notes-banchero-porter-pistons-clark-edey.html)). No timetable reported; *ESPN est.* 06 Dec.
+    - No role or minutes figure has been reported for Porter.
+  - **Numbers:** no game this season, so no L7, L15 or L30. **Rate 44.1**, from last season alone; ESPN proj. 33.1.
+    - `matchup.py` leaves him out of its pool, since he has played no minutes this season.
+  - **Games:** 2 this week (Wed 2 @DAL, a full day; **Sun 6 @CLE**), 2 next week.
+  - **What a stash costs:** our IR slot holds Kawhi Leonard, so it costs a bench spot and one of the three adds. In practice, he replaces Mara in step 3 only if Wednesday shows real minutes.
+
+Not shortlisted:
+
+- **Caleb Martin** (DAL, Rate 29.8): `matchup.py`'s best Friday add (+30).
+  - With Joe sat on Saturday, the script's best chain becomes Buzelis → Martin (Fri 4 vs SA) → Mara, +103.7 (table above).
+  - He is **doubtful** for Wed 2 with the left ankle sprain (official report). No timetable reported; *ESPN est.* 02 Dec.
+  - **Form:** season 22.4 (15), L7 38.5 (2) †, L15 31.8 (5), L30 23.5 (13).
+- **Julian Champagnie** (SA, Rate 28.0): Fri 4 @DAL. He is **questionable** for Wed 2 with left hamstring tightness, with Stephon Castle out (right hip) (official report).
+  - No timetable reported for either; *ESPN est.* 02 Dec (Champagnie), 04 Dec (Castle).
+  - **Form:** season 25.6 (22), L7 30.0 (4), L15 30.1 (8), L30 24.2 (16). `matchup.py`: +28 on Friday.
+- **Buddy Hield** (CHI, Rate 27.1, down from 30.9 yesterday): he started on Tuesday but played 17 min for 9 FP, with Giddey back (ESPN box, NY@CHI above; `gamelog.py`).
+  - **Form:** season 22.3 (18), L7 28.7 (3), L15 30.0 (8), L30 27.7 (12).
+- **Norman Powell** (CHI, Rate 32.1, 73% owned): not practising as of 30 Nov (above). He is a next-week option (CHI has 3 games), not a this-week one.
+- **Zach LaVine** (SAC, Rate 31.7): `matchup.py`'s third Sunday add (+32), but he is out Wed 2 with right patellofemoral pain syndrome (official report). No timetable reported; *ESPN est.* 06 Dec.
+
+## Research
+
+New since the last research (about 07:30 UTC 1 Dec). It covers Tuesday's box scores and the official reports ([NBA injury report, 1 Dec 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_30PM.pdf); [NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf)). *ESPN est.* figures are from `injuries.py` (2 Dec, about 07:20 UTC).
+
+**Our injured and day-to-day players**
+
+- **Jalen Duren (us, DET):** **out** for Wed 2 vs MEM with the right hamstring strain (official report).
+  - RotoWire: "Duren doesn't have a timeline for a return", though his G League practices suggest he is "closing in on getting back into the lineup" ([CBS Sports/RotoWire, 1 Dec 6:53 PM ET](https://www.cbssports.com/fantasy/basketball/news/pistons-jalen-duren-not-ready-to-return/)).
+  - The last team update (8 Nov) set a re-evaluation "in another two weeks" ([Detroit News via Yahoo Sports, 8 Nov](https://sports.yahoo.com/articles/pistons-star-jalen-duren-another-161245170.html)).
+  - **Timeline:** no timetable reported. *ESPN est.* moved from 02 Dec to **13 Dec** (updated 1 Dec). I found no report behind the new date.
+  - **This week:** DET's last game is Sat 5 vs BOS, and `matchup.py` already has him out for it.
+  - **Form:** season 33.5 (2) → 44.0 (1), **small sample**; Rate 44.1 (small sample). He has no game in his L7, L15 or L30.
+- **Kawhi Leonard (us, IR, TOR):** Darko Rajakovic said on Tuesday that Leonard "is expected to be cleared for live contact this week" ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kawhi-knee-to-be-cleared-for-contact-this-week)). He has not played since 23 Oct (left knee swelling).
+  - **Timeline:** no return date reported. *ESPN est.* 07 Dec, now labelled "Left Knee Inflammation".
+  - **This week:** TOR plays only Wed 2 at SA and had not filed for it. Its next game is Mon 7 Dec vs CHA ([ESPN scoreboard, 7 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207)).
+  - The IR slot stays taken until he is activated.
+  - **Form:** season 40.0 (2), **small sample**; Rate 43.3 (small sample).
+- **Cade Cunningham (us, DET):** upgraded to **questionable** for Wed 2 vs MEM (right knee tendinopathy) (official report; Hoops Rumors and NBC, above).
+  - Bickerstaff did not want it to be "one of those things where it's back-and-forth" (NBC, 27 Nov note on the same page).
+  - **Timeline:** no timetable reported. *ESPN est.* 02 Dec.
+  - **This week:** Wed 2 (a full day) and Sat 5 vs BOS (open).
+  - **Form:** season 48.8 (15), no game in his L7, L15 39.0 (3), L30 52.8 (9), Rate 46.5.
+- **Trey Murphy III (us, NO):** **probable** for Wed 2 vs LAL with bilateral patellar tendinopathy (official report).
+  - **Timeline:** expected to play Wednesday; *ESPN est.* 02 Dec.
+  - NO's only game this week is Wednesday.
+  - **Form:** season 34.5 (13), L7 53.5 (2) †, L15 42.5 (4), L30 40.4 (7), Rate 44.6.
+- **Jamal Murray (DEN) and Paul George (BOS), ours:** neither is on his team's Wednesday report (official report), and ESPN has dropped both from its injury list.
+- **Dominick Barlow (us, PHI, added today):** he started Tuesday's 103-97 win over MEM with 16 pts (8-12), 9 reb, 2 stl and 1 blk in 30 min, 43 FP ([ESPN box, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910069); `gamelog.py`).
+  - Jaylen Brown and Dean Wade (left hamstring) were out ([NBA injury report, 1 Dec 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_30PM.pdf)). No timetable reported; *ESPN est.* 02 Dec for both. PHI had not filed for Wednesday.
+  - **Form:** season 32.0 (5), L7 38.0 (3), L15 32.0 (5), L30 32.0 (5), Rate 33.3.
+    - His L15 and L30 equal his season, because all five games fall in them.
+    - His L7 is 6.0 over his season, from minutes (21.3 over L7, 18.2 for the season) in Tuesday's start.
+  - He is our only player on Fri 4 (@ATL).
+
+**The triggered Dieng note: does Jaquez play this week?**
+
+- **Status:** Jaquez is **questionable** for Wed 2 vs NY with a right ankle impingement, after missing Saturday and Monday (official report; [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york)). No timetable reported; *ESPN est.* 02 Dec.
+  - FanDuel's research page lists him out for Wednesday ([FanDuel Research, Dec](https://www.fanduel.com/research/nba/player-news/injuries/jaime-jaquez-jr-out-december-2-2026-against-knicks-ankle)). That conflicts with the 2:15 AM ET official report, so it is not taken as fact.
+- **MIL's games:** Wed 2 vs NY and Sun 6 @UTAH. Only Sunday is an open day for us.
+- **Confounds:**
+  - **Turner:** out in both of Dieng's big games, and he stays out all week (re-evaluation in six weeks; *ESPN est.* 12 Jan).
+  - **Kasparas Jakucionis:** ESPN lists him out (left ankle, *ESPN est.* 06 Dec), but the official report lists him on **G League assignment**, not injured.
+  - Nate Ament, not Dieng, started in Jaquez's place (NBC, above).
+- **Verdict:** the note applies through Wednesday at least.
+  - If Jaquez plays Wednesday, Dieng's Sunday value falls, and Mara is the Sunday add anyway.
+  - If Jaquez sits Wednesday and Mara's minutes on Wednesday are small, Dieng is the Sunday alternative (+37 in `matchup.py`).
+  - Check Wednesday's MIL box before Mon 7 Dec 7:30 AM Melbourne.
+
+**Absences behind the shortlist**
+
+- **CHI:**
+  - **Norman Powell:** missed Tuesday, his fifth straight game ([AP via TSN, 1 Dec](https://www.tsn.ca/nba/article/buzelis-smith-each-score-26-as-bulls-beat-knicks-for-fourth-straight-win/)). He was running and shooting, but not practising, on 30 Nov ([Roundtable Sports via Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html)).
+    - **Reported timeline:** none. *ESPN est.* 03 Dec. CHI had not filed for Thu 3 vs CLE.
+  - **Caleb Wilson:** four to six weeks from 11 Nov. He is dribbling and shooting, with no contact yet (same Yahoo piece).
+    - **Reported timeline:** four to six weeks from 11 Nov. *ESPN est.* 13 Dec.
+  - **Leonard Miller:** out Tuesday with right hamstring soreness (official report, 1 Dec 8:30 PM).
+    - **Reported timeline:** no timetable reported. *ESPN est.* 03 Dec.
+- **DET:** Cunningham, Huerter and Reed are questionable and Duren is out for Wednesday (official report; [Hoops Rumors, 1 Dec](https://www.hoopsrumors.com/2026/12/pistons-notes-joe-cunningham-huerter-reed-collins-reserves.html)).
+  - **Reported timeline:** no timetable reported for any of them. *ESPN est.* 02 Dec for Cunningham, Huerter and Reed; 13 Dec for Duren.
+  - Duncan Robinson is back and started Monday. He is a further threat to Joe's minutes. From `form.py`: L7 16.0 (1), a single game.
+- **OKC:**
+  - **Mara and Topic** return Wednesday.
+  - **Holmgren:** eight to 10 weeks from 30 Oct (reported); *ESPN est.* 02 Jan.
+  - **Jaylin Williams:** out Wednesday. No timetable reported; *ESPN est.* 09 Dec.
+  - **Jalen Williams and Cason Wallace:** out Wednesday. No timetable reported; *ESPN est.* 02 Mar for both (official report).
+- **MIL:** see the Dieng note above.
+- **POR:**
+  - **Lillard:** did not play on Tuesday ("sore right calf"; [ESPN box, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910074)). POR had not filed for Thursday.
+    - **Reported timeline:** no timetable reported. *ESPN est.* 03 Dec.
+- **ORL:** Banchero is out on Wednesday (right high ankle sprain) (official report). No timetable reported; *ESPN est.* 06 Dec.
+
+**What changes the plan**
+
+- **Mara is back (Wed 2 vs BKN):** the Sunday step no longer depends on his health. Watch his Wednesday minutes against our 27-minute `role` row.
+- **Cunningham is questionable (Wed 2):** this is the only real threat, and it hits the Saturday step.
+  - If he plays and Joe goes back to the bench, the options are:
+    - keep Joe, whose bench role is still near the alternatives;
+    - Camara on Sat 5 (+26);
+    - change the Friday step to Caleb Martin, if Wednesday shows his ankle is fine. That chain is +103.7 against the plan's +111.2 (table above).
+  - Wednesday's DET game ends before every deadline involved.
+- **Buzelis is unaffected by Giddey's return,** and his start does not depend on Powell.
+- **Duren's later ESPN estimate (13 Dec)** changes nothing this week. It does mean he is unlikely to help next week either. No timetable has been reported, and Kawhi holds the IR slot.
+- **White's drop is permanent:** CHA plays 3 games next week (7 Dec @TOR, 10 Dec vs NY, 12 Dec @WSH; [ESPN scoreboard, 7–12 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210)). `matchup.py` counts that as the plan's cost.
+- **Our opponent:** Banchero and Josh Hart (Dr White Slong) are out on Wednesday's and Tuesday's reports. Hart has no timetable reported; *ESPN est.* 02 Dec. Neither changes our moves.
+
+**Research links:** [NBA injury report, 1 Dec 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_30PM.pdf) · [NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf) · [AP via TSN, 1 Dec](https://www.tsn.ca/nba/article/buzelis-smith-each-score-26-as-bulls-beat-knicks-for-fourth-straight-win/) · [Roundtable Sports via Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html) · [ESPN box, 1 Dec, NY@CHI](https://www.espn.com/nba/boxscore/_/gameId/401910071) · [Hoops Rumors, 1 Dec (Pistons)](https://www.hoopsrumors.com/2026/12/pistons-notes-joe-cunningham-huerter-reed-collins-reserves.html) · [NBC Sports, 1 Dec (Cunningham)](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/cade-cunningham-knee-questionable-wednesday) · [NBC Sports, 1 Dec (Mara)](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/aday-mara-shin-removed-from-injury-report) · [Inside the Thunder (SI), read 2 Dec](https://www.si.com/nba/thunder/onsi/injury-report-okc-thunder-get-aday-mara-back-versus-nets) · [AP via NBA.com, 31 Oct](https://www.nba.com/news/chet-holmgren-out-8-10-weeks-with-patellar-tendon-tear) · [ESPN box, 1 Dec, MIN@POR](https://www.espn.com/nba/boxscore/_/gameId/401910074) · [NBC Sports, 1 Dec (Jaquez)](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york) · [Hoops Rumors, 30 Nov (Turner)](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html) · [FanDuel Research (conflicting, not relied on)](https://www.fanduel.com/research/nba/player-news/injuries/jaime-jaquez-jr-out-december-2-2026-against-knicks-ankle) · [Hoops Rumors, 1 Dec (Magic)](https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html) · [Hoops Rumors, 29 Nov (Banchero)](https://www.hoopsrumors.com/2026/11/injury-notes-banchero-porter-pistons-clark-edey.html) · [CBS Sports/RotoWire, 1 Dec (Duren)](https://www.cbssports.com/fantasy/basketball/news/pistons-jalen-duren-not-ready-to-return/) · [Detroit News via Yahoo Sports, 8 Nov](https://sports.yahoo.com/articles/pistons-star-jalen-duren-another-161245170.html) · [NBC Sports, 1 Dec (Leonard)](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kawhi-knee-to-be-cleared-for-contact-this-week) · [ESPN scoreboard, 7 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207) · [ESPN scoreboard, 10 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210) · [ESPN box, 1 Dec, MEM@PHI](https://www.espn.com/nba/boxscore/_/gameId/401910069)
+
 ## Pickups for us
 
 Free agents and waiver players getting 18+ minutes and 20+ FP/g since an absence opened their role, best first. Waiver players clear in 24 hours. *Also out* names short-term absences in the same games, which inflate the gain until those players return. **†** marks FP/g without the absentees that rests on 1 or 2 games (small sample).
@@ -711,3 +915,4 @@ All 100 players in ESPN's injury feed, longest expected absence first.
 ## Sources
 
 - ESPN NBA injury feed and box scores (`site.api.espn.com`); ESPN fantasy API, league 423671879 (`kona_player_info`, `mTeam`, `mRoster`, `proTeamSchedules_wl`), read 2026-12-02 07:16 UTC.
+- **Research links:** [NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf) · [AP via TSN, 1 Dec](https://www.tsn.ca/nba/article/buzelis-smith-each-score-26-as-bulls-beat-knicks-for-fourth-straight-win/) · [Roundtable Sports via Yahoo Sports, 30 Nov](https://sports.yahoo.com/nba/articles/tiago-splitter-provides-injury-updates-193003863.html) · [NBA injury report, 1 Dec 8:30 PM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_30PM.pdf) · [ESPN box, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910071) · [Hoops Rumors, citing the Free Press' Omari Sankofa II, 1 Dec](https://www.hoopsrumors.com/2026/12/pistons-notes-joe-cunningham-huerter-reed-collins-reserves.html) · [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/cade-cunningham-knee-questionable-wednesday) · [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/aday-mara-shin-removed-from-injury-report) · [Inside the Thunder (SI), read 2 Dec](https://www.si.com/nba/thunder/onsi/injury-report-okc-thunder-get-aday-mara-back-versus-nets) · [AP via NBA.com, 31 Oct](https://www.nba.com/news/chet-holmgren-out-8-10-weeks-with-patellar-tendon-tear) · [ESPN box, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910074) · [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york) · [Hoops Rumors, 30 Nov](https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html) · [Hoops Rumors, citing the Orlando Sentinel's Jason Beede, 1 Dec](https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html) · [Hoops Rumors, citing the Orlando Sentinel, 29 Nov](https://www.hoopsrumors.com/2026/11/injury-notes-banchero-porter-pistons-clark-edey.html) · [CBS Sports/RotoWire, 1 Dec 6:53 PM ET](https://www.cbssports.com/fantasy/basketball/news/pistons-jalen-duren-not-ready-to-return/) · [Detroit News via Yahoo Sports, 8 Nov](https://sports.yahoo.com/articles/pistons-star-jalen-duren-another-161245170.html) · [NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kawhi-knee-to-be-cleared-for-contact-this-week) · [ESPN scoreboard, 7 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261207) · [ESPN box, 1 Dec](https://www.espn.com/nba/boxscore/_/gameId/401910069) · [FanDuel Research, Dec](https://www.fanduel.com/research/nba/player-news/injuries/jaime-jaquez-jr-out-december-2-2026-against-knicks-ankle) · [ESPN scoreboard, 7–12 Dec](https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261210)
