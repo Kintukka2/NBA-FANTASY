@@ -53,6 +53,7 @@ Options:
 | `--swap OUT=IN ...` | — | what-if: our roster with OUT replaced by IN (a free agent, a waiver claim, anyone in the pool). Each swap counts as one of the adds left, so the rotation plans with what remains |
 | `--returning` | — | also consider injured free agents who haven't played this season, from ESPN's estimated return, rated on last season (or the projection). ESPN's date is often early, so check the reported timeline before relying on one |
 | `--next` | — | prepare for next week's matchup instead: its opponent, Monday to Sunday, the rosters ESPN will field on its first day, and its own add limit |
+| `--preload` | — | with `--next` and `--swap`: the swaps are pre-loads, made before next week starts with this week's leftover adds, so they leave next week's limit whole. An IR activation (`--swap "<IR-bound player>=<player back from IR>"`) is also free and can ride along |
 | `--opp` | — | what-if: value each game at the rate × the opponent factor. It is off by default until `python council/opponents.py --audit` certifies the factor. Label its figures as a what-if |
 | `--from YYYY-MM-DD` | — | count only days from this US date. With `--swap`, it prices a move that lands later in the week, such as a waiver claim. A swap that drops a player who has already played this week needs `--from` today, or it also erases his banked game |
 
@@ -91,6 +92,10 @@ Still check:
 `--next` and save it as `docs/analysis/<YYYYMMDD>-matchup<N+1>.md`. Adds
 made on this matchup's last day count against this matchup's limit, so a
 next-week pickup who also plays that day is free. Say so in the plan.
+When this matchup is decided and adds are left over, spend them on next
+week's pickups before this matchup's last lock: price them with `--next
+--swap "OUT=IN" ... --preload --rotate ...`, so next week's whole limit
+stays for streaming.
 
 **When the user names two or more flexible slots, or asks for the best
 rotation,** pass `--rotate`. It reports:
