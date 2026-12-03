@@ -39,6 +39,7 @@ Usage:
   python council/matchup.py --drop "Payton Pritchard" "Paul Reed" --out docs/analysis/20261027-matchup2.md
   python council/matchup.py --rotate "Payton Pritchard" "Fred VanVleet@2026-10-29"   # two slots, VanVleet's from Thu
   python council/matchup.py --next --rotate "Fred VanVleet"   # next week's matchup, from Monday
+  python council/matchup.py --next --swap "A=B" --preload --rotate "C"   # next week, A swapped with this week's adds
 """
 import argparse
 import datetime as dt
@@ -128,7 +129,13 @@ def main():
     ap.add_argument("--opp", action="store_true", help="what-if: value each game at the rate x the opponent factor "
                     "(council/opponents.py). Off by default until its audit certifies it")
     ap.add_argument("--allow-live", action="store_true", help="run even while games are in progress")
+    ap.add_argument("--preload", action="store_true",
+                    help="with --next and --swap: the swaps are adds made before next week starts, with this "
+                         "week's leftover adds, so they do not count against next week's limit")
     args = ap.parse_args()
+    if args.preload and not (args.next and args.swap):
+        ap.error("--preload needs --next and --swap")
+    charged = 0 if args.preload else len(args.swap)  # swaps that use this matchup's adds
     local = ZoneInfo(args.tz)
 
     live = live_games()
@@ -346,7 +353,11 @@ def main():
             f"{end:%a %d %b} (US dates), with {len(days)} days left."),
            f"- **Adds:** {used} used this matchup"
            + (f" of {limit:g}, so **{limit - used:g} left**." if limit is not None else ", no limit.")
-           + (f" The what-if swap{'s' if len(args.swap) > 1 else ''} use{'' if len(args.swap) > 1 else 's'} "
+           + (f" The what-if swap{'s are' if len(args.swap) > 1 else ' is a'} pre-load{'s' if len(args.swap) > 1 else ''} "
+              f"made before this matchup starts, with last week's adds (`--preload`), so all "
+              f"**{limit - used:g}** stay for the plan below."
+              if args.preload and limit is not None else
+              f" The what-if swap{'s' if len(args.swap) > 1 else ''} use{'' if len(args.swap) > 1 else 's'} "
               f"{len(args.swap)} of them, leaving **{limit - used - len(args.swap):g}** for the plan below."
               if args.swap and limit is not None else "")
            + " Free agents arrive at once; waiver players take 24 hours.",
@@ -520,7 +531,7 @@ def main():
             origs.append(r)
             frees.append(free)
         n = len(origs)
-        budget = int(limit - used - len(args.swap)) if limit is not None else len(days) * n  # a swap is a planned add
+        budget = int(limit - used - charged) if limit is not None else len(days) * n  # a swap is a planned add, unless pre-loaded
         rdays = [p for p in days if p >= min(frees)]
         empty = [r for r in ours if all(r is not o for o in origs)]
         counts = lambda r, p: plays(r, p) and not locked(r, p)
