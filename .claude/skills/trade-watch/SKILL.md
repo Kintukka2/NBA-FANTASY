@@ -73,6 +73,8 @@ When a source reports a traded player's new role as ongoing, add a `role` row to
 
 A small sample of minutes with his old team makes the role rate unreliable. Say so, and prefer no row to a guess.
 
+When ESPN's fantasy feed still lists a traded player on his old team (the injury feed or the news shows the new one), add a `team` row: value = the new team's ESPN abbreviation (`NO`), until = about 14 days ahead. `council/matchup.py` then uses the new team's schedule for him. Remove the row once the feed catches up.
+
 ## 4. Write the report
 
 In the report file:

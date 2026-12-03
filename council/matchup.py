@@ -177,6 +177,14 @@ def main():
             r["plain_rate"] = rate(r)  # his rate once the role row ends
             r["role_until"] = max(dt.date.fromisoformat(x["until"]) for x in o["rows"] if x["kind"] == "role")
             r["role_rate"] = role_rate(r, o["role"])
+    team_id = {a.upper(): i for i, a in abbrev.items()}
+    for n, o in news.items():
+        if "team" in o and n in by_name:  # traded: ESPN's fantasy feed still has his old team
+            if o["team"] not in team_id:
+                sys.exit(f"news_overrides.csv: {n}: unknown team {o['team']} (use ESPN's abbreviation, e.g. NO)")
+            r = by_name[n]
+            if r["pro"] != team_id[o["team"]]:
+                r["old_pro"], r["pro"] = r["pro"], team_id[o["team"]]
     monday = today - dt.timedelta(days=today.weekday()) + dt.timedelta(days=7 if args.next else 0)
     end = dt.date.fromisoformat(args.end) if args.end else monday + dt.timedelta(days=6)
     in_matchup = [p for p, w in first.items() if monday <= w.astimezone(ET).date() <= end]
@@ -315,7 +323,8 @@ def main():
         o = news.get(r["player"].lower())
         if not o:
             return ""
-        bits = ([f'news: back {o["return"]:%d %b}'] if "return" in o else []) + \
+        bits = ([f'news: traded to {o["team"]}'] if r.get("old_pro") else []) + \
+               ([f'news: back {o["return"]:%d %b}'] if "return" in o else []) + \
                (["news: sits " + ", ".join(f"{d:%d %b}" for d in sorted(o["sit"]))] if o["sit"] else [])
         if "role" in o and r.get("role_rate") is not None:
             bits.append(f'news: {o["role"]:g} min through {r["role_until"]:%d %b}, role rate {r["role_rate"]:.1f} ‡ '
@@ -340,7 +349,7 @@ def main():
 
     def starts(r):
         """Games started of games played this season, from ESPN's box scores."""
-        games = [g[str(r["id"])] for g in team_boxes(r["pro"]) if str(r["id"]) in g]
+        games = [g[str(r["id"])] for t in {r["pro"], r.get("old_pro", r["pro"])} for g in team_boxes(t) if str(r["id"]) in g]
         return f'{sum(g[2] for g in games)} of {len(games)}' if games else "—"
 
     out = [f"# Matchup {matchup}: {teams[TEAM_ID]['name'].strip()} vs {teams[opp]['name'].strip()}", "",

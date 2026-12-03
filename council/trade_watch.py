@@ -44,6 +44,7 @@ from slump_watch import ET, FANTASY, LEAGUE, TEAM_ID, get, live_games, season_ce
 TX = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/transactions?limit=100&page={page}"
 TRADE = re.compile(r"\b(traded|acquired)\b", re.I)
 WAIVED = re.compile(r"\bwaived\b", re.I)
+CLAUSE = re.compile(r"\.\s+(?=[A-Z][\w-]*ed\b)")  # "Signed G X. Waived C Y." -> one clause per verb
 POSITIONS = ("PG", "SG", "SF", "PF", "C")
 
 
@@ -286,9 +287,11 @@ def main():
     # waived rotation players
     waived = []
     for t in tx:
-        if WAIVED.search(t["text"]):
+        for clause in CLAUSE.split(t["text"]):
+            if not WAIVED.search(clause):
+                continue  # a player signed in the same transaction was not waived
             for name, r in by_name.items():
-                if name in t["text"]:
+                if name in clause:
                     s_ = role(r["id"], t["team_id"], before=t["date"])  # his role with the team that waived him
                     if s_.get("gp") and s_["min"] >= args.min_minutes:
                         waived.append((t, r, s_))
