@@ -65,7 +65,6 @@ Ivica Zubac
 Walker Kessler
 Jaden McDaniels
 Kyrie Irving
-Damian Lillard
 Ajay Mitchell
 Darius Acuff Jr.
 Immanuel Quickley
@@ -112,3 +111,4 @@ Jakob Poeltl
 Rui Hachimura
 Ryan Rollins
 Dominick Barlow
+Aday Mara
