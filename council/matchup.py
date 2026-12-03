@@ -128,6 +128,9 @@ def main():
                     help="prepare for next week's matchup (its opponent and its Monday to Sunday) instead of this one")
     ap.add_argument("--opp", action="store_true", help="what-if: value each game at the rate x the opponent factor "
                     "(council/opponents.py). Off by default until its audit certifies it")
+    ap.add_argument("--game", nargs="+", default=[], metavar="AWAY@HOME:YYYY-MM-DD",
+                    help="what-if: a game ESPN's schedule does not list yet, e.g. an NBA Cup semifinal once the "
+                         "quarterfinals are known (ESPN abbreviations, US date; tip-off taken as 7:00 PM ET)")
     ap.add_argument("--allow-live", action="store_true", help="run even while games are in progress")
     ap.add_argument("--preload", action="store_true",
                     help="with --next and --swap: the swaps are adds made before next week starts, with this "
@@ -167,6 +170,22 @@ def main():
                 if when <= now:
                     tipped.setdefault(t["id"], []).append(g["id"])
                 first[int(p)] = min(first.get(int(p), when), when)
+    by_abbrev = {a.upper(): i for i, a in abbrev.items()}
+    p0 = min(first)  # scoring periods are consecutive US days, game or not
+    for spec in args.game:  # what-if: a game the schedule does not list yet (an NBA Cup semifinal)
+        try:
+            teams_part, day = spec.split(":")
+            away, home = (by_abbrev[x.strip().upper()] for x in teams_part.split("@"))
+            day = dt.date.fromisoformat(day)
+        except (ValueError, KeyError):
+            sys.exit(f"--game {spec}: use AWAY@HOME:YYYY-MM-DD with ESPN's abbreviations, e.g. PHI@DET:2026-12-08")
+        p = p0 + (day - first[p0].astimezone(ET).date()).days
+        when = dt.datetime.combine(day, dt.time(19), ET).astimezone(dt.timezone.utc)
+        for tid, opp, at_home in ((away, home, False), (home, away, True)):
+            if (tid, p) in tips:
+                sys.exit(f"--game {spec}: {abbrev[tid]} already plays on {day}")
+            tips[(tid, p)], vs_team[(tid, p)] = when, (opp, at_home)
+        first[p] = min(first.get(p, when), when)
     today = now.astimezone(ET).date()
     news = news_overrides(today)  # council/news_overrides.csv: what the news watch research confirmed
     by_name = {r["player"].lower(): r for r in pool.values()}
@@ -323,7 +342,7 @@ def main():
         o = news.get(r["player"].lower())
         if not o:
             return ""
-        bits = ([f'news: traded to {o["team"]}'] if r.get("old_pro") else []) + \
+        bits = ([f'news: traded to {o["team"]}'] if "team" in o else []) + \
                ([f'news: back {o["return"]:%d %b}'] if "return" in o else []) + \
                (["news: sits " + ", ".join(f"{d:%d %b}" for d in sorted(o["sit"]))] if o["sit"] else [])
         if "role" in o and r.get("role_rate") is not None:
@@ -402,6 +421,8 @@ def main():
               "in them) are taken from the box scores instead of ESPN's split."] if FIXED else []),
            f"- Times are ET and {args.tz.split('/')[-1].replace('_', ' ')}."]
     out += ([f"- **What-if:** treated as sitting: {', '.join(args.sit)}."] if args.sit else [])
+    out += ([f"- **What-if:** games ESPN's schedule does not list yet: {', '.join(args.game)}. Tip-off and the add "
+             "deadline are taken as 7:00 PM ET that day until the time is set."] if args.game else [])
     out += ([f"- **Returning players** (`--returning`): injured free agents yet to play this season are included "
              "from ESPN's estimated return, rated on last season (or the projection). ESPN's estimate is often early."]
             if args.returning else [])

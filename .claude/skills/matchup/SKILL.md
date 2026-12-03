@@ -54,6 +54,7 @@ Options:
 | `--returning` | — | also consider injured free agents who haven't played this season, from ESPN's estimated return, rated on last season (or the projection). ESPN's date is often early, so check the reported timeline before relying on one |
 | `--next` | — | prepare for next week's matchup instead: its opponent, Monday to Sunday, the rosters ESPN will field on its first day, and its own add limit |
 | `--preload` | — | with `--next` and `--swap`: the swaps are pre-loads, made before next week starts with this week's leftover adds, so they leave next week's limit whole. An IR activation (`--swap "<IR-bound player>=<player back from IR>"`) is also free and can ride along |
+| `--game AWAY@HOME:YYYY-MM-DD ...` | — | what-if: a game ESPN's schedule doesn't list yet, such as an NBA Cup semifinal (ESPN adds it only once the quarterfinals are decided). Tip-off and the add deadline are taken as 7:00 PM ET. Only the semifinals count: the Cup final is not a regular-season game, and its stats don't count |
 | `--opp` | — | what-if: value each game at the rate × the opponent factor. It is off by default until `python council/opponents.py --audit` certifies the factor. Label its figures as a what-if |
 | `--from YYYY-MM-DD` | — | count only days from this US date. With `--swap`, it prices a move that lands later in the week, such as a waiver claim. A swap that drops a player who has already played this week needs `--from` today, or it also erases his banked game |
 
@@ -96,6 +97,13 @@ When this matchup is decided and adds are left over, spend them on next
 week's pickups before this matchup's last lock: price them with `--next
 --swap "OUT=IN" ... --preload --rotate ...`, so next week's whole limit
 stays for streaming.
+
+**NBA Cup knockout weeks (early December).** ESPN's schedule leaves out
+the semifinals until the quarterfinals are played. The semifinals fall on
+days with no other NBA games, so every player in them fills an open slot.
+Price each quarterfinal outcome that touches either roster or a candidate
+with `--game`, and make pre-loads that depend on a result after that
+quarterfinal ends. The Cup final doesn't count.
 
 **When the user names two or more flexible slots, or asks for the best
 rotation,** pass `--rotate`. It reports:

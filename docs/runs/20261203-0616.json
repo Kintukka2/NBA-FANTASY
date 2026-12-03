@@ -16,7 +16,7 @@
   {
    "player": "Jalen Duren",
    "team": "DET",
-   "slot": "roster"
+   "slot": "IR"
   },
   {
    "player": "Jamal Murray",
@@ -26,7 +26,7 @@
   {
    "player": "Kawhi Leonard",
    "team": "TOR",
-   "slot": "IR"
+   "slot": "roster"
   },
   {
    "player": "Paul George",
@@ -196,7 +196,8 @@
    "generated": "2026-12-03T06:16:00+00:00",
    "versions": [
     "20261203b-matchup8.md",
-    "20261203-matchup8.md"
+    "20261203-matchup8.md",
+    "20261203c-matchup8-cup.md"
    ]
   },
   {
