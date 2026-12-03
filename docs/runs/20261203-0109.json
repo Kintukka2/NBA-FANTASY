@@ -1,0 +1,245 @@
+{
+ "key": "20261203-0109",
+ "date": "20261203",
+ "when_utc": "2026-12-03T01:09:00+00:00",
+ "roster": [
+  {
+   "player": "Cade Cunningham",
+   "team": "DET",
+   "slot": "roster"
+  },
+  {
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "slot": "roster"
+  },
+  {
+   "player": "Jalen Duren",
+   "team": "DET",
+   "slot": "roster"
+  },
+  {
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "slot": "roster"
+  },
+  {
+   "player": "Kawhi Leonard",
+   "team": "TOR",
+   "slot": "IR"
+  },
+  {
+   "player": "Paul George",
+   "team": "BOS",
+   "slot": "roster"
+  },
+  {
+   "player": "Yaxel Lendeborg",
+   "team": "GS",
+   "slot": "roster"
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "slot": "roster"
+  },
+  {
+   "player": "Trey Murphy III",
+   "team": "NO",
+   "slot": "roster"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "team": "UTAH",
+   "slot": "roster"
+  },
+  {
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "slot": "roster"
+  },
+  {
+   "player": "Coby White",
+   "team": "CHA",
+   "slot": "roster"
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "LAC",
+   "slot": "roster"
+  },
+  {
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "slot": "roster"
+  }
+ ],
+ "overrides": [
+  {
+   "player": "Aday Mara",
+   "kind": "role",
+   "value": "27",
+   "until": "2026-12-05",
+   "source": "https://www.cbssports.com/fantasy/basketball/news/thunders-aday-mara-records-2216-double-double/",
+   "note": "\"Fixture in the starting lineup with Chet Holmgren (knee) sidelined\" (CBS/RotoWire 20 Nov); 26, 27, 29 min in last 3 (bench or start), 26.4 min L5 (Yahoo 19 Nov); Holmgren out 8-10 weeks from 30 Oct. Remove when Holmgren returns."
+  },
+  {
+   "player": "Charles Bassey",
+   "kind": "role",
+   "value": "24",
+   "until": "2026-12-13",
+   "source": "https://sports.yahoo.com/nba/articles/steve-kerr-addresses-warriors-look-221429191.html",
+   "note": "Replaces the existing row. Kerr 24 Nov on Bassey starting: 'give it a look, can't predict how long, but hopefully for the season'; started again Sun 29 vs LAC, 23 min, 40 FP, Horford off the bench 16 min (ESPN box 29 Nov); last five starts 25/26/22/23/23 min. Remove if he returns to the bench. Extended 3 Dec to 13 Dec: still the starting center, 22-26 min in each of his last seven games, six straight starts (CBS/RotoWire player page, https://www.cbssports.com/nba/players/playerpage/3041745/charles-bassey); Horford and Green healthy and coming off the bench or at forward (Yahoo/SF Chronicle 1 Dec)."
+  },
+  {
+   "player": "RJ Barrett",
+   "kind": "return",
+   "value": "2026-12-04",
+   "until": "",
+   "source": "https://sports.yahoo.com/nba/article/raptors-rj-barrett-out-with-strained-right-hamstring-collin-murray-boyles-placed-in-concussion-protocol-213115733.html",
+   "note": "Mild right hamstring strain, re-evaluated in two weeks from 19 Nov (about 3 Dec); day after. TOR has no game 3-6 Dec, so first possible game Mon 7 Dec vs CHA. Out Tue 1 Dec @HOU (official report 1 Dec 2:15 AM ET). Floor, not a confirmed return; replaces ESPN's 13 Dec."
+  },
+  {
+   "player": "Evan Mobley",
+   "kind": "return",
+   "value": "2026-12-07",
+   "until": "",
+   "source": "https://yardbarker.com/nba/articles/struggling_pacers_to_get_tyrese_haliburton_back_for_visit_to_skidding_cavs/s1_17045_44643788",
+   "note": "Replaces the 06 Dec floor. Left great toe sprain; cleared for basketball activities Mon 30 Nov and 'at least a week from returning' (Field Level Media via Yardbarker, 30 Nov); Cavaliers: one to two weeks (Hoops Rumors 30 Nov, https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html). Out Tue 1 Dec vs IND (NBA injury report 1 Dec 2:00 AM ET). Floor, not a clearance: 7 days after 30 Nov, so he misses Sun 6 vs ORL. ESPN est. 10 Dec."
+  },
+  {
+   "player": "Kel'el Ware",
+   "kind": "role",
+   "value": "29",
+   "until": "2026-12-15",
+   "source": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/mil-starts-rollins-herro-ament-kuzma-ware",
+   "note": "Starting C with Myles Turner (sprained right MCL) re-evaluated in six weeks (ESPN 30 Nov); 'should be the Bucks' starting center for the foreseeable future' (NBC/Rotoworld 30 Nov). 29 min in his Mon 30 start vs SA, 31 min Sat 28 after Turner's exit: small sample, box-score minutes, no coach figure. Remove if Turner returns or Ware goes back to the bench."
+  },
+  {
+   "player": "Dejounte Murray",
+   "kind": "return",
+   "value": "2026-12-06",
+   "until": "",
+   "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf",
+   "note": "Floor kept: 7 days after the 29 Nov out listing (official report 29 Nov 11:45 PM ET), not yet passed. Out again Wed 2 Dec vs LAL (official report 2 Dec 2:15 AM ET, left ankle sprain). Sitting until traded; Yahoo 1 Dec: trade 'not close'. Remove if traded."
+  },
+  {
+   "player": "Jock Landale",
+   "kind": "return",
+   "value": "2026-12-07",
+   "until": "",
+   "source": "https://www.rotowire.com/basketball/headlines/jock-landale-injury-listed-out-for-tuesday-541749",
+   "note": "Floor: Out Tue 1 Dec @MIA (official report 1 Dec 11:45 PM ET, right great toe sprain), seventh straight absence (hip, then toe); no team timeline, RotoWire 30 Nov 'week-to-week until further notice'. 7 days after the 30 Nov note. ATL's Wed 2 report not yet submitted at 2:15 AM ET."
+  },
+  {
+   "player": "Jaren Jackson Jr.",
+   "kind": "return",
+   "value": "2026-12-09",
+   "until": "",
+   "source": "https://sports.ksl.com/nba/utah-jazz/jazz-injury-update-markkanen-jackson-jr/578523",
+   "note": "Torn right MCL (26 Oct), no surgery; Jazz 27 Oct: re-evaluated in six weeks (about 8 Dec); day after. Floor, not a clearance; ESPN's 6-8 weeks runs to about 22 Dec. Out Tue 1 Dec @GSW (NBA injury report 1 Dec 8:00 PM ET); UTA report for Wed 2 @POR not yet submitted. Replaces ESPN's 14 Dec."
+  },
+  {
+   "player": "Jerami Grant",
+   "kind": "return",
+   "value": "2026-12-08",
+   "until": "",
+   "source": "https://www.nba.com/grizzlies/news/memphis-grizzlies-medical-update-49",
+   "note": "Grade 1 left calf strain; Grizzlies release 23 Nov: re-evaluated in two weeks (about 7 Dec); day after. Floor, not a clearance. Out Tue 1 Dec @PHI (NBA injury report 1 Dec 8:00 PM ET). Replaces ESPN's 12 Dec."
+  },
+  {
+   "player": "Scotty Pippen Jr.",
+   "kind": "return",
+   "value": "2026-12-08",
+   "until": "",
+   "source": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_00PM.pdf",
+   "note": "Floor: lumbar disc herniation, out since 29 Oct; Grizzlies 16 Nov: week-to-week, no timetable (Yahoo 16 Nov; Heavy 29 Nov still week-to-week). The floor from the 16 Nov note (23 Nov) has passed, so 7 days after the latest out listing: Out Tue 1 Dec @PHI (NBA injury report 1 Dec 8:00 PM ET). Not a clearance. Replaces ESPN's 12 Dec."
+  },
+  {
+   "player": "Kon Knueppel",
+   "kind": "return",
+   "value": "2026-12-07",
+   "until": "",
+   "source": "https://www.yardbarker.com/nba/articles/hornets_announce_hamstring_injuries_for_kon_knueppel_dennis_schroder/s1_13132_44534366",
+   "note": "Left hamstring strain (re-aggravated 4 Nov); Hornets 8 Nov: re-evaluated in four weeks (about 6 Dec); day after. Floor, not a clearance. Out Wed 2 Dec @BOS (NBA injury report 2 Dec 2:15 AM ET); no new timeline (Roundtable 1 Dec). CHA's next game Mon 7 Dec @TOR. Replaces ESPN's 12 Dec."
+  }
+ ],
+ "reports": [
+  {
+   "kind": "matchup",
+   "file": "20261203-matchup8.md",
+   "title": "Matchup 8: Come-in Cider vs Cream Abdul-Yammar",
+   "generated": "2026-12-03T01:09:00+00:00",
+   "versions": []
+  }
+ ],
+ "matchup": {
+  "title": "Matchup 8: Come-in Cider vs Cream Abdul-Yammar",
+  "score": null,
+  "adds": {
+   "used": 0,
+   "limit": 4,
+   "left": 4
+  },
+  "projection": [
+   1277,
+   995
+  ],
+  "moves": [
+   {
+    "day": "Sun 13 Dec",
+    "drop": "De'Anthony Melton",
+    "add": "Norman Powell",
+    "team": "CHI",
+    "by_et": "",
+    "by_mel": "Mon 14 10:00AM",
+    "drop_after": {
+     "day": "Sat 12 Dec",
+     "opp": null,
+     "tip_mel": "Sun 13 12:00PM"
+    },
+    "add_before": {
+     "day": "Sun 13 Dec",
+     "opp": null,
+     "tip_mel": "Mon 14 10:00AM"
+    },
+    "lock_mel": "Mon 14 07:00AM"
+   },
+   {
+    "day": "Sun 13 Dec",
+    "drop": "Charles Bassey",
+    "add": "Isaiah Joe",
+    "team": "DET",
+    "by_et": "",
+    "by_mel": "Mon 14 09:00AM",
+    "drop_after": {
+     "day": "Sat 12 Dec",
+     "opp": null,
+     "tip_mel": "Sun 13 12:00PM"
+    },
+    "add_before": {
+     "day": "Sun 13 Dec",
+     "opp": null,
+     "tip_mel": "Mon 14 09:00AM"
+    },
+    "lock_mel": "Mon 14 07:00AM"
+   }
+  ],
+  "best": {
+   "adds": 2,
+   "gain": "+63.9"
+  },
+  "holding": null,
+  "plan_title": "Plan",
+  "plan_md": "\n**Command:** `python council/matchup.py --next --allow-live --beam 30 --min-minutes 16 --swap \"Jalen Duren=Kawhi Leonard\" \"Paul George=Matas Buzelis\" \"Rui Hachimura=Charles Bassey\" \"Dominick Barlow=De'Anthony Melton\" --preload --rotate \"De'Anthony Melton@2026-12-07\" \"Matas Buzelis@2026-12-07\" \"Charles Bassey@2026-12-07\"`.\n\n**This week (matchup 7) is lost.** Its **3 leftover adds** (Adds line, 2 Dec run: 4 used of 7) pre-load next week's roster. An add made before Sun 6's lock (Mon 7 7:30 AM Melbourne) counts against matchup 7, so all **4** of next week's adds stay for streaming (`--preload`, Adds line above).\n\n**The fourth move costs nothing.** Kawhi Leonard comes off IR and Jalen Duren goes into it. Both are listed OUT, so both are IR-eligible, and the swap needs no add and no drop. Make it now: once ESPN lifts Kawhi's OUT tag, he becomes ineligible for the IR slot, and ESPN blocks every add until he leaves it.\n\n**`--min-minutes 16`** leaves out Ousmane Dieng (15.2 min). The default run built two of its plans on him. His L7 of 50.0 rests on 2 games (small sample), both played while Jaime Jaquez Jr. and Myles Turner were out. The note in `council/notes.csv` gives the detail: 57 FP in 28 min and 43 FP in 31 min with Jaquez out, after 7.7 FP in about 12 min over his previous 10 games. Jaquez is playing, so the note is not in force.\n\n**Why Melton is the third pre-load.** Each run uses the same command with a different third swap. 2 or 4 adds is what the 4 adds next week buy:\n\n| Third leftover add | Keep (0 adds next week) | 2 adds next week | 4 adds next week |\n|---|---:|---:|---:|\n| **Barlow \u2192 De'Anthony Melton** | **1277** | **1341** | **1373** |\n| Barlow \u2192 Derik Queen | 1280 | \u2014 | 1347 (best is 3 adds) |\n| Barlow \u2192 Kelly Oubre Jr. | 1279 | \u2014 | 1346 (best is 3 adds) |\n| Barlow \u2192 Tre Jones | 1279 | \u2014 | 1346 (best is 3 adds) |\n| Keep Barlow (add unused) | 1251 | 1315 | 1347 |\n\n- **Melton is the only option that fits both open days.** He plays Mon 7 and Sat 12, the days with open slots (Thu 10 is overfull). Queen, Oubre and Jones play Mon/Thu/Sun, so their third game lands on the overfull Thursday.\n- **His risk is Curry's return.** Curry targets Mon 7, and Melton starts only until then. His break-even is **16.9**, so even a bench role keeps him worth the slot.\n- **Without Kawhi** (the same command without the Kawhi swap), the rotation picks the same moves at every add count.\n\n**Plan line:** 2 adds. These are the Sun 13 moves; the other 2 adds stay in reserve. The rotation's 4-add plan is the *Most points* row.\n\n### Calendar\n\nPre-loads sit in the column of their deadline, this week's last lock. Each later move sits in the column of the US day its added player first counts. The deadline is that day's first NBA tip-off (Melbourne).\n\n| Plan | Thu 3 \u00b7 adds by Fri 4 11:30 AM | Fri 4 \u00b7 by Sat 5 11:00 AM | Sat 5 \u00b7 by Sun 6 11:30 AM | Sun 6 \u00b7 by Mon 7 7:30 AM | Mon 7 \u00b7 by Tue 8 11:00 AM | Thu 10 \u00b7 by Fri 11 11:00 AM | Sat 12 \u00b7 by Sun 13 9:00 AM | Sun 13 \u00b7 by Mon 14 7:00 AM | Lineup | Final |\n|---|---|---|---|---|---|---|---|---|---:|---|\n| **Recommended: 3 pre-loads, 2 adds next week, 2 in reserve** | Drop George after his game vs CHA (Wed 2) \u2192 add Buzelis; move Duren to IR, Kawhi to the bench (no add) | \u2014 | \u2014 | Drop Hachimura after his game vs MIN (Wed 2) \u2192 add Bassey; drop Barlow after his game @ATL \u2192 add Melton | \u2014 | \u2014 | \u2014 | Drop Melton after his game @CLE \u2192 add Powell; drop Bassey after his game @CLE \u2192 add Joe | 1341 | about 1,341\u2013995 |\n| Most points: 3 pre-loads, 4 adds next week | Drop George after his game vs CHA (Wed 2) \u2192 add Buzelis; move Duren to IR, Kawhi to the bench (no add) | \u2014 | \u2014 | Drop Hachimura after his game vs MIN (Wed 2) \u2192 add Bassey; drop Barlow after his game @ATL \u2192 add Melton | \u2014 | Drop Buzelis after his game vs BKN \u2192 add Jackson Jr. | \u2014 | Drop Melton after his game @CLE \u2192 add Queen; drop Jackson Jr. after his game vs DEN \u2192 add Powell; drop Bassey after his game @CLE \u2192 add Joe | 1373 | about 1,373\u2013995 |\n| Keep Barlow (third add unused) | Drop George after his game vs CHA (Wed 2) \u2192 add Buzelis; move Duren to IR, Kawhi to the bench (no add) | \u2014 | \u2014 | Drop Hachimura after his game vs MIN (Wed 2) \u2192 add Bassey | \u2014 | \u2014 | \u2014 | Drop Barlow after his game vs ORL \u2192 add Powell; drop Bassey after his game @CLE \u2192 add Joe | 1315 | about 1,315\u2013995 |\n| Pre-loads only, no adds next week | Drop George after his game vs CHA (Wed 2) \u2192 add Buzelis; move Duren to IR, Kawhi to the bench (no add) | \u2014 | \u2014 | Drop Hachimura after his game vs MIN (Wed 2) \u2192 add Bassey; drop Barlow after his game @ATL \u2192 add Melton | \u2014 | \u2014 | \u2014 | \u2014 | 1277 | about 1,277\u2013995 |\n\n### Steps for the recommended plan\n\n1. **Now:** drop **Paul George** after his game against **CHA** (tips Thu 3 11:30 AM Melbourne; it ends about 1:45 PM). Then add **Matas Buzelis** before **Fri 4 11:30 AM**, so he also gets Thursday's game vs CLE.\n   - Buzelis has the most competition among the three: 69% owned across ESPN.\n   - George: season 36.6, L7 10.3 (3) (this includes tonight's game while it was live), L15 27.2 (6), L30 32.8 (12), projected 38.5, rate 24.5. He plays only Sun 13 next week.\n   - Buzelis: season 27.4, L7 36.7 (3), L15 34.6 (7), L30 29.9 (14), projected 32.5, rate 33.3. He plays Mon, Thu and Sun.\n2. **Now:** move **Jalen Duren** to IR and **Kawhi Leonard** to the bench. This needs no add and no drop.\n   - Kawhi: season 40.0 (2 games), small sample; no L7, L15 or L30; projected 45.8; rate 43.3 \u2020.\n3. **By Mon 7 7:30 AM** (Sun 6's lock): drop **Rui Hachimura** after his game against **MIN** (tips Thu 3 2:30 PM Melbourne), then add **Charles Bassey** before **Mon 7 7:30 AM**.\n   - Make it on Sunday, Melbourne time, after Saturday's Warriors news. Golden State plays nothing before Mon 7, and Bassey is 5% owned.\n   - Hachimura's game @MIN on Sun 6 tips after the lock, so it goes with him. This week is lost.\n   - Hachimura: season 27.6, L7 36.0 (4), L15 35.5 (8), L30 30.6 (13), projected 24.0, rate 32.7.\n   - Bassey: season 23.8, L7 26.0 (4), L15 31.6 (7), L30 27.1 (14), projected 14.5. His role rate is 33.6 \u2021 (rate 26.9).\n4. **By Mon 7 7:30 AM:** drop **Dominick Barlow** after his game against **ATL** (tips Sat 5 11:00 AM Melbourne), then add **De'Anthony Melton** before **Mon 7 7:30 AM**.\n   - Barlow: season 32.0, L7 38.0 (3), L15 32.0 (5), L30 32.0 (5), no projection, rate 33.3.\n   - Melton: season 25.1, L7 36.8 (4), L15 28.7 (7), L30 23.5 (14), projected 24.0, rate 29.6.\n5. **Lineups next week:**\n   - **Mon 7:** 9 of ours play, 1 slot open. Start everyone.\n   - **Thu 10:** overfull (12 play). The rotation's lineup sits **Coby White** and **Melton**.\n   - **Sat 12:** 7 play, 3 open.\n   - **Sun 13:** 6 play, 4 open.\n6. **Sun 13** (by Mon 14 7:00 AM):\n   - Drop **Melton** after his game against **CLE** (tips Sun 13 12:00 PM Melbourne), then add **Norman Powell**.\n   - Drop **Bassey** after the same game @CLE, then add **Isaiah Joe**.\n   - Re-run `--rotate` on Sat 12 first. Joe's minutes last only until Cunningham returns, and Powell has not played since 20 Nov. If either is wrong for Sunday, take the next name in **Best streamer each day** (Derik Queen, Caleb Wilson).\n7. **Reserve:** keep the other 2 adds for injury news on our Mon/Thu/Sun core (Barnes, Kawhi).\n   - The only Thursday add, Buzelis \u2192 Jaren Jackson Jr., waits on Utah. Jackson's torn MCL is re-evaluated about 8 Dec, \"a floor, not a clearance\".\n   - Make that move only if he has played before Thu 10's lock: drop **Buzelis** after his game against **BKN** (tips Tue 8 12:00 PM Melbourne), then add **Jackson Jr.** before **Fri 11 11:00 AM**.\n\n### Where it leaves us\n\n**About 1,341 to 995** with the recommended plan (1,373 with all 4 adds). We play 9 on Mon 7 to their 3. These figures come from a run made while Wednesday's games were live; re-run after they end.\n\nSwing factors:\n\n- **Kawhi Leonard** (TOR, left knee swelling): no timetable reported. His coach expects live-contact clearance this week ([Heavy, 1 Dec](https://heavy.com/sports/nba/toronto-raptors/kawhi-leonard-return-raptors-update/)). *ESPN est. 7 Dec*, which is optimistic. He is worth 99.1 to our week (*Adds this week*), and the moves are the same without him.\n- **Scottie Barnes** (TOR, right elbow contusion): no timetable reported ([NBC Sports, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/scottie-barnes-elbow-downgraded-to-out-wednesday)). *ESPN est. 7 Dec*. He is our biggest piece (148.3).\n- **Stephen Curry** (GS, right oblique): targeting Mon 7 @NO, with Thu 10 as the fallback ([Yahoo/USA Today, 2 Dec](https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html)). *ESPN est. 7 Dec*. His return ends Melton's start.\n- **Cade Cunningham** (DET, right knee tendinopathy): no timetable reported ([Yahoo, 2 Dec](https://sports.yahoo.com/nba/breaking-news/article/pistons-jalen-duren-injures-ankle-during-hamstring-rehab-cade-cunningham-knee-to-miss-another-game-200904135.html)). *ESPN est. 5 Dec*. His return adds his Sun 13 game and cuts Joe's.\n- **Jalen Duren** (DET, left ankle sprain on top of his hamstring): re-evaluated in a week, about 9 Dec ([NBA.com, 2 Dec](https://www.nba.com/news/jalen-duren-suffers-ankle-sprain)). *ESPN est. 13 Dec*. If he plays Sun 13, activate him in place of a streamer whose last game was Sat 12. That move is free.\n- **NBA Cup:** semifinals Tue 8 and/or Wed 9, final Fri 11 in Indianapolis ([NBA.com](https://www.nba.com/news/2026-27-nba-regular-season-schedule)).\n  - A Detroit win over Boston on Sat 5 gives Cunningham an extra game.\n  - Wins for San Antonio and Philadelphia give Wembanyama and LeBron James one each for Cream.\n  - The rosters' grids show only games ESPN has scheduled.\n",
+  "swaps": [
+   "Jalen Duren \u2192 Kawhi Leonard",
+   "Paul George \u2192 Matas Buzelis",
+   "Rui Hachimura \u2192 Charles Bassey",
+   "Dominick Barlow \u2192 De'Anthony Melton"
+  ]
+ },
+ "files": [
+  "20261203-matchup8.md"
+ ]
+}
