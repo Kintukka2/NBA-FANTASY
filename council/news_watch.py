@@ -31,6 +31,9 @@ council/news_overrides.csv holds what the research confirmed, one row each:
   sit     value YYYY-MM-DD: a day he will not play (rest, suspension, personal).
   role    value minutes: his expected minutes. The plans use his role rate.
           'until' (YYYY-MM-DD) is required: re-check the role by then.
+  team    value ESPN team abbreviation (NO): a traded player's new team, while
+          ESPN's fantasy feed still lists the old one. The matchup plans use the
+          new team's schedule. 'until' is required.
 A row stops applying once its date (or 'until') has passed. The matchup plans
 read the file; this report lists what is in force and what has expired.
 
@@ -140,17 +143,20 @@ def load_overrides(today, path=OVERRIDES):
             day = dt.date.fromisoformat(row["value"]) if kind in ("return", "sit") else None
             if kind == "role":
                 float(row["value"])
+            if kind == "team" and not re.fullmatch(r"[A-Za-z]{2,4}", row["value"]):
+                raise ValueError
         except ValueError:
             sys.exit(f"news_overrides.csv: bad row {row}")
-        if kind not in ("return", "sit", "role") or (kind == "role" and not last):
-            sys.exit(f"news_overrides.csv: bad row {row} (kind is return, sit or role; role needs 'until')")
+        if kind not in ("return", "sit", "role", "team") or (kind in ("role", "team") and not last):
+            sys.exit(f"news_overrides.csv: bad row {row} (kind is return, sit, role or team; role and team need 'until')")
         gone = (kind == "return" and day <= today) or (kind == "sit" and day < today) or (last and last < today)
         (old if gone else live).append(dict(row, kind=kind))
     return live, old
 
 
 def overrides(today, path=OVERRIDES):
-    """{player name, lower case: {'return': date, 'sit': {dates}, 'role': minutes, 'rows': [...]}} in force."""
+    """{player name, lower case: {'return': date, 'sit': {dates}, 'role': minutes, 'team': 'NO', 'rows': [...]}} in force.
+    A 'team' row moves a traded player to his new NBA team (ESPN abbreviation) while ESPN's fantasy feed lags."""
     out = {}
     for row in load_overrides(today, path)[0]:
         o = out.setdefault(row["player"].lower(), {"sit": set(), "rows": []})
@@ -159,6 +165,8 @@ def overrides(today, path=OVERRIDES):
             o["return"] = max(o.get("return", dt.date.min), dt.date.fromisoformat(row["value"]))
         elif row["kind"] == "sit":
             o["sit"].add(dt.date.fromisoformat(row["value"]))
+        elif row["kind"] == "team":
+            o["team"] = row["value"].upper()
         else:
             o["role"] = float(row["value"])
     return out
