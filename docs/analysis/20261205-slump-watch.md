@@ -42,11 +42,28 @@
   - Projected: 35.5 min, 18.5 pts, 6.6-14.5 FG, 3.4-4.4 FT, 9.2 reb, 9.6 ast, 1.2 stl, 0.6 blk, 3.8 TO
 - **Near the line:** Dejounte Murray −8.5 (#7, efficiency, L7 —), Austin Reaves −6.8 (#4, efficiency, L7 29.3), Desmond Bane −5.3 (#9, efficiency, L7 29.3).
 
+#### Notes
+
+- **LaMelo Ball** (MIN, Cream Abdul-Yammar):
+  - **Why he is short:** early foul trouble cut his minutes. He had 30 fouls in his first 7 games, the most in the NBA, and fouled out after 20 minutes vs SA ([Zone Coverage, 1 Nov](https://zonecoverage.com/2026/timberwolves/lamelo-ball-must-stop-fouling-even-if-he-becomes-a-worse-defender/)).
+  - **Injury:** left ankle sprain from 25 Nov @OKC, 4 straight games missed. Terrence Shannon Jr. starts in his place, and Bones Hyland's role has grown ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/lamelo-ball-ankle-out-wednesday-vs-clippers)).
+  - **Timeline:** Finch calls him day-to-day, with Sun 6 vs LAC his next chance ([FanDuel, 3 Dec](https://www.fanduel.com/research/nba/player-news/injuries/lamelo-ball-dtd-december-6-2026-against-clippers-ankle)). No timetable reported; *ESPN est.* 6 Dec. Sources disagree for Sunday: HoopsNightly lists him out ([HoopsNightly, 5 Dec](https://hoopsnightly.com/games/2026-12-06-lac-at-min)).
+- **Josh Giddey** (CHI, Cream Abdul-Yammar):
+  - **Why he is short:** no minutes limit has been reported. New coach Tiago Splitter has benched him in some fourth quarters, and he is shooting 41.3 / 27.1 / 63.9. Giddey called his first 20 games the worst stretch of his career and blamed his confidence ([Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/bulls-guard-josh-giddey-announces-102641296.html)).
+  - **L7** (2 games, small sample): he missed 28 Nov with right ankle soreness and was cleared on 1 Dec ([CBS/RotoWire, 1 Dec](https://www.cbssports.com/fantasy/basketball/news/bulls-josh-giddey-cleared-to-play-tuesday/)). He played 26 minutes on 3 Dec vs CLE. He is healthy.
+- **Near the line, injured:**
+  - **Dejounte Murray:** likely debuts for PHX Thu 10 vs OKC ([Arizona Sports, 4 Dec](https://arizonasports.com/nba/phoenix-suns/dejounte-murray-suns-debut-hold)); *ESPN est.* 6 Dec.
+
 ### Come-in Cider (us): 0
 
 No one flagged.
 
 - **Near the line:** Jalen Duren −8.7 (#5, minutes, L7 —), Scoot Henderson −8.7 (#13, efficiency, L7 34.3), Kawhi Leonard −5.8 (#2, minutes, L7 —), Coby White −5.7 (#10, minutes, L7 50.0), Matas Buzelis −5.2 (#11, efficiency, L7 35.3).
+
+- **Our injured players near the line:**
+  - **Jalen Duren:** sprained his left ankle on 30 Nov in a G League workout while rehabbing his hamstring. He is to be re-evaluated in a week, about 9 Dec ([NBA.com, 2 Dec](https://www.nba.com/news/jalen-duren-suffers-ankle-sprain)). *ESPN est.* 13 Dec.
+  - **Kawhi Leonard:** cleared for live contact and scrimmaging. TSN calls Mon 14 @CHA a realistic return ([TSN, 1 Dec](https://www.tsn.ca/nba/article/raptors-leonard-expected-to-be-cleared-for-live-contact-this-week/); [Heavy, 4 Dec](https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-return-date-update/)). *ESPN est.* 13 Dec. Override: back 14 Dec.
+- **Scoot Henderson's** gap is efficiency, but his L7 is 34.3 (3 games) while Lillard is out. Lillard has no timetable reported (*ESPN est.* 12 Dec); see the news watch.
 
 ### Dr White Slong: 0
 
@@ -105,6 +122,27 @@ Players with 2+ games in the last 7 days whose L7 FP/g tells a different story f
 - **Flagged, but within 10 of projection over the last 7 days:** none.
 - **Not flagged, but 10+ under projection over the last 7 days:** Paul George (Come-in Cider (us), L7 25.0 in 2 vs projected 38.5, L7 gap −13.5, season gap −0.3), Brandon Miller (Matt Wright's Foxies, L7 15.7 in 3 vs projected 37.4, L7 gap −21.7, season gap −8.6), Ty Jerome (Melbourne poopoo, L7 23.7 in 3 vs projected 43.5, L7 gap −19.9, season gap −6.7), Alex Sarr (Team Nic Kerr, L7 17.0 in 3 vs projected 36.6, L7 gap −19.6, season gap −8.8), Kyrie Irving (Snow Time Lakers, L7 29.7 in 3 vs projected 44.2, L7 gap −14.5, season gap −6.0), Austin Reaves (Cream Abdul-Yammar, L7 29.3 in 3 vs projected 43.3, L7 gap −14.0, season gap −6.8), Domantas Sabonis (Team Nic Kerr, L7 33.0 in 3 vs projected 46.7, L7 gap −13.7, season gap −3.4), Jalen Brunson (Melbourne poopoo, L7 32.3 in 3 vs projected 43.8, L7 gap −11.5, season gap −4.2), Kevin Durant (Lauri Birds, L7 31.7 in 3 vs projected 42.9, L7 gap −11.2, season gap −7.1), Ja Morant (Dr White Slong, L7 26.7 in 3 vs projected 37.5, L7 gap −10.9, season gap −6.8).
 
+### Notes
+
+- **Paul George** (BOS, us; L7 25.0, 2 games, small sample): this is a rest day, not an injury.
+  - He sat 30 Nov vs DAL as a "one-game respite" ([CBS/RotoWire, 1 Dec](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-cleared-from-injury-report/)).
+  - On 2 Dec he scored 21 on 8-18 shooting but had only 1 rebound in 33 minutes ([CBS, 2 Dec](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-leads-boston-with-21-points/)).
+  - No Celtic carries an injury designation for tonight @DET, and he is in the projected starting five ([Sports Mole, 4 Dec](https://www.sportsmole.co.uk/basketball/boston-celtics/preview/boston-celtics-vs-detroit-pistons-player-props-injury-report-and-prediction--nba-cup_610527.html)).
+  - His season gap is −0.3.
+- **Brandon Miller** (CHA): a shooting slump, with his minutes intact.
+  - He went 1-14 vs BKN on 28 Nov ([NBC, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/brandon-miller-has-brutal-shooting-night-vs-nets)), then 5-18 in 35 minutes @BOS on 2 Dec. He is shooting 33.9% over his last 11 games ([CBS, 2 Dec](https://www.cbssports.com/fantasy/basketball/news/hornets-brandon-miller-another-rough-shooting-night/)).
+  - He played through a right knee bone bruise around 20 Nov, and no injury is listed now.
+- **Ty Jerome** (MEM): his shooting has suffered since a right hip impingement (back 21 Nov). He went 16-47 over 3 games, then scored 17 on 7-14 @DET on 2 Dec ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/ty-jerome-leads-grizzlies-with-17-points-wednesday)). He says opponents are using new coverages on him ([Yahoo, 5 Dec](https://sports.yahoo.com/nba/articles/grizzlies-ty-jerome-sees-coverages-043947672.html)).
+- **Alex Sarr** (WSH): his role shrank under Keefe, a "soft benching" of 20–26 minutes ([Wiz of Awes, 26 Nov](https://wizofawes.com/alex-sarrs-disappointing-start-forced-soft-benching-wizards)). Keefe was fired on 28 Nov, and Adam Caporn is the interim coach ([ESPN, 28 Nov](https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say)). Sarr had 4 points in 29 minutes on 3 Dec ([Fox Sports](https://www.foxsports.com/nba/alex-sarr-player)).
+- **Kyrie Irving** (DAL):
+  - **Shooting:** he has shot 20% or worse from three in 4 straight games, and Cooper Flagg's bigger role limits his scoring ([CBS, 3 Dec](https://www.cbssports.com/fantasy/basketball/news/mavericks-kyrie-irving-inefficient-shooting-effort/)).
+  - **Injury:** after diving into the stands on 4 Dec, Dusty May said it is "probably a back contusion" ([Yahoo, 5 Dec](https://sports.yahoo.com/nba/articles/kyrie-irving-joins-mavericks-growing-120000969.html)). No timetable reported. He is not on ESPN's injury list, so there is no *ESPN est.* Dallas has five days off.
+- **Austin Reaves** (LAL, Cream Abdul-Yammar): his shooting has slipped since a bruised left heel. He returned 27 Nov with no minutes limit ([The Big Lead, 27 Nov](https://www.thebiglead.com/lakers-announce-plan-austin-reaves-return-injury/)), and is 5-19 from three over his last 2 games ([RotoWire, 2 Dec](https://www.rotowire.com/basketball/headlines/austin-reaves-news-chips-in-19-points-vs-nola-542177)).
+- **Domantas Sabonis** (SAC): his minutes are steady at 31–33, and the gap is efficiency: 6 turnovers vs PHX on 2 Dec ([CBS, 3 Dec](https://www.cbssports.com/fantasy/basketball/news/kings-domantas-sabonis-double-double-marred-by-six-turnovers/)). Christie was fired on 3 Dec, and Mike Woodson is the interim coach ([Fox/AP, 3 Dec](https://www.foxsports.com/articles/nba/kings-fire-coach-doug-christie-after-a-219-start-name-mike-woodson-as-interim-coach)).
+- **Jalen Brunson** (NY): he shot 6-18 @MIL on 2 Dec and has no free-throw attempts in 2 straight games ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/jalen-brunson-goes-cold-finishes-with-13-points)). Towns is day-to-day (right Achilles soreness; no timetable reported; *ESPN est.* 6 Dec) ([Hoops Rumors, 3 Dec](https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html)).
+- **Kevin Durant** (HOU): he is taking a career-low 13.1 shots a game, and only 6 vs LAL on 30 Nov ([Hoops Rumors, 1 Dec](https://www.hoopsrumors.com/2026/12/rockets-notes-durant-thompson-smart-kalinic.html)). He bounced back with 23/9/6 on 1 Dec ([Yahoo, 2 Dec](https://sports.yahoo.com/nba/articles/kevin-durant-seizes-larger-role-175647399.html)).
+- **Ja Morant** (POR): his minutes are managed after a Grade 2 hamstring strain. There is "no hard minutes limit", but the team will "not overextend him" ([Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/ja-morant-start-won-t-213956472.html)). He played 28, 29 and 26 minutes ([CBS, 4 Dec](https://www.cbssports.com/fantasy/basketball/news/trail-blazers-ja-morant-underwhelming-performance-thursday/)).
+
 ## Under 2026, not under projection
 
 10+ under last season's average, but within 10 of projection.
@@ -123,3 +161,38 @@ None.
 
 - ESPN fantasy API, league 423671879: `mRoster`, `mTeam`, `mSettings`, `mStatus` and `mPendingTransactions` views, read 2026-12-05 18:39 UTC.
 - ESPN NBA scoreboard and box scores (`site.api.espn.com`) for the live-game guard and the box-score check.
+
+**Research (checked Sat 5 Dec 2026, US time):**
+
+- [Zone Coverage, 1 Nov](https://zonecoverage.com/2026/timberwolves/lamelo-ball-must-stop-fouling-even-if-he-becomes-a-worse-defender/)
+- [NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/lamelo-ball-ankle-out-wednesday-vs-clippers)
+- [FanDuel, 3 Dec](https://www.fanduel.com/research/nba/player-news/injuries/lamelo-ball-dtd-december-6-2026-against-clippers-ankle)
+- [HoopsNightly, 5 Dec](https://hoopsnightly.com/games/2026-12-06-lac-at-min)
+- [Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/bulls-guard-josh-giddey-announces-102641296.html)
+- [CBS/RotoWire, 1 Dec](https://www.cbssports.com/fantasy/basketball/news/bulls-josh-giddey-cleared-to-play-tuesday/)
+- [Arizona Sports, 4 Dec](https://arizonasports.com/nba/phoenix-suns/dejounte-murray-suns-debut-hold)
+- [NBA.com, 2 Dec](https://www.nba.com/news/jalen-duren-suffers-ankle-sprain)
+- [TSN, 1 Dec](https://www.tsn.ca/nba/article/raptors-leonard-expected-to-be-cleared-for-live-contact-this-week/)
+- [Heavy, 4 Dec](https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-return-date-update/)
+- [CBS/RotoWire, 1 Dec](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-cleared-from-injury-report/)
+- [CBS, 2 Dec](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-leads-boston-with-21-points/)
+- [Sports Mole, 4 Dec](https://www.sportsmole.co.uk/basketball/boston-celtics/preview/boston-celtics-vs-detroit-pistons-player-props-injury-report-and-prediction--nba-cup_610527.html)
+- [NBC, 28 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/brandon-miller-has-brutal-shooting-night-vs-nets)
+- [CBS, 2 Dec](https://www.cbssports.com/fantasy/basketball/news/hornets-brandon-miller-another-rough-shooting-night/)
+- [NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/ty-jerome-leads-grizzlies-with-17-points-wednesday)
+- [Yahoo, 5 Dec](https://sports.yahoo.com/nba/articles/grizzlies-ty-jerome-sees-coverages-043947672.html)
+- [Wiz of Awes, 26 Nov](https://wizofawes.com/alex-sarrs-disappointing-start-forced-soft-benching-wizards)
+- [ESPN, 28 Nov](https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say)
+- [Fox Sports](https://www.foxsports.com/nba/alex-sarr-player)
+- [CBS, 3 Dec](https://www.cbssports.com/fantasy/basketball/news/mavericks-kyrie-irving-inefficient-shooting-effort/)
+- [Yahoo, 5 Dec](https://sports.yahoo.com/nba/articles/kyrie-irving-joins-mavericks-growing-120000969.html)
+- [The Big Lead, 27 Nov](https://www.thebiglead.com/lakers-announce-plan-austin-reaves-return-injury/)
+- [RotoWire, 2 Dec](https://www.rotowire.com/basketball/headlines/austin-reaves-news-chips-in-19-points-vs-nola-542177)
+- [CBS, 3 Dec](https://www.cbssports.com/fantasy/basketball/news/kings-domantas-sabonis-double-double-marred-by-six-turnovers/)
+- [Fox/AP, 3 Dec](https://www.foxsports.com/articles/nba/kings-fire-coach-doug-christie-after-a-219-start-name-mike-woodson-as-interim-coach)
+- [NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/jalen-brunson-goes-cold-finishes-with-13-points)
+- [Hoops Rumors, 3 Dec](https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html)
+- [Hoops Rumors, 1 Dec](https://www.hoopsrumors.com/2026/12/rockets-notes-durant-thompson-smart-kalinic.html)
+- [Yahoo, 2 Dec](https://sports.yahoo.com/nba/articles/kevin-durant-seizes-larger-role-175647399.html)
+- [Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/ja-morant-start-won-t-213956472.html)
+- [CBS, 4 Dec](https://www.cbssports.com/fantasy/basketball/news/trail-blazers-ja-morant-underwhelming-performance-thursday/)

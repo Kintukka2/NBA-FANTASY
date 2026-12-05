@@ -10,6 +10,41 @@
 - **Games** is games left this week (30 Nov–06 Dec) / next week (07 Dec–13 Dec).
 - **ESPN est.** is ESPN's estimated return. The skill adds the reported timeline beside it.
 
+## Shortlist
+
+**This week (vs Dr White Slong) is lost:** 649 to 901, projected 840 to 1179, with 1 add left (`matchup.py`, 5 Dec 18:49 UTC). That add goes to next week as a pre-load. Next week's plan is in `20261205-matchup8.md`, with each NBA Cup semifinal priced by `--game`.
+
+- **Pre-load:** drop Scoot Henderson after his game vs MEM tonight (tips Sun 6 2:00 PM Melbourne), then add **Charles Bassey** (GS) before **Mon 7 7:30 AM** Melbourne.
+  - Bassey's start comes from the Warriors' injuries. Curry (*ESPN est.* 7 Dec) is targeting Mon 7, and a guard's return doesn't cost Bassey centre minutes. Butler is out until mid or late January (*ESPN est.* 2 Jan). Porzingis has no timetable reported (*ESPN est.* 2 Jan).
+  - Form: season 24.1 (19) · L7 32.5 (2, small sample) · L15 31.0 (5) · L30 26.9 (13) · projected 14.5 · rate 28.9, role rate 33.6 ‡.
+- **Tue 8 (semifinal day), injury-driven:**
+  - **Toumani Camara** (POR) if POR beats MEM tonight. His minutes rose from 30.7 to 35.0 while Lillard is out (no timetable reported; *ESPN est.* 12 Dec).
+  - **Julian Champagnie** (SA) if MEM wins.
+- **Thu 10: Rudy Gobert** (MIN), only once he has played. He has right foot soreness: day-to-day, no timetable reported, *ESPN est.* 6 Dec.
+- **Sun 13: Derik Queen** (NO).
+- **Also worth a look:**
+  - **Buddy Hield** starts until Powell returns, possibly Thu 10 (*ESPN est.* 10 Dec).
+  - **Jakob Poeltl** is the starting centre while Jackson-Davis is in a boot (no timetable reported; *ESPN est.* 7 Dec).
+  - **Daniel Gafford** has the hottest role (Lively: no timetable reported; *ESPN est.* 14 Dec), but Dallas has **no game next week**.
+- **Not now:**
+  - **Bones Hyland, Terrence Shannon Jr. and Joan Beringer:** their roles end when LaMelo Ball and Gobert return, both possibly Sun 6.
+  - **Allen Graves:** his start ends when RJ Barrett returns, possibly Mon 7.
+  - **Bryce McGowens:** Herbert Jones and Jalen Green are both day-to-day.
+
+## Since the last Injury Watch (2 Dec)
+
+- **Our moves:** Barlow → Scoot Henderson (3 Dec, recorded by `espn_sync.py`). The sync today found no new move.
+- **Kawhi Leonard:** cleared for live contact. ESPN moved its estimate to 13 Dec. TSN says Mon 14 @CHA is realistic, and our override is back 14 Dec.
+- **Cade Cunningham:** ruled out tonight's quarterfinal, his 6th straight game missed. Still no timetable reported.
+- **Jalen Duren:** ankle sprain, re-evaluated about 9 Dec.
+- **Trade:** Dejounte Murray (now PHX, Cream's) is likely to debut Thu 10. Jalen Green (now NO) is questionable Mon 7 with illness.
+- **New injuries:**
+  - Trayce Jackson-Davis (ankle, boot).
+  - Ajay Mitchell (hip, out Sun 6).
+  - Kyrie Irving (back contusion; not on ESPN's injury list).
+  - Quenton Jackson (Jones fracture, out 10–12 weeks).
+- **Back or near:** Curry (target Mon 7), Ingram (expected Sun 6), Hachimura (day-to-day), RJ Barrett (possibly Mon 7).
+
 ## Pickups for us
 
 Free agents and waiver players getting 18+ minutes and 20+ FP/g since an absence opened their role, best first. Waiver players clear in 24 hours. *Also out* names short-term absences in the same games, which inflate the gain until those players return. **†** marks FP/g without the absentees that rests on 1 or 2 games (small sample).
@@ -60,6 +95,39 @@ Our five lowest current FP/g: Scoot Henderson 16.7 (L7 34.3), Coby White 27.2 (L
 | **Adem Bona** | PHI | Dean Wade (12 Dec), Jaylen Brown (12 Dec) | 5 | 18.2 | +9.2 | **20.6** | 15.1 | 24.5 (4) | 18.9 (7) | 18.9 (7) | Free agent | 1% | 0 / 1 |
 | **Emanuel Sharp** | SAC | Zach LaVine (16 Dec), Ben Simmons (01 Oct) | 5 | 23.0 | +11.0 | **20.0** | 11.9 | 22.3 (3) | 13.3 (7) | 13.1 (13) | Free agent | 0% | 1 / 2 |
 
+### Notes
+
+- **Joan Beringer, Bones Hyland, Terrence Shannon Jr.** (MIN): their minutes come from the injured backcourt and centre.
+  - **Rudy Gobert** (right foot): day-to-day for Sun 6 vs LAC, no timetable reported ([HoopsNightly, 5 Dec](https://hoopsnightly.com/games/2026-12-06-lac-at-min)). *ESPN est.* 6 Dec. Beringer's start on 2 Dec was a one-off for him ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers)).
+  - **LaMelo Ball** (left ankle): 4 straight games missed. Finch says the team is "hopeful he is close" ([Heavy, 2 Dec](https://heavy.com/sports/nba/minnesota-timberwolves/lamelo-injury-return-timberwolves-clippers/)). No timetable reported; *ESPN est.* 6 Dec. Shannon has started for him at 29–30 minutes, and RotoWire calls him a stream "until Ball returns" ([CBS, 3 Dec](https://www.cbssports.com/fantasy/basketball/news/timberwolves-terrence-shannon-scores-21-on-seven-shots/)).
+  - **Anthony Edwards** (knee debridement): Krawczynski says "into January" ([Heavy, 24 Nov](https://heavy.com/sports/nba/minnesota-timberwolves/anthony-edwards-concerning-return-timeline-update/)). *ESPN est.* 21 Dec, which looks early.
+  - **Donte DiVincenzo** (Achilles): targeting January ([Basketnews, 24 Nov](https://basketnews.com/news-260150-donte-divincenzo-return-timeline-revealed-in-massive-timberwolves-update.html)). *ESPN est.* 3 Jan.
+  - Each of the three is 1 game without the absentees, a small sample.
+- **Daniel Gafford** (DAL): he started the 4 Dec quarterfinal with a season-high 32 points and 11 rebounds in 33 minutes, and averages 27.3 minutes over his last 7 games ([CBS/RotoWire, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/mavericks-daniel-gafford-big-double-double-against-spurs/)).
+  - **Dereck Lively II** (foot): no timetable reported, and May will "err on the cautious side" ([Yahoo, 20 Nov](https://sports.yahoo.com/articles/dereck-lively-ii-injury-mavericks-231235779.html)). *ESPN est.* 14 Dec looks like a placeholder.
+  - Dallas is out of the Cup and **has no game next week**, so Gafford is no use to us now.
+- **Jakob Poeltl, Allen Graves** (TOR):
+  - Poeltl is the starting centre. Trayce Jackson-Davis is in a walking boot (ankle), with no timetable reported ([Hoops Rumors, 3 Dec](https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html)). *ESPN est.* 7 Dec looks early. Poeltl's minutes may shrink slightly when Collin Murray-Boyles returns ([NBC](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/allen-graves-turns-in-12-7-line-with-two-steals)).
+  - **RJ Barrett** (hamstring) could return Mon 7 vs CHA (same Hoops Rumors piece). *ESPN est.* 13 Dec; override: back 7 Dec. That ends Graves's start ([NBC, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/rj-barrett-hamstring-to-practice-this-week)).
+  - **Kawhi Leonard** is ours: see *Our injured players*.
+- **Bryce McGowens** (NO): he started 30 Nov and 2 Dec ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/bryce-mcgowens-has-22-6-3-2-in-loss-vs-lakers)). The start likely ends when these players return:
+  - **Herbert Jones** (knee tendinitis): day-to-day, no timetable reported ([RotoWire, 2 Dec](https://www.rotowire.com/basketball/headlines/herbert-jones-injury-wont-play-wednesday-542089)). *ESPN est.* 7 Dec.
+  - **Jalen Green** (illness, no timetable reported): questionable Mon 7. *ESPN est.* 7 Dec.
+  - **Bennedict Mathurin** (plantar fasciitis): no timetable reported. *ESPN est.* 7 Dec.
+- **Brook Lopez** (LAC): he has started with Ingram and Hachimura out, and had 26 points and 11 rebounds on 2 Dec ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/clippers-start-garland-strus-kobe-jones-lopez)).
+  - **Brandon Ingram** (heel management): day-to-day, expected back Sun 6 ([HoopsNightly, 3 Dec](https://hoopsnightly.com/injuries/3159-brandon-ingram-day-to-day)). *ESPN est.* 6 Dec. His return likely costs Lopez shots, not the start.
+- **Buddy Hield** (CHI): starts until **Norman Powell** returns. Powell is out Mon 7 vs BKN, possibly back Thu 10 @ORL ([CBS, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-practicing-but-wont-play-monday/)). *ESPN est.* 10 Dec; override: back 8 Dec, with Hield on `role 28` until 9 Dec.
+- **Kenrich Williams** (OKC): started 2 Dec, his 12th start.
+  - **Ajay Mitchell** (hip) is listed out Sun 6 vs LAL ([FanDuel, 3 Dec](https://www.fanduel.com/research/nba/player-news/injuries/ajay-mitchell-out-december-6-2026-against-lakers-undisclosed)). No timetable reported; *ESPN est.* 6 Dec, which the listing contradicts.
+  - **Jaylin Williams** (back): no timetable reported ([Yahoo, 2 Dec](https://sports.yahoo.com/nba/articles/oklahoma-city-thunder-injury-report-185230874.html)). *ESPN est.* 10 Dec. His return is the threat to Kenrich's minutes.
+  - **Chet Holmgren:** 8–10 weeks from 30 Oct ([News9, 30 Oct](https://www.news9.com/oklahoma-city-thunder/thunder-injury-update-chet-holmgren-cason-wallace)). *ESPN est.* 2 Jan.
+  - **Jalen Williams** and **Cason Wallace:** re-evaluated before the end of the regular season ([Yahoo, 29 Oct](https://sports.yahoo.com/articles/thunder-star-jalen-williams-undergoes-000104540.html)). *ESPN est.* 2 Mar for both, which looks early.
+- **John Collins** (DET): the starting centre while **Jalen Duren** is out. Duren is re-evaluated about 9 Dec ([NBA.com, 2 Dec](https://www.nba.com/news/jalen-duren-suffers-ankle-sprain)). With Cade out, Collins's scoring role is up. He moves back to power forward when Duren returns ([PistonPowered, 1 Dec](https://pistonpowered.com/even-john-collins-best-pistons-game-still-leaves-long-term-questions)).
+- **Dominick Barlow** (PHI): we dropped him on 3 Dec. Philadelphia has no game until Sat 12.
+- **Charles Bassey** (GS): Kerr's lineup gives him 24 minutes (override `role 24` until 13 Dec).
+  - **Stephen Curry** is targeting Mon 7 ([Yardbarker, 4 Dec](https://www.yardbarker.com/nba/articles/warriors_steph_curry_practices_on_target_for_return_monday_at_pelicans/s1_17045_44665458)). *ESPN est.* 7 Dec. A guard's return doesn't threaten Bassey's minutes at centre.
+  - **Jimmy Butler III** and **Kristaps Porzingis:** see *Yet to play*.
+
 ## Injured and available, back soon
 
 Free agents and waiver players ESPN expects back within 14 days, worth 25+ FP/g on their current, projected or last-season average.
@@ -88,6 +156,27 @@ Free agents and waiver players ESPN expects back within 14 days, worth 25+ FP/g 
 | **Bradley Beal** | LAC | Right Knee Inflammation | 06 Dec | 1 | — | — | — | — | 25.6 | 10.5 | Free agent | 1% | 1 / 2 |
 | **T.J. McConnell** | IND | Hamstring | 07 Dec | 2 | 22.7 | 32.0 (2) | 23.0 (3) | 22.7 (9) | 24.4 | 25.5 | Free agent | 7% | 0 / 3 |
 
+### Notes
+
+- **Damian Lillard** (POR, right calf): out tonight vs MEM in the Cup quarterfinal, his 5th straight game, listed as "injury management". No timetable reported ([NBC, 4 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-04/damian-lillard-calf-out-again-saturday-vs-mem)). *ESPN est.* 12 Dec. Our Scoot Henderson gets the minutes.
+- **Rudy Gobert:** see *Pickups*. He is day-to-day.
+- **Jaren Jackson Jr.** (UTAH): re-evaluated about 8 Dec ([KSL, 27 Oct](https://sports.ksl.com/nba/utah-jazz/jazz-injury-update-markkanen-jackson-jr/578523)). *ESPN est.* 14 Dec; override: back 9 Dec as a floor.
+- **Norman Powell** (CHI): out Mon 7, possibly back Thu 10 ([CBS, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-practicing-but-wont-play-monday/)). *ESPN est.* 10 Dec.
+- **Kon Knueppel** (CHA): re-evaluated about 6–8 Dec ([SI, 30 Nov](https://www.si.com/nba/hornets/onsi/hornets-look-to-snap-seven-game-losing-streak-during-matchup-with-washington-)). *ESPN est.* 12 Dec; override: back 7 Dec as a floor.
+- **Caleb Wilson** (CHI): Splitter put it at about five weeks from 11 Nov ([Heavy, 2 Dec](https://heavy.com/sports/nba/chicago-bulls/caleb-wilson-injury-news-return-nears/)). *ESPN est.* 13 Dec; override: back 16 Dec.
+- **Julian Reese** (NO, two-way): expected to be available Mon 7 ([HoopsNightly, 5 Dec](https://hoopsnightly.com/teams/pelicans/injuries)). *ESPN est.* 6 Dec.
+- **CJ McCollum** (ATL): re-evaluated about 15 Dec ([NBC Sports, 17 Nov](https://www.nbcsports.com/nba/news/rough-hawks-injury-news-cj-mccollum-out-4-weeks-calf-strain-asa-newell-likely-out-for-season-toe)). *ESPN est.* 19 Dec; override: back 16 Dec.
+- **Zach LaVine** (SAC, knee): out "at least two more weeks" from 2 Dec ([ESPN](https://www.espn.com/nba/story/_/id/50668386/kings-zach-lavine-least-2-more-weeks-due-knee)). *ESPN est.* 16 Dec, which is the re-evaluation date, so the earliest he could return.
+- **Jalen Green** (NO, illness): questionable Mon 7 vs GS ([Sports Mole, 5 Dec](https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/golden-state-warriors-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_610586.html)). No timetable reported; *ESPN est.* 7 Dec. His role is disputed (trade watch).
+- **Scotty Pippen Jr.** and **Jerami Grant** (MEM): out tonight @POR. Pippen is week-to-week, with override back 12 Dec (*ESPN est.* 12 Dec). Grant is re-evaluated about 7 Dec, with override back 8 Dec (*ESPN est.* 12 Dec). Details are in the news watch.
+- **Tobias Harris** (SA, calf): he practised fully on Friday, but Johnson says there is "no firm target date" ([Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/tobias-harris-spurs-debut-could-202304176.html)). *ESPN est.* 8 Dec is plausible but unconfirmed. His minutes are likely to be managed. Spurs games now include the Cup semifinal.
+- **Rui Hachimura** (LAC, hamstring): upgraded to day-to-day on 3 Dec ([HoopsNightly, 3 Dec](https://hoopsnightly.com/injuries/3160-rui-hachimura-day-to-day)). *ESPN est.* 6 Dec.
+- **Bennedict Mathurin** (NO): out 2 Dec, possibly a re-aggravation ([RotoWire, 2 Dec](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-ruled-out-wednesday-542091)). No timetable reported; *ESPN est.* 7 Dec.
+- **Dereck Lively II:** see *Pickups*. No timetable reported; *ESPN est.* 14 Dec.
+- **Robert Williams III** (POR, illness): questionable tonight ([NBC, 4 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-04/robert-williams-illness-questionable-saturday)). *ESPN est.* 5 Dec.
+- **Bradley Beal** (LAC, knee): no timetable reported. An earlier target of 29 Nov slipped ([Yahoo, 14 Nov](https://sports.yahoo.com/articles/ty-lue-shares-very-concerning-003238844.html)). *ESPN est.* 6 Dec; **no reporting supports it.**
+- **T.J. McConnell** (IND, hamstring): day-to-day, next game Mon 7 vs MIA ([HoopsNightly, 3 Dec](https://hoopsnightly.com/injuries/3142-t-j-mcconnell-day-to-day)). *ESPN est.* 7 Dec. The injury keeps recurring.
+
 ## Yet to play this season
 
 Injured players with no game yet this season, worth 25+ FP/g on ESPN's projection or last season, by expected return. None has played this season, so none has an L7, L15 or L30. Their value is last season and the projection. Our five-lowest floor is 32.8.
@@ -103,11 +192,31 @@ Injured players with no game yet this season, worth 25+ FP/g on ESPN's projectio
 | **Mark Williams** | PHX | Left Shoulder Surgery | 03 Feb | 60 | 31.0 (24.9) | 31.9 (60) | Free agent | 5% | 1 / 2 |
 | **Shaedon Sharpe** | POR | Right Knee Surgery | 02 Mar | 87 | 24.8 (25.4) | 31.2 (50) | Free agent | 6% | 1 / 1 |
 
+### Notes
+
+- **Bradley Beal** and **Tobias Harris:** see above.
+- **Dereck Lively II:** see *Pickups*.
+- **Jimmy Butler III** (GS, ACL): Kerr says he is "still a ways away". Reports point to mid or late January ([NBC Bay Area, 1 Dec](https://www.nbcbayarea.com/nba/golden-state-warriors/jimmy-butler-rehab-update-steph-curry/4183960/)). *ESPN est.* 2 Jan looks early.
+- **Kristaps Porzingis** (GS): stepped away for his health on 6 Nov. No timetable reported ([CBS, 6 Nov](https://www.cbssports.com/nba/news/warriors-kristaps-porzingis-stepping-away-ongoing-health-issues/)). *ESPN est.* 2 Jan; nothing supports it.
+- **Donte DiVincenzo** (MIN): targeting January ([Basketnews, 24 Nov](https://basketnews.com/news-260150-donte-divincenzo-return-timeline-revealed-in-massive-timberwolves-update.html)). *ESPN est.* 3 Jan.
+- **Mark Williams** (PHX, labrum): "at least 5 months" from 10 Sep, which means mid-February ([SI, 11 Sep](https://www.si.com/nba/suns/onsi/insider-reveals-when-phoenix-suns-center-mark-williams-should-return-from-injury)). *ESPN est.* 3 Feb is slightly early.
+- **Shaedon Sharpe** (POR, meniscus): re-evaluation in 6 months, about late February. That date is not a return ([KATU, Aug](https://katu.com/sports/trail-blazers/shaedon-sharpe-has-successful-right-meniscus-surgery-rehab-starts-reevaluation-in-6-months-portland-oregon-ucla-ripcity)). *ESPN est.* 2 Mar is optimistic.
+
 ## Our injured players
 
 - **Cade Cunningham** (DET): Out, Right Knee; ESPN est. back 13 Dec.
-- **Jalen Duren** (DET): Out, Left Ankle Sprain; ESPN est. back 13 Dec.
+  - Right knee tendinopathy. He is **ruled out tonight vs BOS** in the Cup quarterfinal, his 6th straight game missed and 7th in the last 9. He last played 22 Nov.
+  - Bickerstaff on 4 Dec: "nothing yet" on a timeline ([Detroit News via Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/pistons-cade-cunningham-nba-cup-225906327.html); [Heavy, 4 Dec](https://heavy.com/sports/nba/detroit-pistons/pistons-celtics-injury-report-nba-cup/)).
+  - **No timetable reported.** No reporting backs ESPN's 13 Dec.
+  - Form: season 48.8 (15), L15 36.5 (2, small sample), L30 48.7 (7), projected 50.4, rate 44.3. There is no L7: he hasn't played in 7 days.
+- **Jalen Duren** (DET, IR): Out, Left Ankle Sprain; ESPN est. back 13 Dec.
+  - He sprained the ankle on 30 Nov in a G League workout, while rehabbing the right hamstring strain that has kept him out since 23 Oct.
+  - **Re-evaluation in one week, about 9 Dec** ([NBA.com, 2 Dec](https://www.nba.com/news/jalen-duren-suffers-ankle-sprain)). ESPN's 13 Dec is the earliest plausible date.
 - **Kawhi Leonard** (TOR): Out, Left Knee Inflammation; ESPN est. back 13 Dec.
+  - He was cleared for live contact and scrimmaging on 4 Dec, with "optimism" he returns "at some point in December" ([Heavy, 4 Dec](https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-return-date-update/); [CBS/RotoWire, 4 Dec](https://www.cbssports.com/fantasy/basketball/news/raptors-kawhi-leonard-ramping-up-at-practice/)).
+  - TSN's Lewenberg calls **Mon 14 @CHA** a realistic return ([TSN, 1 Dec](https://www.tsn.ca/nba/article/raptors-leonard-expected-to-be-cleared-for-live-contact-this-week/)). Override: back 14 Dec, so **no games next week** (TOR plays Sun 13 @OKC).
+  - Form: season 40.0 (2, small sample), projected 45.8, rate 43.3 (small sample).
+- **Taurean Prince** (DET, not ours): knee arthroscopy with "no specified timeframe" ([Yahoo, 20 Nov](https://sports.yahoo.com/articles/pistons-veteran-undergoes-knee-surgery-233137937.html)). No timetable reported; *ESPN est.* 26 Dec.
 
 ## Who takes the minutes, team by team
 
@@ -681,3 +790,53 @@ All 96 players in ESPN's injury feed, longest expected absence first.
 ## Sources
 
 - ESPN NBA injury feed and box scores (`site.api.espn.com`); ESPN fantasy API, league 423671879 (`kona_player_info`, `mTeam`, `mRoster`, `proTeamSchedules_wl`), read 2026-12-05 18:39 UTC.
+
+**Research (checked Sat 5 Dec 2026, US time):**
+
+- [HoopsNightly, 5 Dec](https://hoopsnightly.com/games/2026-12-06-lac-at-min)
+- [NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers)
+- [Heavy, 2 Dec](https://heavy.com/sports/nba/minnesota-timberwolves/lamelo-injury-return-timberwolves-clippers/)
+- [CBS, 3 Dec](https://www.cbssports.com/fantasy/basketball/news/timberwolves-terrence-shannon-scores-21-on-seven-shots/)
+- [Heavy, 24 Nov](https://heavy.com/sports/nba/minnesota-timberwolves/anthony-edwards-concerning-return-timeline-update/)
+- [Basketnews, 24 Nov](https://basketnews.com/news-260150-donte-divincenzo-return-timeline-revealed-in-massive-timberwolves-update.html)
+- [CBS/RotoWire, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/mavericks-daniel-gafford-big-double-double-against-spurs/)
+- [Yahoo, 20 Nov](https://sports.yahoo.com/articles/dereck-lively-ii-injury-mavericks-231235779.html)
+- [Hoops Rumors, 3 Dec](https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html)
+- [NBC](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/allen-graves-turns-in-12-7-line-with-two-steals)
+- [NBC, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/rj-barrett-hamstring-to-practice-this-week)
+- [NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/bryce-mcgowens-has-22-6-3-2-in-loss-vs-lakers)
+- [RotoWire, 2 Dec](https://www.rotowire.com/basketball/headlines/herbert-jones-injury-wont-play-wednesday-542089)
+- [NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/clippers-start-garland-strus-kobe-jones-lopez)
+- [HoopsNightly, 3 Dec](https://hoopsnightly.com/injuries/3159-brandon-ingram-day-to-day)
+- [CBS, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-practicing-but-wont-play-monday/)
+- [FanDuel, 3 Dec](https://www.fanduel.com/research/nba/player-news/injuries/ajay-mitchell-out-december-6-2026-against-lakers-undisclosed)
+- [Yahoo, 2 Dec](https://sports.yahoo.com/nba/articles/oklahoma-city-thunder-injury-report-185230874.html)
+- [News9, 30 Oct](https://www.news9.com/oklahoma-city-thunder/thunder-injury-update-chet-holmgren-cason-wallace)
+- [Yahoo, 29 Oct](https://sports.yahoo.com/articles/thunder-star-jalen-williams-undergoes-000104540.html)
+- [NBA.com, 2 Dec](https://www.nba.com/news/jalen-duren-suffers-ankle-sprain)
+- [PistonPowered, 1 Dec](https://pistonpowered.com/even-john-collins-best-pistons-game-still-leaves-long-term-questions)
+- [Yardbarker, 4 Dec](https://www.yardbarker.com/nba/articles/warriors_steph_curry_practices_on_target_for_return_monday_at_pelicans/s1_17045_44665458)
+- [NBC, 4 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-04/damian-lillard-calf-out-again-saturday-vs-mem)
+- [KSL, 27 Oct](https://sports.ksl.com/nba/utah-jazz/jazz-injury-update-markkanen-jackson-jr/578523)
+- [SI, 30 Nov](https://www.si.com/nba/hornets/onsi/hornets-look-to-snap-seven-game-losing-streak-during-matchup-with-washington-)
+- [Heavy, 2 Dec](https://heavy.com/sports/nba/chicago-bulls/caleb-wilson-injury-news-return-nears/)
+- [HoopsNightly, 5 Dec](https://hoopsnightly.com/teams/pelicans/injuries)
+- [NBC Sports, 17 Nov](https://www.nbcsports.com/nba/news/rough-hawks-injury-news-cj-mccollum-out-4-weeks-calf-strain-asa-newell-likely-out-for-season-toe)
+- [ESPN](https://www.espn.com/nba/story/_/id/50668386/kings-zach-lavine-least-2-more-weeks-due-knee)
+- [Sports Mole, 5 Dec](https://www.sportsmole.co.uk/basketball/new-orleans-pelicans/preview/golden-state-warriors-vs-new-orleans-pelicans-player-props-injury-report-and-prediction--nba_610586.html)
+- [Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/tobias-harris-spurs-debut-could-202304176.html)
+- [HoopsNightly, 3 Dec](https://hoopsnightly.com/injuries/3160-rui-hachimura-day-to-day)
+- [RotoWire, 2 Dec](https://www.rotowire.com/basketball/headlines/bennedict-mathurin-injury-ruled-out-wednesday-542091)
+- [NBC, 4 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-04/robert-williams-illness-questionable-saturday)
+- [Yahoo, 14 Nov](https://sports.yahoo.com/articles/ty-lue-shares-very-concerning-003238844.html)
+- [HoopsNightly, 3 Dec](https://hoopsnightly.com/injuries/3142-t-j-mcconnell-day-to-day)
+- [NBC Bay Area, 1 Dec](https://www.nbcbayarea.com/nba/golden-state-warriors/jimmy-butler-rehab-update-steph-curry/4183960/)
+- [CBS, 6 Nov](https://www.cbssports.com/nba/news/warriors-kristaps-porzingis-stepping-away-ongoing-health-issues/)
+- [SI, 11 Sep](https://www.si.com/nba/suns/onsi/insider-reveals-when-phoenix-suns-center-mark-williams-should-return-from-injury)
+- [KATU, Aug](https://katu.com/sports/trail-blazers/shaedon-sharpe-has-successful-right-meniscus-surgery-rehab-starts-reevaluation-in-6-months-portland-oregon-ucla-ripcity)
+- [Detroit News via Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/pistons-cade-cunningham-nba-cup-225906327.html)
+- [Heavy, 4 Dec](https://heavy.com/sports/nba/detroit-pistons/pistons-celtics-injury-report-nba-cup/)
+- [Heavy, 4 Dec](https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-return-date-update/)
+- [CBS/RotoWire, 4 Dec](https://www.cbssports.com/fantasy/basketball/news/raptors-kawhi-leonard-ramping-up-at-practice/)
+- [TSN, 1 Dec](https://www.tsn.ca/nba/article/raptors-leonard-expected-to-be-cleared-for-live-contact-this-week/)
+- [Yahoo, 20 Nov](https://sports.yahoo.com/articles/pistons-veteran-undergoes-knee-surgery-233137937.html)
