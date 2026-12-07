@@ -19,6 +19,11 @@ links to the run before and after it.
      player added later counts only from the next day.
 
    Every move in the move lists uses the same wording.
+
+   Beside it is a card for each watch, with its count and headline. The
+   Injury watch card lists the three highest-rated injured players on no
+   roster whom ESPN expects back within 14 days, with ESPN's estimate, and
+   then the shortlist.
 2. **What changed since the previous run:**
    - our roster;
    - the matchup (score, projection, adds);

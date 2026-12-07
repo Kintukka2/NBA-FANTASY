@@ -17,6 +17,8 @@ comparison is against ESPN's projection instead. From that split it reports:
   - the best-placed replacements on each team
   - free agents and waiver players among them, set against our weakest players
   - injured free agents and waiver players due back within --soon days (default 14)
+  - every injured free agent and waiver player rated --watch-rate (default 15)
+    or more, by the plan rate, to watch and stash
   - injured players who have not played yet this season, any league status,
     valued on ESPN's projection and last season
   - our own injured players
@@ -170,6 +172,8 @@ def main():
     ap.add_argument("--games", type=int, default=10, help="recent team games to read (default 10)")
     ap.add_argument("--pickup-fp", type=float, default=20, help="FP/g without the absentees a pickup needs (default 20)")
     ap.add_argument("--value", type=float, default=25, help="FP/g that makes a returning player worth listing (default 25)")
+    ap.add_argument("--watch-rate", type=float, default=15,
+                    help="rate an injured free agent or waiver player needs to be listed by rate (default 15)")
     ap.add_argument("--absent", nargs="*", default=[], metavar="NAME",
                     help="treat these injured players as long absences whatever ESPN estimates "
                          "(for reported 'no timetable' cases)")
@@ -380,6 +384,28 @@ def main():
     else:
         body.append("None this time.")
 
+    plan_rate = lambda r: r["role_rate"] if r.get("role_rate") is not None else (r.get("wrate") or 0)
+    loose = sorted((({**pool[pid], "inj": i}) for pid, i in feed.items() if pid in pool and available(pool[pid])),
+                   key=lambda r: -plan_rate(r))
+    watch = [r for r in loose if plan_rate(r) >= args.watch_rate]
+    body += ["", "## Injured and on no roster, by rate", "",
+             f"Every injured free agent and waiver player rated {args.watch_rate:g}+, highest rate first: players to "
+             f"watch and stash. **Back** marks an ESPN est. within {args.soon} days. Our five-lowest floor is "
+             f"{floor:.1f}."
+             + (f" {len(loose) - len(watch)} more rated under {args.watch_rate:g} are in *Every injury*." if len(loose) > len(watch) else ""), ""]
+    if watch:
+        body += ["| Player | NBA | Status | Injury | ESPN est. | Days | Back | Season FP/g | L7 | L15 | L30 | Projected | 2026 | League | Owned | Games |",
+                 "|---|---|---|---|---|---:|---|---:|---:|---:|---:|---:|---:|---|---:|---|"]
+        for r in watch:
+            i, d = r["inj"], back(r["inj"])
+            body.append(f'| {named(r, bold=True)} | {abbrev.get(r["pro"])} | {i["status"]} | {i["injury"]} | {est(i)} | '
+                        f'{"—" if d is None else d} | {"**back**" if d is not None and 0 <= d <= args.soon else "—"} | '
+                        f'{fmt(r["current"] and r["current"]["fpg"])} | ' + " | ".join(window_cells(r))
+                        + f' | {fmt(r["projected"] and r["projected"]["fpg"])} | {fmt(r["last"] and r["last"]["fpg"])} | '
+                        f'{league_label(r, teams)} | {r["owned"]:.0f}% | {left[r["pro"]][0]} / {left[r["pro"]][1]} |')
+    else:
+        body.append("None this time.")
+
     unplayed = sorted((({**pool[pid], "inj": i}) for pid, i in feed.items() if pid in pool and not pool[pid]["current"]
                        and max([pool[pid][k]["fpg"] for k in ("projected", "last") if pool[pid].get(k)] or [0]) >= args.value),
                       key=lambda r: (r["inj"]["return"] or dt.date.max, r["player"]))
@@ -419,7 +445,7 @@ def main():
     by_norm = {notebook.norm(r["player"]): r for r in pool.values()}
     tag = lambda n: (f'{abbrev.get(by_norm[notebook.norm(n)]["pro"], "")}, {league_label(by_norm[notebook.norm(n)], teams)}'
                      if notebook.norm(n) in by_norm else "")
-    shown = (seen + [m["player"] for m in pickups] + [r["player"] for r in soon + unplayed]
+    shown = (seen + [m["player"] for m in pickups] + [r["player"] for r in soon + watch + unplayed]
              + [r["player"] for r in pool.values() if r["owner"] == TEAM_ID])
     body = notebook.section(notes, shown, absent_map, tag, rate_of=rate_of) + body
     report = "\n".join(hdr + body)

@@ -9,6 +9,7 @@
 - **L7 / L15 / L30:** FP/g over the last 7, 15 and 30 days, games in brackets, from ESPN's rolling splits, re-scored with `scripts/league_scoring.py`. **A → B** means `council/gamelog.py` dropped an outlier from that window (a bad game 12+ FP under the next worst, or a short game 10+ minutes under the next fewest); B is the average without it.
 - **Games** is games left this week (30 Nov–06 Dec) / next week (07 Dec–13 Dec).
 - **ESPN est.** is ESPN's estimated return. The skill adds the reported timeline beside it.
+- **Injured and on no roster, by rate** was added at 22:52 UTC from a re-run (no game in progress, 0 scoring mismatches); the rest of the report is from 04:22 UTC.
 
 ## Shortlist
 
@@ -143,6 +144,82 @@ Free agents and waiver players ESPN expects back within 14 days, worth 25+ FP/g 
 - **Bennedict Mathurin** (NO, foot): questionable Mon 7; out of the rotation. *ESPN est.* 07 Dec.
 - **Dereck Lively II** (DAL, foot): not cleared, no timetable reported. *ESPN est.* 14 Dec looks like a placeholder.
 - **Bradley Beal** (LAC, knee): no timetable reported, and he was out Sun 6. The latest substance is Lue's "not good results" after three straight days on court ([Basketnews, 13 Nov](https://basketnews.com/news-260059-worrisome-injury-update-for-bradley-beal-not-close-to-return-to-the-court.html)). Nothing reported supports *ESPN est.* 10 Dec.
+
+## Injured and on no roster, by rate
+
+Every injured free agent and waiver player rated 15+, highest rate first: players to watch and stash. **Back** marks an ESPN est. within 14 days. Our five-lowest floor is 32.6. 32 more rated under 15 are in *Every injury*. Added at 22:52 UTC from a re-run of `council/injury_watch.py`, so its figures are from then, and **Games** is games left this week (07–13 Dec) / next week (14–20 Dec).
+
+| Player | NBA | Status | Injury | ESPN est. | Days | Back | Season FP/g | L7 | L15 | L30 | Projected | 2026 | League | Owned | Games |
+|---|---|---|---|---|---:|---|---:|---:|---:|---:|---:|---:|---|---:|---|
+| **Jimmy Butler III** (41.6) | GS | Out | Right Knee Surgery | 02 Jan | 26 | — | — | — | — | — | 38.8 | 41.6 | Free agent | 27% | 3 / 4 |
+| **Lauri Markkanen** (39.4) | UTAH | Out | Right Hand Fracture | 04 Jan | 28 | — | 32.5 | — | — | — | 38.7 | 44.4 | Free agent | 71% | 2 / 4 |
+| **Chet Holmgren** (39.4) | OKC | Out | Right Knee | 02 Jan | 26 | — | 40.0 | — | — | — | 37.9 | 41.0 | Free agent | 74% | 2 / 3 |
+| **Caleb Wilson** (34.3) | CHI | Out | Right Hand | 13 Dec | 6 | **back** | 34.9 | — | — | 25.0 (2) → 24.0 (1) | 34.9 | — | Free agent | 77% | 3 / 4 |
+| **OG Anunoby** (34.0) | NY | Day-To-Day | Right Hamstring Soreness | 10 Dec | 3 | **back** | 32.5 | 45.5 (2) | 45.0 (3) | 34.6 (10) | 33.1 | 34.5 | Waivers | 84% | 2 / 3 |
+| **Kon Knueppel** (33.5 †) | CHA | Out | Left Hamstring Strain | 12 Dec | 5 | **back** | -2.0 | — | — | — | 35.2 | 34.1 | Free agent | 76% | 3 / 4 |
+| **Jaren Jackson Jr.** (33.3) | UTAH | Out | Right Knee | 14 Dec | 7 | **back** | 27.0 | — | — | — | 38.1 | 35.9 | Free agent | 54% | 2 / 4 |
+| **Kristaps Porzingis** (32.3) | GS | Out | Illness | 02 Jan | 26 | — | — | — | — | — | 36.9 | 32.3 | Free agent | 30% | 3 / 4 |
+| **Mark Williams** (31.9) | PHX | Out | Left Shoulder Surgery | 03 Feb | 58 | — | — | — | — | — | 31.0 | 31.9 | Free agent | 5% | 2 / 4 |
+| **Shaedon Sharpe** (31.2) | POR | Out | Right Knee Surgery | 02 Mar | 85 | — | — | — | — | — | 24.8 | 31.2 | Free agent | 6% | 2 / 3 |
+| **Jalen Williams** (31.0) | OKC | Out | Left Leg Fracture | 02 Mar | 85 | — | 26.3 | — | — | — | 41.0 | 35.2 | Free agent | 36% | 2 / 3 |
+| **Zach LaVine** (30.5) | SAC | Out | Right Knee Soreness | 16 Dec | 9 | **back** | 32.6 | — | 32.0 (1) | 33.0 (7) | 32.0 | 28.3 | Free agent | 70% | 2 / 3 |
+| **Jrue Holiday** (30.5) | POR | Day-To-Day | Left Shoulder Soreness | 10 Dec | 3 | **back** | 30.4 | 18.5 (2) | 28.8 (6) | 28.9 (14) | 28.1 | 34.9 | Free agent | 53% | 2 / 3 |
+| **Norman Powell** (30.4) | CHI | Out | Right Hamstring Strain | 10 Dec | 3 | **back** | 30.1 | — | — | 36.2 (5) | 36.0 | 33.0 | Free agent | 72% | 3 / 4 |
+| **CJ McCollum** (30.4) | ATL | Out | Left Calf Strain | 19 Dec | 12 | **back** | 28.9 | — | — | 36.2 (4) | 32.4 | 32.7 | Free agent | 58% | 2 / 4 |
+| **Donte DiVincenzo** (29.4) | MIN | Out | Right Achilles Surgery | 03 Jan | 27 | — | — | — | — | — | 23.0 | 29.4 | Free agent | 2% | 2 / 3 |
+| **Myles Turner** (29.0) | MIL | Out | Right Knee Sprain | 12 Jan | 36 | — | 28.2 | — | 32.0 (4) → 35.7 (3) | 28.4 (10) → 29.2 (9) | 28.4 | 28.6 | Free agent | 36% | 2 / 4 |
+| **Tobias Harris** (28.0) | SA | Out | Left Calf Strain | 08 Dec | 1 | **back** | — | — | — | — | 30.1 | 28.0 | Free agent | 39% | 2 / 4 |
+| **Justin Champagnie** (27.3) | WSH | Out | Right Foot | 25 Feb | 80 | — | 25.0 | — | — | — | — | 24.0 | Free agent | 1% | 2 / 4 |
+| **Moses Moody** (24.8) | GS | Out | Left Knee Surgery | 30 Dec | 23 | — | — | — | — | — | 22.4 | 24.8 | Free agent | 0% | 3 / 4 |
+| **Damian Lillard** (23.8) | POR | Out | Right Calf Soreness | 10 Dec | 3 | **back** | 31.4 | — | 40.0 (2) | 31.2 (10) | 38.6 | 0.0 | Free agent | 90% | 2 / 3 |
+| **Meleek Thomas** (23.6) | CLE | Day-To-Day | Illness | 10 Dec | 3 | **back** | 24.6 | 18.5 (2) | 22.8 (5) | 25.3 (13) | — | — | Free agent | 7% | 2 / 4 |
+| **Jerami Grant** (23.5) | MEM | Out | Left Calf | 12 Dec | 5 | **back** | 20.3 | — | — | 22.7 (6) → 26.8 (5) | 27.0 | 28.8 | Free agent | 6% | 2 / 4 |
+| **Cason Wallace** (23.4 †) | OKC | Out | Left Shoulder Surgery | 02 Mar | 85 | — | 18.7 | — | — | — | 24.0 | 25.2 | Free agent | 6% | 2 / 3 |
+| **Nolan Traore** (23.2) | BKN | Out | Right Hamstring Strain | 27 Jan | 51 | — | 24.9 | — | — | 24.7 (6) | 21.6 | 17.5 | Free agent | 3% | 3 / 4 |
+| **Caleb Martin** (22.6) | DAL | Out | Left Ankle Sprain | 10 Dec | 3 | **back** | 22.4 | — | 42.0 (3) | 28.5 (10) | 12.4 | 11.7 | Free agent | 2% | 1 / 4 |
+| **Ben Simmons** (22.0) | SAC | Out | Right Achilles Surgery | 01 Oct | 298 | — | — | — | — | — | 22.0 | — | Free agent | 1% | 2 / 3 |
+| **Quenton Jackson** (21.4) | IND | Out | Foot Fracture | 26 Feb | 81 | — | 22.9 | 25.5 (2) | 20.2 (5) | 21.6 (12) | — | 18.3 | Free agent | 2% | 3 / 3 |
+| **Dereck Lively II** (21.3) | DAL | Out | Right Foot Surgery | 22 Dec | 15 | — | — | — | — | — | 27.4 | 21.3 | Free agent | 4% | 1 / 4 |
+| **Jordan Miller** (20.4) | LAC | Out | Left Shoulder Surgery | 02 Mar | 85 | — | — | — | — | — | — | 20.4 | Free agent | 0% | 2 / 3 |
+| **Luguentz Dort** (20.3) | ATL | Out | Left Shoulder Sprain | 17 Dec | 10 | **back** | 19.8 | 16.3 (3) → 22.0 (2) | 22.2 (6) → 25.6 (5) | 18.3 (12) → 19.5 (11) | 21.2 | 18.7 | Free agent | 3% | 2 / 4 |
+| **Jamir Watkins** (19.4) | WSH | Out | Left Knee Surgery | 02 Apr | 116 | — | — | — | — | — | — | 19.4 | Free agent | 0% | 2 / 4 |
+| **Scotty Pippen Jr.** (18.7) | MEM | Out | Back Soreness | 12 Dec | 5 | **back** | 14.2 | — | — | — | 30.6 | 27.1 | Free agent | 7% | 2 / 4 |
+| **Dean Wade** (18.6) | PHI | Out | Illness | 10 Dec | 3 | **back** | 19.5 | — | 7.0 (2) | 19.6 (7) | 16.3 | 18.4 | Free agent | 1% | 2 / 2 |
+| **GG Jackson** (18.5) | MEM | Out | Left Foot Surgery | 18 Jan | 42 | — | 12.4 | — | — | 14.2 (4) → 17.3 (3) | 23.3 | 23.4 | Free agent | 1% | 2 / 4 |
+| **Javonte Green** (18.2) | DET | Day-To-Day | Left Groin | 10 Dec | 3 | **back** | 15.9 | 8.3 (3) → 23.0 (1) | 16.0 (7) → 22.0 (5) | 17.0 (14) → 19.7 (12) | — | 17.4 | Free agent | 1% | 2 / 4 |
+| **Moritz Wagner** (17.8) | BKN | Out | Left Knee Soreness | 10 Dec | 3 | **back** | 18.8 | — | 11.0 (2) → 21.0 (1) | 18.4 (9) → 20.6 (8) | 14.2 | 12.6 | Free agent | 1% | 3 / 4 |
+| **Tristan Vukcevic** (17.3) | WSH | Out | Left Hip Pinched Nerve | 14 Dec | 7 | **back** | — | — | — | — | 16.9 | 17.3 | Free agent | 0% | 2 / 4 |
+| **Svi Mykhailiuk** (16.9) | UTAH | Out | Left Calf Strain | 10 Dec | 3 | **back** | 13.8 | — | 26.7 (3) | 18.2 (11) | — | 18.5 | Free agent | 0% | 2 / 4 |
+| **Ben Sheppard** (15.7 †) | IND | Out | Left Knee | 02 Jan | 26 | — | 5.0 | — | — | — | 13.1 | 16.1 | Free agent | 0% | 3 / 3 |
+| **Mouhamed Gueye** (15.3) | ATL | Out | Left Foot Fracture | 19 Dec | 12 | **back** | — | — | — | — | 14.2 | 15.3 | Free agent | 0% | 2 / 4 |
+| **Julian Reese** (15.2) | NO | Day-To-Day | Right Knee | 11 Dec | 4 | **back** | 4.3 | — | — | 4.6 (5) | — | 33.8 | Free agent | 0% | 3 / 4 |
+
+### Notes
+
+Players rated 27.6 or more (within 5 of our floor) and those marked **back**; reported timeline first, *ESPN est.* beside it.
+
+- **Jimmy Butler III** (41.6, GS, ACL): Kerr says he is "still a ways away", and reports point to mid or late January ([NBC Bay Area, 1 Dec](https://www.nbcbayarea.com/nba/golden-state-warriors/jimmy-butler-rehab-update-steph-curry/4183960/)). *ESPN est.* 02 Jan looks early. He is a stash, with no game before mid-January.
+- **Lauri Markkanen** (39.4, UTAH, right hand fracture): he will be re-evaluated this week, after Jaren Jackson Jr., by Sun 13, and has done on-court work pregame ([KSL, 6 Dec](https://sports.ksl.com/nba/utah-jazz/utah-jazz-bucks-young-win/579444)). *ESPN est.* 04 Jan. The re-evaluation is the date to watch: a clearance moves him into stash range for next week.
+- **Chet Holmgren** (39.4, OKC, small right patellar tendon tear): out 8–10 weeks from 30 Oct, so about 25 Dec to 8 Jan ([NBA.com](https://www.nba.com/news/chet-holmgren-out-8-10-weeks-with-patellar-tendon-tear); [News9, 30 Oct](https://www.news9.com/oklahoma-city-thunder/thunder-injury-update-chet-holmgren-cason-wallace)). He says he "should be ramping up here pretty quick" ([Yahoo Sports](https://sports.yahoo.com/articles/chet-holmgren-gives-latest-nba-180006243.html)). *ESPN est.* 02 Jan sits inside the window.
+- **Kristaps Porzingis** (32.3, GS): he stepped away for his health on 6 Nov, and no timetable has been reported ([CBS, 6 Nov](https://www.cbssports.com/nba/news/warriors-kristaps-porzingis-stepping-away-ongoing-health-issues/)). Since then, reports say he is "very likely" to retire and that GS has explored trades ([BasketballNews](https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-rumor-insider-provides-update-on-kristaps-porzingis-trade-situation-involving-six-feet-ten-inches-big-man-daniel-gafford/)). *ESPN est.* 02 Jan; nothing supports it. **Not a stash.**
+- **Mark Williams** (31.9, PHX, labrum): "at least 5 months" from 10 Sep, so mid-February ([SI, 11 Sep](https://www.si.com/nba/suns/onsi/insider-reveals-when-phoenix-suns-center-mark-williams-should-return-from-injury)). *ESPN est.* 03 Feb is slightly early.
+- **Shaedon Sharpe** (31.2, POR, meniscus): re-evaluation 6 months after August's surgery, about late February. That is a re-evaluation date, not a return date ([KATU, Aug](https://katu.com/sports/trail-blazers/shaedon-sharpe-has-successful-right-meniscus-surgery-rehab-starts-reevaluation-in-6-months-portland-oregon-ucla-ripcity)). *ESPN est.* 02 Mar is optimistic.
+- **Jalen Williams** (31.0, OKC, leg fracture): re-evaluated before the end of the regular season ([Yahoo, 29 Oct](https://sports.yahoo.com/articles/thunder-star-jalen-williams-undergoes-000104540.html)). *ESPN est.* 02 Mar looks early.
+- **Donte DiVincenzo** (29.4, MIN, Achilles): targeting January ([Basketnews, 24 Nov](https://basketnews.com/news-260150-donte-divincenzo-return-timeline-revealed-in-massive-timberwolves-update.html)). *ESPN est.* 03 Jan.
+- **Myles Turner** (29.0, MIL, right MCL): re-evaluated six weeks from 30 Nov, about 11 Jan ([Yahoo](https://sports.yahoo.com/nba/articles/bucks-brutal-myles-turner-injury-170900146.html)). *ESPN est.* 12 Jan.
+- **Back soon, timelines in the notes above:**
+  - **Caleb Wilson** (34.3): no full-contact practice as of 5 Dec, with a minutes limit likely; *ESPN est.* 13 Dec.
+  - **OG Anunoby** (34.0, waivers): no timetable reported, next chance Thu 10; *ESPN est.* 10 Dec.
+  - **Kon Knueppel** (33.5 †, small sample): no re-evaluation result reported; *ESPN est.* 12 Dec.
+  - **Jaren Jackson Jr.** (33.3): re-evaluated by Sun 13; *ESPN est.* 14 Dec.
+  - **Zach LaVine** (30.5): out at least two weeks from 2 Dec; *ESPN est.* 16 Dec.
+  - **Jrue Holiday** (30.5): day-to-day, no timetable reported; *ESPN est.* 10 Dec.
+  - **Norman Powell** (30.4): possibly back Thu 10 @ORL; *ESPN est.* 10 Dec.
+  - **CJ McCollum** (30.4): re-evaluated about 15 Dec; *ESPN est.* 19 Dec.
+  - **Tobias Harris** (28.0): full practice, could debut Tue 8 vs MEM; *ESPN est.* 08 Dec.
+  - **Damian Lillard** (23.8): no timetable reported; *ESPN est.* 10 Dec.
+- **Damian Lillard's rate (23.8)** reads low: it counts his 2026 line, 1 game of 3 minutes for 0 FP, as three games at 0.0. His season is 31.4 FP/g over 18 games. A fix to the rate's prior is queued separately.
+- The other 23 players (Lillard aside) are rated under 27.6, 5+ under our floor, and were not researched this run.
 
 ## Yet to play this season
 
@@ -768,3 +845,14 @@ All 91 players in ESPN's injury feed, longest expected absence first.
 - [TSN, 1 Dec](https://www.tsn.ca/nba/article/raptors-leonard-expected-to-be-cleared-for-live-contact-this-week/)
 - [TSN, 5 Dec](https://www.tsn.ca/nba/article/barrett-progressing-for-raptors-still-no-update-on-leonard/)
 - [NBC, 6 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/kawhi-leonard-knee-remains-out-monday-vs-cha)
+- [NBC Bay Area, 1 Dec](https://www.nbcbayarea.com/nba/golden-state-warriors/jimmy-butler-rehab-update-steph-curry/4183960/)
+- [NBA.com](https://www.nba.com/news/chet-holmgren-out-8-10-weeks-with-patellar-tendon-tear)
+- [News9, 30 Oct](https://www.news9.com/oklahoma-city-thunder/thunder-injury-update-chet-holmgren-cason-wallace)
+- [Yahoo Sports](https://sports.yahoo.com/articles/chet-holmgren-gives-latest-nba-180006243.html)
+- [CBS, 6 Nov](https://www.cbssports.com/nba/news/warriors-kristaps-porzingis-stepping-away-ongoing-health-issues/)
+- [BasketballNews](https://www.basketballnews.com/news/basketballnews-nba-active-news-golden-state-warriors-rumor-insider-provides-update-on-kristaps-porzingis-trade-situation-involving-six-feet-ten-inches-big-man-daniel-gafford/)
+- [SI, 11 Sep](https://www.si.com/nba/suns/onsi/insider-reveals-when-phoenix-suns-center-mark-williams-should-return-from-injury)
+- [KATU, Aug](https://katu.com/sports/trail-blazers/shaedon-sharpe-has-successful-right-meniscus-surgery-rehab-starts-reevaluation-in-6-months-portland-oregon-ucla-ripcity)
+- [Yahoo, 29 Oct](https://sports.yahoo.com/articles/thunder-star-jalen-williams-undergoes-000104540.html)
+- [Basketnews, 24 Nov](https://basketnews.com/news-260150-donte-divincenzo-return-timeline-revealed-in-massive-timberwolves-update.html)
+- [Yahoo](https://sports.yahoo.com/nba/articles/bucks-brutal-myles-turner-injury-170900146.html)
