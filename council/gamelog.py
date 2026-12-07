@@ -63,6 +63,7 @@ from slump_watch import ET, FANTASY, get  # noqa: E402
 
 HALF_LIFE = 8        # games: a game's weight halves this many games back
 PRIOR_GAMES = 3      # last season (or ESPN's projection) counts as this many games
+PRIOR_MIN_GP = 5     # last season is the prior only with this many games; under it, ESPN's projection
 REFRESH_DAYS = 3     # boxes from the last 3 days are re-read every run (ESPN's stat corrections)
 TOTAL_TOLERANCE = 1.0  # FP: a log this far off ESPN's season total has its boxes re-read
 SMALL_SAMPLE = 2     # a rate resting on this many games or fewer is flagged
@@ -152,6 +153,18 @@ def window_end(rows, logs, last, now=None):
     return max((last, today), key=agree)
 
 
+def prior(r):
+    """The v2 rate's prior: last season's FP/g on PRIOR_MIN_GP+ games, else ESPN's projection, else last season.
+
+    A cameo season is no prior: Damian Lillard's 2026 was 1 game of 3 minutes for 0 FP, which counted as
+    three games at 0.0 and put him 7.5 under his season (rate_audit.py, "The prior when last season is a
+    small sample")."""
+    last, proj = r.get("last"), r.get("projected")
+    if last and (last["gp"] >= PRIOR_MIN_GP or not proj):
+        return last["fpg"]
+    return (proj or last or {}).get("fpg")
+
+
 def rate(log, base, drops=(), trim=1.0):
     """v2: games cut short left out, each game's weight halving every HALF_LIFE games, base worth PRIOR_GAMES games."""
     kept = [g for g in log if g[3] not in drops]
@@ -214,7 +227,7 @@ def attach(rows, now=None):
     for r in rows:
         r["adj"], r["drops"], r["log"] = {}, {}, None
         log = logs.get(r["id"], [])
-        base = (r.get("last") or r.get("projected") or {}).get("fpg")
+        base = prior(r)
         if r.get("current") and last:
             w = windows(log, last)
             ok = len(w["current"]) == r["current"]["gp"]
@@ -252,8 +265,9 @@ def attach(rows, now=None):
 
 def rate_text():
     """One sentence for report headers: how the rate is built, with today's trim."""
-    return (f"this season's games, each weighted half as much every {HALF_LIFE} games back, plus last season (or "
-            f"ESPN's projection) counted as {PRIOR_GAMES} games, × the league exit trim ({TRIM[0]:.3f}). Games cut "
+    return (f"this season's games, each weighted half as much every {HALF_LIFE} games back, plus last season "
+            f"(ESPN's projection when last season has under {PRIOR_MIN_GP} games or none) counted as {PRIOR_GAMES} "
+            f"games, × the league exit trim ({TRIM[0]:.3f}). Games cut "
             "short are left out (`council/exits.py`: under 60% of his usual minutes with an ejection, 5+ fouls, or "
             "leaving for good before the 4th outside a blowout)")
 
@@ -341,8 +355,9 @@ def main():
             print("- Cut short, left out: " + (drops_note(r) or "none"))
             for k, lab in (("current", "Season"), ("l30", "L30"), ("l15", "L15"), ("l7", "L7")):
                 print(f"- {lab}: {adj_cell(r, k)}")
-            base = (r.get("last") or r.get("projected") or {}).get("fpg")
-            print(f'- Base (last season, else projection): {base:.1f}' if base is not None else "- Base: none")
+            base = prior(r)
+            print(f'- Prior (last season on {PRIOR_MIN_GP}+ games, else projection): {base:.1f}'
+                  if base is not None else "- Prior: none")
             print(f'- Rate (v2): {r["wrate"]:.1f}, league exit trim x{TRIM[0]:.3f} (v1 was {r["wrate_v1"]:.1f})'
                   + (" — small sample: it rests on 2 games or fewer" if r.get("small") else ""))
 

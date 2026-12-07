@@ -33,7 +33,9 @@ Candidates:
     and every rate is scaled by what such games cost the league on average
     (all games' mean FP over the kept games' mean, earlier games only, about
     0.98). No one is charged for his own exit, and the total stays honest.
-    This is v2, the CANDIDATE that `--ours` compares.
+  - the same with other priors: last season only with N+ games (else ESPN's
+    projection), or worth at most the games it holds. With 5+ games, this
+    is v2, the CANDIDATE that `--ours` compares (`gamelog.prior`).
 
 Only players with a last season or a projection are scored, so every
 candidate is tested on the same rows. Tables are ranked by RMSE: the plans add
@@ -75,7 +77,8 @@ NESTED = {  # (last season, season, L30, L15, L7), over nested windows like game
     "1/2/1/1/1": (1, 2, 1, 1, 1),
     "1/5/3/2/1": (1, 5, 3, 2, 1),
 }
-CANDIDATE = f"decay h=8 k=3, exits: {exits.RULE}, league trim"  # v2, compared by --ours and names
+V2_BASE = f"decay h=8 k=3, exits: {exits.RULE}, league trim"  # v2 as built on 7 Dec, prior = last season
+CANDIDATE = f"{V2_BASE}, last season only with 5+ GP"  # v2 live (gamelog.prior), compared by --ours and names
 EXITS = {}  # {rule: {(player id, ET date): {'why', 'known'}}} from council/exits.py, filled by main()
 ALL = []    # [(ET date, player id, FP)] every game played, set by replay() and compare() for league_trim()
 _TRIM = {}
@@ -84,6 +87,7 @@ DECAY_K = (0, 3, 6, 10, 15, 25)        # games of last season mixed in
 PPM_H = (10, 20, 1e9)                  # per-minute half-life
 PPM_K = (0, 150, 300, 600)             # minutes of last season's per-minute rate mixed in
 MIN_H = (2, 3, 5, 8)                   # minutes half-life
+PRIOR_GP = (5, 10, 20)                 # last season counts only with this many games, else ESPN's projection
 
 
 def logs_from(games):
@@ -197,7 +201,8 @@ def candidates(prior, day, row):
                 out[f"decay h={h} k={k}, exits: {rule}"] = (
                     (sum(w * g[2] for w, g in zip(ws, keep)) + k * base) / (sum(ws) + k))
             out[f"decay h=8 k=3, exits: {rule}, league trim"] = out[f"decay h=8 k=3, exits: {rule}"] * league_trim(day, rule)
-            if rule == exits.RULE:
+            if rule == exits.RULE:  # v2's prior when last season is a small sample
+                out.update(prior_variants(keep, row, base, league_trim(day, rule)))
                 both = [g for g in keep if g[3] not in short]
                 ws = [0.5 ** ((len(both) - 1 - i) / 8) for i in range(len(both))]
                 out[f"decay h=8 k=3, exits: {rule} + short-game rule"] = (
@@ -209,6 +214,25 @@ def candidates(prior, day, row):
         out["hybrid: decay h=8 k=3, minutes model on a 5-minute shift"] = (
             out["minutes h=3 x per-minute h=20 K=150"] if shift else out["decay h=8 k=3"])
     return {k: v for k, v in out.items() if v is not None}
+
+
+def prior_variants(keep, row, base, trim):
+    """v2 with other priors: last season only with N+ games (else ESPN's projection), or worth at most its games."""
+    last, proj = row.get("last") or {}, (row.get("projected") or {}).get("fpg")
+    gp = last.get("gp") or 0
+    ws = [0.5 ** ((len(keep) - 1 - i) / 8) for i in range(len(keep))]
+    sx, sw = sum(w * g[2] for w, g in zip(ws, keep)), sum(ws)
+    v = lambda b, k: (sx + k * b) / (sw + k) * trim
+    small = lambda n: last.get("fpg") is not None and gp < n and proj is not None
+    out = {}
+    for n in PRIOR_GP:
+        out[f"{V2_BASE}, last season only with {n}+ GP"] = v(proj if small(n) else base, 3)
+    capped = min(3, gp) if last.get("fpg") is not None else 3
+    out[f"{V2_BASE}, prior worth at most its games"] = v(base, capped)
+    for n in PRIOR_GP[:2]:
+        b, k = (proj, 3) if small(n) else (base, capped)
+        out[f"{V2_BASE}, {n}+ GP else projection, else at most its games"] = v(b, k)
+    return out
 
 
 def replay(games, pool):
@@ -304,10 +328,31 @@ def report(game_rows, week_rows, all_rows, now):
             "Every game a player played counts, injury exits included: what a matchup adds up. The exit rule "
             "(`council/exits.py`) and its variants, with and without the league exit trim, then the reference "
             "rows:", ""]
-    out += table(wa, top=0, pick=keep[:1] + rules + [f"{r}, league trim" for r in rules]
+    out += table(wa, top=0, pick=keep[:1] + [CANDIDATE] + rules + [f"{r}, league trim" for r in rules]
                  + ["decay h=8 k=3, short-game rule only", "decay h=8 k=3, no outlier rule"])
     out += ["", "## Next game", "", "Best 12, then the reference rows:", ""]
     out += table(g, top=12, pick=keep + [CANDIDATE])
+    variants = [n for n in (all_rows[0][1] if all_rows else {}) if n.startswith(V2_BASE + ", ")]
+    out += ["", "## The prior when last season is a small sample", "",
+            "v2 as built on 7 Dec (last season as the prior, whatever its games) against the same rate with "
+            "another prior: last season only with N+ games (else ESPN's projection, which leaks: see above), or "
+            "last season worth at most the games it holds. The 5+ GP rule went live on 7 Dec "
+            "(`gamelog.prior`). First every row, then only the rows where the variant differs. Gain is against "
+            "the 7 Dec v2 here.", ""]
+    for title, rows in (("Next week, every game counted", all_rows), ("Next week, games of 10+ minutes", week_rows),
+                        ("Next game", game_rows)):
+        out += [f"### {title}", ""]
+        res = score(rows, ref=V2_BASE)
+        out += table(res, top=0, pick=[V2_BASE] + variants)
+        for name in variants:
+            diff = [r for r in rows if abs(r[1][name] - r[1][V2_BASE]) > 1e-9]
+            if diff:
+                sub = [x for x in score(diff, ref=V2_BASE) if x[0] in (V2_BASE, name)]
+                players = sorted({m["player"] for _, _, m in diff})
+                out += ["", f"Rows that **{name.split(', ')[-1]}** changes ({len(diff)} rows, "
+                        f"{len(players)} players: {', '.join(players[:8])}{'…' if len(players) > 8 else ''}):", ""]
+                out += table(sub)
+        out.append("")
     return "\n".join(out) + "\n"
 
 
