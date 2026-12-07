@@ -269,7 +269,8 @@ def line(split):
 
 
 def render(rows, teams, pro, args, checks, pending, back):
-    """The whole report as markdown."""
+    """The whole report as markdown. Every name carries his rate (gamelog.named)."""
+    from gamelog import named  # imported here: gamelog imports this module
     by_team = defaultdict(list)
     for r in rows:
         by_team[r["team_id"]].append(r)
@@ -314,7 +315,7 @@ def render(rows, teams, pro, args, checks, pending, back):
     order = sorted(teams, key=lambda tid: (-sum(r["team_id"] == tid for r in flagged), teams[tid]))
     for tid in order:
         top = sorted((r for r in by_team[tid] if r["projected"]), key=lambda r: -r["projected"]["fpg"])[:3]
-        cells = " · ".join(f'{r["player"]} {fmt(r["current"] and r["current"]["fpg"])}/{r["projected"]["fpg"]:.1f}'
+        cells = " · ".join(f'{named(r)} {fmt(r["current"] and r["current"]["fpg"])}/{r["projected"]["fpg"]:.1f}'
                            for r in top)
         out.append(f'| {name(tid)} | {sum(r["team_id"] == tid for r in flagged)} | {cells} |')
     out.append("")
@@ -331,14 +332,14 @@ def render(rows, teams, pro, args, checks, pending, back):
             out += ["| Player | NBA | Rank | GP | Min | Rate | Current | L7 | L15 | L30 | Projected | Gap | "
                     f"{SEASON - 1} | ESPN status |", "|---|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
             for r in fl:
-                out.append(f'| {r["player"]} | {pro[r["pro"]]} | #{rank[r["id"]]} | {r["current"]["gp"]} | '
+                out.append(f'| {named(r)} | {pro[r["pro"]]} | #{rank[r["id"]]} | {r["current"]["gp"]} | '
                            f'{r["min"]:.1f} / {r["pmin"]:.1f} | {r["rate"]:.2f} | {season_cell(r)} | '
                            + " | ".join(window_cells(r)) + f' | {r["projected"]["fpg"]:.1f} | **{signed(r["gap"])}** | '
                            f'{fmt(r["last"] and r["last"]["fpg"])} | {status(r)} |')
             out.append("")
             for r in fl:
                 d = ", ".join(f"{g} {signed(v, True)}" for g, v in r["drivers"].items())
-                out += [f'- **{r["player"]}** ({r["driver"]}): {d}; bonus {signed(r["bonus"], True)}.',
+                out += [f'- {named(r, bold=True)} ({r["driver"]}): {d}; bonus {signed(r["bonus"], True)}.',
                         f'  - Current: {line(r["current"])}']
                 if r["l7"] and r["l7"]["gp"] != r["current"]["gp"]:
                     out.append(f'  - Last 7 days ({r["l7"]["gp"]} GP): {line(r["l7"])}')
@@ -347,7 +348,7 @@ def render(rows, teams, pro, args, checks, pending, back):
             out += ["No one flagged.", ""]
         if nr:
             out.append("- **Near the line:** " + ", ".join(
-                f'{r["player"]} {signed(r["gap"])} (#{rank[r["id"]]}, {r["driver"]}, L7 {fmt(r["l7"] and r["l7"]["fpg"])})'
+                f'{named(r)} {signed(r["gap"])} (#{rank[r["id"]]}, {r["driver"]}, L7 {fmt(r["l7"] and r["l7"]["fpg"])})'
                 for r in nr) + ".")
         out.append("")
 
@@ -357,14 +358,14 @@ def render(rows, teams, pro, args, checks, pending, back):
             "- *both*: minutes short and the rate down too.", "",
             "| Driver | Flagged players |", "|---|---|"]
     for kind in ("minutes", "efficiency", "both"):
-        names = [r["player"] for r in sorted(flagged, key=lambda r: r["gap"]) if r["driver"] == kind]
+        names = [named(r) for r in sorted(flagged, key=lambda r: r["gap"]) if r["driver"] == kind]
         out.append(f'| {kind} | {", ".join(names) or "—"} |')
-    hurt = [f'{r["player"]} ({status(r)})' for r in flagged if r["status"] not in ("", "ACTIVE")]
+    hurt = [f'{named(r)} ({status(r)})' for r in flagged if r["status"] not in ("", "ACTIVE")]
     out += ["", f'- **Flagged and not active on ESPN:** {", ".join(hurt) or "none"}.']
     unplayed = [r for r in rows if not r["current"]]
     if unplayed:
         out.append("- **Rostered, no games yet:** " + ", ".join(
-            f'{r["player"]} ({r["team"]}, projected {fmt(r["projected"] and r["projected"]["fpg"])}, {status(r)})'
+            f'{named(r)} ({r["team"]}, projected {fmt(r["projected"] and r["projected"]["fpg"])}, {status(r)})'
             for r in unplayed) + ".")
     out.append("")
 
@@ -375,11 +376,11 @@ def render(rows, teams, pro, args, checks, pending, back):
     out += ["## Last 7 days", "",
             "Players with 2+ games in the last 7 days whose L7 FP/g tells a different story from the season.", "",
             f"- **Flagged, but within {args.threshold:g} of projection over the last 7 days:** " + (", ".join(
-                f'{r["player"]} ({name(r["team_id"])}, L7 {r["l7"]["fpg"]:.1f} in {r["l7"]["gp"]} vs projected '
+                f'{named(r)} ({name(r["team_id"])}, L7 {r["l7"]["fpg"]:.1f} in {r["l7"]["gp"]} vs projected '
                 f'{r["projected"]["fpg"]:.1f}, season gap {signed(r["gap"])})'
                 for r in sorted(better, key=lambda r: (r["team_id"] != TEAM_ID, -l7(r)))) or "none") + ".",
             f"- **Not flagged, but {args.threshold:g}+ under projection over the last 7 days:** " + (", ".join(
-                f'{r["player"]} ({name(r["team_id"])}, L7 {r["l7"]["fpg"]:.1f} in {r["l7"]["gp"]} vs projected '
+                f'{named(r)} ({name(r["team_id"])}, L7 {r["l7"]["fpg"]:.1f} in {r["l7"]["gp"]} vs projected '
                 f'{r["projected"]["fpg"]:.1f}, L7 gap {signed(l7(r))}, season gap {signed(r["gap"])})'
                 for r in sorted(colder, key=lambda r: (r["team_id"] != TEAM_ID, l7(r)))) or "none") + ".", ""]
 
@@ -391,7 +392,7 @@ def render(rows, teams, pro, args, checks, pending, back):
         out += ["| Player | Team | GP | Min | Current | L7 | L15 | L30 | Projected | " + str(SEASON - 1) + " |",
                 "|---|---|---:|---|---:|---:|---:|---:|---:|---:|"]
         for r in sorted(last, key=lambda r: (r["team_id"] != TEAM_ID, r["current"]["fpg"] - r["last"]["fpg"])):
-            out.append(f'| {r["player"]} | {name(r["team_id"])} | {r["current"]["gp"]} | '
+            out.append(f'| {named(r)} | {name(r["team_id"])} | {r["current"]["gp"]} | '
                        f'{r["min"]:.1f} / {r["pmin"]:.1f} | {r["current"]["fpg"]:.1f} | '
                        + " | ".join(window_cells(r)) + f' | {r["projected"]["fpg"]:.1f} | {r["last"]["fpg"]:.1f} |')
     else:
@@ -414,14 +415,15 @@ def render(rows, teams, pro, args, checks, pending, back):
             if not r or not r.get("current") or "gap" not in r:
                 continue
             side = "we receive" if i["toTeamId"] == TEAM_ID else "we send"
-            out.append(f'| {r["player"]} | {side} | {r["current"]["gp"]} | {r["min"]:.1f} / {r["pmin"]:.1f} | '
+            out.append(f'| {named(r)} | {side} | {r["current"]["gp"]} | {r["min"]:.1f} / {r["pmin"]:.1f} | '
                        f'{r["current"]["fpg"]:.1f} | ' + " | ".join(window_cells(r))
                        + f' | {r["projected"]["fpg"]:.1f} | {signed(r["gap"], True)} | {status(r)} |')
         out.append("")
 
     out += ["## Sources", "",
             f"- ESPN fantasy API, league {LEAGUE_ID}: `mRoster`, `mTeam`, `mSettings`, `mStatus` and "
-            f"`mPendingTransactions` views, read {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC.",
+            f"`mPendingTransactions` views, and `kona_player_info` (the league pool, for the rate beside each name), "
+            f"read {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC.",
             "- ESPN NBA scoreboard and box scores (`site.api.espn.com`) for the live-game guard and the "
             "box-score check.", ""]
     return "\n".join(out)
@@ -451,7 +453,14 @@ def main():
     if mismatches:
         sys.exit("league_scoring.py no longer reproduces ESPN:\n  " + "\n  ".join(mismatches))
     from gamelog import attach  # imported here: gamelog imports this module
+    from injury_watch import player_pool
+    from news_watch import role_rates
     log_notes = attach(rows)
+    pool, bad = player_pool()  # names carry the plans' rate: the league pool's, as attach on rosters alone trims differently
+    if not bad:
+        role_rates(pool.values(), dt.datetime.now(ET).date())  # and the role rate the news watch confirmed
+        for r in rows:
+            r.update({k: pool[r["id"]].get(k) for k in ("wrate", "small", "role_rate")} if r["id"] in pool else {})
 
     checks = {"latest": latest,
               "live": ("**Games were in progress** (--allow-live): " + "; ".join(live)) if live

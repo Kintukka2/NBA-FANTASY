@@ -108,13 +108,28 @@ def _date(s):
         return s
 
 
-def text(r, absent):
-    """A note without the player's name: its condition, the finding and where it came from."""
+def _named(name, rate_of=None):
+    """'Zach Edey (27.0)' when rate_of gives his rate tag, else the bare name."""
+    tag = rate_of(name) if rate_of else ""
+    return f"{name} ({tag})" if tag else name
+
+
+def rate_lookup(rows):
+    """rate_of for section(), bullet() and text(): name -> his rate tag ('27.0', '33.9 ‡ (23.9)', '29.6 †', or '')."""
+    from gamelog import rate_tag  # imported here: the CLI's list and remove stay offline
+    by = {norm(r["player"]): r for r in rows}
+    return lambda n: rate_tag(by[norm(n)]) if norm(n) in by else ""
+
+
+def text(r, absent, rate_of=None):
+    """A note without the player's name: its condition, the finding and where it came from.
+
+    rate_of (name -> rate tag) puts the teammate's rate beside his name."""
     cond = ""
     if r["trigger"]:
-        st = absent.get(norm(r["trigger"]))
-        cond = (f'when {r["trigger"]} is out (now: **{st}**): ' if st
-                else f'when {r["trigger"]} is out ({r["trigger"]} is playing now, so this is not in force): ')
+        st, who = absent.get(norm(r["trigger"])), _named(r["trigger"], rate_of)
+        cond = (f'when {who} is out (now: **{st}**): ' if st
+                else f'when {who} is out ({who} is playing now, so this is not in force): ')
     src = r["source"]
     src = f"[source]({src})" if src.startswith("http") else src
     tail = "Recorded " + _date(r["added"]) + (f"; {src}" if src else "") + (f"; until {_date(r['until'])}" if r["until"] else "")
@@ -126,14 +141,17 @@ def about_player(notes, name):
     return [r for r in notes if not r["expired"] and norm(r["player"]) == norm(name)]
 
 
-def bullet(r, absent, label=None):
-    """One markdown bullet for a note."""
-    tag = label(r["player"]) if label else ""
-    return f'- **{r["player"]}**' + (f" ({tag})" if tag else "") + ", " + text(r, absent)
+def bullet(r, absent, label=None, rate_of=None):
+    """One markdown bullet for a note: '- **Name** (27.0) (UTAH, free agent), ...' with rate_of, else without the rate."""
+    tag, rt = label(r["player"]) if label else "", rate_of(r["player"]) if rate_of else ""
+    return (f'- **{r["player"]}**' + (f" ({rt})" if rt else "") + (f" ({tag})" if tag else "") + ", "
+            + text(r, absent, rate_of))
 
 
-def section(notes, shown, absent, label=None, heading="## Notes"):
-    """The report's Notes section as a list of lines, or [] when nothing applies."""
+def section(notes, shown, absent, label=None, heading="## Notes", rate_of=None):
+    """The report's Notes section as a list of lines, or [] when nothing applies.
+
+    label: name -> 'TEAM, league'; rate_of: name -> rate tag (rate_lookup), '' for none."""
     trig, about = pick(notes, shown, absent)
     if not trig and not about:
         return []
@@ -141,9 +159,9 @@ def section(notes, shown, absent, label=None, heading="## Notes"):
            "Findings recorded in `council/notes.csv` (`python council/notes.py add`). A note is *triggered* when the "
            "teammate it names is out (ESPN's injury feed, any status, or a news override)."]
     if trig:
-        out += ["", "**Triggered now:**", ""] + [bullet(r, absent, label) for r in trig]
+        out += ["", "**Triggered now:**", ""] + [bullet(r, absent, label, rate_of) for r in trig]
     if about:
-        out += ["", "**About players in this report:**", ""] + [bullet(r, absent, label) for r in about]
+        out += ["", "**About players in this report:**", ""] + [bullet(r, absent, label, rate_of) for r in about]
     return out + [""]
 
 

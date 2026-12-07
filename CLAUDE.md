@@ -48,6 +48,20 @@ player, give the expected return next to the name:
 If nothing has been reported, say "no timetable reported" and still give
 ESPN's estimate. Never list injured players by name alone.
 
+**Rate beside every name, always.** Every reply, report, plan and ballot writes a
+player's name with his rate in brackets right after it:
+
+- `Zach Edey (27.0)`; a role rate with the plain rate inside: `Charles Bassey (33.9 ‡ (23.9))`;
+  a small sample: `Kevin Porter Jr. (29.6 †)`.
+- It goes with the name everywhere: prose, bullets, headings, table cells, calendar
+  moves and steps ("Drop **Bassey (33.9 ‡ (23.9))** after his game @NO → add
+  **Edey (27.0)**"). A bold name keeps the rate outside the bold in script output:
+  `**Zach Edey** (27.0)`.
+- The only exception is a table row that already shows that player's rate in a Rate column.
+- The rate is the one the plans use, as a script prints it (`form.py`'s **Rate**, the
+  report tables). Never compute it by hand. The scripts write names this way through
+  `gamelog.named()`; a player with no rate (outside the pool) stands alone.
+
 **Recent form, always: 7, 15 and 30 days.** Every player analysis (a reply,
 a report, a plan, a council ballot) that judges a player gives their FP/g
 over the last 7, 15 and 30 days, with games played, beside the season

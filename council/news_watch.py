@@ -188,6 +188,16 @@ def role_rate(r, minutes, log=None):
     return fpm * minutes if fpm is not None else None
 
 
+def role_rates(rows, today):
+    """Give each row with a role row in force in council/news_overrides.csv its role rate (r['role_rate']), as
+    council/matchup.py does, so that his name's rate tag reads '33.9 ‡ (23.9)' (gamelog.rate_tag)."""
+    news = overrides(today)
+    for r in rows:
+        o = news.get(r["player"].lower())
+        if o and "role" in o:
+            r["role_rate"] = role_rate(r, o["role"])
+
+
 def schedules(now):
     """({pro team: sorted ET dates of its games}, {game id: ET date})."""
     teams, days = {}, {}
@@ -334,7 +344,7 @@ def main():
                  + "\n  ".join(live) + "\nRun again once they are final, or pass --allow-live.")
     from injuries import injuries as injury_feed
     from injury_watch import box, player_pool
-    from gamelog import season_logs
+    from gamelog import named, season_logs
 
     now = dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(ET).date()
@@ -342,6 +352,7 @@ def main():
     if mismatches:
         sys.exit("league_scoring.py no longer reproduces ESPN:\n  " + "\n  ".join(mismatches[:20]))
     feed = injury_feed()
+    role_rates(pool.values(), today)  # names carry the role rate where the research confirmed a role
     league = get(f"{LEAGUE}?view=mTeam&view=mMatchupScore&view=mStatus", cookies=True)
     names = {t["id"]: t["name"].strip() for t in league["teams"]}
     period = league["status"]["currentMatchupPeriod"]
@@ -382,7 +393,7 @@ def main():
             rows.append((r, flags, rrate, log))
 
     live_ov, old_ov = load_overrides(today)
-    known = {r["player"].lower() for r in pool.values()}
+    known = {r["player"].lower(): r for r in pool.values()}
     label = lambda r: ("us" if r["owner"] == TEAM_ID else names.get(r["owner"], "") if r["owner"]
                        else "waivers" if r["league"] == "WAIVERS" else "free agent")
     abbrev = {t["id"]: t["abbrev"] for t in get(f"{FANTASY}?view=proTeamSchedules_wl")["settings"]["proTeams"]}
@@ -412,7 +423,8 @@ def main():
         for row in live_ov + old_ov:
             state = "expired: remove it" if row in old_ov else ("in force" if row["player"].lower() in known
                                                                 else "in force, but no such player in the pool")
-            out.append(f'| {row["player"]} | {row["kind"]} | {row["value"]} | {row["until"] or "—"} | '
+            out.append(f'| {named(known.get(row["player"].lower(), {}), row["player"])} | {row["kind"]} | '
+                       f'{row["value"]} | {row["until"] or "—"} | '
                        f'{link(row["source"])} | {state} |')
         out.append("")
 
@@ -428,7 +440,8 @@ def main():
     norm_r = {notebook.norm(r["player"]): r for r in pool.values()}
     note_tag = lambda n: (f'{abbrev.get(norm_r[notebook.norm(n)]["pro"], "")}, {label(norm_r[notebook.norm(n)])}'
                           if notebook.norm(n) in norm_r else "")
-    out += notebook.section(notes, [x[0]["player"] for x in rows], absent_map, note_tag)
+    rate_of = notebook.rate_lookup(pool.values())
+    out += notebook.section(notes, [x[0]["player"] for x in rows], absent_map, note_tag, rate_of=rate_of)
 
     out += ["## Summary", "", "| Player | NBA | League | Flags | Rate | Role rate | ESPN status |",
             "|---|---|---|---|---:|---:|---|"]
@@ -450,7 +463,7 @@ def main():
         out += [f"## {title}", ""]
         for r, flags, rrate, log in chosen:
             l7, l15, l30 = window_cells(r)
-            out.append(f'### {r["player"]} ({abbrev.get(r["pro"], "")}, {r["pos"]}, {label(r)})')
+            out.append(f'### {named(r)} ({abbrev.get(r["pro"], "")}, {r["pos"]}, {label(r)})')
             out.append("")
             out.append(f'- Rate **{r.get("wrate") or 0:.1f}**' + (" (small sample)" if r.get("small") else "")
                        + (f" · role rate {rrate:.1f}" if rrate is not None else "")
@@ -462,7 +475,7 @@ def main():
                 out.append(f"- **{kind.title()}:** {signal}")
             mine = notebook.about_player(notes, r["player"])
             for n_ in mine:
-                out.append("- **Note:** " + notebook.text(n_, absent_map))
+                out.append("- **Note:** " + notebook.text(n_, absent_map, rate_of))
             for x in items[r["id"]][:2]:
                 out.append(f'- News ({x["date"].astimezone(ET):%d %b}): {x["headline"]}')
             out.append("- **Research:** _pending_")

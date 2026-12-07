@@ -53,7 +53,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from injuries import injuries as injury_feed  # noqa: E402
-from gamelog import FIXED, rate_text, totals_note  # noqa: E402
+from gamelog import FIXED, named, rate_tag, rate_text, totals_note  # noqa: E402
 from injury_watch import LOG_NOTES, box, player_pool  # noqa: E402
 from news_watch import overrides as news_overrides, role_rate  # noqa: E402
 from opponents import audit as opponent_audit, audit_line, compute as opponent_compute, game_factor, load_games, pct  # noqa: E402
@@ -78,6 +78,12 @@ def rate(r):
     if cur:
         return 0.5 * cur["fpg"] + 0.5 * (cur["fpg"] if other is None else other)
     return other or 0.0
+
+
+def nm(r, name=None, bold=False):
+    """The name with the rate attached (CLAUDE.md): 'Zach Edey (27.0)', '**Zach Edey** (27.0)' with bold."""
+    v2 = r.get("wrate") is not None or r.get("role_rate") is not None
+    return named(r, name, None if v2 else rate(r), bold)
 
 
 def slots_for(r):
@@ -292,8 +298,9 @@ def main():
             sys.exit(f"--swap {spec}: " + (f"{name_out} is not on our active roster" if gone is None
                                            else f"{name_in} is not in the player pool"))
         ours = [new if r is gone else r for r in ours]
-    ir = [e["playerPoolEntry"]["player"]["fullName"] for e in teams[TEAM_ID]["roster"]["entries"]
-          if e["lineupSlotId"] == IR_SLOT]
+    ir = [nm(pool[e["playerPoolEntry"]["player"]["id"]]) if e["playerPoolEntry"]["player"]["id"] in pool
+          else e["playerPoolEntry"]["player"]["fullName"]
+          for e in teams[TEAM_ID]["roster"]["entries"] if e["lineupSlotId"] == IR_SLOT]
     ours_by = {p: total(ours, p) for p in days}
     theirs_by = {p: total(theirs, p) for p in days}
 
@@ -409,7 +416,7 @@ def main():
            "short is left out), so it can swing far from his true level.",
            *([f"- **News overrides** (`council/news_overrides.csv`, confirmed by the news watch research), applied "
               "in place of ESPN's label and the rate: " + "; ".join(
-                  f'{by_name[n]["player"]}: {news_note(by_name[n])}' for n in news if n in by_name)
+                  f'{nm(by_name[n])}: {news_note(by_name[n])}' for n in news if n in by_name)
               + ". **‡** marks a role rate (FP per minute this season × the confirmed minutes)."
               + (f" Not in the player pool, so ignored: {', '.join(unknown)}." if unknown else "")]
              if news else []),
@@ -437,7 +444,10 @@ def main():
             return ""
         who = "us" if r.get("owner") == TEAM_ID else (owner(r) or ("free agent" if r["league"] == "FREEAGENT" else "waivers"))
         return f'{abbrev.get(r["pro"], "")}, {who}'
-    out += notebook.section(notebook.load(today), [r["player"] for r in ours + theirs + fa], absent_map, note_tag)
+    rate_of = lambda n: (lambda r: rate_tag(r, None if r.get("wrate") is not None or r.get("role_rate") is not None
+                                            else rate(r)) if r else "")(norm_r.get(notebook.norm(n)))
+    out += notebook.section(notebook.load(today), [r["player"] for r in ours + theirs + fa], absent_map, note_tag,
+                            rate_of=rate_of)
 
     out += ["## The rest of the week", "",
             "Lineups count only games that have not tipped; the rest are in the score.", "",
@@ -467,7 +477,7 @@ def main():
     out += ["", "What each player adds this week: our lineup total with him, minus without him. Low numbers "
             "mean his games fall on days we are already full.", "",
             "| Player | Adds this week |", "|---|---:|"]
-    adds = {r["player"]: sum(ours_by[p] - total([x for x in ours if x is not r], p) for p in days) for r in ours}
+    adds = {nm(r): sum(ours_by[p] - total([x for x in ours if x is not r], p) for p in days) for r in ours}
     out += [f"| {n} | {v:.1f} |" for n, v in sorted(adds.items(), key=lambda kv: kv[1])]
     out += ["", f"## {teams[opp]['name'].strip()}", "", head, rule]
     out += [f'| {r["player"]} | {abbrev.get(r["pro"])} | {rate(r):.1f}{" †" if r.get("small") else ""}{" ‡" if r.get("role_rate") is not None else ""} | ' + " | ".join(window_cells(r))
@@ -488,8 +498,8 @@ def main():
             if sum(m.values()) > 0:
                 gain[x["id"]] = (x, m)
         ranked = sorted(gain.values(), key=lambda g: -sum(g[1].values()))
-        out += [f"## Streaming {d['player']}'s slot", "",
-                f"Keeping {d['player']} ({abbrev.get(d['pro'])}) is worth **{sum(keep.values()):.1f}** this week: "
+        out += [f"## Streaming the slot of {nm(d)}", "",
+                f"Keeping {nm(d)} ({abbrev.get(d['pro'])}) is worth **{sum(keep.values()):.1f}** this week: "
                 + ", ".join(f"{label(p)[0][:6]} {keep[p]:.0f}" for p in days if (d['pro'], p) in tips) + ".", "",
                 "### One add, now", "",
                 "| Free agent | NBA | Games | Now: GP, min, FP/g | L7 | L15 | L30 | Started | 2026 FP/g | Owned | vs keeping |",
@@ -498,7 +508,7 @@ def main():
             shown.add(x["pro"])
             gd = ", ".join(f"{label(p)[0][:3]} {vs(x, p)}" for p in days
                            if plays(x, p) and not locked(x, p) and not locked(d, p))
-            out.append(f'| **{x["player"]}**{" (" + est(x) + ")" if est(x) else ""}{" † small sample" if x.get("small") else ""} | {abbrev.get(x["pro"])} | {gd} | '
+            out.append(f'| {nm(x, bold=True)}{" (" + est(x) + ")" if est(x) else ""}{" small sample" if x.get("small") else ""} | {abbrev.get(x["pro"])} | {gd} | '
                        f'{line(x)} | ' + " | ".join(window_cells(x)) + f' | {starts(x)} | '
                        f'{fmt(x["last"] and x["last"]["fpg"])} | {x["owned"]:.0f}% | '
                        f'**{signed(sum(m.values()) - sum(keep.values()), True)}** |')
@@ -506,7 +516,7 @@ def main():
                 "If the slot turns over daily, these are the best adds for each day alone.", ""]
         for p in days:
             top = sorted(gain.values(), key=lambda g: -g[1][p])[:4]
-            out.append(f"- **{label(p)[0]}:** " + (", ".join(f'{x["player"]} ({abbrev.get(x["pro"])}, +{m[p]:.0f})'
+            out.append(f"- **{label(p)[0]}:** " + (", ".join(f'{nm(x)} ({abbrev.get(x["pro"])}, +{m[p]:.0f})'
                                                          for x, m in top if m[p] > 0.5) or "no streamer adds anything"))
         chains = []
         top_by = lambda span: sorted(gain.values(), key=lambda g: -sum(g[1][p] for p in span))[:25]
@@ -531,17 +541,17 @@ def main():
         for v, x, y, start in picked:
             shown.update({x["pro"], y["pro"]})
             prev = days[days.index(start) - 1]
-            out.append(f'| {x["player"]} ({abbrev.get(x["pro"])}) | {label(prev)[0]} | {y["player"]} '
+            out.append(f'| {nm(x)} ({abbrev.get(x["pro"])}) | {label(prev)[0]} | {nm(y)} '
                        f'({abbrev.get(y["pro"])}) | {label(start)[0]} | **{signed(v, True)}** |')
         if ranked:
             x = ranked[0][0]
             plan = base + [x]
-            out += ["", f"### Lineup with {x['player']} in the slot", "", "| Day | Lineup | Playing | Sits |", "|---|---:|---:|---|"]
+            out += ["", f"### Lineup with {nm(x)} in the slot", "", "| Day | Lineup | Playing | Sits |", "|---|---:|---:|---|"]
             for p in days:
                 day_roster = ours if locked(d, p) else plan
                 live_ = [r for r in day_roster if plays(r, p)]
                 v = total(day_roster, p)
-                sits = [r["player"] for r in live_ if len(live_) > len(SLOTS)
+                sits = [nm(r) for r in live_ if len(live_) > len(SLOTS)
                         and abs(total([q for q in day_roster if q is not r], p) - v) < 1e-6]
                 out.append(f'| {label(p)[0]} | {v:.0f} | {len(live_)} | {", ".join(sits) or "—"} |')
         out.append("")
@@ -630,11 +640,11 @@ def main():
         best, hold = rotate(origs, frees)
         short = lambda r: r["player"].split(" ", 1)[-1]
         when = lambda p: f'{label(p)[0][:6]}'
-        summary = lambda moves: "; ".join(f'{when(p)}: {short(a)} → {x["player"]} ({abbrev.get(x["pro"])})'
+        summary = lambda moves: "; ".join(f'{when(p)}: {nm(a, short(a))} → {nm(x)} ({abbrev.get(x["pro"])})'
                                           for p, s, a, x in moves) or "keep"
-        title = " and ".join(f"{o['player']}'s" for o in origs)
-        out += [f"## Rotating {title} slot{'s' if n > 1 else ''}", "",
-                "- Free from: " + ", ".join(f"{o['player']} {label(f)[0]}" for o, f in zip(origs, frees))
+        title = " and ".join(nm(o) for o in origs)
+        out += [f"## Rotating the slot{'s' if n > 1 else ''} of {title}", "",
+                "- Free from: " + ", ".join(f"{nm(o)} {label(f)[0]}" for o, f in zip(origs, frees))
                 + ". A slot can change from that US day, before its occupant's game that day.",
                 f"- Each change is one add. {budget} left this matchup, usable on any day: the limit is a "
                 "matchup total, not a daily cap.",
@@ -665,7 +675,7 @@ def main():
 
         out += ["", "Every drop of a player below is permanent: after his last game this week, dropping him still "
                 "gains this week but costs his games next week ("
-                + ", ".join(f"{o['player']} {later(o)}" for o in origs) + ").", ""]
+                + ", ".join(f"{nm(o)} {later(o)}" for o in origs) + ").", ""]
         if n > 1:
             out += ["### Keep one, rotate the other", "",
                     "Keeping a player here means through his last game this week; his slot can still turn over after it.", "",
@@ -674,11 +684,11 @@ def main():
             for s, o in enumerate(origs):
                 alone, _ = rotate(origs, kept(s))
                 until = f" through {label(finale[s])[0]}" if finale[s] is not None else ""
-                out.append(f"| Keep {o['player']}{until}, rotate the rest | {len(alone[budget][1])} | "
+                out.append(f"| Keep {nm(o)}{until}, rotate the rest | {len(alone[budget][1])} | "
                            f"{signed(alone[budget][0] - hold, True)} |")
                 if kept(s)[s] is not None:
                     never, _ = rotate(origs, [None if t == s else f for t, f in enumerate(frees)])
-                    out.append(f"| Keep {o['player']} all week (never drop), rotate the rest | {len(never[budget][1])} | "
+                    out.append(f"| Keep {nm(o)} all week (never drop), rotate the rest | {len(never[budget][1])} | "
                                f"{signed(never[budget][0] - hold, True)} |")
             out.append("")
         out += ["### Break-even", "",
@@ -686,7 +696,7 @@ def main():
                 "sooner, with the other slots rotating as above.", ""]
         for s, o in enumerate(origs):
             if kept(s)[s] is not None and kept(s)[s] <= frees[s]:
-                out.append(f"- **{o['player']}**: no game left after his slot frees up, so there is nothing to weigh.")
+                out.append(f"- {nm(o, bold=True)}: no game left after his slot frees up, so there is nothing to weigh.")
                 continue
 
             def moved(R, s=s):
@@ -694,15 +704,15 @@ def main():
                 return rotate(trial, frees)[0][budget][0] > rotate(trial, kept(s))[0][budget][0] + 0.05
             lo, hi = 0.0, 90.0
             if not moved(lo):
-                out.append(f"- **{o['player']}** (rate {rate(o):.1f}): keeping him wins at any rate.")
+                out.append(f"- {nm(o, bold=True)}: keeping him wins at any rate.")
                 continue
             if moved(hi):
-                out.append(f"- **{o['player']}** (rate {rate(o):.1f}): streaming his slot wins at any rate.")
+                out.append(f"- {nm(o, bold=True)}: streaming his slot wins at any rate.")
                 continue
             for _ in range(8):
                 mid = (lo + hi) / 2
                 lo, hi = (mid, hi) if moved(mid) else (lo, mid)
-            line_ = f"- **{o['player']}** (rate {rate(o):.1f}): keep him while his rate is above **{hi:.1f}**."
+            line_ = f"- {nm(o, bold=True)}: keep him while his rate is above **{hi:.1f}**."
             before = [p for p in days if p < frees[s] and counts(o, p)]
             if before and o["current"]:
                 c = o["current"]
@@ -734,9 +744,9 @@ def main():
                                                          if (counts(o, p) if o is not origs[t] else plays(o, p))]
             v = best_lineup(tuple(sorted((value(r, p), slots_for(r)) for r in scoring)))
             k = best_lineup(tuple(sorted((value(r, p), slots_for(r)) for r in empty + origs if plays(r, p))))
-            sits = [r["player"] for r in scoring if len(scoring) > len(SLOTS) and abs(best_lineup(tuple(sorted(
+            sits = [nm(r) for r in scoring if len(scoring) > len(SLOTS) and abs(best_lineup(tuple(sorted(
                 (value(q, p), slots_for(q)) for q in scoring if q is not r))) - v) < 1e-6]
-            cell = lambda o, t: (f'{o["player"]} ({abbrev.get(o["pro"])})'
+            cell = lambda o, t: (f'{nm(o)} ({abbrev.get(o["pro"])})'
                                  + (f" plays {vs(o, p)}" if (counts(o, p) if o is not origs[t] else plays(o, p))
                                     else ", idle"))
             out.append(f"| {label(p)[0]} | {label(p)[1]} | " + " | ".join(cell(o, t) for t, o in enumerate(occupants))
@@ -746,12 +756,12 @@ def main():
                 "Moves, each made before the earlier tip-off of the two players that day:", ""]
         for i, (p, s, a, x) in enumerate(top_moves, 1):
             by = deadline(p, (a, x))
-            out.append(f'{i}. **{label(p)[0]}:** drop {a["player"]}, add **{x["player"]}** ({abbrev.get(x["pro"])}; '
+            out.append(f'{i}. **{label(p)[0]}:** drop {nm(a)}, add {nm(x, bold=True)} ({abbrev.get(x["pro"])}; '
                        f'GP, min, FP/g {line(x)}; {form(x)}; started {starts(x)}{"; " + est(x) if est(x) else ""}{"; small sample: rate rests on 2 games or fewer" if x.get("small") else ""}). By {by.astimezone(ET):%I:%M%p} ET / '
                        f'{by.astimezone(local):%a %d %I:%M%p}.'
-                       + (f' Losing {a["player"]} also costs his {later(a)} games next week.' if any(a is o for o in origs) else ''))
+                       + (f' Losing {nm(a)} also costs his {later(a)} games next week.' if any(a is o for o in origs) else ''))
         out += ["", "Left holding at the end of the week: " + ", ".join(
-            f'{o["player"]} ({abbrev.get(o["pro"])}, {later(o)} games next week)'
+            f'{nm(o)} ({abbrev.get(o["pro"])}, {later(o)} games next week)'
             for o in occupants) + ".", ""]
 
     out += ["## Tip-off times", "", f"For the teams named above. Times are ET / {args.tz.split('/')[-1].replace('_', ' ')}.", ""]

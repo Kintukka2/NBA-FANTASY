@@ -138,6 +138,34 @@ def num(s):
     return int(s.replace(",", ""))
 
 
+TAG = r"\d+\.\d(?: ‡ \(\d+\.\d\))?(?: †)?"  # a rate beside a name (CLAUDE.md): 27.0, 33.9 ‡ (23.9), 29.6 †
+
+
+def untag(s):
+    """('Zach Edey', '27.0') from 'Zach Edey (27.0)'; ('Zach Edey', '') when the name has no rate."""
+    m = re.fullmatch(r"(.+?) \((%s)\)" % TAG, s.strip())
+    return (m.group(1).strip(), m.group(2)) if m else (s.strip(), "")
+
+
+def who(name, tag):
+    """A name with its rate attached, the way every report writes it."""
+    return f"{name} ({tag})" if tag else name
+
+
+def rate_map(md):
+    """{name: rate tag} from a matchup report: the roster tables, then the fuller tags in the
+    news-overrides line, the move list and the plan's day table."""
+    out = {}
+    for line in md.split("\n"):
+        m = re.match(r"^\| ([^|*]+?) \| [A-Z]+ \| (\d+\.\d(?: [†‡])*) \|", line.strip())
+        if m:
+            out[m.group(1).strip()] = m.group(2).replace(" ‡", "").strip()
+    m = re.search(r"^- \*\*News overrides\*\*.*$", md, re.M)
+    for g in re.finditer(r"(?:: |; )([^;:()]+?) \((%s)\): news" % TAG, m.group(0) if m else ""):
+        out[g.group(1).strip()] = g.group(2)
+    return out
+
+
 def parse_matchup(md):
     d = {"title": None, "score": None, "adds": None, "projection": None, "moves": [],
          "best": None, "holding": None, "plan_title": None, "plan_md": None}
@@ -167,15 +195,21 @@ def parse_matchup(md):
                 if d["moves"]:
                     break
                 continue
-            mv = re.match(r"^\d+\. \*\*([^*]+?):\*\* drop (.+?), add \*\*([^*]+)\*\* \(([A-Z]+)", line)
+            mv = re.match(r"^\d+\. \*\*([^*]+?):\*\* drop (.+?), add \*\*([^*]+)\*\*(?: \((%s)\))? \(([A-Z]+)" % TAG, line)
             if not mv:
                 break
             by = re.search(r"By ([^/]+?) / ([^.]+)\.", line)
-            d["moves"].append({"day": mv.group(1).strip(), "drop": mv.group(2).strip(), "add": mv.group(3).strip(),
-                               "team": mv.group(4), "by_et": by.group(1).strip() if by else "",
+            dname, dtag = untag(mv.group(2))
+            d["moves"].append({"day": mv.group(1).strip(), "drop": dname, "drop_rate": dtag, "add": mv.group(3).strip(),
+                               "add_rate": mv.group(4) or "", "team": mv.group(5), "by_et": by.group(1).strip() if by else "",
                                "by_mel": by.group(2).strip() if by else ""})
     m = re.search(r"^Left holding at the end of the week: (.+)$", md, re.M)
     d["holding"] = m.group(1).strip() if m else None
+    d["rates"] = rate_map(md)
+    for mv in d["moves"]:
+        for k in ("drop", "add"):
+            if mv[k + "_rate"]:
+                d["rates"][mv[k]] = mv[k + "_rate"]
     attach_games(d["moves"], plan_days(md), tip_times(md))
     fill_drop_after(d["moves"], md)
     set_locks(d["moves"], md)
@@ -218,9 +252,10 @@ def line_moves(text, md):
         m = re.match(r"^(\w{3} \d{1,2}): (.+?) → (.+?) \(([A-Z]+)\)$", seg.strip())
         if not m:
             continue
-        day, short, add, team = full_day(m.group(1)), m.group(2), m.group(3), m.group(4)
+        day, team = full_day(m.group(1)), m.group(4)
+        (short, dtag), (add, atag) = untag(m.group(2)), untag(m.group(3))
         drop = next((p for p in list(joined) + list(teams) if p == short or p.endswith(" " + short)), short)
-        mv = {"day": day, "drop": drop, "add": add, "team": team, "by_et": "", "by_mel": ""}
+        mv = {"day": day, "drop": drop, "drop_rate": dtag, "add": add, "add_rate": atag, "team": team, "by_et": "", "by_mel": ""}
         at = days.index(day) if day in days else len(days)
         dteam = joined.get(drop, (teams.get(drop), 0))
         if dteam[0]:  # no game left before the move reads as "drop any time"
@@ -269,7 +304,8 @@ def plan_days(md):
         for k in slots:
             m = re.match(r"^(.+?) \(([A-Z]+)\)(?:,? plays (@?[A-Z]+))?", cells[k]) if k < len(cells) else None
             if m:
-                occ.append({"name": m.group(1).strip(), "team": m.group(2), "opp": m.group(3)})
+                name, tag = untag(m.group(1))
+                occ.append({"name": name, "rate": tag, "team": m.group(2), "opp": m.group(3)})
         days.append({"day": cells[0], "occ": occ})
     return days
 
@@ -371,23 +407,23 @@ def game(opp):
 def drop_text(mv):
     a = mv.get("drop_after")
     if a:
-        return (f"Drop {mv['drop']} after {game(a['opp'])} ends ({a['day']}"
+        return (f"Drop {who(mv['drop'], mv.get('drop_rate'))} after {game(a['opp'])} ends ({a['day']}"
                 + (f", tip-off {clock(a['tip_mel'])} Melbourne" if a["tip_mel"] else "") + ").")
     if "drop_after" in mv:
-        return f"Drop {mv['drop']} any time: he has no game left before the move."
-    return f"Drop {mv['drop']}."
+        return f"Drop {who(mv['drop'], mv.get('drop_rate'))} any time: he has no game left before the move."
+    return f"Drop {who(mv['drop'], mv.get('drop_rate'))}."
 
 
 def add_text(mv):
     a = mv.get("add_before")
     if mv.get("lock_mel"):
-        return (f"Add {mv['add']} before {clock(mv['lock_mel'])} Melbourne, that day's first NBA tip-off: "
+        return (f"Add {who(mv['add'], mv.get('add_rate'))} before {clock(mv['lock_mel'])} Melbourne, that day's first NBA tip-off: "
                 "ESPN locks adds then, and a later add counts only from the next day"
                 + (f" ({game(a['opp'])} tips off at {clock(a['tip_mel'])})" if a and a.get("tip_mel") else "") + ".")
     if a:
-        return (f"Add {mv['add']} before {game(a['opp'])} ({a['day']}"
+        return (f"Add {who(mv['add'], mv.get('add_rate'))} before {game(a['opp'])} ({a['day']}"
                 + (f", tip-off {clock(a['tip_mel'])} Melbourne" if a["tip_mel"] else "") + ").")
-    return f"Add {mv['add']} before {clock(mv['by_mel'])} Melbourne."
+    return f"Add {who(mv['add'], mv.get('add_rate'))} before {clock(mv['by_mel'])} Melbourne."
 
 
 def parse_news(md):
@@ -508,16 +544,18 @@ def diff(prev, cur):
         return {key(r): r for r in rows}
 
     g = []
+    rates = {**((prev.get("matchup") or {}).get("rates") or {}), **((cur.get("matchup") or {}).get("rates") or {})}
+    rt = lambda n: who(n, rates.get(n, ""))
     pr, cr = by(prev.get("roster", []), lambda r: r["player"]), by(cur.get("roster", []), lambda r: r["player"])
     for p in cr:
         if p not in pr:
-            g.append(("added", f"{p} ({cr[p]['team']})"))
+            g.append(("added", f"{rt(p)} ({cr[p]['team']})"))
     for p in pr:
         if p not in cr:
-            g.append(("removed", f"{p} ({pr[p]['team']})"))
+            g.append(("removed", f"{rt(p)} ({pr[p]['team']})"))
     for p in cr:
         if p in pr and cr[p]["slot"] != pr[p]["slot"]:
-            g.append(("changed", f"{p}: {pr[p]['slot']} → {cr[p]['slot']}"))
+            g.append(("changed", f"{rt(p)}: {pr[p]['slot']} → {cr[p]['slot']}"))
     out.append(("Our roster", g))
 
     g = []
@@ -539,12 +577,12 @@ def diff(prev, cur):
     pa = {m["add"] for m in pm.get("moves", [])}
     ca = {m["add"] for m in cm.get("moves", [])}
     for n in sorted(ca - pa):
-        g.append(("added", f"Now suggested: {n}"))
+        g.append(("added", f"Now suggested: {rt(n)}"))
     for n in sorted(pa - ca):
         if n in cr and n not in pr:
-            g.append(("changed", f"Picked up: {n}"))
+            g.append(("changed", f"Picked up: {rt(n)}"))
         else:
-            g.append(("removed", f"No longer suggested: {n}"))
+            g.append(("removed", f"No longer suggested: {rt(n)}"))
     out.append(("Suggested pickups", g))
 
     g = []
@@ -552,12 +590,12 @@ def diff(prev, cur):
     co = by(cur.get("overrides", []), lambda r: (r["player"], r["kind"]))
     for k, r in co.items():
         if k not in po:
-            g.append(("added", f"{r['player']}: {r['kind']} {r['value']}" + (f" until {r['until']}" if r["until"] else "")))
+            g.append(("added", f"{rt(r['player'])}: {r['kind']} {r['value']}" + (f" until {r['until']}" if r["until"] else "")))
         elif (r["value"], r["until"]) != (po[k]["value"], po[k]["until"]):
-            g.append(("changed", f"{r['player']}: {r['kind']} {po[k]['value']} → {r['value']}"))
+            g.append(("changed", f"{rt(r['player'])}: {r['kind']} {po[k]['value']} → {r['value']}"))
     for k, r in po.items():
         if k not in co:
-            g.append(("removed", f"{r['player']}: {r['kind']} {r['value']}"))
+            g.append(("removed", f"{rt(r['player'])}: {r['kind']} {r['value']}"))
     out.append(("News overrides", g))
 
     g = []
@@ -975,7 +1013,7 @@ def tiles(snap):
     if m.get("moves"):
         mv = m["moves"][0]
         out.append(f'<div class="tile next"><span class="label">Next suggested move · {esc(mv["day"])}</span>'
-                   f'<span class="value">{esc(mv["drop"])} → {esc(mv["add"])}</span>'
+                   f'<span class="value">{esc(who(mv["drop"], mv.get("drop_rate")))} → {esc(who(mv["add"], mv.get("add_rate")))}</span>'
                    f'<span class="step"><b>1</b>{esc(drop_text(mv))}</span>'
                    f'<span class="step"><b>2</b>{esc(add_text(mv))}</span></div>')
     return f'<section class="board" aria-label="Scoreboard">{"".join(out)}</section>' if out else ""
@@ -1005,7 +1043,7 @@ def moves_list(moves, other_adds):
     lis = []
     for mv in moves:
         new = (' <span class="chip new">new</span>' if other_adds is not None and mv["add"] not in other_adds else "")
-        lis.append(f'<li class="move"><b>{esc(mv["day"])}:</b> drop {esc(mv["drop"])}, add <b>{esc(mv["add"])}</b> ({esc(mv["team"])}){new}'
+        lis.append(f'<li class="move"><b>{esc(mv["day"])}:</b> drop {esc(who(mv["drop"], mv.get("drop_rate")))}, add <b>{esc(mv["add"])}</b>{esc(" (" + mv["add_rate"] + ")" if mv.get("add_rate") else "")} ({esc(mv["team"])}){new}'
                    f'<span class="by">{esc(drop_text(mv))} {esc(add_text(mv))}</span></li>')
     return f"<ol>{''.join(lis)}</ol>"
 
@@ -1089,7 +1127,8 @@ def run_page(snap, chosen, prev, nxt, standalone=True):
         reps.append(f'<details class="report" id="rep-{esc(r["kind"])}"{" open" if r["kind"] == "matchup" else ""}>'
                     f'<summary><span class="t">{esc(r["title"])}</span><span class="d">{esc(digest(r["kind"], snap, rep))}</span></summary>'
                     f'<div class="md"><p class="quiet">Generated {esc(gen)} · source {src}{vers}</p>{md_to_html(rep["md"])}</div></details>')
-    roster = ", ".join(esc(f"{p['player']} ({p['team']}{', ' + p['slot'] if p['slot'] not in ('', 'roster') else ''})") for p in snap["roster"])
+    rates = m.get("rates") or {}
+    roster = ", ".join(esc(f"{who(p['player'], rates.get(p['player'], ''))} ({p['team']}{', ' + p['slot'] if p['slot'] not in ('', 'roster') else ''})") for p in snap["roster"])
     body = (f'{bar}<main id="run" class="wrap">{head}{tiles(snap)}{ledger(diff(prev, snap), prev)}{compare(snap, prev)}{call}'
             f'<section><h2 style="margin-bottom:10px">Reports</h2><nav class="toc" aria-label="Reports">{toc}</nav>'
             f'<div style="margin-top:12px">{"".join(reps)}</div></section>'

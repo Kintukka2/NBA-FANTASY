@@ -191,7 +191,7 @@ def main():
     league = get(f"{LEAGUE}?view=mTeam&view=mRoster", cookies=True)
     teams = {t["id"]: t["name"].strip() for t in league["teams"]}
     ours = next(t for t in league["teams"] if t["id"] == TEAM_ID)["roster"]["entries"]
-    ir_used = [e["playerPoolEntry"]["player"]["fullName"] for e in ours if e["lineupSlotId"] == 13]
+    ir_used = [e["playerPoolEntry"]["player"] for e in ours if e["lineupSlotId"] == 13]
     pro_teams = get(f"{FANTASY}?view=proTeamSchedules_wl")["settings"]["proTeams"]
     abbrev = {t["id"]: t["abbrev"] for t in pro_teams}
     schedule = {t["id"]: sorted({(g["date"], g["id"]) for gs in t.get("proGamesByScoringPeriod", {}).values()
@@ -223,10 +223,14 @@ def main():
             return True
         return (back(i) is None or back(i) > args.min_days) and i["status"].lower() != "day-to-day"
 
-    from news_watch import overrides as news_overrides
+    from news_watch import overrides as news_overrides, role_rates
+    from gamelog import named  # imported here: gamelog imports this module
     import notes as notebook
+    role_rates(pool.values(), today)  # names carry the role rate where the news watch confirmed a role
+    who = lambda pid, name: named(pool.get(pid, {}), name)  # an injury-feed name, with his rate when he is in the pool
     notes = notebook.load(today)  # council/notes.csv: findings the user recorded
     absent_map = notebook.absent_from(feed, news_overrides(today), today)
+    rate_of = notebook.rate_lookup(pool.values())
     seen = []  # replacements shown, for the Notes section
 
     forced = {n.lower() for n in args.absent}
@@ -264,7 +268,7 @@ def main():
                 n_wo, n_w, mates, missing = team_split(games, {pid}, tid, pool)
                 if n_wo:
                     split_on = [pid]
-                    note = f' Split on {feed[pid]["player"]} alone: the others still played in those games.'
+                    note = f' Split on {who(pid, feed[pid]["player"])} alone: the others still played in those games.'
                     break
         also = [i for p, i in feed.items() if i["team_id"] == tid and p not in absent and proj(p) >= args.min_proj
                 and n_wo and missing(p)]
@@ -272,19 +276,19 @@ def main():
                "| Out | Injury | ESPN est. | Min left | Season FP/g | League |", "|---|---|---|---:|---:|---|"]
         for pid in sorted(absent, key=role, reverse=True):
             i, r = feed[pid], pool.get(pid, {})
-            sec.append(f'| {i["player"]} | {i["injury"]} | {est(i)} | {role(pid):.1f} | '
+            sec.append(f'| {who(pid, i["player"])} | {i["injury"]} | {est(i)} | {role(pid):.1f} | '
                        f'{fmt((r.get("current") or r.get("last") or {}).get("fpg"))} | {league_label(r, teams)} |')
         basis = (f"{n_wo} game(s) without them, {n_w} with them" if n_w else
                  f"{n_wo} game(s) this season, all without them; compared with ESPN's projection")
         sec += ["", f"Last {len(games)} games: {basis}.{note}"]
         if also:
             sec += ["", "Also out in those games, so part of the gain is theirs: " + ", ".join(
-                f'{i["player"]} ({i["injury"].lower()}; ESPN est. {est(i)})' for i in also) + "."]
+                f'{who(i["id"], i["player"])} ({i["injury"].lower()}; ESPN est. {est(i)})' for i in also) + "."]
         out_names = {notebook.norm(feed[p]["player"]) for p in absent}
         hit = [r for r in notes if not r["expired"] and r["trigger"] and notebook.norm(r["trigger"]) in out_names]
         if hit:
             sec += ["", "Notes (`council/notes.csv`), triggered by these absences:", ""] + [
-                notebook.bullet(r, absent_map) for r in hit]
+                notebook.bullet(r, absent_map, rate_of=rate_of) for r in hit]
         sec.append("")
         best = sorted((m for m in mates if m["wo_min"] >= 12 and (m["gain"] is None or m["gain"] >= GAIN_MIN)),
                       key=lambda m: -m["wo_fp"])[:5]
@@ -293,14 +297,14 @@ def main():
             inline = sorted((r for r in pool.values() if r["pro"] == tid and r["id"] not in absent and r["current"]
                              and same & set(r["pos"].split("/"))), key=lambda r: -r["current"]["min"])[:4]
             sec.append("No game yet without them. Same-position teammates by current minutes: "
-                       + ", ".join(f'{r["player"]} ({r["pos"]}, {r["current"]["min"]:.1f} min, '
+                       + ", ".join(f'{named(r)} ({r["pos"]}, {r["current"]["min"]:.1f} min, '
                                    f'{r["current"]["fpg"]:.1f} FP/g, {league_label(r, teams)})' for r in inline) + ".")
         elif best:
             seen += [m["player"] for m in best]
             sec += ["| Replacement | Pos | Games | Min without | Δ min | Starts | FP/g without | Baseline FP/g | L7 | L15 | L30 | League | Owned |",
                     "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|"]
             for m in best:
-                sec.append(f'| {m["player"]}{status(m)} | {m["pos"]} | {m["n_wo"]} | {m["wo_min"]:.1f} | '
+                sec.append(f'| {named(m)}{status(m)} | {m["pos"]} | {m["n_wo"]} | {m["wo_min"]:.1f} | '
                            f'{"—" if m["gain"] is None else signed(m["gain"], True)} | {m["wo_starts"]} | '
                            f'**{m["wo_fp"]:.1f}**{small(m)} | {fmt(m["base_fp"])} | ' + " | ".join(window_cells(m))
                            + f' | {league_label(m, teams)} | {m["owned"]:.0f}% |')
@@ -341,16 +345,16 @@ def main():
             "in the same games, which inflate the gain until those players return. **†** marks FP/g without the "
             "absentees that rests on 1 or 2 games (small sample).", "",
             "Our five lowest current FP/g: " + ", ".join(
-                f'{r["player"]} {r["current"]["fpg"]:.1f} (L7 {fmt(r["l7"] and r["l7"]["fpg"])})' for r in our[:5])
+                f'{named(r)} {r["current"]["fpg"]:.1f} (L7 {fmt(r["l7"] and r["l7"]["fpg"])})' for r in our[:5])
             + f". A pickup at or above **{floor:.1f}** beats all five.", ""]
     if pickups:
         body += ["| Player | NBA | Opening | Games without | Min without | Δ min | FP/g without | Season FP/g | L7 | L15 | L30 | League | Owned | Games |",
                  "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---|"]
         for m in sorted(pickups, key=lambda m: -m["wo_fp"]):
-            opening = ", ".join(f'{feed[p]["player"]} ({est(feed[p])})' for p in m["absent"])
+            opening = ", ".join(f'{who(p, feed[p]["player"])} ({est(feed[p])})' for p in m["absent"])
             if m["also"]:
-                opening += "; also out: " + ", ".join(f'{i["player"]} ({est(i)})' for i in m["also"])
-            body.append(f'| **{m["player"]}**{status(m)} | {abbrev.get(m["team"])} | {opening} | {m["n_wo"]} | '
+                opening += "; also out: " + ", ".join(f'{who(i["id"], i["player"])} ({est(i)})' for i in m["also"])
+            body.append(f'| {named(m, bold=True)}{status(m)} | {abbrev.get(m["team"])} | {opening} | {m["n_wo"]} | '
                         f'{m["wo_min"]:.1f} | {"—" if m["gain"] is None else signed(m["gain"], True)} | '
                         f'**{m["wo_fp"]:.1f}**{small(m)} | {fmt(m["current"] and m["current"]["fpg"])} | '
                         + " | ".join(window_cells(m)) + f' | '
@@ -360,14 +364,15 @@ def main():
     body += ["", "## Injured and available, back soon", "",
              f"Free agents and waiver players ESPN expects back within {args.soon} days, worth {args.value:g}+ FP/g "
              "on their current, projected or last-season average.", "",
-             f'- **Our IR slot:** {"taken by " + ", ".join(ir_used) if ir_used else "free"}. '
+             "- **Our IR slot:** " + ("taken by " + ", ".join(who(p["id"], p["fullName"]) for p in ir_used)
+                                      if ir_used else "free") + ". "
              + ("A stash costs a bench spot until it frees up." if ir_used else "A stash can go straight to IR."), ""]
     if soon:
         body += ["| Player | NBA | Injury | ESPN est. | Days | Current FP/g | L7 | L15 | L30 | Projected | 2026 | League | Owned | Games |",
                  "|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|---:|---|"]
         for r in soon:
             i = r["inj"]
-            body.append(f'| **{r["player"]}** | {abbrev.get(r["pro"])} | {i["injury"]} | {est(i)} | {back(i)} | '
+            body.append(f'| {named(r, bold=True)} | {abbrev.get(r["pro"])} | {i["injury"]} | {est(i)} | {back(i)} | '
                         f'{fmt(r["current"] and r["current"]["fpg"])} | ' + " | ".join(window_cells(r))
                         + f' | {fmt(r["projected"] and r["projected"]["fpg"])} | '
                         f'{fmt(r["last"] and r["last"]["fpg"])} | {league_label(r, teams)} | {r["owned"]:.0f}% | '
@@ -387,7 +392,7 @@ def main():
                  "|---|---|---|---|---:|---:|---:|---|---:|---|"]
         for r in unplayed:
             i, pr, la = r["inj"], r["projected"], r["last"]
-            body.append(f'| **{r["player"]}** | {abbrev.get(r["pro"])} | {i["injury"]} | {est(i)} | '
+            body.append(f'| {named(r, bold=True)} | {abbrev.get(r["pro"])} | {i["injury"]} | {est(i)} | '
                         f'{"—" if back(i) is None else back(i)} | '
                         f'{fmt(pr and pr["fpg"])} ({fmt(pr and pr["min"])}) | {fmt(la and la["fpg"])} ({la["gp"] if la else "—"}) | '
                         f'{league_label(r, teams)} | {r["owned"]:.0f}% | {left[r["pro"]][0]} / {left[r["pro"]][1]} |')
@@ -396,7 +401,7 @@ def main():
 
     mine = [(pool[pid], i) for pid, i in feed.items() if pid in pool and pool[pid]["owner"] == TEAM_ID]
     body += ["", "## Our injured players", ""]
-    body += [f'- **{r["player"]}** ({abbrev.get(r["pro"])}): {i["status"]}, {i["injury"]}; ESPN est. back {est(i)}.'
+    body += [f'- {named(r, bold=True)} ({abbrev.get(r["pro"])}): {i["status"]}, {i["injury"]}; ESPN est. back {est(i)}.'
              for r, i in mine] or ["None."]
     body += ["", "## Who takes the minutes, team by team", "",
              "**†** marks FP/g without the absentees that rests on 1 or 2 games (small sample).", ""] + sections
@@ -405,7 +410,7 @@ def main():
              "| Player | NBA | Status | Injury | ESPN est. | Days | League |", "|---|---|---|---|---|---:|---|"]
     for i in sorted(feed.values(), key=lambda i: (i["return"] or dt.date.max, i["player"]), reverse=True):
         r = pool.get(i["id"], {})
-        body.append(f'| {i["player"]} | {abbrev.get(i["team_id"], i["nba"])} | {i["status"]} | {i["injury"]} | '
+        body.append(f'| {named(r, i["player"])} | {abbrev.get(i["team_id"], i["nba"])} | {i["status"]} | {i["injury"]} | '
                     f'{est(i)} | {"—" if back(i) is None else back(i)} | {league_label(r, teams)} |')
     body += ["", "## Sources", "",
              f"- ESPN NBA injury feed and box scores (`site.api.espn.com`); ESPN fantasy API, league 423671879 "
@@ -416,7 +421,7 @@ def main():
                      if notebook.norm(n) in by_norm else "")
     shown = (seen + [m["player"] for m in pickups] + [r["player"] for r in soon + unplayed]
              + [r["player"] for r in pool.values() if r["owner"] == TEAM_ID])
-    body = notebook.section(notes, shown, absent_map, tag) + body
+    body = notebook.section(notes, shown, absent_map, tag, rate_of=rate_of) + body
     report = "\n".join(hdr + body)
     if args.out:
         Path(args.out).write_text(report)

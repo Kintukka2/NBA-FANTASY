@@ -177,6 +177,9 @@ add deadline in Melbourne time in each day's header.
 
 Rules for the plan:
 
+- Write every player with his rate attached, in the calendar, the steps, the
+  players table and the reply: **Edey (27.0)**, **Bassey (33.9 ‡ (23.9))**
+  (CLAUDE.md, *Rate beside every name*). Take the rates from the report.
 - Prefer an add whose role outlasts the week. When two options are close,
   take the one that also helps next week.
 - A streamer is worth the gain the script shows, not his average. Never
