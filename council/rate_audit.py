@@ -22,7 +22,10 @@ Candidates:
   - minutes x FP per minute: the per-minute rate with a long half-life and a
     prior, the minutes with a short one (role changes show in minutes first);
   - the best decay without the outlier rule, with the short-game rule only,
-    and a hybrid that switches to the minutes model on a 5-minute shift.
+    and a hybrid that switches to the minutes model on a 5-minute shift;
+  - decay with **external exits** left out (injury exits and ejections,
+    `council/exits.py`) in place of both outlier rules: v2, the CANDIDATE that
+    `--ours` compares. An exit counts only from the day it became certain.
 
 Only players with a last season or a projection are scored, so every
 candidate is tested on the same rows. Tables are ranked by RMSE: the plans add
@@ -63,7 +66,8 @@ NESTED = {  # (last season, season, L30, L15, L7), over nested windows like game
     "1/2/1/1/1": (1, 2, 1, 1, 1),
     "1/5/3/2/1": (1, 5, 3, 2, 1),
 }
-CANDIDATE = "decay h=8 k=3, short-game rule only"  # the backtest's best, compared by --ours and names
+CANDIDATE = "decay h=8 k=3, external exits"  # v2: the backtest's best, compared by --ours and names
+EXITS = {}  # {(player id, ET date): {'why', 'known'}} from council/exits.py, filled by main()
 DECAY_H = (3, 5, 8, 12, 20, 40, 1e9)   # half-lives in games (1e9: no decay)
 DECAY_K = (0, 3, 6, 10, 15, 25)        # games of last season mixed in
 PPM_H = (10, 20, 1e9)                  # per-minute half-life
@@ -155,6 +159,17 @@ def candidates(prior, day, row):
         sg = [g for g in prior if g[3] not in short]
         ws = [0.5 ** ((len(sg) - 1 - i) / 8) for i in range(len(sg))]
         out["decay h=8 k=3, short-game rule only"] = (sum(w * g[2] for w, g in zip(ws, sg)) + 3 * base) / (sum(ws) + 3)
+    if base is not None:  # external exits (injury exits, ejections: council/exits.py) instead of the two rules
+        pid = row.get("id")
+        ext = [g for g in prior if not ((pid, g[0]) in EXITS and EXITS[(pid, g[0])]["known"] < day)]
+        for h, k in ((8, 3), (5, 3), (12, 3), (8, 6), (20, 6)):
+            ws = [0.5 ** ((len(ext) - 1 - i) / h) for i in range(len(ext))]
+            out[f"decay h={h} k={k}, external exits"] = (sum(w * g[2] for w, g in zip(ws, ext)) + k * base) / (sum(ws) + k)
+        short = {k for k, v in drops.items() if v.startswith("short")}
+        both = [g for g in ext if g[3] not in short]
+        ws = [0.5 ** ((len(both) - 1 - i) / 8) for i in range(len(both))]
+        out["decay h=8 k=3, external exits + short-game rule"] = (
+            (sum(w * g[2] for w, g in zip(ws, both)) + 3 * base) / (sum(ws) + 3))
     if n and base is not None and pbase is not None:
         m3 = _mean([g[1] for g in kept[-3:]])
         mall = _mean([g[1] for g in kept])
@@ -259,16 +274,28 @@ def compare(pool, games, names, ours, now):
     for name in names:
         picked += [r for r in find(pool, name) if r not in picked]
     tomorrow = now.astimezone(ET).date() + dt.timedelta(days=1)
-    out = [f"| Player | Games | Current rate | {CANDIDATE} | Change |", "|---|---:|---:|---:|---:|"]
-    for r in sorted(picked, key=lambda r: -(r.get("wrate") or 0)):
+    rows = []
+    for r in picked:
         log = logs.get(r["id"], [])
         base = ((r.get("last") or r.get("projected") or {}).get("fpg"))
         new = candidates(log, tomorrow, r).get(CANDIDATE) if log else base
-        cur = r.get("wrate")
-        if new is None or cur is None:
-            continue
-        flag = " (small sample)" if len(log) <= 2 else ""
-        out.append(f'| {r["player"]} | {len(log)} | {cur:.1f} | {new:.1f}{flag} | {new - cur:+.1f} |')
+        if new is not None and r.get("wrate") is not None:
+            out_games = [d for (pid, d) in EXITS if pid == r["id"]]
+            rows.append((r, len(log), r["wrate"], new, out_games))
+    rank1 = {id(x[0]): i + 1 for i, x in enumerate(sorted(rows, key=lambda x: -x[2]))}
+    rank2 = {id(x[0]): i + 1 for i, x in enumerate(sorted(rows, key=lambda x: -x[3]))}
+    out = [f"v2 = {CANDIDATE}", "",
+           "| Player | Games | v1 (current) | v2 | Change | Rank v1 → v2 | External exits left out |",
+           "|---|---:|---:|---:|---:|---|---|"]
+    for r, n, cur, new, ex in sorted(rows, key=lambda x: -x[3]):
+        flag = " (small sample)" if n <= 2 else ""
+        exs = ", ".join(f"{d:%d %b}" for d in sorted(ex)) or "—"
+        out.append(f'| {r["player"]} | {n} | {cur:.1f} | {new:.1f}{flag} | {new - cur:+.1f} | '
+                   f'{rank1[id(r)]} → {rank2[id(r)]} | {exs} |')
+    if rows:
+        out.append(f"| **Average** | | **{sum(x[2] for x in rows) / len(rows):.1f}** | "
+                   f"**{sum(x[3] for x in rows) / len(rows):.1f}** | "
+                   f"{(sum(x[3] for x in rows) - sum(x[2] for x in rows)) / len(rows):+.1f} | | |")
     return "\n".join(out)
 
 
@@ -283,6 +310,9 @@ def main():
     from opponents import load_games
     pool, _ = player_pool()
     now = dt.datetime.now(dt.timezone.utc)
+    import exits
+    import gamelog
+    EXITS.update(exits.find(gamelog.season_logs(now)[0], pool))
     if args.players or args.ours:
         print(compare(pool, load_games(now), args.players, args.ours, now))
         return
