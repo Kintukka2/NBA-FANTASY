@@ -15,8 +15,8 @@ change. A streamer is worth the change in our optimised total, not his
 average: a game on a day our slots are full adds nothing.
 
 Rate per game (council/gamelog.py, v2): this season's games, each weighted
-half as much every 8 games back, plus last season (ESPN's projection when there
-is no last season) counted as 3 games, times the league exit trim. Games cut
+half as much every 8 games back, plus last season (ESPN's projection when last
+season has under 5 games or none) counted as 3 games, times the league exit trim. Games cut
 short (council/exits.py: an ejection, 5+ fouls, or leaving for good before the
 4th outside a blowout, under 60% of usual minutes) are left out. A player with
 no game yet is rated on last season, else the projection.

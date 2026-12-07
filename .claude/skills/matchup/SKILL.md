@@ -62,7 +62,8 @@ Both roster tables, the streamer table and every move carry **L7, L15 and
 L30** (FP/g over the last 7, 15 and 30 days, games in brackets). These are
 a hard rule (CLAUDE.md, "Recent form, always"). The rate the optimiser uses
 is v2 (`council/gamelog.py`): each game this season weighted half as much
-every 8 games back, last season (or the projection) counted as 3 games, games
+every 8 games back, last season (the projection when last season has under 5
+games or none) counted as 3 games, games
 cut short (`council/exits.py`) left out, times the league exit trim. A window
 shown as **A → B** had a game cut short dropped.
 

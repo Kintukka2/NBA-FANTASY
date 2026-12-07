@@ -368,7 +368,8 @@ def main():
     others = [] if args.ours else [r for r in pool.values() if r["owner"] not in (None, TEAM_ID)]
     free = [r for r in pool.values() if r["league"] in ("FREEAGENT", "WAIVERS")]
     avail = [] if args.ours else sorted(free, key=lambda r: -(r.get("wrate") or 0))[:args.fa]
-    base = lambda r: (r.get("last") or r.get("projected") or {}).get("fpg") or 0
+    from gamelog import prior
+    base = lambda r: prior(r) or 0
     avail += [] if args.ours else [r for r in free if r["id"] in feed and base(r) >= args.value and r not in avail]
     scope = ours + avail + others
     with ThreadPoolExecutor(8) as ex:

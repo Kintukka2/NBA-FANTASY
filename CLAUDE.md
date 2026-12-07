@@ -90,14 +90,16 @@ rates with **†** or "(small sample)". Example: Jalen Duren's rate rests on one
 **The rate every plan uses** (v2, `council/gamelog.py`, used by `matchup.py`):
 
 - each game this season, weighted half as much every 8 games back;
-- plus last season (ESPN's projection if none), counted as 3 games;
+- plus last season, counted as 3 games: ESPN's projection stands in when last season
+  has under 5 games or none (`gamelog.prior`; a 3-minute cameo is no prior);
 - games cut short dropped;
 - times the league exit trim (about 0.98), so that nobody is charged for
   his own exit and everyone pays the league's average cost of exits.
 
 `form.py` prints it as **Rate**. Never compute it by hand. It was validated by
 `council/rate_audit.py` against v1 (the old nested windows), whose rate stays
-on each row as `wrate_v1` (docs/analysis/20261207-rate-v2-validation.md).
+on each row as `wrate_v1` (docs/analysis/20261207-rate-v2-validation.md); the 5-game rule
+for the prior is in docs/analysis/20261207-rate-prior.md.
 Re-run `python council/rate_audit.py` in mid-January 2027 to re-tune it.
 
 **Opponent factor: information only.** `matchup.py` shows each game's

@@ -218,7 +218,7 @@ Players rated 27.6 or more (within 5 of our floor) and those marked **back**; re
   - **CJ McCollum** (30.4): re-evaluated about 15 Dec; *ESPN est.* 19 Dec.
   - **Tobias Harris** (28.0): full practice, could debut Tue 8 vs MEM; *ESPN est.* 08 Dec.
   - **Damian Lillard** (23.8): no timetable reported; *ESPN est.* 10 Dec.
-- **Damian Lillard's rate (23.8)** reads low: it counts his 2026 line, 1 game of 3 minutes for 0 FP, as three games at 0.0. His season is 31.4 FP/g over 18 games. A fix to the rate's prior is queued separately.
+- **Damian Lillard's rate (23.8)** read low: it counted his 2026 line, 1 game of 3 minutes for 0 FP, as three games at 0.0. His season is 31.4 FP/g over 18 games. **Fixed at 23:05 UTC:** last season is now the prior only with 5+ games, so his rate is **32.9**, which places him eighth here ([20261207-rate-prior.md](20261207-rate-prior.md)).
 - The other 23 players (Lillard aside) are rated under 27.6, 5+ under our floor, and were not researched this run.
 
 ## Yet to play this season
