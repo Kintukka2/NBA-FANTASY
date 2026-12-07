@@ -85,7 +85,30 @@ The current formula weights 29 Nov (17 FP) 26 times as much as 20 Oct (72 FP). I
 
 See the research briefing: [docs/research/20261207-rate-weighting-methods.md](../research/20261207-rate-weighting-methods.md). In short:
 
-RESEARCH_SUMMARY
+1. **DARKO decays every stat at its own speed.** Its published half-lives for a 31-year-old are:
+   - minutes 5.1 days (about 2.3 games);
+   - usage 35.9 days (about 17 games);
+   - points per 100 possessions 66.5 days (about 31 games);
+   - FG% 133 days and 3P% 264.5 days.
+
+   Our rate's memory works out to about 8.4 days, roughly 3.4 games, so it treats fantasy points like minutes ([DARKO](https://www.darko.app/about)).
+2. **Every published method shrinks toward a prior, and none drops games.**
+   - Medvedovsky's padding adds a fixed amount all season: minutes 1.52 games, usage 72 possessions, FG% 103 attempts, 3P% 243 attempts ([kmedved.com, 2020](https://kmedved.com/2020/08/06/nba-stabilization-rates-and-the-padding-approach/)).
+   - Marcel weights seasons 5/4/3 and adds 1,200 plate appearances.
+   - Basketball-Reference weights seasons 6/3/1 and adds 1,000 minutes ([Basketball-Reference](https://www.basketball-reference.com/about/projections.html)).
+   - FiveThirtyEight counted its preseason minutes projection as 12.6 games.
+3. **A 3-game window is mostly noise.** In our scoring, the median per-game SD is 14.3 FP (a local check on our box scores), so a 3-game mean is uncertain by about ±8.3 FP/g. George's 11.9 gap is 1.25 of those uncertainties. Only about 21% of a 3-game swing carried into the next 5 games, yet our rate passes 54% of it through.
+4. **Fantasy columnists:** buy a shooting slump when minutes and usage are intact, and believe a change in role or usage ([RotoWire, 17 Nov 2026](https://www.rotowire.com/basketball/article/fantasy-basketball-buy-sell-hold-drop-week-5-146898); [Yahoo, 25 Nov 2026](https://sports.yahoo.com/fantasy/articles/fantasy-basketball-buy-low-sell-090500176.html)).
+   - Making a field goal does not predict making the next one ([NBER w26510](https://www.nber.org/papers/w26510)).
+   - No site publishes its recency weights: not Basketball Monster, Hashtag Basketball, FantasyPros or ESPN.
+5. **Age (George is 36) belongs in the prior and in games played, not in the in-season weighting.** Players aged 35+ can be rested on one end of a back-to-back ([Hoops Rumors](https://hoopsrumors.com/2024/11/hoops-rumors-glossary-player-participation-policy.html)). Basketball-Reference ages per-36 rates by −1.6% at 36.
+
+**Where the sources and our replay agree, and where they differ:**
+
+- **They agree:** retire the bad-game rule, anchor every rate on a prior, and expect slumps to revert.
+- **Prior size:** the published systems use bigger priors, but in our replay a bigger prior from the player's own last season loses. At a half-life of 8 games, RMSE runs 8.94 with a 3-game prior, 8.98 with 6, 9.14 with 10, 9.32 with 15 and 9.56 with 25. Last season alone predicts poorly this year (RMSE 10.30), so a light prior wins.
+- **Half-life:** DARKO's points half-life is about 31 games. Our replay can't separate 8 games from 40 (RMSE 8.94–8.97 with a 3-game prior), because players have only about 20 games this season. The January re-run will settle it.
+- **Minutes × FP per minute** is the structure the sources favour. In our replay it beats the current rate but trails plain decay (RMSE 9.08 against 8.92). Role changes stay with the news watch's `role` overrides.
 
 ## The replay
 

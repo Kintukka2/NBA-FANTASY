@@ -25,8 +25,8 @@
   td { padding: 6px 10px; border: 1px solid var(--cell); vertical-align: top; }
   td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   tr:nth-child(even) { background: var(--zebra); }
-  .score-box { display: flex; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
-  .score-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; min-width: 110px; text-align: center; flex: 1 1 110px; }
+  .score-box { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 12px; margin: 12px 0; }
+  .score-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px 8px; text-align: center; }
   .score-card .label { font-size: 0.75rem; color: var(--muted); margin-bottom: 4px; }
   .score-card .value { font-size: 1.8rem; font-weight: 700; }
   .overall { background: var(--card); border-color: var(--cardline); }
@@ -145,7 +145,20 @@
 </table></div>
 
 <h2>What trusted sources weigh</h2>
-RESEARCH_HTML
+<p>Full briefing: <code>docs/research/20261207-rate-weighting-methods.md</code>.</p>
+<ul>
+  <li><strong>DARKO decays every stat at its own speed.</strong> For a 31-year-old: minutes 5.1 days (about 2.3 games), usage 35.9 days (about 17 games), points per 100 possessions 66.5 days (about 31 games), FG% 133 days, 3P% 264.5 days. Our rate's memory works out to about 3.4 games, so it treats fantasy points like minutes (<a href="https://www.darko.app/about">DARKO</a>).</li>
+  <li><strong>Every published method shrinks toward a prior, and none drops games.</strong> Medvedovsky's padding adds a fixed amount all season (minutes 1.52 games, usage 72 possessions, FG% 103 attempts) (<a href="https://kmedved.com/2020/08/06/nba-stabilization-rates-and-the-padding-approach/">kmedved.com</a>). Marcel weights seasons 5/4/3 and adds 1,200 plate appearances. Basketball-Reference weights 6/3/1 and adds 1,000 minutes (<a href="https://www.basketball-reference.com/about/projections.html">B-Ref</a>). FiveThirtyEight counted preseason minutes as 12.6 games.</li>
+  <li><strong>A 3-game window is mostly noise.</strong> The median per-game SD is 14.3 FP in our scoring, so a 3-game mean is uncertain by about ±8.3 FP/g. Only about 21% of a 3-game swing carried into the next 5 games, yet our rate passes 54% of it through.</li>
+  <li><strong>Fantasy columnists</strong> buy a shooting slump when minutes and usage are intact, and believe a role change (<a href="https://www.rotowire.com/basketball/article/fantasy-basketball-buy-sell-hold-drop-week-5-146898">RotoWire</a>; <a href="https://sports.yahoo.com/fantasy/articles/fantasy-basketball-buy-low-sell-090500176.html">Yahoo</a>). Making a field goal does not predict making the next one (<a href="https://www.nber.org/papers/w26510">NBER</a>). No site publishes its recency weights.</li>
+  <li><strong>Age</strong> belongs in the prior and in games played: players aged 35+ can rest one end of a back-to-back (<a href="https://hoopsrumors.com/2024/11/hoops-rumors-glossary-player-participation-policy.html">Hoops Rumors</a>).</li>
+</ul>
+<p><strong>Where they differ from our replay:</strong></p>
+<ul>
+  <li><strong>Prior size.</strong> A bigger prior from the player's own last season loses here: RMSE 8.94 with a 3-game prior, 9.14 with 10, 9.56 with 25. Last season alone has RMSE 10.30.</li>
+  <li><strong>Half-life.</strong> DARKO's points half-life (about 31 games) can't be told apart from 8 games on this season's roughly 20 games per player.</li>
+  <li><strong>Minutes × FP per minute</strong> beats the current rate but trails plain decay (9.08 against 8.92).</li>
+</ul>
 
 <h2>The replay (next week, 1,433 player-weeks · next game, 3,870)</h2>
 <div class="wrap"><table>
