@@ -173,3 +173,24 @@
 ## Sources
 
 - ESPN's NBA transactions feed (`site.api.espn.com/apis/site/v2/sports/basketball/nba/transactions`), ESPN's NBA injury feed, ESPN box scores (cached in `council/.cache/box`), and league 423671879 (`kona_player_info`, `mTeam`, `proTeamSchedules_wl`), read 2026-12-07 04:22 UTC.
+
+**Research (checked Sun 6 Dec 2026, US time):**
+
+- [Arizona Sports, 5 Dec, updated 6 Dec](https://arizonasports.com/nba/phoenix-suns/dejounte-murray-out-rockets)
+- [ESPN box score, 6 Dec](https://www.espn.com/nba/boxscore/_/gameId/401937096)
+- [Hoops Rumors, 6 Dec](https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html)
+- [SSBCrack, 6 Dec](https://news.ssbcrack.com/suns-face-rockets-after-jalen-green-dejounte-murray-trade-with-rotation-questions-looming/)
+- [CBS/RotoWire, 6 Dec](https://www.cbssports.com/fantasy/basketball/news/pelicans-jalen-green-will-make-pelicans-debut-monday/)
+- [Heavy, 6 Dec](https://heavy.com/sports/nba/golden-state-warriors/jalen-green-update-pelicans-matchup/)
+- [Eichenhofer on X, 5 Dec](https://x.com/Jim_Eichenhofer/status/2129295487669023182)
+- [NBC Sports, 5 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-05/jalen-green-expected-to-make-pelicans-debut-monday)
+- [NBC Sports, 6 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/herb-jones-knee-removed-from-injury-report)
+- [Hoops Rumors, 6 Dec](https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html)
+- [RotoWire, 6 Dec](https://www.rotowire.com/basketball/headlines/jalen-green-news-will-make-pelicans-debut-monday-542536)
+- [CBS/RotoWire, 2 Dec](https://www.cbssports.com/fantasy/basketball/news/pelicans-derik-queen-another-double-double-in-reserve-role/)
+- [CBS/RotoWire, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/thunders-nique-clifford-assigned-to-g-league/)
+- [Athlon via Yahoo, 6 Dec](https://sports.yahoo.com/nba/articles/thunder-recall-nique-clifford-first-142347644.html)
+- [ESPN box score, 6 Dec](https://www.espn.com/nba/boxscore/_/gameId/401937101)
+- [ESPN transactions](https://www.espn.com/nba/transactions)
+- [Basketball-Reference](https://www.basketball-reference.com/leagues/NBA_2027_transactions.html)
+- [Hoops Rumors](https://www.hoopsrumors.com/transactions)
