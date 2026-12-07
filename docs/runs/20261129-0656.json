@@ -208,7 +208,9 @@
    {
     "day": "Mon 30 Nov",
     "drop": "Anthony Black",
+    "drop_rate": "",
     "add": "Daniel Gafford",
+    "add_rate": "",
     "team": "DAL",
     "by_et": "",
     "by_mel": "Tue 01 12:00PM",
@@ -223,7 +225,9 @@
    {
     "day": "Fri 04 Dec",
     "drop": "Saddiq Bey",
+    "drop_rate": "",
     "add": "Dominick Barlow",
+    "add_rate": "",
     "team": "PHI",
     "by_et": "",
     "by_mel": "Sat 05 11:00AM",
@@ -242,7 +246,9 @@
    {
     "day": "Sat 05 Dec",
     "drop": "Dominick Barlow",
+    "drop_rate": "",
     "add": "Isaiah Joe",
+    "add_rate": "",
     "team": "DET",
     "by_et": "",
     "by_mel": "Sun 06 11:30AM",
@@ -261,7 +267,9 @@
    {
     "day": "Sun 06 Dec",
     "drop": "Daniel Gafford",
+    "drop_rate": "",
     "add": "Kel'el Ware",
+    "add_rate": "",
     "team": "MIL",
     "by_et": "",
     "by_mel": "Mon 07 09:00AM",
@@ -280,7 +288,9 @@
    {
     "day": "Sun 06 Dec",
     "drop": "Isaiah Joe",
+    "drop_rate": "",
     "add": "Ousmane Dieng",
+    "add_rate": "",
     "team": "MIL",
     "by_et": "",
     "by_mel": "Mon 07 09:00AM",
@@ -299,7 +309,9 @@
    {
     "day": "Sun 06 Dec",
     "drop": "Daniss Jenkins",
+    "drop_rate": "",
     "add": "Rui Hachimura",
+    "add_rate": "",
     "team": "LAC",
     "by_et": "",
     "by_mel": "Mon 07 11:00AM",
@@ -323,7 +335,460 @@
   "holding": null,
   "plan_title": "Plan (08:30 UTC 29 Nov, after the news watch): matchup 7, seven adds",
   "plan_md": "\n**Where things stand:**\n- **Matchup 6 is lost:** 834 to 1,200 with only Sun 29 left, no adds, and a projected final of 1,209 to 1,310. Cunningham and Duren are out Sunday. Start every player who has a game; there is nothing else to do.\n- **Roster moves recorded (ESPN sync):** Myles Turner dropped, Jusuf Nurkic added (29 Nov).\n- **Matchup 7** vs Dr White Slong, Mon 30 Nov\u2013Sun 6 Dec. **7 adds** (the script's *Adds* line). With no moves: our lineup 1,244, theirs 1,202.\n- **The schedule is thin and final:** Thu 3 has 3 games, and Fri 4 and Sat 5 have only the four Cup quarterfinals. None of our players plays Friday. Streaming fills those days.\n- **Pending trades:** none of them holds up any move below (standing rule).\n\n**Research that shapes the plan** (news and injury watch, 29 Nov):\n- **Anthony Black** missed Sat with back soreness and is unlikely to play Sun (no timetable reported; *ESPN est.* 29 Nov). L7 16.0 (2), a small sample. Orlando plays only Wed and Sun next week.\n- **Daniel Gafford** starts at C for Dallas while Dereck Lively is out (no timetable reported; *ESPN est.* 30 Nov). Dallas plays Mon, Wed and **Fri**.\n- **Dominick Barlow** plays Fri @ATL. Jaylen Brown's return (earliest Tue 1; *ESPN est.* 1 Dec) takes his start, and Barlow has a back issue (day-to-day; *ESPN est.* 1 Dec). **Caleb Martin** (DAL, Fri) is the backup pick, 1 point behind.\n- **Isaiah Joe** plays 26\u201330 min while Cunningham (no timetable reported; *ESPN est.* 30 Nov) and Duncan Robinson are out. Detroit plays Sat vs BOS.\n- **Sunday:**\n  - **Kel'el Ware** (MIL, 23.6 min over L7) and **Rui Hachimura** (LAC, 37\u201338 min) are steady.\n  - **Rudy Gobert** has foot soreness (questionable Sun 29; *ESPN est.* 29 Nov).\n  - **Ousmane Dieng**, the script's pick, had a one-off game while four teammates sat. Gobert replaces him, 3 lower.\n- **Daniss Jenkins'** start ends when Duren returns (no timetable reported; *ESPN est.* 30 Nov).\n- **Kawhi Leonard** has no games expected next week (*ESPN est.* 3 Dec; Toronto plays only Tue and Wed).\n\n**The plan scored** (`council/matchup.py --next --from D --end D --swap ...` on each day's roster):\n\n| Plan | **Mon 30** \u00b7 adds by **Tue 11:00 AM** | **Tue 1** \u00b7 by **Wed 11:00 AM** | **Wed 2** \u00b7 by **Thu 11:00 AM** | **Thu 3** \u00b7 by **Fri 11:30 AM** | **Fri 4** \u00b7 by **Sat 11:00 AM** | **Sat 5** \u00b7 by **Sun 11:30 AM** | **Sun 6** \u00b7 by **Mon 7:30 AM** | Week | Final |\n|---|---|---|---|---|---|---|---|---:|---|\n| **The plan (6 adds)** | Drop **Black** after his game @DET (Sun 29; unlikely to play) \u2192 add **Gafford** | \u2014 | \u2014 | \u2014 | Drop **Bey** after his game vs LAL \u2192 add **Barlow** | Drop **Barlow** after his game @ATL \u2192 add **Isaiah Joe** | Drop **Gafford** after his game vs SA \u2192 add **Ware**; drop **Joe** after his game vs BOS \u2192 add **Gobert**; drop **Jenkins** after his game vs BOS \u2192 add **Hachimura** | **1,433** | **about 1,433 to 1,202** |\n| Plus a 7th add | same | \u2014 | \u2014 | \u2014 | same; drop **Lendeborg** after his game vs UTAH \u2192 add **Caleb Martin** | same | same | 1,461 | about 1,461 to 1,202 |\n| No moves | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1,244 | about 1,244 to 1,202 |\n\nBy day (our lineup):\n\n| Plan | Mon 30 | Tue 1 | Wed 2 | Thu 3 | Fri 4 | Sat 5 | Sun 6 |\n|---|---:|---:|---:|---:|---:|---:|---:|\n| The plan | 339 | 165 | 396 | 75 | 59 | 217 | 182 |\n| Plus a 7th add | 339 | 165 | 396 | 75 | 87 | 217 | 182 |\n| No moves | 309 | 165 | 392 | 75 | 0 | 187 | 115 |\n\n**Verdict:**\n- **Black \u2192 Gafford on Monday** is +30 Monday and covers Wednesday and the empty Friday. Black is hurt and has only 2 games next week.\n- **Bey \u2192 Barlow \u2192 Joe** fills Friday (+59) and Saturday (+30). Bey has no game after Wednesday.\n- **Three Sunday adds** fill 3 of the 7 open Sunday slots (+67).\n- **The 7th add**, Lendeborg \u2192 Caleb Martin on Friday, adds 28 more but gives up Lendeborg for the season (rate 32.9; Golden State plays only Tue next week). Skip it unless you want every point.\n- The script's search (`--rotate Black Bey Jenkins --beam 30`) finds +218.4 with 7 adds. Its line uses Ja Morant, who is unlikely to play yet, and Dieng.\n- **Plan line:** 6 adds.\n\n**Steps, Melbourne time** (adds close at each US day's first tip-off):\n1. **Monday:** drop **Anthony Black** after his game @DET (tips 10:00 AM Mon 30; he is unlikely to play). Make the add after Sunday's first tip-off (7:30 AM Mon), so it counts against next week's 7 adds. Add **Daniel Gafford** before **11:00 AM Tue 1**.\n2. **Friday:** drop **Saddiq Bey** after his game vs LAL (tips 12:00 PM Thu 3), then add **Dominick Barlow** before **11:00 AM Sat 5**. Use **Caleb Martin** if Barlow's back or Brown's return rules him out.\n3. **Saturday:** drop **Barlow** after his game @ATL (tips 11:00 AM Sat 5), then add **Isaiah Joe** before **11:30 AM Sun 6**.\n4. **Sunday, all before 7:30 AM Mon 7:**\n   - drop **Gafford** after his game vs SA (tips 1:30 PM Sat 5), then add **Kel'el Ware**;\n   - drop **Joe** after his game vs BOS (tips 11:30 AM Sun 6), then add **Rudy Gobert**;\n   - drop **Daniss Jenkins** after his game vs BOS, then add **Rui Hachimura**.\n\n**Next week:** we would hold Ware, Gobert and Hachimura. Each has 2 games the week after.\n\n**Risks:**\n- **Barlow:** Brown's return and his back.\n- **Gobert's foot:** Hachimura's teammate options or Ware's MIL teammates are the fallback.\n- **Rest risks:** George, Queta and Murphy on Mon 30 (second nights).\n- **Embiid** (Dr White Slong) has sat one night of every back-to-back, which helps us on Tue 1 or Wed 2.\n\n**Form:**\n\n| Player | Rate | Season | L7 | L15 | L30 | ESPN proj. |\n|---|---:|---:|---:|---:|---:|---:|\n| Daniel Gafford | 30.0 | 28.6 (19) | 34.2 (4) | 27.7 (7) | 27.4 (14) | 29.3 |\n| Dominick Barlow | 28.8 | 29.2 (4) | 29.2 (4) | 29.2 (4) | 29.2 (4) | \u2014 |\n| Caleb Martin | 28.4 | 22.4 (15) | 33.0 (4) | 34.0 (7) | 22.6 (14) | 12.4 |\n| Isaiah Joe | 29.4 | 21.1 (8) \u2192 23.9 (7) | 36.3 (3) | 27.2 (5) | 27.2 (5) | 20.1 |\n| Kel'el Ware | 33.4 | 26.9 (21) | 39.6 (5) | 33.9 (9) | 27.0 (16) | 33.8 |\n| Rudy Gobert | 29.5 | 26.8 (19) | 32.0 (4) | 26.1 (8) | 28.9 (14) | 34.3 |\n| Rui Hachimura | 29.8 | 26.4 (16) | 34.2 (4) | 28.8 (8) | 29.2 (13) | 24.0 |\n| Anthony Black | 26.5 | 35.1 (14) | 16.0 (2), small sample | 26.7 (6) | 36.4 (12) | 28.2 |\n| Saddiq Bey | 30.5 | 28.9 (20) \u2192 30.4 (19) | 16.3 (3) \u2192 24.5 (2), small sample | 31.8 (8) \u2192 36.3 (7) | 30.4 (16) \u2192 32.4 (15) | 25.9 |\n| Daniss Jenkins | 29.3 | 29.8 (18) | 28.7 (3) | 30.7 (7) | 31.1 (13) | \u2014 |\n| Yaxel Lendeborg | 32.9 | 37.3 (19) | 32.0 (3) | 30.1 (7) | 34.9 (14) | 33.7 |\n\n**Why the L7s are 5+ off the season:**\n- **Black, \u221219.1:** back soreness. He played 2 games (small sample) before missing Sat.\n- **Bey, \u221212.5:** same minutes (32.3 against 30.4); poor shooting. No other cause found.\n- **Joe, +15.2:** 27.7 min against 19.8, with Cunningham and Robinson out.\n- **Ware, +12.7:** 23.6 min against 19.8.\n- **Martin, +10.6:** same minutes; no cause found.\n- **Hachimura, +7.9:** 33.2 min against 30.1.\n- **Gafford, +5.7:** 26.8 min against 22.4, starting with Lively out.\n- **Gobert, +5.2:** 31.5 min against 29.7.\n- **Lendeborg, \u22125.3:** same minutes; no cause found.\n- **Barlow:** all his windows are the same 4 games.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Scottie Barnes": "56.9",
+   "Jamal Murray": "53.0",
+   "Jalen Duren": "44.1 \u2020",
+   "Cade Cunningham": "42.1",
+   "Jalen Smith": "39.0",
+   "Trey Murphy III": "38.2",
+   "Paul George": "37.6",
+   "Jusuf Nurkic": "36.0 \u2020",
+   "Neemias Queta": "34.3",
+   "Yaxel Lendeborg": "32.9",
+   "Saddiq Bey": "30.5",
+   "Daniss Jenkins": "29.3",
+   "Anthony Black": "26.5",
+   "Giannis Antetokounmpo": "60.6",
+   "Donovan Mitchell": "48.5",
+   "Joel Embiid": "47.6",
+   "Julius Randle": "38.5",
+   "AJ Dybantsa": "34.8",
+   "RJ Barrett": "33.6",
+   "Nickeil Alexander-Walker": "32.8",
+   "Jarrett Allen": "31.2",
+   "Josh Hart": "30.4",
+   "Zach LaVine": "29.4",
+   "Ace Bailey": "28.2",
+   "Derrick White": "27.0",
+   "Jonathan Kuminga": "24.7"
+  },
+  "opponent": "Dr White Slong",
+  "week": [
+   {
+    "day": "Mon 30 Nov",
+    "mel": "Tue 01",
+    "ours_n": 8,
+    "open": 2,
+    "overfull": false,
+    "our_lineup": 309,
+    "theirs_n": 4,
+    "their_lineup": 130
+   },
+   {
+    "day": "Tue 01 Dec",
+    "mel": "Wed 02",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 165,
+    "theirs_n": 8,
+    "their_lineup": 304
+   },
+   {
+    "day": "Wed 02 Dec",
+    "mel": "Thu 03",
+    "ours_n": 10,
+    "open": 0,
+    "overfull": false,
+    "our_lineup": 392,
+    "theirs_n": 7,
+    "their_lineup": 230
+   },
+   {
+    "day": "Thu 03 Dec",
+    "mel": "Fri 04",
+    "ours_n": 2,
+    "open": 8,
+    "overfull": false,
+    "our_lineup": 75,
+    "theirs_n": 5,
+    "their_lineup": 203
+   },
+   {
+    "day": "Fri 04 Dec",
+    "mel": "Sat 05",
+    "ours_n": 0,
+    "open": 10,
+    "overfull": false,
+    "our_lineup": 0,
+    "theirs_n": 2,
+    "their_lineup": 80
+   },
+   {
+    "day": "Sat 05 Dec",
+    "mel": "Sun 06",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 187,
+    "theirs_n": 1,
+    "their_lineup": 27
+   },
+   {
+    "day": "Sun 06 Dec",
+    "mel": "Mon 07",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 115,
+    "theirs_n": 7,
+    "their_lineup": 227
+   }
+  ],
+  "locks": {
+   "Mon 30": "Tue 01 11:00AM",
+   "Tue 01": "Wed 02 11:00AM",
+   "Wed 02": "Thu 03 11:00AM",
+   "Thu 03": "Fri 04 11:30AM",
+   "Fri 04": "Sat 05 11:00AM",
+   "Sat 05": "Sun 06 11:30AM",
+   "Sun 06": "Mon 07 07:30AM"
+  },
+  "tips": {
+   "BOS|Mon 30": "Tue 01 12:00PM",
+   "BOS|Wed 02": "Thu 03 11:30AM",
+   "BOS|Sat 05": "Sun 06 11:30AM",
+   "CHA|Mon 30": "Tue 01 11:00AM",
+   "CHA|Wed 02": "Thu 03 11:30AM",
+   "CHI|Tue 01": "Wed 02 12:00PM",
+   "CHI|Thu 03": "Fri 04 12:00PM",
+   "DAL|Mon 30": "Tue 01 12:00PM",
+   "DAL|Wed 02": "Thu 03 12:00PM",
+   "DAL|Fri 04": "Sat 05 01:30PM",
+   "DEN|Mon 30": "Tue 01 11:00AM",
+   "DEN|Wed 02": "Thu 03 11:00AM",
+   "DEN|Sun 06": "Mon 07 01:00PM",
+   "DET|Mon 30": "Tue 01 11:00AM",
+   "DET|Wed 02": "Thu 03 11:00AM",
+   "DET|Sat 05": "Sun 06 11:30AM",
+   "GS|Tue 01": "Wed 02 02:00PM",
+   "LAC|Tue 01": "Wed 02 01:00PM",
+   "LAC|Wed 02": "Thu 03 02:30PM",
+   "LAC|Sun 06": "Mon 07 11:00AM",
+   "LAL|Mon 30": "Tue 01 11:30AM",
+   "LAL|Wed 02": "Thu 03 12:00PM",
+   "LAL|Sun 06": "Mon 07 11:00AM",
+   "MIL|Mon 30": "Tue 01 12:00PM",
+   "MIL|Wed 02": "Thu 03 12:00PM",
+   "MIL|Sun 06": "Mon 07 09:00AM",
+   "MIN|Tue 01": "Wed 02 03:00PM",
+   "MIN|Wed 02": "Thu 03 02:30PM",
+   "MIN|Sun 06": "Mon 07 11:00AM",
+   "NO|Mon 30": "Tue 01 02:00PM",
+   "NO|Wed 02": "Thu 03 12:00PM",
+   "OKC|Mon 30": "Tue 01 11:30AM",
+   "OKC|Wed 02": "Thu 03 12:00PM",
+   "OKC|Sun 06": "Mon 07 11:00AM",
+   "ORL|Wed 02": "Thu 03 12:00PM",
+   "ORL|Sun 06": "Mon 07 10:00AM",
+   "PHI|Tue 01": "Wed 02 11:00AM",
+   "PHI|Wed 02": "Thu 03 11:00AM",
+   "PHI|Fri 04": "Sat 05 11:00AM",
+   "PHX|Tue 01": "Wed 02 01:00PM",
+   "PHX|Wed 02": "Thu 03 01:00PM",
+   "PHX|Sun 06": "Mon 07 07:30AM",
+   "POR|Tue 01": "Wed 02 03:00PM",
+   "POR|Thu 03": "Fri 04 02:00PM",
+   "POR|Sat 05": "Sun 06 02:00PM",
+   "TOR|Tue 01": "Wed 02 12:30PM",
+   "TOR|Wed 02": "Thu 03 12:00PM",
+   "UTAH|Tue 01": "Wed 02 02:00PM",
+   "UTAH|Thu 03": "Fri 04 02:00PM",
+   "UTAH|Sun 06": "Mon 07 09:00AM"
+  },
+  "ours": [
+   {
+    "player": "Scottie Barnes",
+    "rate": "56.9",
+    "team": "TOR",
+    "days": {
+     "Tue 01": "x",
+     "Wed 02": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "53.0",
+    "team": "DEN",
+    "days": {
+     "Mon 30": "x\u2212",
+     "Wed 02": "x",
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Mon 30": "x",
+     "Wed 02": "x",
+     "Sat 05": "x\u2212"
+    },
+    "status": "out, ESPN est. 30 Nov"
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "42.1",
+    "team": "DET",
+    "days": {
+     "Mon 30": "x\u2212",
+     "Wed 02": "x",
+     "Sat 05": "x\u2212"
+    },
+    "status": "out, ESPN est. 30 Nov"
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "39.0",
+    "team": "CHI",
+    "days": {
+     "Tue 01": "x\u2212",
+     "Thu 03": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "38.2",
+    "team": "NO",
+    "days": {
+     "Mon 30": "x+",
+     "Wed 02": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "37.6",
+    "team": "BOS",
+    "days": {
+     "Mon 30": "x\u2212",
+     "Wed 02": "x\u2212",
+     "Sat 05": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jusuf Nurkic",
+    "rate": "36.0 \u2020",
+    "team": "UTAH",
+    "days": {
+     "Tue 01": "x",
+     "Thu 03": "x",
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Neemias Queta",
+    "rate": "34.3",
+    "team": "BOS",
+    "days": {
+     "Mon 30": "x",
+     "Wed 02": "x",
+     "Sat 05": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "32.9",
+    "team": "GS",
+    "days": {
+     "Tue 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Saddiq Bey",
+    "rate": "30.5",
+    "team": "NO",
+    "days": {
+     "Mon 30": "x",
+     "Wed 02": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Daniss Jenkins",
+    "rate": "29.3",
+    "team": "DET",
+    "days": {
+     "Mon 30": "x\u2212",
+     "Wed 02": "x",
+     "Sat 05": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "26.5",
+    "team": "ORL",
+    "days": {
+     "Wed 02": "x+",
+     "Sun 06": "x"
+    },
+    "status": "day-to-day, ESPN est. 29 Nov"
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Giannis Antetokounmpo",
+    "rate": "60.6",
+    "team": "MIA",
+    "days": {
+     "Tue 01": "x+",
+     "Thu 03": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Donovan Mitchell",
+    "rate": "48.5",
+    "team": "CLE",
+    "days": {
+     "Tue 01": "x",
+     "Thu 03": "x+",
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Joel Embiid",
+    "rate": "47.6",
+    "team": "PHI",
+    "days": {
+     "Tue 01": "x",
+     "Wed 02": "x",
+     "Fri 04": "x+"
+    },
+    "status": "day-to-day, ESPN est. 01 Dec"
+   },
+   {
+    "player": "Julius Randle",
+    "rate": "38.5",
+    "team": "BKN",
+    "days": {
+     "Mon 30": "x",
+     "Wed 02": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "AJ Dybantsa",
+    "rate": "34.8",
+    "team": "WSH",
+    "days": {
+     "Mon 30": "x\u2212",
+     "Thu 03": "x+",
+     "Sun 06": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "RJ Barrett",
+    "rate": "33.6",
+    "team": "TOR",
+    "days": {
+     "Tue 01": "o",
+     "Wed 02": "o"
+    },
+    "status": "out, ESPN est. 13 Dec; news: back 04 Dec"
+   },
+   {
+    "player": "Nickeil Alexander-Walker",
+    "rate": "32.8",
+    "team": "ATL",
+    "days": {
+     "Tue 01": "x+",
+     "Wed 02": "x",
+     "Fri 04": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jarrett Allen",
+    "rate": "31.2",
+    "team": "CLE",
+    "days": {
+     "Tue 01": "x",
+     "Thu 03": "x",
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Josh Hart",
+    "rate": "30.4",
+    "team": "NY",
+    "days": {
+     "Tue 01": "x",
+     "Wed 02": "x+",
+     "Sun 06": "x"
+    },
+    "status": "day-to-day, ESPN est. 29 Nov"
+   },
+   {
+    "player": "Zach LaVine",
+    "rate": "29.4",
+    "team": "SAC",
+    "days": {
+     "Mon 30": "x",
+     "Wed 02": "x",
+     "Sun 06": "x"
+    },
+    "status": "day-to-day, ESPN est. 29 Nov"
+   },
+   {
+    "player": "Ace Bailey",
+    "rate": "28.2",
+    "team": "UTAH",
+    "days": {
+     "Tue 01": "x",
+     "Thu 03": "x",
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Derrick White",
+    "rate": "27.0",
+    "team": "BOS",
+    "days": {
+     "Mon 30": "x+",
+     "Wed 02": "x",
+     "Sat 05": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jonathan Kuminga",
+    "rate": "24.7",
+    "team": "MIN",
+    "days": {
+     "Tue 01": "x",
+     "Wed 02": "x",
+     "Sun 06": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Mon 30 Nov": [],
+   "Tue 01 Dec": [],
+   "Wed 02 Dec": [],
+   "Thu 03 Dec": [],
+   "Fri 04 Dec": [],
+   "Sat 05 Dec": [],
+   "Sun 06 Dec": []
+  },
+  "days": [],
+  "alternatives": []
  },
  "news-watch": {
   "flags": [
@@ -622,16 +1087,19 @@
   "flagged": [
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.1"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-11.6"
    },
    {
     "player": "Brandon Ingram",
+    "rate": "",
     "fantasy": "Melbourne poopoo",
     "gap": "-14.8"
    }

@@ -205,16 +205,23 @@
    {
     "day": "Sun 15 Nov",
     "drop": "Jalen Smith",
+    "drop_rate": "",
     "add": "Devin Vassell",
+    "add_rate": "",
     "team": "SA",
     "by_et": "05:00PM ET",
     "by_mel": "Mon 16 09:00AM",
-    "drop_after": null,
+    "drop_after": {
+     "day": "Sat 14 Nov",
+     "opp": null,
+     "tip_mel": "Sun 15 12:00PM"
+    },
     "add_before": {
      "day": "Sun 15 Nov",
      "opp": "@UTAH",
      "tip_mel": "Mon 16 09:00AM"
-    }
+    },
+    "lock_mel": ""
    }
   ],
   "best": {
@@ -224,7 +231,376 @@
   "holding": "Saddiq Bey (NO, 4 games next week), Daniss Jenkins (DET, 4 games next week), Devin Vassell (SA, 3 games next week).",
   "plan_title": "Plan (22:10 UTC 13 Nov, before the Nov 13 games)",
   "plan_md": "\n- **ESPN sync:** Saddiq Bey added for Dejounte Murray.\n  - Murray is out with a left ankle sprain after requesting a trade. Shams: he \"will NOT play another minute\" for New Orleans ([HoopsHype via Yahoo, 13 Nov](https://sports.yahoo.com/articles/dejounte-murray-sit-until-trade-203559326.html)). *ESPN est.* 20 Nov.\n  - **Lauri Birds** added Cam Spencer (a Memphis bench guard).\n- **Score:** 874 to 814, up 60.\n- **Adds:** 6 of 7 used, **1 left**.\n- **Projection with no more moves:** 1,491 to 1,533.\n- **With the last add (+30.8):** **1,522 to 1,533**, within one game's error.\n- **Bey vs Mara:** the engine had Mara about 6 ahead (1,528). The user chose Bey for the usage bump with Murphy and Murray both out, which the rate cannot see yet.\n  - Bey: rate 26.6; season 26.9 (12), L7 23.2 (4), L15 29.0 (8), L30 26.9 (12).\n\n**The last add (ESPN dates, Melbourne times):**\n- **Nov 15, after Bey's Nov 14 game and before 9:00 AM Mon:** drop **Saddiq Bey**, add **Devin Vassell** (SA @UTAH).\n  - Bey, Jenkins and Smith all have no Nov 15 game, so the gain is the same whichever goes. Keep Jenkins and Smith for next week.\n  - Vassell: rate 31.5; season 28.3 (10), L7 37.0 (2, a small sample), L15 27.2 (5). He is questionable tonight with left adductor tightness ([CBS/RotoWire, 12 Nov](https://www.cbssports.com/fantasy/basketball/news/spurs-devin-vassell-questionable-for-friday/)); no timetable reported; *ESPN est.* 13 Nov.\n  - **If he is out:** add Aday Mara (OKC @SAC, 1:00 PM Mon) or Collin Murray-Boyles (TOR vs NY, 10:00 AM Mon).\n\n**Our players:**\n- **Trey Murphy III:** ruled out 13 Nov, aiming for 14 Nov ([CBS/RotoWire, 13 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-trey-murphy-wont-play-friday-538912/)); *ESPN est.* 14 Nov.\n- **Scottie Barnes:** nothing new on 15 Nov; no timetable reported; *ESPN est.* 15 Nov.\n- **Paul George:** expected back 15 Nov; *ESPN est.* 15 Nov.\n\n**Pending trades.** Dropping a player in an offer cancels it; the plan drops only Bey.\n- We offered Dr White Slong **Hartenstein + Murphy for RJ Barrett**, expiring 15 Nov 08:21 UTC. Rates: Barrett 36.5, Hartenstein 33.2, Murphy 35.5.\n- Snow Time Lakers offered **Kyrie + Jalen Johnson for Lendeborg + Jamal Murray**, expiring 15 Nov 09:27 UTC.\n- Either one is a call for you, or for the council.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Jamal Murray": "54.4",
+   "Cade Cunningham": "53.6",
+   "Scottie Barnes": "49.6",
+   "Anthony Black": "47.6",
+   "Yaxel Lendeborg": "44.5",
+   "Kawhi Leonard": "41.7 \u2020",
+   "Paul George": "41.5",
+   "Jalen Smith": "39.9",
+   "Daniss Jenkins": "36.9",
+   "Trey Murphy III": "35.5",
+   "Isaiah Hartenstein": "33.2",
+   "Daniel Gafford": "26.8",
+   "Saddiq Bey": "26.6",
+   "Nikola Jokic": "68.6",
+   "Tyrese Haliburton": "52.5",
+   "Bam Adebayo": "45.7",
+   "Ausar Thompson": "38.5",
+   "Kevin Durant": "36.0",
+   "Cameron Boozer": "34.6",
+   "Darius Garland": "31.9",
+   "Ajay Mitchell": "31.4",
+   "Ivica Zubac": "31.2",
+   "Paul Reed": "29.1",
+   "Jaime Jaquez Jr.": "28.1",
+   "Peyton Watson": "26.7",
+   "Cam Spencer": "25.7"
+  },
+  "opponent": "Lauri Birds",
+  "week": [
+   {
+    "day": "Fri 13 Nov",
+    "mel": "Sat 14",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 192,
+    "theirs_n": 9,
+    "their_lineup": 291
+   },
+   {
+    "day": "Sat 14 Nov",
+    "mel": "Sun 15",
+    "ours_n": 7,
+    "open": 3,
+    "overfull": false,
+    "our_lineup": 274,
+    "theirs_n": 7,
+    "their_lineup": 269
+   },
+   {
+    "day": "Sun 15 Nov",
+    "mel": "Mon 16",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 151,
+    "theirs_n": 5,
+    "their_lineup": 159
+   }
+  ],
+  "locks": {},
+  "tips": {
+   "ATL|Fri 13": "Sat 14 12:00PM",
+   "ATL|Sun 15": "Mon 16 12:00PM",
+   "CHI|Fri 13": "Sat 14 12:00PM",
+   "CHI|Sat 14": "Sun 15 12:00PM",
+   "CLE|Fri 13": "Sat 14 12:00PM",
+   "CLE|Sat 14": "Sun 15 11:30AM",
+   "LAC|Fri 13": "Sat 14 02:30PM",
+   "LAC|Sun 15": "Mon 16 08:30AM",
+   "MIA|Fri 13": "Sat 14 12:00PM",
+   "MIA|Sat 14": "Sun 15 12:00PM",
+   "MIL|Fri 13": "Sat 14 11:00AM",
+   "MIL|Sun 15": "Mon 16 12:00PM",
+   "NO|Fri 13": "Sat 14 12:00PM",
+   "NO|Sat 14": "Sun 15 11:00AM",
+   "OKC|Fri 13": "Sat 14 02:30PM",
+   "OKC|Sun 15": "Mon 16 01:00PM",
+   "SA|Fri 13": "Sat 14 01:30PM",
+   "SA|Sun 15": "Mon 16 09:00AM",
+   "TOR|Sun 15": "Mon 16 10:00AM"
+  },
+  "ours": [
+   {
+    "player": "Jamal Murray",
+    "rate": "54.4",
+    "team": "DEN",
+    "days": {
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "53.6",
+    "team": "DET",
+    "days": {
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "49.6",
+    "team": "TOR",
+    "days": {
+     "Sun 15": "x\u2212"
+    },
+    "status": "out, ESPN est. 15 Nov"
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "47.6",
+    "team": "ORL",
+    "days": {
+     "Fri 13": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "44.5",
+    "team": "GS",
+    "days": {
+     "Fri 13": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kawhi Leonard",
+    "rate": "41.7 \u2020",
+    "team": "TOR",
+    "days": {
+     "Sun 15": "o"
+    },
+    "status": "out, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Paul George",
+    "rate": "41.5",
+    "team": "BOS",
+    "days": {
+     "Sun 15": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 15 Nov"
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "39.9",
+    "team": "CHI",
+    "days": {
+     "Fri 13": "x+",
+     "Sat 14": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Daniss Jenkins",
+    "rate": "36.9",
+    "team": "DET",
+    "days": {
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "35.5",
+    "team": "NO",
+    "days": {
+     "Fri 13": "o",
+     "Sat 14": "x\u2212"
+    },
+    "status": "out, ESPN est. 14 Nov; news: sits 13 Nov"
+   },
+   {
+    "player": "Isaiah Hartenstein",
+    "rate": "33.2",
+    "team": "OKC",
+    "days": {
+     "Fri 13": "x",
+     "Sun 15": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Daniel Gafford",
+    "rate": "26.8",
+    "team": "DAL",
+    "days": {
+     "Sat 14": "x+",
+     "Sun 15": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Saddiq Bey",
+    "rate": "26.6",
+    "team": "NO",
+    "days": {
+     "Fri 13": "x+",
+     "Sat 14": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Nikola Jokic",
+    "rate": "68.6",
+    "team": "DEN",
+    "days": {
+     "Sat 14": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Tyrese Haliburton",
+    "rate": "52.5",
+    "team": "IND",
+    "days": {
+     "Fri 13": "o",
+     "Sun 15": "o"
+    },
+    "status": "out, ESPN est. 22 Nov"
+   },
+   {
+    "player": "Bam Adebayo",
+    "rate": "45.7",
+    "team": "MIA",
+    "days": {
+     "Fri 13": "x",
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ausar Thompson",
+    "rate": "38.5",
+    "team": "DET",
+    "days": {
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kevin Durant",
+    "rate": "36.0",
+    "team": "HOU",
+    "days": {
+     "Fri 13": "x",
+     "Sun 15": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cameron Boozer",
+    "rate": "34.6",
+    "team": "MEM",
+    "days": {
+     "Fri 13": "x+",
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darius Garland",
+    "rate": "31.9",
+    "team": "LAC",
+    "days": {
+     "Fri 13": "x",
+     "Sun 15": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ajay Mitchell",
+    "rate": "31.4",
+    "team": "OKC",
+    "days": {
+     "Fri 13": "x+",
+     "Sun 15": "x+"
+    },
+    "status": "day-to-day, ESPN est. 13 Nov"
+   },
+   {
+    "player": "Ivica Zubac",
+    "rate": "31.2",
+    "team": "IND",
+    "days": {
+     "Fri 13": "x",
+     "Sun 15": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul Reed",
+    "rate": "29.1",
+    "team": "DET",
+    "days": {
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jaime Jaquez Jr.",
+    "rate": "28.1",
+    "team": "MIL",
+    "days": {
+     "Fri 13": "x",
+     "Sun 15": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Peyton Watson",
+    "rate": "26.7",
+    "team": "CLE",
+    "days": {
+     "Fri 13": "x",
+     "Sat 14": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cam Spencer",
+    "rate": "25.7",
+    "team": "MEM",
+    "days": {
+     "Fri 13": "x",
+     "Sat 14": "x\u2212"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Fri 13 Nov": [],
+   "Sat 14 Nov": [],
+   "Sun 15 Nov": []
+  },
+  "days": [
+   {
+    "day": "Sun 15 Nov",
+    "occ": [
+     {
+      "name": "Saddiq Bey",
+      "rate": "",
+      "team": "NO",
+      "opp": null
+     },
+     {
+      "name": "Daniss Jenkins",
+      "rate": "",
+      "team": "DET",
+      "opp": null
+     },
+     {
+      "name": "Devin Vassell",
+      "rate": "",
+      "team": "SA",
+      "opp": "@UTAH"
+     }
+    ],
+    "lineup": 182,
+    "gain": "+30.8"
+   }
+  ],
+  "alternatives": []
  },
  "news-watch": {
   "flags": [
@@ -467,36 +843,43 @@
   "flagged": [
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-17.5"
    },
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-10.1"
    },
    {
     "player": "Jaren Jackson Jr.",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-11.1"
    },
    {
     "player": "Shai Gilgeous-Alexander",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-10.7"
    },
    {
     "player": "Joel Embiid",
+    "rate": "",
     "fantasy": "Dr White Slong",
     "gap": "-11.2"
    },
    {
     "player": "Darius Garland",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-10.6"
    },
    {
     "player": "James Harden",
+    "rate": "",
     "fantasy": "Team Nic Kerr",
     "gap": "-10.7"
    }

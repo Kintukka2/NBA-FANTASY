@@ -227,7 +227,9 @@
    {
     "day": "Thu 03 Dec",
     "drop": "Coby White",
+    "drop_rate": "",
     "add": "Matas Buzelis",
+    "add_rate": "",
     "team": "CHI",
     "by_et": "07:30PM ET",
     "by_mel": "Fri 04 11:30AM",
@@ -246,7 +248,9 @@
    {
     "day": "Sat 05 Dec",
     "drop": "Matas Buzelis",
+    "drop_rate": "",
     "add": "Isaiah Joe",
+    "add_rate": "",
     "team": "DET",
     "by_et": "07:30PM ET",
     "by_mel": "Sun 06 11:30AM",
@@ -265,7 +269,9 @@
    {
     "day": "Sun 06 Dec",
     "drop": "Isaiah Joe",
+    "drop_rate": "",
     "add": "Aday Mara",
+    "add_rate": "",
     "team": "OKC",
     "by_et": "03:30PM ET",
     "by_mel": "Mon 07 07:30AM",
@@ -289,7 +295,468 @@
   "holding": "Aday Mara (OKC, 2 games next week).",
   "plan_title": "Plan (2 Dec, after the news watch): three adds in Coby White's slot",
   "plan_md": "\n**Where things stand:**\n- **Matchup 7** vs Dr White Slong: **317 to 381** after Tuesday (down 64).\n- **Roster moves recorded (ESPN sync, 2 Dec):** Saddiq Bey dropped, Rui Hachimura added; Daniss Jenkins dropped, Dominick Barlow added. That leaves 4 adds used, **3 left** (the script's *Adds* line).\n- **With no moves:** our lineup 724, theirs 789, for a final of about **1,041 to 1,170**.\n- **The plan:** +111.2, for a final of about **1,152 to 1,170**. That is still 18 short on rates, so it needs one break: Embiid resting Wednesday, or Josh Hart staying out.\n- **Pending trades:** none of them holds up any move below (standing rule).\n\n**Research that shapes the plan** (news watch, 2 Dec; [NBA injury report, 2 Dec 2:15 AM ET](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_15AM.pdf)):\n- **Coby White** is off the Wed @BOS report. It is Charlotte's only game this week, so his slot is empty Thu to Sun. Dropping him costs his 3 games next week.\n- **Cade Cunningham** (ours; right knee tendinopathy) is questionable Wed vs MEM ([RotoWire, 1 Dec](https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-questionable-to-suit-up-wednesday-541922); no timetable reported; *ESPN est.* 2 Dec). This decides Saturday:\n  - Isaiah Joe's four games since Cunningham's last one (Sun 22 Nov) were 31, 37, 42 and 72 FP in 27\u201333 min. Before that he played 16\u201326 min (`council/gamelog.py`).\n  - Cunningham's Wednesday status is known before Thursday's deadline, so the plan can switch in time.\n- **Matas Buzelis** started Tue vs NY ([NBC Sports/Rotoworld, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/bulls-start-giddey-hield-okoro-buzelis-smith)). Norman Powell (right hamstring; no timetable reported; *ESPN est.* 3 Dec) has missed five straight games.\n- **Aday Mara** is cleared for Wed vs BKN ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/aday-mara-shin-removed-from-injury-report)).\n  - His role row (27 min) ends 5 Dec, so Sunday uses his rate of 40.6.\n  - On the role rate (35.5 \u2021) he would still be Sunday's best stream.\n- **Triggered note: Ousmane Dieng.** He scored 57 and 43 FP in the two games Jaime Jaquez Jr. missed, though Myles Turner was out in both too. Jaquez is questionable Wed vs NY (right ankle; no timetable reported; *ESPN est.* 2 Dec). If Jaquez sits again, Dieng (MIL @UTAH Sun) is Sunday's fallback at +37.\n- **Dominick Barlow** started Tue for Jaylen Brown (43 FP, 30 min).\n  - Brown (left hamstring) may return Wed or Fri, per ESPN's Kris Rhim ([Heavy via Yahoo, 2 Dec](https://sports.yahoo.com/nba/articles/jaylen-brown-76ers-return-timeline-010057447.html); *ESPN est.* 2 Dec).\n  - Philadelphia has not said whether Barlow plays Wednesday, the second night of a back-to-back.\n- **Jalen Duren** stays out (right hamstring strain; no timetable reported; *ESPN est.* 13 Dec). Move him to IR when **Kawhi Leonard** returns (left knee inflammation; no timetable reported; *ESPN est.* 7 Dec).\n- **Dr White Slong:**\n  - **Joel Embiid** plays Wed vs DEN on the second night of a back-to-back. Philadelphia's report is not filed yet. Their projection counts the game (about 45).\n  - **Josh Hart** (left calf; no timetable reported; *ESPN est.* 2 Dec) is counted from Wednesday. New York's report for Wed @MIL, also a back-to-back, is not filed yet.\n  - **Paolo Banchero:** Sun @CLE is his first possible game ([Orlando Sentinel via Yahoo, 29 Nov](https://sports.yahoo.com/nba/articles/magic-star-paolo-banchero-schedule-182500068.html); *ESPN est.* 6 Dec).\n  - **RJ Barrett** is out all week (row: back 4 Dec at the earliest, and Toronto has no game 3\u20136 Dec; *ESPN est.* 13 Dec).\n\n**The plans scored** (`council/matchup.py --rotate \"Coby White@2026-12-03\" --beam 30`, rerun with today's override rows):\n\n| Plan | **Wed 2** \u00b7 adds by **Thu 11:00 AM** | **Thu 3** \u00b7 by **Fri 11:30 AM** | **Fri 4** \u00b7 by **Sat 11:00 AM** | **Sat 5** \u00b7 by **Sun 11:30 AM** | **Sun 6** \u00b7 by **Mon 7:30 AM** | Lineup | Final |\n|---|---|---|---|---|---|---:|---|\n| **The plan (3 adds)** | \u2014 | Drop **Coby White** after his game @BOS \u2192 add **Buzelis** | \u2014 | Drop **Buzelis** after his game vs CLE \u2192 add **Isaiah Joe** | Drop **Joe** after his game vs BOS \u2192 add **Mara** | **835** | **about 1,152 to 1,170** |\n| If Cunningham plays Wed and Martin is healthy (3 adds) | \u2014 | Drop **Coby White** after his game @BOS \u2192 add **Buzelis** | Drop **Buzelis** after his game vs CLE \u2192 add **Caleb Martin** | \u2014 | Drop **Martin** after his game vs SA \u2192 add **Mara** | 828 | about 1,145 to 1,170 |\n| If Cunningham plays Wed and Martin is out (2 adds, 1 spare) | \u2014 | Drop **Coby White** after his game @BOS \u2192 add **Camara** | \u2014 | \u2014 | Drop **Camara** after his game vs MEM \u2192 add **Mara** | 818 | about 1,135 to 1,170 |\n| No moves | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 724 | about 1,041 to 1,170 |\n\nBy day (our lineup; theirs 202 / 241 / 75 / 61 / 210):\n\n| Plan | Wed 2 | Thu 3 | Fri 4 | Sat 5 | Sun 6 |\n|---|---:|---:|---:|---:|---:|\n| The plan | 373 | 112 | 33 | 117 | 201 |\n| Cunningham plays, Martin healthy | 373 | 112 | 63 | 80 | 201 |\n| Cunningham plays, Martin out | 373 | 105 | 33 | 106 | 201 |\n| No moves | 373 | 78 | 33 | 80 | 160 |\n\n**Verdict:**\n- **Wednesday: no move.** Our 9 players fill 9 of 10 slots. The only way to fill the 10th is to drop Duren (rate 44.1 \u2020, small sample, back about 13 Dec) or Yaxel Lendeborg (rate 37.7, no game until Mon 7 @NO). Neither drop is worth a one-game stream.\n- **Thursday: White \u2192 Buzelis (+33.3).**\n  - White has no game Thu to Sun. His slot is worth 0 there, against 33.3 for Buzelis vs CLE.\n  - Chicago's starting forward has 33.7 min over his L7.\n- **Saturday: Buzelis \u2192 Joe (+37.4).**\n  - Detroit vs BOS, Joe's last game of the week.\n  - The move rests on Cunningham sitting. Joe's start is \"likely the spot that Cunningham will take if he's cleared\" ([NBC Sports, 1 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/cade-cunningham-knee-questionable-wednesday)).\n  - Wednesday's games settle it before Thursday's deadline (11:30 AM Fri 4): Cunningham tips vs MEM at 11:00 AM Thu 3, and Caleb Martin (DAL, doubtful with his left ankle) tips vs ORL at 12:00 PM Thu 3.\n  - **If Cunningham plays and Martin plays:** keep Buzelis Thursday, then take Martin Friday vs SA, a day with 9 open slots. The script scores this at +103.7 with Joe benched Saturday (injury watch research).\n  - **If Cunningham plays and Martin is out:** take Camara Thursday instead. He plays Thu vs UTAH and Sat vs MEM, so one add covers both, Mara follows Sunday, and one add stays spare (+93.5).\n- **Sunday: Joe \u2192 Mara (+40.6).** Mara plays OKC vs LAL. Fallbacks:\n  - **Dieng** (+37) if Jaquez is out again; the note is triggered.\n  - **Rudy Gobert** (+31, MIN vs LAC).\n- **The cost:** dropping White loses his 3 games next week (rate 37.1).\n  - The free agents around his level are Joe 37.4, Dieng 37.3, Buzelis 33.3 and Gobert 31.3.\n  - We trail by 64, so the +111 now matters more.\n- **Against the script's search:** the plan follows the script's best 3-add line. The Martin row is the script's best line with Joe benched Saturday, and the Camara row is its 2-add line.\n\n**Steps, Melbourne time** (adds close at each US day's first tip-off):\n1. **Wednesday (by 11:00 AM Thu 3):** no move. Start everyone who plays. Barlow is the only one with sit risk (back-to-back).\n2. **Thursday:**\n   - Drop **Coby White** after his game @BOS (tips 11:30 AM Thu 3), then add **Matas Buzelis** before **11:30 AM Fri 4**.\n   - If Cunningham played Wednesday vs MEM and Caleb Martin did not, add **Toumani Camara** instead (POR vs UTAH, tips 2:00 PM Fri 4) and skip step 3.\n3. **Friday or Saturday:**\n   - If Cunningham sat Wednesday: drop **Buzelis** after his game vs CLE (tips 12:00 PM Fri 4), then add **Isaiah Joe** before **11:30 AM Sun 6**.\n   - If Cunningham and Martin both played Wednesday: drop **Buzelis** after his game vs CLE (tips 12:00 PM Fri 4), then add **Caleb Martin** before **11:00 AM Sat 5**.\n4. **Sunday:**\n   - Drop **Joe** after his game vs BOS (tips 11:30 AM Sun 6), then add **Aday Mara** before **7:30 AM Mon 7**.\n   - On the Martin line, drop **Martin** after his game vs SA (tips 1:30 PM Sat 5) instead. On the Camara line, drop **Camara** after his game vs MEM (tips 2:00 PM Sun 6). Either way, add **Mara** before **7:30 AM Mon 7**.\n   - If Jaquez is out Sunday, **Dieng** is the alternative to Mara.\n\n**Risks:**\n- **Cunningham's return** cuts Joe's Saturday value. The Martin and Camara lines cover this.\n- **Caleb Martin's ankle** (doubtful Wed; no timetable reported; *ESPN est.* 2 Dec) decides between those two lines.\n- **Powell's return** (*ESPN est.* 3 Dec) could cut Buzelis' minutes Thursday.\n- **Barlow** may sit Wednesday (back-to-back), and **Jaylen Brown's** return would end his start.\n- **Mara's minutes:** RotoWire guesses at a limit, and his role row ends Saturday.\n- **No spare add** on the 3-add plan.\n\n**Form** (`council/form.py`, 2 Dec):\n\n| Player | Rate | Season | L7 | L15 | L30 | ESPN proj. |\n|---|---:|---:|---:|---:|---:|---:|\n| Coby White (drop) | 37.1 | 26.2 (12) | 48.0 (3) | 39.5 (6) | 26.2 (12) | 32.9 |\n| Matas Buzelis | 33.3 | 27.4 (20) | 36.7 (3) | 34.6 (8) | 29.9 (14) | 32.5 |\n| Isaiah Joe | 37.4 | 28.3 (10) \u2192 31.2 (9) | 45.5 (4) | 35.7 (7) | 35.7 (7) | 20.1 |\n| Aday Mara | 40.6 (role rate 35.5 \u2021 through 5 Dec) | 29.5 (16) | \u2014 | 50.0 (2), small sample | 35.5 (10) | \u2014 |\n| Caleb Martin | 29.8 | 22.4 (15) | 38.5 (2), small sample | 31.8 (5) | 23.5 (13) | 12.4 |\n| Toumani Camara | 26.4 | 24.9 (21) | 30.8 (4) | 23.8 (9) | 23.0 (16) | 23.8 |\n| Ousmane Dieng | 37.3 | 14.8 (12) | 50.0 (2), small sample | 50.0 (2), small sample | 21.0 (7) | \u2014 |\n| Rudy Gobert | 31.3 | 28.0 (21) | 33.2 (4) | 30.0 (9) | 29.6 (15) | 34.3 |\n| Rui Hachimura | 32.7 | 27.6 (18) | 36.0 (4) | 35.5 (8) | 31.0 (14) | 24.0 |\n\n**L7 5+ off the season, and why:**\n- **Coby White** +21.8: 29.0 min over his L7 against 23.1 for the season. The minutes limit from his return looks over (31 min in each of his last two games), and Dennis Schr\u00f6der (left hamstring; re-evaluated in four weeks from 8 Nov, [Yardbarker, 8 Nov](https://www.yardbarker.com/nba/articles/hornets_announce_hamstring_injuries_for_kon_knueppel_dennis_schroder/s1_13132_44534366); *ESPN est.* 12 Dec) and Kon Knueppel (back 7 Dec at the earliest, row; *ESPN est.* 12 Dec) are out.\n- **Isaiah Joe** +17.2: 30.2 min since Cunningham's last game, against 22.2 for the season.\n- **Ousmane Dieng** +35.2 (small sample: 2 games): 29.5 min with Jaquez and Turner out.\n- **Matas Buzelis** +9.3: 33.7 min over his L7 (28.7 season) while Powell is out.\n- **Rui Hachimura** +8.4: 35.0 min over his L7 (30.4 season). We found no reason beyond the minutes.\n- **Caleb Martin** +16.1 (small sample: 2 games): shooting, since his minutes are flat (22.0 against 22.0).\n- **Toumani Camara** +5.8: shooting, with 49 and 43 FP in two of his last three games (14 in the other), on slightly more minutes (33.2 against 30.6).\n- **Rudy Gobert** +5.3: his minutes are flat (30.5 against 29.5). We found no other reason.\n- **Aday Mara:** no games in his L7 (shin). His L15 of 50.0 rests on 2 games (small sample).\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Scottie Barnes": "59.5",
+   "Cade Cunningham": "46.5",
+   "Trey Murphy III": "44.6",
+   "Jamal Murray": "44.5",
+   "Jalen Duren": "44.1 \u2020",
+   "Jusuf Nurkic": "41.3",
+   "Kel'el Ware": "41.3",
+   "Yaxel Lendeborg": "37.7",
+   "Jalen Smith": "37.1",
+   "Coby White": "37.1",
+   "Dominick Barlow": "33.3",
+   "Paul George": "33.3",
+   "Rui Hachimura": "32.7",
+   "Giannis Antetokounmpo": "59.1",
+   "Donovan Mitchell": "47.0",
+   "Joel Embiid": "45.3",
+   "Jarrett Allen": "38.1",
+   "Julius Randle": "38.0",
+   "RJ Barrett": "37.7",
+   "AJ Dybantsa": "34.2",
+   "Josh Hart": "33.1",
+   "Ja Morant": "32.0",
+   "Ace Bailey": "30.2",
+   "Nickeil Alexander-Walker": "29.8",
+   "Derrick White": "28.9",
+   "Jonathan Kuminga": "27.3"
+  },
+  "opponent": "Dr White Slong",
+  "week": [
+   {
+    "day": "Wed 02 Dec",
+    "mel": "Thu 03",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 373,
+    "theirs_n": 6,
+    "their_lineup": 202
+   },
+   {
+    "day": "Thu 03 Dec",
+    "mel": "Fri 04",
+    "ours_n": 2,
+    "open": 8,
+    "overfull": false,
+    "our_lineup": 78,
+    "theirs_n": 6,
+    "their_lineup": 241
+   },
+   {
+    "day": "Fri 04 Dec",
+    "mel": "Sat 05",
+    "ours_n": 1,
+    "open": 9,
+    "overfull": false,
+    "our_lineup": 33,
+    "theirs_n": 2,
+    "their_lineup": 75
+   },
+   {
+    "day": "Sat 05 Dec",
+    "mel": "Sun 06",
+    "ours_n": 2,
+    "open": 8,
+    "overfull": false,
+    "our_lineup": 80,
+    "theirs_n": 2,
+    "their_lineup": 61
+   },
+   {
+    "day": "Sun 06 Dec",
+    "mel": "Mon 07",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 160,
+    "theirs_n": 6,
+    "their_lineup": 210
+   }
+  ],
+  "locks": {
+   "Wed 02": "Thu 03 11:00AM",
+   "Thu 03": "Fri 04 11:30AM",
+   "Fri 04": "Sat 05 11:00AM",
+   "Sat 05": "Sun 06 11:30AM",
+   "Sun 06": "Mon 07 07:30AM"
+  },
+  "tips": {
+   "BOS|Wed 02": "Thu 03 11:30AM",
+   "BOS|Sat 05": "Sun 06 11:30AM",
+   "CHA|Wed 02": "Thu 03 11:30AM",
+   "CHI|Thu 03": "Fri 04 12:00PM",
+   "DAL|Wed 02": "Thu 03 12:00PM",
+   "DAL|Fri 04": "Sat 05 01:30PM",
+   "DEN|Wed 02": "Thu 03 11:00AM",
+   "DEN|Sun 06": "Mon 07 01:00PM",
+   "DET|Wed 02": "Thu 03 11:00AM",
+   "DET|Sat 05": "Sun 06 11:30AM",
+   "LAC|Wed 02": "Thu 03 02:30PM",
+   "LAC|Sun 06": "Mon 07 11:00AM",
+   "MIL|Wed 02": "Thu 03 12:00PM",
+   "MIL|Sun 06": "Mon 07 09:00AM",
+   "MIN|Wed 02": "Thu 03 02:30PM",
+   "MIN|Sun 06": "Mon 07 11:00AM",
+   "NO|Wed 02": "Thu 03 12:00PM",
+   "NY|Wed 02": "Thu 03 12:00PM",
+   "NY|Sun 06": "Mon 07 10:00AM",
+   "OKC|Wed 02": "Thu 03 12:00PM",
+   "OKC|Sun 06": "Mon 07 11:00AM",
+   "ORL|Wed 02": "Thu 03 12:00PM",
+   "ORL|Sun 06": "Mon 07 10:00AM",
+   "PHI|Wed 02": "Thu 03 11:00AM",
+   "PHI|Fri 04": "Sat 05 11:00AM",
+   "PHX|Wed 02": "Thu 03 01:00PM",
+   "PHX|Sun 06": "Mon 07 07:30AM",
+   "SA|Wed 02": "Thu 03 12:00PM",
+   "SA|Fri 04": "Sat 05 01:30PM",
+   "SAC|Wed 02": "Thu 03 01:00PM",
+   "SAC|Sun 06": "Mon 07 01:00PM",
+   "TOR|Wed 02": "Thu 03 12:00PM",
+   "UTAH|Thu 03": "Fri 04 02:00PM",
+   "UTAH|Sun 06": "Mon 07 09:00AM"
+  },
+  "ours": [
+   {
+    "player": "Scottie Barnes",
+    "rate": "59.5",
+    "team": "TOR",
+    "days": {
+     "Wed 02": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "46.5",
+    "team": "DET",
+    "days": {
+     "Wed 02": "x",
+     "Sat 05": "x\u2212"
+    },
+    "status": "out, ESPN est. 02 Dec"
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "44.6",
+    "team": "NO",
+    "days": {
+     "Wed 02": "x"
+    },
+    "status": "day-to-day, ESPN est. 02 Dec"
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "44.5",
+    "team": "DEN",
+    "days": {
+     "Wed 02": "x",
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Wed 02": "o",
+     "Sat 05": "o"
+    },
+    "status": "out, ESPN est. 13 Dec"
+   },
+   {
+    "player": "Jusuf Nurkic",
+    "rate": "41.3",
+    "team": "UTAH",
+    "days": {
+     "Thu 03": "x",
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kel'el Ware",
+    "rate": "41.3 \u2021",
+    "team": "MIL",
+    "days": {
+     "Wed 02": "x\u2212",
+     "Sun 06": "x\u2212"
+    },
+    "status": "news: 29 min through 15 Dec, role rate 41.3 \u2021 (rate 39.4)"
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "37.7",
+    "team": "GS",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "37.1",
+    "team": "CHI",
+    "days": {
+     "Thu 03": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Coby White",
+    "rate": "37.1",
+    "team": "CHA",
+    "days": {
+     "Wed 02": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dominick Barlow",
+    "rate": "33.3",
+    "team": "PHI",
+    "days": {
+     "Wed 02": "x",
+     "Fri 04": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "33.3",
+    "team": "BOS",
+    "days": {
+     "Wed 02": "x\u2212",
+     "Sat 05": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Rui Hachimura",
+    "rate": "32.7",
+    "team": "LAC",
+    "days": {
+     "Wed 02": "x\u2212",
+     "Sun 06": "x\u2212"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Giannis Antetokounmpo",
+    "rate": "59.1",
+    "team": "MIA",
+    "days": {
+     "Thu 03": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Donovan Mitchell",
+    "rate": "47.0",
+    "team": "CLE",
+    "days": {
+     "Thu 03": "x+",
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Joel Embiid",
+    "rate": "45.3",
+    "team": "PHI",
+    "days": {
+     "Wed 02": "x",
+     "Fri 04": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jarrett Allen",
+    "rate": "38.1",
+    "team": "CLE",
+    "days": {
+     "Thu 03": "x",
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Julius Randle",
+    "rate": "38.0",
+    "team": "BKN",
+    "days": {
+     "Wed 02": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "RJ Barrett",
+    "rate": "37.7",
+    "team": "TOR",
+    "days": {
+     "Wed 02": "o"
+    },
+    "status": "out, ESPN est. 13 Dec; news: back 04 Dec"
+   },
+   {
+    "player": "AJ Dybantsa",
+    "rate": "34.2",
+    "team": "WSH",
+    "days": {
+     "Thu 03": "x+",
+     "Sun 06": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Josh Hart",
+    "rate": "33.1",
+    "team": "NY",
+    "days": {
+     "Wed 02": "x+",
+     "Sun 06": "x"
+    },
+    "status": "out, ESPN est. 02 Dec"
+   },
+   {
+    "player": "Ja Morant",
+    "rate": "32.0",
+    "team": "POR",
+    "days": {
+     "Thu 03": "x+",
+     "Sat 05": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ace Bailey",
+    "rate": "30.2",
+    "team": "UTAH",
+    "days": {
+     "Thu 03": "x",
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Nickeil Alexander-Walker",
+    "rate": "29.8",
+    "team": "ATL",
+    "days": {
+     "Wed 02": "x",
+     "Fri 04": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Derrick White",
+    "rate": "28.9",
+    "team": "BOS",
+    "days": {
+     "Wed 02": "x+",
+     "Sat 05": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jonathan Kuminga",
+    "rate": "27.3",
+    "team": "MIN",
+    "days": {
+     "Wed 02": "x",
+     "Sun 06": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Wed 02 Dec": [],
+   "Thu 03 Dec": [],
+   "Fri 04 Dec": [],
+   "Sat 05 Dec": [],
+   "Sun 06 Dec": []
+  },
+  "days": [
+   {
+    "day": "Thu 03 Dec",
+    "occ": [
+     {
+      "name": "Matas Buzelis",
+      "rate": "",
+      "team": "CHI",
+      "opp": "CLE"
+     }
+    ],
+    "lineup": 112,
+    "gain": "+33.3"
+   },
+   {
+    "day": "Fri 04 Dec",
+    "occ": [
+     {
+      "name": "Matas Buzelis",
+      "rate": "",
+      "team": "CHI",
+      "opp": null
+     }
+    ],
+    "lineup": 33,
+    "gain": "+0.0"
+   },
+   {
+    "day": "Sat 05 Dec",
+    "occ": [
+     {
+      "name": "Isaiah Joe",
+      "rate": "",
+      "team": "DET",
+      "opp": "BOS"
+     }
+    ],
+    "lineup": 117,
+    "gain": "+37.4"
+   },
+   {
+    "day": "Sun 06 Dec",
+    "occ": [
+     {
+      "name": "Aday Mara",
+      "rate": "",
+      "team": "OKC",
+      "opp": "LAL"
+     }
+    ],
+    "lineup": 201,
+    "gain": "+40.6"
+   }
+  ],
+  "alternatives": [
+   {
+    "plan": "The plan (3 adds)",
+    "lineup": 835,
+    "chosen": true
+   },
+   {
+    "plan": "If Cunningham plays Wed and Martin is healthy (3 adds)",
+    "lineup": 828,
+    "chosen": false
+   },
+   {
+    "plan": "If Cunningham plays Wed and Martin is out (2 adds, 1 spare)",
+    "lineup": 818,
+    "chosen": false
+   },
+   {
+    "plan": "No moves",
+    "lineup": 724,
+    "chosen": false
+   }
+  ]
  },
  "news-watch": {
   "flags": [
@@ -524,16 +991,19 @@
   "flagged": [
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.1"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-11.8"
    },
    {
     "player": "De'Aaron Fox",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-11.2"
    }

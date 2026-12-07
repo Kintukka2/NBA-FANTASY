@@ -178,7 +178,9 @@
    {
     "day": "Tue 10 Nov",
     "drop": "Daniel Gafford",
+    "drop_rate": "",
     "add": "Desmond Bane",
+    "add_rate": "",
     "team": "ORL",
     "by_et": "10:00PM ET",
     "by_mel": "Wed 11 02:00PM",
@@ -191,12 +193,15 @@
      "day": "Tue 10 Nov",
      "opp": "@SAC",
      "tip_mel": "Wed 11 02:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Thu 12 Nov",
     "drop": "Desmond Bane",
+    "drop_rate": "",
     "add": "Dillon Brooks",
+    "add_rate": "",
     "team": "PHX",
     "by_et": "09:00PM ET",
     "by_mel": "Fri 13 01:00PM",
@@ -209,12 +214,15 @@
      "day": "Thu 12 Nov",
      "opp": "CHA",
      "tip_mel": "Fri 13 01:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Thu 12 Nov",
     "drop": "Isaiah Hartenstein",
+    "drop_rate": "",
     "add": "Rudy Gobert",
+    "add_rate": "",
     "team": "MIN",
     "by_et": "08:00PM ET",
     "by_mel": "Fri 13 12:00PM",
@@ -227,12 +235,15 @@
      "day": "Thu 12 Nov",
      "opp": "DAL",
      "tip_mel": "Fri 13 12:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Fri 13 Nov",
     "drop": "Dillon Brooks",
+    "drop_rate": "",
     "add": "Yves Missi",
+    "add_rate": "",
     "team": "NO",
     "by_et": "08:00PM ET",
     "by_mel": "Sat 14 12:00PM",
@@ -245,12 +256,15 @@
      "day": "Fri 13 Nov",
      "opp": "MEM",
      "tip_mel": "Sat 14 12:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Fri 13 Nov",
     "drop": "Rudy Gobert",
+    "drop_rate": "",
     "add": "Jalen Smith",
+    "add_rate": "",
     "team": "CHI",
     "by_et": "08:00PM ET",
     "by_mel": "Sat 14 12:00PM",
@@ -263,12 +277,15 @@
      "day": "Fri 13 Nov",
      "opp": "ATL",
      "tip_mel": "Sat 14 12:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Sun 15 Nov",
     "drop": "Yves Missi",
+    "drop_rate": "",
     "add": "Rui Hachimura",
+    "add_rate": "",
     "team": "LAC",
     "by_et": "04:30PM ET",
     "by_mel": "Mon 16 08:30AM",
@@ -281,12 +298,15 @@
      "day": "Sun 15 Nov",
      "opp": "CHA",
      "tip_mel": "Mon 16 08:30AM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Sun 15 Nov",
     "drop": "Jalen Smith",
+    "drop_rate": "",
     "add": "Zach LaVine",
+    "add_rate": "",
     "team": "SAC",
     "by_et": "09:00PM ET",
     "by_mel": "Mon 16 01:00PM",
@@ -299,7 +319,8 @@
      "day": "Sun 15 Nov",
      "opp": "OKC",
      "tip_mel": "Mon 16 01:00PM"
-    }
+    },
+    "lock_mel": ""
    }
   ],
   "best": {
@@ -309,7 +330,611 @@
   "holding": "Rui Hachimura (LAC, 3 games next week), Zach LaVine (SAC, 3 games next week).",
   "plan_title": "Plan",
   "plan_md": "\nThe script's best plan streams both Daniel Gafford's and Isaiah Hartenstein's slots: 7 adds, **+218.3** over keeping both (1,857 against 1,639 in our lineup).\n- Keeping either one through Sunday only pays if his rate is above 51.0 (Gafford, rate 28.9) or 62.2 (Hartenstein, rate 31.2).\n- Both are droppable this week. Each drop costs 3 games next week.\n- **Projected final** before any move: **1,639 to 1,637**, a coin flip. The streams are the edge.\n\n**The plan rests on Yves Missi on Fri 13 and Sat 14, and he is unlikely to play.**\n- He has missed 8 straight games with a left knee bone bruise and is week-to-week with no timetable ([RotoWire, 5 Nov](https://www.rotowire.com/basketball/headlines/yves-missi-injury-remains-on-shelf-537773); [Pelicans report, 8 Nov](https://www.nba.com/pelicans/news/pelicans-vs-clippers-injury-report-game-preview-11-8-2026)). *ESPN est.* 9 Nov; our recorded floor is 12 Nov.\n- His rate rests on one 68-FP game: small sample.\n- A clean re-run with Missi out on 13\u201314 Nov is scheduled for after tonight's games (05:45 UTC Mon). This plan is provisional until then.\n\n1. **Mon 09 Nov:** no move. Gafford plays (vs IND, the second night of a back-to-back). 8 of ours play, with 2 open slots.\n2. **Tue 10 Nov:** drop **Daniel Gafford**, add **Desmond Bane** (ORL), **only if Orlando lists him available**. He missed 7 Nov with an illness ([RotoWire, 7 Nov](https://www.rotowire.com/basketball/headlines/desmond-bane-injury-ruled-out-saturday-538008)); *ESPN est.* 10 Nov.\n   - Bane: season 27.8 (8) \u2192 31.9 (7), L7 28.0 (3), L15 32.7 (6), L30 27.8 (8) \u2192 31.9 (7); started 8 of 8.\n   - Deadline 10:00 PM ET Tue / 2:00 PM Wed Melbourne.\n   - **If Bane is out:** add **Rui Hachimura** instead (Tue +33). He also plays Fri and Sun, so he holds the slot all week and saves adds. Season 23.3 (6) \u2192 28.6 (5), L7 39.0 (2, noise), L15 23.8 (4) \u2192 32.7 (3), L30 23.3 (6) \u2192 28.6 (5).\n3. **Thu 12 Nov:**\n   - Bane \u2192 **Dillon Brooks** (PHX; 8 of 8 starts, 37 min on 7 Nov), by 9:00 PM ET / 1:00 PM Fri.\n   - Hartenstein \u2192 **Rudy Gobert** (MIN; 9 of 9 starts, about 33 min), by 8:00 PM ET / 12:00 PM Fri.\n4. **Fri 13 Nov:**\n   - **Missi only if New Orleans lists him questionable or better.** Otherwise Brooks \u2192 **Zach LaVine** (SAC, +32) or **Hachimura** (+33). Both also play Sun 15, which saves the Sunday add.\n   - Gobert \u2192 **Jalen Smith** (CHI) is **risky**: Nic Claxton is back, and Smith's start is in danger ([NBC, 8 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-08/nic-claxton-hamstring-upgraded-to-available)). Saturday alternatives: Day'Ron Sharpe (+31), Peyton Watson (+30).\n5. **Sun 15 Nov:** finish with whichever of Hachimura or LaVine isn't already in a slot.\n6. **Lineups:** no day is overfull. The tightest is Wed 11 (9 play, 1 open), when Bane and Hartenstein are both on the second night of a back-to-back.\n\n**Our injuries:**\n- **Jalen Duren:** re-evaluated in two more weeks, about 22 Nov ([Detroit News, 8 Nov](https://www.detroitnews.com/story/sports/nba/pistons/2026/11/08/pistons-all-star-jalen-duren-out-another-two-weeks-with-hamstring-strain/92677147007/)); *ESPN est.* 24 Nov. He scores nothing this week but holds a bench spot.\n- **Scottie Barnes:** questionable Mon vs MEM (adductor) ([BVM Sports, 8 Nov](https://bvmsports.com/2026/11/08/raptors-scottie-barnes-immanuel-quickley-questionable-vs-grizzlies/)); no timetable reported; *ESPN est.* 9 Nov.\n- **Kawhi Leonard** (IR): in a return-to-play process, with the next update about 10 Nov ([ESPN](https://www.espn.com/nba/story/_/id/50373620/kawhi-leonard-finishes-knee-treatment-begins-return-process)); no timetable reported; *ESPN est.* 23 Nov.\n\n**Their injuries:** Lauri Markkanen (right wrist sprain) is questionable Sunday and has played through pain ([Heavy, 8 Nov](https://heavy.com/sports/nba/utah-jazz/lauri-markkanen-injury-timberwolves/)); no timetable reported; *ESPN est.* 8 Nov. No other Lauri Birds player has an injury status.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Cade Cunningham": "56.1",
+   "Jamal Murray": "48.8",
+   "Scottie Barnes": "48.6",
+   "Yaxel Lendeborg": "46.1",
+   "Jalen Duren": "44.1 \u2020",
+   "Anthony Black": "42.1",
+   "Paul George": "38.1",
+   "Caleb Wilson": "35.6",
+   "Dejounte Murray": "35.1",
+   "P.J. Washington": "32.9",
+   "Trey Murphy III": "32.8",
+   "Isaiah Hartenstein": "31.2",
+   "Daniel Gafford": "28.9",
+   "Nikola Jokic": "71.0",
+   "Stephen Curry": "53.3",
+   "Bam Adebayo": "48.4",
+   "Lauri Markkanen": "40.6",
+   "Kevin Durant": "35.0",
+   "Ajay Mitchell": "34.8",
+   "Nolan Traore": "34.0",
+   "Kris Dunn": "32.6",
+   "Paul Reed": "31.4",
+   "Cameron Boozer": "31.0",
+   "Jaime Jaquez Jr.": "28.8",
+   "Darius Garland": "28.1",
+   "Ivica Zubac": "23.2"
+  },
+  "opponent": "Lauri Birds",
+  "week": [
+   {
+    "day": "Mon 09 Nov",
+    "mel": "Tue 10",
+    "ours_n": 8,
+    "open": 2,
+    "overfull": false,
+    "our_lineup": 329,
+    "theirs_n": 6,
+    "their_lineup": 245
+   },
+   {
+    "day": "Tue 10 Nov",
+    "mel": "Wed 11",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 111,
+    "theirs_n": 6,
+    "their_lineup": 213
+   },
+   {
+    "day": "Wed 11 Nov",
+    "mel": "Thu 12",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 358,
+    "theirs_n": 9,
+    "their_lineup": 352
+   },
+   {
+    "day": "Thu 12 Nov",
+    "mel": "Fri 13",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 167,
+    "theirs_n": 1,
+    "their_lineup": 31
+   },
+   {
+    "day": "Fri 13 Nov",
+    "mel": "Sat 14",
+    "ours_n": 6,
+    "open": 4,
+    "overfull": false,
+    "our_lineup": 223,
+    "theirs_n": 10,
+    "their_lineup": 356
+   },
+   {
+    "day": "Sat 14 Nov",
+    "mel": "Sun 15",
+    "ours_n": 7,
+    "open": 3,
+    "overfull": false,
+    "our_lineup": 270,
+    "theirs_n": 5,
+    "their_lineup": 216
+   },
+   {
+    "day": "Sun 15 Nov",
+    "mel": "Mon 16",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 180,
+    "theirs_n": 7,
+    "their_lineup": 223
+   }
+  ],
+  "locks": {},
+  "tips": {
+   "CHI|Wed 11": "Thu 12 12:00PM",
+   "CHI|Fri 13": "Sat 14 12:00PM",
+   "CHI|Sat 14": "Sun 15 12:00PM",
+   "CLE|Mon 09": "Tue 10 11:00AM",
+   "CLE|Wed 11": "Thu 12 11:00AM",
+   "CLE|Fri 13": "Sat 14 12:00PM",
+   "CLE|Sat 14": "Sun 15 11:30AM",
+   "DAL|Mon 09": "Tue 10 12:00PM",
+   "DAL|Thu 12": "Fri 13 12:00PM",
+   "DAL|Sat 14": "Sun 15 11:30AM",
+   "DAL|Sun 15": "Mon 16 10:00AM",
+   "HOU|Mon 09": "Tue 10 12:30PM",
+   "HOU|Wed 11": "Thu 12 01:30PM",
+   "HOU|Fri 13": "Sat 14 12:30PM",
+   "HOU|Sun 15": "Mon 16 11:00AM",
+   "LAC|Tue 10": "Wed 11 01:00PM",
+   "LAC|Fri 13": "Sat 14 02:30PM",
+   "LAC|Sun 15": "Mon 16 08:30AM",
+   "MEM|Mon 09": "Tue 10 11:30AM",
+   "MEM|Wed 11": "Thu 12 12:00PM",
+   "MEM|Fri 13": "Sat 14 12:00PM",
+   "MEM|Sat 14": "Sun 15 12:00PM",
+   "MIL|Tue 10": "Wed 11 11:30AM",
+   "MIL|Wed 11": "Thu 12 12:00PM",
+   "MIL|Fri 13": "Sat 14 11:00AM",
+   "MIL|Sun 15": "Mon 16 12:00PM",
+   "MIN|Thu 12": "Fri 13 12:00PM",
+   "MIN|Sat 14": "Sun 15 12:00PM",
+   "NO|Mon 09": "Tue 10 02:00PM",
+   "NO|Wed 11": "Thu 12 12:00PM",
+   "NO|Fri 13": "Sat 14 12:00PM",
+   "NO|Sat 14": "Sun 15 11:00AM",
+   "ORL|Tue 10": "Wed 11 02:00PM",
+   "ORL|Wed 11": "Thu 12 01:00PM",
+   "ORL|Fri 13": "Sat 14 11:00AM",
+   "PHX|Mon 09": "Tue 10 01:00PM",
+   "PHX|Tue 10": "Wed 11 01:00PM",
+   "PHX|Thu 12": "Fri 13 01:00PM",
+   "PHX|Sun 15": "Mon 16 08:00AM",
+   "SA|Mon 09": "Tue 10 01:00PM",
+   "SA|Wed 11": "Thu 12 12:00PM",
+   "SA|Fri 13": "Sat 14 01:30PM",
+   "SA|Sun 15": "Mon 16 09:00AM",
+   "SAC|Tue 10": "Wed 11 02:00PM",
+   "SAC|Fri 13": "Sat 14 02:00PM",
+   "SAC|Sun 15": "Mon 16 01:00PM",
+   "TOR|Mon 09": "Tue 10 11:30AM",
+   "TOR|Wed 11": "Thu 12 11:00AM",
+   "TOR|Thu 12": "Fri 13 11:00AM",
+   "TOR|Sun 15": "Mon 16 10:00AM",
+   "UTAH|Tue 10": "Wed 11 01:00PM",
+   "UTAH|Wed 11": "Thu 12 01:00PM",
+   "UTAH|Fri 13": "Sat 14 12:30PM",
+   "UTAH|Sun 15": "Mon 16 09:00AM"
+  },
+  "ours": [
+   {
+    "player": "Cade Cunningham",
+    "rate": "56.1",
+    "team": "DET",
+    "days": {
+     "Mon 09": "x",
+     "Thu 12": "x",
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "48.8",
+    "team": "DEN",
+    "days": {
+     "Mon 09": "x\u2212",
+     "Wed 11": "x",
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "48.6",
+    "team": "TOR",
+    "days": {
+     "Mon 09": "x",
+     "Wed 11": "x",
+     "Thu 12": "x",
+     "Sun 15": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 09 Nov"
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "46.1",
+    "team": "GS",
+    "days": {
+     "Mon 09": "x",
+     "Wed 11": "x",
+     "Fri 13": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Mon 09": "o",
+     "Thu 12": "o",
+     "Sat 14": "o"
+    },
+    "status": "out, ESPN est. 24 Nov"
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "42.1",
+    "team": "ORL",
+    "days": {
+     "Tue 10": "x+",
+     "Wed 11": "x",
+     "Fri 13": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "38.1",
+    "team": "BOS",
+    "days": {
+     "Tue 10": "x",
+     "Wed 11": "x",
+     "Sun 15": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Caleb Wilson",
+    "rate": "35.6",
+    "team": "CHI",
+    "days": {
+     "Wed 11": "x",
+     "Fri 13": "x",
+     "Sat 14": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dejounte Murray",
+    "rate": "35.1",
+    "team": "NO",
+    "days": {
+     "Mon 09": "x",
+     "Wed 11": "x",
+     "Fri 13": "x",
+     "Sat 14": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "P.J. Washington",
+    "rate": "32.9",
+    "team": "DAL",
+    "days": {
+     "Mon 09": "x",
+     "Thu 12": "x\u2212",
+     "Sat 14": "x",
+     "Sun 15": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "32.8",
+    "team": "NO",
+    "days": {
+     "Mon 09": "x",
+     "Wed 11": "x",
+     "Fri 13": "x",
+     "Sat 14": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Isaiah Hartenstein",
+    "rate": "31.2",
+    "team": "OKC",
+    "days": {
+     "Tue 10": "x",
+     "Wed 11": "x",
+     "Fri 13": "x+",
+     "Sun 15": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Daniel Gafford",
+    "rate": "28.9",
+    "team": "DAL",
+    "days": {
+     "Mon 09": "x",
+     "Thu 12": "x",
+     "Sat 14": "x+",
+     "Sun 15": "x\u2212"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Nikola Jokic",
+    "rate": "71.0",
+    "team": "DEN",
+    "days": {
+     "Mon 09": "x\u2212",
+     "Wed 11": "x",
+     "Sat 14": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Stephen Curry",
+    "rate": "53.3",
+    "team": "GS",
+    "days": {
+     "Mon 09": "x",
+     "Wed 11": "x\u2212",
+     "Fri 13": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Bam Adebayo",
+    "rate": "48.4",
+    "team": "MIA",
+    "days": {
+     "Tue 10": "x",
+     "Fri 13": "x",
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Lauri Markkanen",
+    "rate": "40.6",
+    "team": "UTAH",
+    "days": {
+     "Tue 10": "x+",
+     "Wed 11": "x",
+     "Fri 13": "x",
+     "Sun 15": "x"
+    },
+    "status": "day-to-day, ESPN est. 08 Nov"
+   },
+   {
+    "player": "Kevin Durant",
+    "rate": "35.0",
+    "team": "HOU",
+    "days": {
+     "Mon 09": "x\u2212",
+     "Wed 11": "x",
+     "Fri 13": "x",
+     "Sun 15": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ajay Mitchell",
+    "rate": "34.8",
+    "team": "OKC",
+    "days": {
+     "Tue 10": "x\u2212",
+     "Wed 11": "x\u2212",
+     "Fri 13": "x+",
+     "Sun 15": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Nolan Traore",
+    "rate": "34.0",
+    "team": "BKN",
+    "days": {
+     "Wed 11": "x",
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kris Dunn",
+    "rate": "32.6",
+    "team": "LAC",
+    "days": {
+     "Tue 10": "x",
+     "Fri 13": "x",
+     "Sun 15": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul Reed",
+    "rate": "31.4",
+    "team": "DET",
+    "days": {
+     "Mon 09": "x+",
+     "Thu 12": "x+",
+     "Sat 14": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cameron Boozer",
+    "rate": "31.0",
+    "team": "MEM",
+    "days": {
+     "Mon 09": "x",
+     "Wed 11": "x\u2212",
+     "Fri 13": "x+",
+     "Sat 14": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jaime Jaquez Jr.",
+    "rate": "28.8",
+    "team": "MIL",
+    "days": {
+     "Tue 10": "x\u2212",
+     "Wed 11": "x",
+     "Fri 13": "x",
+     "Sun 15": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darius Garland",
+    "rate": "28.1",
+    "team": "LAC",
+    "days": {
+     "Tue 10": "x",
+     "Fri 13": "x",
+     "Sun 15": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ivica Zubac",
+    "rate": "23.2",
+    "team": "IND",
+    "days": {
+     "Mon 09": "x",
+     "Wed 11": "x+",
+     "Fri 13": "x",
+     "Sun 15": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Mon 09 Nov": [],
+   "Tue 10 Nov": [],
+   "Wed 11 Nov": [],
+   "Thu 12 Nov": [],
+   "Fri 13 Nov": [],
+   "Sat 14 Nov": [],
+   "Sun 15 Nov": []
+  },
+  "days": [
+   {
+    "day": "Mon 09 Nov",
+    "occ": [
+     {
+      "name": "Daniel Gafford",
+      "rate": "",
+      "team": "DAL",
+      "opp": "IND"
+     },
+     {
+      "name": "Isaiah Hartenstein",
+      "rate": "",
+      "team": "OKC",
+      "opp": null
+     }
+    ],
+    "lineup": 329,
+    "gain": "+0.0"
+   },
+   {
+    "day": "Tue 10 Nov",
+    "occ": [
+     {
+      "name": "Desmond Bane",
+      "rate": "",
+      "team": "ORL",
+      "opp": "@SAC"
+     },
+     {
+      "name": "Isaiah Hartenstein",
+      "rate": "",
+      "team": "OKC",
+      "opp": "@POR"
+     }
+    ],
+    "lineup": 143,
+    "gain": "+31.1"
+   },
+   {
+    "day": "Wed 11 Nov",
+    "occ": [
+     {
+      "name": "Desmond Bane",
+      "rate": "",
+      "team": "ORL",
+      "opp": "@UTAH"
+     },
+     {
+      "name": "Isaiah Hartenstein",
+      "rate": "",
+      "team": "OKC",
+      "opp": "@POR"
+     }
+    ],
+    "lineup": 390,
+    "gain": "+31.1"
+   },
+   {
+    "day": "Thu 12 Nov",
+    "occ": [
+     {
+      "name": "Dillon Brooks",
+      "rate": "",
+      "team": "PHX",
+      "opp": "CHA"
+     },
+     {
+      "name": "Rudy Gobert",
+      "rate": "",
+      "team": "MIN",
+      "opp": "DAL"
+     }
+    ],
+    "lineup": 196,
+    "gain": "+29.8"
+   },
+   {
+    "day": "Fri 13 Nov",
+    "occ": [
+     {
+      "name": "Yves Missi",
+      "rate": "",
+      "team": "NO",
+      "opp": "MEM"
+     },
+     {
+      "name": "Jalen Smith",
+      "rate": "",
+      "team": "CHI",
+      "opp": "ATL"
+     }
+    ],
+    "lineup": 283,
+    "gain": "+59.5"
+   },
+   {
+    "day": "Sat 14 Nov",
+    "occ": [
+     {
+      "name": "Yves Missi",
+      "rate": "",
+      "team": "NO",
+      "opp": "DEN"
+     },
+     {
+      "name": "Jalen Smith",
+      "rate": "",
+      "team": "CHI",
+      "opp": "@MIN"
+     }
+    ],
+    "lineup": 332,
+    "gain": "+61.8"
+   },
+   {
+    "day": "Sun 15 Nov",
+    "occ": [
+     {
+      "name": "Rui Hachimura",
+      "rate": "",
+      "team": "LAC",
+      "opp": "CHA"
+     },
+     {
+      "name": "Zach LaVine",
+      "rate": "",
+      "team": "SAC",
+      "opp": "OKC"
+     }
+    ],
+    "lineup": 185,
+    "gain": "+4.9"
+   }
+  ],
+  "alternatives": []
  },
  "news-watch": {
   "flags": [
@@ -504,36 +1129,43 @@
   "flagged": [
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-18.9"
    },
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-11.9"
    },
    {
     "player": "Ivica Zubac",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-12.5"
    },
    {
     "player": "Darius Garland",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-11.8"
    },
    {
     "player": "Joel Embiid",
+    "rate": "",
     "fantasy": "Dr White Slong",
     "gap": "-10.2"
    },
    {
     "player": "Jaren Jackson Jr.",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-11.1"
    },
    {
     "player": "James Harden",
+    "rate": "",
     "fantasy": "Team Nic Kerr",
     "gap": "-11.7"
    }

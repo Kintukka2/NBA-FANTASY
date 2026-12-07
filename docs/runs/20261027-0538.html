@@ -124,7 +124,153 @@ footer { color: var(--muted); font-size: 13px; padding-block: 0 40px; }
   .panel { padding: 16px 14px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
-</style></head><body><header class="runbar"><div class="wrap"><span class="brand">Draft Council</span><span class="when">Run of Tue 27 Oct 2026, 4:38 PM Melbourne</span><nav aria-label="Runs"><a class="btn" href="20261020-2359.html" data-run="20261020-2359">← Wed 21 Oct</a><a class="btn" href="index.html" data-run="">All runs</a><a class="btn" href="20261028-0159.html" data-run="20261028-0159">Wed 28 Oct →</a></nav></div></header><main id="run" class="wrap"><div><p class="eyebrow">Skill run · 20261027-0538 UTC</p><h1>Skill run</h1><p class="sub">Run of Tue 27 Oct 2026, 4:38 PM Melbourne. Reports: Matchup, Injury watch, injury-opportunities, underperformers.</p></div><section class="panel"><h2>What changed since Wed 21 Oct</h2><p class="sub" style="margin:-6px 0 14px">Against the previous run, Wed 21 Oct 2026, 10:59 AM Melbourne.</p><div class="ledger"><div><h3>Our roster</h3><ul><li><span class="chip added">added</span><span>Fred VanVleet (HOU)</span></li><li><span class="chip added">added</span><span>Paul Reed (DET)</span></li><li><span class="chip added">added</span><span>Payton Pritchard (BOS)</span></li><li><span class="chip removed">removed</span><span>Onyeka Okongwu (ATL)</span></li><li><span class="chip removed">removed</span><span>Ryan Rollins (MIL)</span></li><li><span class="chip removed">removed</span><span>Jimmy Butler III (GS)</span></li><li><span class="chip changed">changed</span><span>Jalen Duren: roster → IR</span></li></ul></div></div></section><section class="panel"><h2>Moves: now and last run</h2><div class="compare"><div><h3>Suggested now</h3><p class="when2"></p><p class="quiet">No move list in this run's matchup report.</p></div><div><h3>Suggested at the last run · Wed 21 Oct</h3><p class="when2"></p><p class="quiet">No move list in this run's matchup report.</p></div></div></section><section class="panel call"><p class="eyebrow">Matchup plan</p><h2>Plan</h2><div class="md"><p><strong>1. Now: drop Pritchard, add Achiuwa (+36.5, 1 add).</strong></p>
+
+/* Chart series: us orange, them blue (validated with dataviz/validate_palette.js, light on #FFFFFF, dark on #151C23). */
+:root { --us: #B04E19; --them: #24539F; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --us: #E07A3C; --them: #6E9AE6; } }
+:root[data-theme="dark"] { --us: #E07A3C; --them: #6E9AE6; }
+/* Sections link to each other; the sticky bar must not cover a heading it jumps to. */
+[id^="sec-"], details.report { scroll-margin-top: 116px; }
+.runbar .secnav { border-top: 1px solid var(--line); margin-left: 0; display: block; }
+.runbar .secnav .wrap { flex-wrap: nowrap; }
+.secnav .wrap { display: flex; gap: 2px; overflow-x: auto; padding-block: 4px; scrollbar-width: thin; }
+.secnav a { flex: none; display: inline-flex; align-items: center; min-height: 34px; padding: 0 10px; border-radius: 6px; font-size: 13px; font-weight: 500; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.secnav a:hover { background: var(--sunken); color: var(--ink); }
+/* Header: the run's name on the left, the four watches as expanding cards on the right. */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 18px 28px; align-items: stretch; }
+.hero h1 { margin-top: 2px; }
+.skills { display: flex; gap: 6px; min-height: 224px; padding: 6px; border-radius: 10px; background: var(--sunken); border: 1px solid var(--line); }
+.sk { flex: 1 1 0; min-width: 46px; position: relative; overflow: hidden; cursor: pointer; border-radius: 7px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); transition: flex-grow .5s ease, border-color .2s; }
+.sk:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sk-tab { position: absolute; left: 50%; top: 50%; width: 16em; text-align: center; transform: translate(-50%, -50%) rotate(-90deg); transition: transform .5s, opacity .25s; font: 600 12px/1.2 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+.sk-tab b { color: var(--ink); margin-left: 6px; }
+.sk-body { position: absolute; inset: 0; min-width: 260px; padding: 12px 14px; display: grid; align-content: start; gap: 6px; opacity: 0; visibility: hidden; transition: opacity .25s; }
+.sk-body h3 { margin: 0; font: 700 19px/1.1 var(--font-display); color: var(--accent); }
+.sk-body .big { font: 700 28px/1 var(--font-display); font-variant-numeric: tabular-nums; }
+.sk-body .big small { font: 500 13px/1.3 var(--font-body); color: var(--muted); margin-left: 6px; }
+.sk-body ul { margin: 0; padding-left: 16px; font-size: 13px; line-height: 1.4; display: grid; gap: 3px; }
+.sk-body .go { font-size: 13px; font-weight: 600; }
+.sk-body .when3 { font-size: 12px; color: var(--muted); }
+.sk:hover, .sk:focus-within, .skills:not(:hover):not(:focus-within) .sk.lead { flex-grow: 4.2; border-color: var(--accent); }
+.sk:hover .sk-tab, .sk:focus-within .sk-tab, .skills:not(:hover):not(:focus-within) .sk.lead .sk-tab { opacity: 0; transform: translate(-50%, -50%) rotate(0); }
+.sk:hover .sk-body, .sk:focus-within .sk-body, .skills:not(:hover):not(:focus-within) .sk.lead .sk-body { opacity: 1; visibility: visible; transition-delay: .18s; }
+/* Projections chart */
+.chart { position: relative; height: 290px; outline: none; }
+.chart:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
+.chart svg { position: absolute; inset: 0; overflow: visible; }
+.chart svg text { font-family: var(--font-body); font-size: 12px; fill: var(--muted); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+.chart svg text.end { fill: var(--ink); font-weight: 600; }
+.chart .g { stroke: var(--line); stroke-width: 1; }
+.chart .g.z { stroke: var(--muted); }
+.chart .mk { stroke: var(--surface); stroke-width: 2; }
+.chart .guide { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.chart .hit { cursor: crosshair; }
+.chart .tip { position: absolute; z-index: 2; pointer-events: none; min-width: 180px; padding: 8px 10px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0, 0, 0, .14); font-size: 13px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 4px 0 10px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { display: inline-block; width: 22px; border-top: 2px solid; }
+.legend i.dash { border-top-style: dashed; }
+.legend i.dot { border-top: 3px dotted; width: 18px; }
+details.tbl { margin-top: 10px; }
+details.tbl > summary, details.psub > summary { cursor: pointer; color: var(--info); font-size: 13px; font-weight: 500; min-height: 36px; display: flex; align-items: center; }
+.ph { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; }
+/* The week: one card per game day; the chosen day's detail below. Radios keep it working without script. */
+.cal { position: relative; }
+.cal > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.days { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(150px, 1fr); gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 2px 6px; }
+.day { scroll-snap-align: start; display: grid; gap: 6px; align-content: start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); cursor: pointer; transition: border-color .15s, background .15s; }
+.day:hover { border-color: var(--accent); }
+.day .dd { font: 700 24px/1 var(--font-display); }
+.day .dm { font-size: 12px; color: var(--muted); line-height: 1.35; }
+.vs { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 3px 6px; align-items: center; font-size: 12px; font-variant-numeric: tabular-nums; }
+.vs .b { height: 7px; border-radius: 4px; background: var(--sunken); position: relative; overflow: hidden; }
+.vs .b span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; }
+.mvc { display: block; font-size: 12px; line-height: 1.35; padding: 5px 7px; border-radius: 6px; background: var(--accent-soft); }
+.panes { margin-top: 10px; }
+.pane { display: none; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px 24px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.pane .phd { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+.pane .phd b { font: 700 20px/1.1 var(--font-display); }
+.pane .phd span { color: var(--muted); font-size: 13px; }
+.pane h3 { margin: 0 0 6px; font: 600 13px/1.3 var(--font-body); color: var(--muted); }
+.pane ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 13.5px; }
+.pane li { display: flex; justify-content: space-between; gap: 10px; }
+.pane li .t { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pane li .st { display: block; color: var(--muted); font-size: 12px; line-height: 1.35; }
+.pane ul.steps { gap: 6px; }
+.pane ul.steps li { display: block; }
+.badge { font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 4px; margin-left: 6px; white-space: nowrap; background: var(--sunken); color: var(--muted); }
+.badge.soft { background: var(--good-soft); color: var(--good); }
+.badge.tough { background: var(--bad-soft); color: var(--bad); }
+.badge.out, .badge.sits { background: var(--bad-soft); color: var(--bad); }
+.badge.stream { background: var(--accent-soft); color: var(--accent); }
+/* The plan: the call, every plan on one scale, the steps; the rest folds away. */
+.callbox { border-left: 3px solid var(--accent); padding: 2px 0 2px 14px; }
+.callbox .md, .stepsbox .md { border-top: 0; padding: 0; }
+.plan-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 28px; margin-top: 16px; }
+.plan-grid h3, .moves-col h3 { margin: 0 0 8px; font: 600 15px/1.3 var(--font-body); }
+.alts { display: grid; gap: 8px; }
+.alt { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(90px, 1.3fr) auto; gap: 4px 10px; align-items: center; font-size: 13px; line-height: 1.35; }
+.alt .trk { position: relative; height: 22px; }
+.alt .trk::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--line); }
+.alt .ref { position: absolute; top: 0; bottom: 0; border-left: 1px dashed var(--muted); }
+.alt .dot { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--muted); box-shadow: 0 0 0 2px var(--surface); }
+.alt.on .dot { background: var(--us); width: 14px; height: 14px; margin: -7px 0 0 -7px; }
+.alt.on .nm, .alt.on .v { font-weight: 600; }
+.alt .v { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.alts .axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+details.psub { border-top: 1px solid var(--line); margin-top: 6px; }
+details.psub[open] { padding-bottom: 6px; }
+details.psub .md { border-top: 0; padding: 0; }
+/* Moves: one line per player */
+.mvlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.mvlist .mvd { font-weight: 600; }
+.mvlist .mvd span { font-weight: 400; color: var(--muted); font-size: 13px; }
+.mvlist ul { margin: 2px 0 0; padding-left: 18px; display: grid; gap: 2px; }
+.ledger .nt { color: var(--muted); font-size: 13px; }
+.chip.replaced, .chip.moved { background: var(--info-soft); color: var(--info); }
+.chip.kept { background: var(--sunken); color: var(--muted); }
+.chip.picked-up { background: var(--good-soft); color: var(--good); }
+@media (max-width: 860px) { .hero, .plan-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) {
+  .runbar .wrap { flex-wrap: nowrap; gap: 8px; padding-block: 8px; }
+  .runbar .secnav .wrap { padding-block: 2px; }
+  .runbar .when { display: none; }
+  .brand { font-size: 15px; flex: none; }
+  .runbar nav { flex-wrap: nowrap; gap: 4px; }
+  .runbar nav .btn { min-height: 36px; padding: 0 9px; font-size: 12px; white-space: nowrap; }
+  .skills { flex-direction: column; min-height: 0; }
+  .sk { flex: none; }
+  .sk-tab { position: static; display: block; width: auto; text-align: left; transform: none; padding: 13px 14px; }
+  .sk-body { position: static; display: none; min-width: 0; padding: 0 14px 14px; }
+  .sk-body h3 { display: none; }
+  .sk:hover .sk-tab, .sk:focus-within .sk-tab, .skills:not(:hover):not(:focus-within) .sk.lead .sk-tab { opacity: 1; transform: none; }
+  .sk:hover .sk-body, .sk:focus-within .sk-body, .skills:not(:hover):not(:focus-within) .sk.lead .sk-body { display: grid; }
+  .chart { height: 250px; }
+  .alt { grid-template-columns: minmax(0, 1fr) auto; }
+  .alt .trk { grid-column: 1 / -1; grid-row: 2; }
+}
+.cal > input:nth-of-type(1):checked ~ .days > .day:nth-child(1) { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cal > input:nth-of-type(1):checked ~ .panes > .pane:nth-child(1) { display: grid; }
+.cal > input:nth-of-type(1):focus-visible ~ .days > .day:nth-child(1) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal > input:nth-of-type(2):checked ~ .days > .day:nth-child(2) { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cal > input:nth-of-type(2):checked ~ .panes > .pane:nth-child(2) { display: grid; }
+.cal > input:nth-of-type(2):focus-visible ~ .days > .day:nth-child(2) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal > input:nth-of-type(3):checked ~ .days > .day:nth-child(3) { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cal > input:nth-of-type(3):checked ~ .panes > .pane:nth-child(3) { display: grid; }
+.cal > input:nth-of-type(3):focus-visible ~ .days > .day:nth-child(3) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal > input:nth-of-type(4):checked ~ .days > .day:nth-child(4) { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cal > input:nth-of-type(4):checked ~ .panes > .pane:nth-child(4) { display: grid; }
+.cal > input:nth-of-type(4):focus-visible ~ .days > .day:nth-child(4) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal > input:nth-of-type(5):checked ~ .days > .day:nth-child(5) { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cal > input:nth-of-type(5):checked ~ .panes > .pane:nth-child(5) { display: grid; }
+.cal > input:nth-of-type(5):focus-visible ~ .days > .day:nth-child(5) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal > input:nth-of-type(6):checked ~ .days > .day:nth-child(6) { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cal > input:nth-of-type(6):checked ~ .panes > .pane:nth-child(6) { display: grid; }
+.cal > input:nth-of-type(6):focus-visible ~ .days > .day:nth-child(6) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal > input:nth-of-type(7):checked ~ .days > .day:nth-child(7) { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.cal > input:nth-of-type(7):checked ~ .panes > .pane:nth-child(7) { display: grid; }
+.cal > input:nth-of-type(7):focus-visible ~ .days > .day:nth-child(7) { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style></head><body><header class="runbar"><div class="wrap"><span class="brand">Draft Council</span><span class="when">Run of Tue 27 Oct 2026, 4:38 PM Melbourne</span><nav aria-label="Runs"><a class="btn" href="20261020-2359.html" data-run="20261020-2359">← Wed 21 Oct</a><a class="btn" href="index.html" data-run="">All runs</a><a class="btn" href="20261028-0159.html" data-run="20261028-0159">Wed 28 Oct →</a></nav></div><nav class="secnav" aria-label="Sections"><div class="wrap"><a href="#sec-overview">Overview</a><a href="#sec-plan">The plan</a><a href="#sec-changes">What changed</a><a href="#sec-moves">Moves</a><a href="#sec-reports">Reports</a><a href="#sec-roster">Roster</a></div></nav></header><main id="run" class="wrap"><div class="hero"><div><p class="eyebrow">Skill run · 20261027-0538 UTC</p><h1>Skill run</h1><p class="sub">Run of Tue 27 Oct 2026, 4:38 PM Melbourne.</p><p class="sub">Reports: <a href="#rep-matchup">Matchup</a>, <a href="#rep-injury-watch">Injury watch</a>, <a href="#rep-injury-opportunities">injury-opportunities</a>, <a href="#rep-underperformers">underperformers</a>.</p></div><div class="skills" aria-label="Watches in this run"><div class="sk lead" tabindex="0" aria-label="Injury watch: 83 injured players across the league"><span class="sk-tab" aria-hidden="true">Injury watch<b>83</b></span><div class="sk-body"><h3>Injury watch</h3><div class="big">83<small>injured players across the league</small></div><ul><li>Shortlist: Precious Achiuwa</li><li>Shortlist: Jaxson Hayes</li><li>Shortlist: Jared McCain</li></ul><a class="go" href="#rep-injury-watch">Read the report ↓</a><span class="when3">Run Tue 27 Oct, 4:38 PM Melbourne</span></div></div></div></div><section class="panel call" id="sec-plan"><p class="eyebrow">Matchup plan</p><h2>Plan</h2><div class="md"><p><strong>1. Now: drop Pritchard, add Achiuwa (+36.5, 1 add).</strong></p>
 <ul><li>Do it before Sacramento's Tuesday tip-off: 8:00 pm ET, which is <strong>11:00 am Wed 28 in Melbourne</strong>.</li><li>Achiuwa's Tuesday game replaces Pritchard's, and Achiuwa then covers Thursday and Saturday.</li></ul>
 <div class="scroll"><table><thead><tr><th>Day (US)</th><th class="num">Lineup total</th><th class="num">Playing</th><th>Sits</th></tr></thead><tbody><tr><td>Tue 27</td><td class="num">149</td><td class="num">4</td><td>—</td></tr><tr><td>Wed 28</td><td class="num">390</td><td class="num">11</td><td><strong>Bane</strong> (if Leonard plays)</td></tr><tr><td>Thu 29</td><td class="num">111</td><td class="num">3</td><td>—</td></tr><tr><td>Fri 30</td><td class="num">378</td><td class="num">10</td><td>—</td></tr><tr><td>Sat 31</td><td class="num">143</td><td class="num">4</td><td>—</td></tr><tr><td>Sun 1</td><td class="num">189</td><td class="num">5</td><td>—</td></tr></tbody></table></div>
 <p><strong>2. Optional, for about +30 more: after Reed's Friday game, drop Reed for a Sunday streamer.</strong></p>
@@ -133,7 +279,7 @@ footer { color: var(--muted); font-size: 13px; padding-block: 0 40px; }
 <p><strong>With both moves:</strong> about 1,619 for us against about 1,798 for them. The plan narrows the gap. On current rates it does not close it.</p>
 <p>What would swing it:</p>
 <ul><li>Leonard's knee: day-to-day, no timetable reported; ESPN est. 28 Oct. He has Wed, Fri and Sun games.</li><li>Chet Holmgren for Team Nic Kerr: patellar tendinitis, next chance Wed vs DAL; ESPN est. 28 Oct.</li><li>Kon Knueppel for Team Nic Kerr: left hamstring, no timetable reported; ESPN est. 31 Oct.</li></ul>
-<p>Caleb Wilson and Bane add the least <em>this</em> week, because all their games fall on our full days. They are long-term pieces, not streaming fodder.</p></div></section><section><h2 style="margin-bottom:10px">Reports</h2><nav class="toc" aria-label="Reports"><a class="btn" href="#rep-matchup">Matchup</a><a class="btn" href="#rep-injury-watch">Injury watch</a><a class="btn" href="#rep-injury-opportunities">injury-opportunities</a><a class="btn" href="#rep-underperformers">underperformers</a></nav><div style="margin-top:12px"><details class="report" id="rep-matchup" open><summary><span class="t">Matchup 2 streaming plan: Come-in Cider vs Team Nic Kerr</span><span class="d"></span></summary><div class="md"><p class="quiet">Generated  · source <a href="https://github.com/Kintukka2/NBA-FANTASY/blob/main/docs/analysis/20261027-matchup2-streaming.md" target="_blank" rel="noopener noreferrer">20261027-matchup2-streaming.md</a></p><ul><li>Prepared 27 Oct 2026, 09:00 UTC, by Claude. This is <strong>a report, not a council verdict</strong>.</li><li><strong>Matchup 2</strong> runs Mon 26 Oct to Sun 1 Nov (US dates). After Monday we trail <strong>229 to 270</strong>.</li><li><strong>Rules that shape it:</strong><ul><li>10 starters a day: PG, SG, SF, PF, C, G, F and 3 UTIL.</li><li>The bench is 3 deep, and IR holds 1 (Duren).</li><li>Adds are capped at 1 per scoring period, so 7 this matchup. We have used 1 (Pritchard), which leaves <strong>6</strong>.</li><li>Free agents can be added at once. Waiver players take 24 hours.</li></ul></li><li><strong>Method:</strong> for each remaining day, an exact lineup optimiser fills the 10 slots from the players with a game that day.<ul><li>Rate per game: 70% this season's FP/g and 30% last season's (or ESPN's projection) once a player has 3 or more games. With fewer games, it is 50/50.</li><li>Every FP/g is re-scored with <code>scripts/league_scoring.py</code> (0 mismatches across 1,099 pool players).</li><li>A player listed OUT is left out until ESPN's estimated return date.</li><li>The value of a streamer is the change in the optimised lineup total.</li></ul></li></ul>
+<p>Caleb Wilson and Bane add the least <em>this</em> week, because all their games fall on our full days. They are long-term pieces, not streaming fodder.</p></div></section><section class="panel" id="sec-changes"><h2>What changed since Wed 21 Oct</h2><p class="sub" style="margin:-6px 0 14px">Against the previous run, Wed 21 Oct 2026, 10:59 AM Melbourne.</p><div class="ledger"><div><h3>Our roster</h3><ul><li><span class="chip added">added</span><span>Fred VanVleet (32.4) (HOU)</span></li><li><span class="chip added">added</span><span>Paul Reed (28.9) (DET)</span></li><li><span class="chip added">added</span><span>Payton Pritchard (30.2) (BOS)</span></li><li><span class="chip removed">removed</span><span>Onyeka Okongwu (ATL)</span></li><li><span class="chip removed">removed</span><span>Ryan Rollins (MIL)</span></li><li><span class="chip removed">removed</span><span>Jimmy Butler III (GS)</span></li><li><span class="chip changed">changed</span><span>Jalen Duren: roster → IR</span></li></ul></div></div></section><section class="panel" id="sec-moves"><h2>Moves: now and last run</h2><div class="compare"><div class="moves-col"><h3>Suggested now</h3><p class="quiet">Steps with deadlines: <a href="#sec-week">This week</a>.</p><p class="quiet">No move list in this run's matchup report.</p></div><div class="moves-col"><h3>At the last run · Wed 21 Oct, 10:59 AM</h3><p class="quiet"></p><p class="quiet">No move list in this run's matchup report.</p></div></div></section><section id="sec-reports"><h2 style="margin-bottom:6px">Reports</h2><p class="quiet" style="margin-bottom:12px">Each report in full, less what the sections above already show; those parts link back up.</p><details class="report" id="rep-matchup"><summary><span class="t">Matchup 2 streaming plan: Come-in Cider vs Team Nic Kerr</span><span class="d"></span></summary><div class="md"><p class="quiet">Generated  · source <a href="https://github.com/Kintukka2/NBA-FANTASY/blob/main/docs/analysis/20261027-matchup2-streaming.md" target="_blank" rel="noopener noreferrer">20261027-matchup2-streaming.md</a></p><ul><li>Prepared 27 Oct 2026, 09:00 UTC, by Claude. This is <strong>a report, not a council verdict</strong>.</li><li><strong>Matchup 2</strong> runs Mon 26 Oct to Sun 1 Nov (US dates). After Monday we trail <strong>229 to 270</strong>.</li><li><strong>Rules that shape it:</strong><ul><li>10 starters a day: PG, SG, SF, PF, C, G, F and 3 UTIL.</li><li>The bench is 3 deep, and IR holds 1 (Duren).</li><li>Adds are capped at 1 per scoring period, so 7 this matchup. We have used 1 (Pritchard), which leaves <strong>6</strong>.</li><li>Free agents can be added at once. Waiver players take 24 hours.</li></ul></li><li><strong>Method:</strong> for each remaining day, an exact lineup optimiser fills the 10 slots from the players with a game that day.<ul><li>Rate per game: 70% this season's FP/g and 30% last season's (or ESPN's projection) once a player has 3 or more games. With fewer games, it is 50/50.</li><li>Every FP/g is re-scored with <code>scripts/league_scoring.py</code> (0 mismatches across 1,099 pool players).</li><li>A player listed OUT is left out until ESPN's estimated return date.</li><li>The value of a streamer is the change in the optimised lineup total.</li></ul></li></ul>
 <h3>The week, day by day</h3>
 <p>Players with a game each day (US date / Melbourne date). There are 10 slots.</p>
 <div class="scroll"><table><thead><tr><th>Day (US)</th><th>Melbourne</th><th class="num">Ours</th><th class="num">Theirs</th><th>What it means for us</th></tr></thead><tbody><tr><td>Tue 27</td><td>Wed 28</td><td class="num">4</td><td class="num">5</td><td>6 open slots</td></tr><tr><td>Wed 28</td><td>Thu 29</td><td class="num"><strong>11</strong></td><td class="num">9</td><td><strong>overfull: one of ours sits, so a streamer adds ~0</strong></td></tr><tr><td>Thu 29</td><td>Fri 30</td><td class="num"><strong>2</strong></td><td class="num">5</td><td><strong>8 open slots</strong></td></tr><tr><td>Fri 30</td><td>Sat 31</td><td class="num"><strong>11</strong></td><td class="num">7</td><td>overfull: one sits</td></tr><tr><td>Sat 31</td><td>Sun 1</td><td class="num"><strong>3</strong></td><td class="num">9</td><td><strong>7 open slots</strong></td></tr><tr><td>Sun 1</td><td>Mon 2</td><td class="num">6</td><td class="num">2</td><td>4 open slots</td></tr></tbody></table></div>
@@ -147,16 +293,7 @@ footer { color: var(--muted); font-size: 13px; padding-block: 0 40px; }
 <div class="scroll"><table><thead><tr><th>Free agent</th><th>NBA</th><th>Games left</th><th>Now: GP, min, FP/g</th><th class="num">2026 FP/g</th><th class="num">Owned</th><th class="num">vs keeping Pritchard</th></tr></thead><tbody><tr><td><strong>Precious Achiuwa</strong></td><td>SAC</td><td>Tue, Thu, Sat</td><td>3, 31.3, 36.7</td><td class="num">27.0</td><td class="num">23%</td><td class="num"><strong>+36.5</strong></td></tr><tr><td>Toumani Camara</td><td>POR</td><td>Tue, Thu, Sat</td><td>2, 25.0, 36.0</td><td class="num">28.8</td><td class="num">35%</td><td class="num">+32.4</td></tr><tr><td>Jrue Holiday</td><td>POR</td><td>Tue, Thu, Sat</td><td>2, 23.5, 29.5</td><td class="num">34.9</td><td class="num">29%</td><td class="num">+31.8</td></tr><tr><td>Jaylen Wells</td><td>MEM</td><td>Thu, Sat</td><td>4, 29.0, 31.8</td><td class="num">21.7</td><td class="num">21%</td><td class="num">−7.4</td></tr><tr><td>Aaron Wiggins</td><td>ATL</td><td>Wed, Thu, Sat</td><td>4, 27.5, 31.5</td><td class="num">19.4</td><td class="num">24%</td><td class="num">−9.1</td></tr><tr><td>CJ McCollum</td><td>ATL</td><td>Wed, Thu, Sat</td><td>4, 26.8, 28.2</td><td class="num">32.7</td><td class="num">76%</td><td class="num">−5.7</td></tr></tbody></table></div>
 <ul><li><strong>Achiuwa</strong> has started since Keegan Murray went out. Murray (left ankle capsulitis) is re-evaluated in 10–14 days from 26 Oct (ESPN est. 6 Nov), and Raynaud is re-evaluated in two weeks (ESPN est. 10 Nov). His role should outlast this week, and Sacramento plays 4 games next week.</li><li><strong>The players who lose to Pritchard</strong> do so because two-game teams can't replace both of his Tue and Sun games.</li><li><strong>Julian Reese</strong> (NO) looked good on paper, from last season only. He has not played this season.</li><li><strong>Jaxson Hayes</strong> (right shoulder soreness, next chance Wed; ESPN est. 28 Oct): Utah plays Wed and Sat only.</li></ul>
 <h3>Plan</h3>
-<p><strong>1. Now: drop Pritchard, add Achiuwa (+36.5, 1 add).</strong></p>
-<ul><li>Do it before Sacramento's Tuesday tip-off: 8:00 pm ET, which is <strong>11:00 am Wed 28 in Melbourne</strong>.</li><li>Achiuwa's Tuesday game replaces Pritchard's, and Achiuwa then covers Thursday and Saturday.</li></ul>
-<div class="scroll"><table><thead><tr><th>Day (US)</th><th class="num">Lineup total</th><th class="num">Playing</th><th>Sits</th></tr></thead><tbody><tr><td>Tue 27</td><td class="num">149</td><td class="num">4</td><td>—</td></tr><tr><td>Wed 28</td><td class="num">390</td><td class="num">11</td><td><strong>Bane</strong> (if Leonard plays)</td></tr><tr><td>Thu 29</td><td class="num">111</td><td class="num">3</td><td>—</td></tr><tr><td>Fri 30</td><td class="num">378</td><td class="num">10</td><td>—</td></tr><tr><td>Sat 31</td><td class="num">143</td><td class="num">4</td><td>—</td></tr><tr><td>Sun 1</td><td class="num">189</td><td class="num">5</td><td>—</td></tr></tbody></table></div>
-<p><strong>2. Optional, for about +30 more: after Reed's Friday game, drop Reed for a Sunday streamer.</strong></p>
-<div class="scroll"><table><thead><tr><th>Sunday streamer</th><th>NBA</th><th>Now: GP, min, FP/g</th><th>Sunday tip-off (ET / Melbourne)</th></tr></thead><tbody><tr><td>Ja'Kobe Walter</td><td>TOR</td><td>3, 26.0, 34.7</td><td>9:00 pm / 1:00 pm Mon 2</td></tr><tr><td>Obi Toppin</td><td>IND</td><td>4, 23.2, 31.5</td><td>5:00 pm / 9:00 am Mon 2</td></tr><tr><td>Derrick Jones Jr.</td><td>LAC</td><td>3, 30.3, 28.7</td><td>8:30 pm / 12:30 pm Mon 2</td></tr><tr><td>Isaiah Jackson</td><td>LAC</td><td>3, 22.3, 29.3</td><td>8:30 pm / 12:30 pm Mon 2</td></tr></tbody></table></div>
-<ul><li>Detroit's last game this week is Friday, so Reed has nothing left to give this matchup after it.</li><li>The cost is next week. Duren (ESPN est. 9 Nov) isn't back, so Achiuwa would be our only C-eligible player until he is.</li><li>Cutting Achiuwa instead after Saturday scores the same this week, but throws away his next week.</li></ul>
-<p><strong>With both moves:</strong> about 1,619 for us against about 1,798 for them. The plan narrows the gap. On current rates it does not close it.</p>
-<p>What would swing it:</p>
-<ul><li>Leonard's knee: day-to-day, no timetable reported; ESPN est. 28 Oct. He has Wed, Fri and Sun games.</li><li>Chet Holmgren for Team Nic Kerr: patellar tendinitis, next chance Wed vs DAL; ESPN est. 28 Oct.</li><li>Kon Knueppel for Team Nic Kerr: left hamstring, no timetable reported; ESPN est. 31 Oct.</li></ul>
-<p>Caleb Wilson and Bane add the least <em>this</em> week, because all their games fall on our full days. They are long-term pieces, not streaming fodder.</p>
+<p>The plan is laid out in <a href="#sec-plan">The plan</a>.</p>
 <h3>Sources</h3>
 <ul><li>ESPN fantasy API, league 423671879 (<code>mRoster</code>, <code>mTeam</code>, <code>mSettings</code>, <code>mMatchupScore</code>, <code>kona_player_info</code>, <code>proTeamSchedules_wl</code>), and ESPN's NBA injury feed, read 27 Oct 2026 08:50 UTC.</li><li>Murray, Raynaud and Cardwell: <a href="https://hoopshype.com/story/sports/nba/rumors/2026/10/26/sacramento-kings-say-keegan-murray-left-ankle/92451271007" target="_blank" rel="noopener noreferrer">HoopsHype, 26 Oct</a></li><li>Achiuwa's start: <a href="https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-26/precious-achiuwa-posts-double-double-in-spot-start" target="_blank" rel="noopener noreferrer">NBC Sports</a></li><li>Holmgren: <a href="https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-26/chet-holmgren-knee-out-monday-vs-suns" target="_blank" rel="noopener noreferrer">NBC Sports</a></li><li>Duren: <a href="https://www.espn.com/nba/story/_/id/50277066/pistons-jalen-duren-hamstring-strain-least-2-weeks" target="_blank" rel="noopener noreferrer">ESPN</a></li><li>Hayes: <a href="https://www.cbssports.com/fantasy/basketball/news/jazzs-jaxson-hayes-wont-play-monday/" target="_blank" rel="noopener noreferrer">CBS Sports</a></li></ul></div></details><details class="report" id="rep-injury-watch"><summary><span class="t">Injury Watch: 27 Oct 2026</span><span class="d">83 injuries · shortlist Precious Achiuwa, Jaxson Hayes, Jared McCain, P.J. Washington, Achiuwa, Hayes, McCain, Washington, Coby White, Tobias Harris, Nic Claxton, Jalen Suggs</span></summary><div class="md"><p class="quiet">Generated 4:38 PM Tue 27 Oct Melbourne · source <a href="https://github.com/Kintukka2/NBA-FANTASY/blob/main/docs/analysis/20261027-injury-watch.md" target="_blank" rel="noopener noreferrer">20261027-injury-watch.md</a></p><ul><li>Generated 2026-10-27 05:38 UTC by <code>council/injury_watch.py</code>. This is <strong>a report, not a council verdict</strong>.</li><li><strong>Injuries:</strong> 83 players in ESPN's injury feed. 30 are out more than 7 days (ESPN est.) with a role of 15+ minutes, on 18 teams; Dereck Lively II, Santi Aldama, Yves Missi included as long absences on reported timelines.</li><li><strong>Method:</strong> each team's last 10 finished games, re-scored from ESPN's box scores. Each teammate's minutes and FP are split into games without the absentees against games with them, or against ESPN's projection when they have been out all season.<ul><li><em>Best placed</em> means 3+ minutes gained, ordered by FP/g in the games without the absentees.</li><li>A pickup is a free agent or waiver player getting 18+ minutes in those games.</li></ul></li><li><strong>Checks:</strong> no NBA game was in progress. All 1099 pool players re-score with <code>scripts/league_scoring.py</code> to ESPN's totals (0 mismatches).</li><li><strong>Games</strong> is games left this week (26 Oct–01 Nov) / next week (02 Nov–08 Nov).</li><li><strong>ESPN est.</strong> is ESPN's estimated return. The skill adds the reported timeline beside it.</li></ul>
 <h3>Shortlist</h3>
@@ -384,4 +521,116 @@ footer { color: var(--muted); font-size: 13px; padding-block: 0 40px; }
 <div class="scroll"><table><thead><tr><th>Player</th><th>Side</th><th class="num">GP</th><th>Min</th><th class="num">Current</th><th class="num">Projected</th><th class="num">Gap</th><th>ESPN status</th></tr></thead><tbody><tr><td>Jalen Brunson</td><td>we receive</td><td class="num">3</td><td>34.3 / 35.3</td><td class="num">29.3</td><td class="num">43.8</td><td class="num"><strong>−14.5</strong></td><td>Active</td></tr><tr><td>Stephon Castle</td><td>we receive</td><td class="num">3</td><td>29.7 / 32.7</td><td class="num">37.3</td><td class="num">36.9</td><td class="num">+0.5</td><td>Active</td></tr><tr><td>Kawhi Leonard</td><td>we send</td><td class="num">2</td><td>26.0 / 32.8</td><td class="num">40.0</td><td class="num">45.7</td><td class="num">−5.7</td><td>Day-to-day</td></tr><tr><td>Fred VanVleet</td><td>we send</td><td class="num">3</td><td>30.3 / 32.2</td><td class="num">32.0</td><td class="num">33.4</td><td class="num">−1.4</td><td>Active</td></tr></tbody></table></div>
 <ul><li>Brunson's shortfall comes at full minutes, so it is a shooting slump and not a role change.</li><li>VanVleet's final Monday line moved him from −4.4 in the first read to −1.4, at 30.3 minutes.</li><li>Leonard is <em>above</em> projection per minute (1.54 against 1.39); his gap is minutes.</li></ul>
 <h3>Sources</h3>
-<ul><li>ESPN fantasy API, league 423671879, <code>mRoster</code>, <code>mTeam</code> and <code>mSettings</code> views, read 27 Oct 2026 04:55 UTC. The scoring period 7 split was re-scored against the ESPN NBA box scores for 26 Oct (scoreboard <code>dates=20261026</code>; all nine games <code>STATUS_FINAL</code>).</li><li>Markkanen and Jackson: <a href="https://www.espn.com/nba/story/_/id/50293720/jazz-lauri-markkanen-jaren-jackson-jr-exit-early-vs-grizzlies" target="_blank" rel="noopener noreferrer">ESPN, 26 Oct</a>; <a href="https://wtop.com/sports/2026/10/jazz-forwards-lauri-markkanen-and-jaren-jackson-jr-exit-early-with-injuries-against-grizzlies/" target="_blank" rel="noopener noreferrer">WTOP/AP</a>; <a href="https://sports.ksl.com/sports/jaren-jackson-jr-lauri-markkanen-injury/578519" target="_blank" rel="noopener noreferrer">KSL Sports</a>; <a href="https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-wont-return-monday-536242" target="_blank" rel="noopener noreferrer">RotoWire</a></li><li>Zubac: <a href="https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-26/ivica-zubac-ankle-with-no-timetable-for-return" target="_blank" rel="noopener noreferrer">NBC Sports, 26 Oct</a>; <a href="https://ipacers.com/2026/10/26/indiana-pacers-injury-report-ivica-zubac-leaves-on-crutches-after-pacers-win-in-brooklyn/" target="_blank" rel="noopener noreferrer">iPacers</a>; <a href="https://basketnews.com/news-258127-ivica-zubac-injury-pacers-coach-drops-encouraging-news-after-exit-vs-nets.html" target="_blank" rel="noopener noreferrer">Basketnews</a></li><li>Keegan Murray: <a href="https://www.hoopshype.com/story/sports/nba/rumors/2026/10/26/sacramento-kings-say-keegan-murray-left-ankle/92451271007/" target="_blank" rel="noopener noreferrer">HoopsHype, 26 Oct</a>; <a href="https://kingsherald.com/articles/kings-provide-medical-update-on-keegan-murray-maxime-raynaud-and-dylan-cardwell/" target="_blank" rel="noopener noreferrer">The Kings Herald</a></li><li>Giddey and Buzelis: <a href="https://sports.yahoo.com/articles/josh-giddey-playing-tonight-why-044402357.html" target="_blank" rel="noopener noreferrer">Yahoo Sports</a>; <a href="https://sports.yahoo.com/articles/first-bulls-win-told-us-205314450.html" target="_blank" rel="noopener noreferrer">Yahoo Sports, Splitter's rotation</a>; <a href="https://www.rotowire.com/basketball/player/josh-giddey-5366" target="_blank" rel="noopener noreferrer">RotoWire</a></li><li>LaMelo Ball: <a href="https://www.startribune.com/minnesota-timberwolves-toronto-raptors-target-center-lamelo-ball-stats-anthony-edwards-chris-finch/601902946" target="_blank" rel="noopener noreferrer">Star Tribune</a>; <a href="https://www.espn.com/nba/recap/_/gameId/401909864" target="_blank" rel="noopener noreferrer">ESPN recap, 25 Oct</a></li><li>Irving: <a href="https://www.cbssports.com/fantasy/basketball/news/mavericks-kyrie-irving-will-be-on-minutes-restriction-friday/" target="_blank" rel="noopener noreferrer">CBS Sports, minutes restriction</a>; <a href="https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-23/kyrie-irving-to-be-under-minutes-limit-friday" target="_blank" rel="noopener noreferrer">NBC Sports, 23 Oct</a></li><li>Curry: <a href="https://hoopshype.com/story/sports/nba/rumors/2026/10/25/stephen-curry-set-to-return-monday-for-struggling-warriors/92436269007" target="_blank" rel="noopener noreferrer">HoopsHype, 25 Oct</a>; <a href="https://www.sfchronicle.com/sports/warriors/article/warriors-steph-curry-suffers-apparent-injury-22482932.php" target="_blank" rel="noopener noreferrer">SF Chronicle</a></li><li>Brunson: <a href="https://sports.yahoo.com/articles/knicks-jalen-brunson-makes-honest-203044292.html" target="_blank" rel="noopener noreferrer">Yahoo Sports, 0-3 start</a>; <a href="https://www.hoopsrumors.com/2026/10/knicks-notes-brunson-drummond-brown-knecht-mccullar.html" target="_blank" rel="noopener noreferrer">Hoops Rumors</a></li><li>Bane: <a href="https://www.cbssports.com/fantasy/basketball/news/magics-desmond-bane-fouls-out-in-27-minutes/" target="_blank" rel="noopener noreferrer">CBS Sports, fouls out in 27 minutes</a>; <a href="https://sports.yahoo.com/articles/desmond-bane-playing-tonight-why-031020637.html" target="_blank" rel="noopener noreferrer">Yahoo Sports</a></li></ul></div></details></div></section><section class="panel"><h2>Our roster at this run</h2><p style="margin:0">Cade Cunningham (DET), Scottie Barnes (TOR), Jalen Duren (DET, IR), Jamal Murray (DEN), Kawhi Leonard (TOR), Dejounte Murray (NO), Trey Murphy III (NO), Desmond Bane (ORL), Caleb Wilson (CHI), Paul George (BOS), Yaxel Lendeborg (GS), Fred VanVleet (HOU), Paul Reed (DET), Payton Pritchard (BOS)</p></section></main><footer class="wrap">Built by <code>council/run_report.py</code> from the run's reports, <code>council/roster.csv</code> and <code>council/news_overrides.csv</code>. Figures are the scripts'; nothing here is recomputed.</footer></body></html>
+<ul><li>ESPN fantasy API, league 423671879, <code>mRoster</code>, <code>mTeam</code> and <code>mSettings</code> views, read 27 Oct 2026 04:55 UTC. The scoring period 7 split was re-scored against the ESPN NBA box scores for 26 Oct (scoreboard <code>dates=20261026</code>; all nine games <code>STATUS_FINAL</code>).</li><li>Markkanen and Jackson: <a href="https://www.espn.com/nba/story/_/id/50293720/jazz-lauri-markkanen-jaren-jackson-jr-exit-early-vs-grizzlies" target="_blank" rel="noopener noreferrer">ESPN, 26 Oct</a>; <a href="https://wtop.com/sports/2026/10/jazz-forwards-lauri-markkanen-and-jaren-jackson-jr-exit-early-with-injuries-against-grizzlies/" target="_blank" rel="noopener noreferrer">WTOP/AP</a>; <a href="https://sports.ksl.com/sports/jaren-jackson-jr-lauri-markkanen-injury/578519" target="_blank" rel="noopener noreferrer">KSL Sports</a>; <a href="https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-wont-return-monday-536242" target="_blank" rel="noopener noreferrer">RotoWire</a></li><li>Zubac: <a href="https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-26/ivica-zubac-ankle-with-no-timetable-for-return" target="_blank" rel="noopener noreferrer">NBC Sports, 26 Oct</a>; <a href="https://ipacers.com/2026/10/26/indiana-pacers-injury-report-ivica-zubac-leaves-on-crutches-after-pacers-win-in-brooklyn/" target="_blank" rel="noopener noreferrer">iPacers</a>; <a href="https://basketnews.com/news-258127-ivica-zubac-injury-pacers-coach-drops-encouraging-news-after-exit-vs-nets.html" target="_blank" rel="noopener noreferrer">Basketnews</a></li><li>Keegan Murray: <a href="https://www.hoopshype.com/story/sports/nba/rumors/2026/10/26/sacramento-kings-say-keegan-murray-left-ankle/92451271007/" target="_blank" rel="noopener noreferrer">HoopsHype, 26 Oct</a>; <a href="https://kingsherald.com/articles/kings-provide-medical-update-on-keegan-murray-maxime-raynaud-and-dylan-cardwell/" target="_blank" rel="noopener noreferrer">The Kings Herald</a></li><li>Giddey and Buzelis: <a href="https://sports.yahoo.com/articles/josh-giddey-playing-tonight-why-044402357.html" target="_blank" rel="noopener noreferrer">Yahoo Sports</a>; <a href="https://sports.yahoo.com/articles/first-bulls-win-told-us-205314450.html" target="_blank" rel="noopener noreferrer">Yahoo Sports, Splitter's rotation</a>; <a href="https://www.rotowire.com/basketball/player/josh-giddey-5366" target="_blank" rel="noopener noreferrer">RotoWire</a></li><li>LaMelo Ball: <a href="https://www.startribune.com/minnesota-timberwolves-toronto-raptors-target-center-lamelo-ball-stats-anthony-edwards-chris-finch/601902946" target="_blank" rel="noopener noreferrer">Star Tribune</a>; <a href="https://www.espn.com/nba/recap/_/gameId/401909864" target="_blank" rel="noopener noreferrer">ESPN recap, 25 Oct</a></li><li>Irving: <a href="https://www.cbssports.com/fantasy/basketball/news/mavericks-kyrie-irving-will-be-on-minutes-restriction-friday/" target="_blank" rel="noopener noreferrer">CBS Sports, minutes restriction</a>; <a href="https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-23/kyrie-irving-to-be-under-minutes-limit-friday" target="_blank" rel="noopener noreferrer">NBC Sports, 23 Oct</a></li><li>Curry: <a href="https://hoopshype.com/story/sports/nba/rumors/2026/10/25/stephen-curry-set-to-return-monday-for-struggling-warriors/92436269007" target="_blank" rel="noopener noreferrer">HoopsHype, 25 Oct</a>; <a href="https://www.sfchronicle.com/sports/warriors/article/warriors-steph-curry-suffers-apparent-injury-22482932.php" target="_blank" rel="noopener noreferrer">SF Chronicle</a></li><li>Brunson: <a href="https://sports.yahoo.com/articles/knicks-jalen-brunson-makes-honest-203044292.html" target="_blank" rel="noopener noreferrer">Yahoo Sports, 0-3 start</a>; <a href="https://www.hoopsrumors.com/2026/10/knicks-notes-brunson-drummond-brown-knecht-mccullar.html" target="_blank" rel="noopener noreferrer">Hoops Rumors</a></li><li>Bane: <a href="https://www.cbssports.com/fantasy/basketball/news/magics-desmond-bane-fouls-out-in-27-minutes/" target="_blank" rel="noopener noreferrer">CBS Sports, fouls out in 27 minutes</a>; <a href="https://sports.yahoo.com/articles/desmond-bane-playing-tonight-why-031020637.html" target="_blank" rel="noopener noreferrer">Yahoo Sports</a></li></ul></div></details></section><section class="panel" id="sec-roster"><h2>Our roster at this run</h2><p style="margin:0">Cade Cunningham (47.5) (DET), Scottie Barnes (39.4) (TOR), Jalen Duren (DET, IR), Jamal Murray (44.4) (DEN), Kawhi Leonard (TOR), Dejounte Murray (44.8) (NO), Trey Murphy III (32.1) (NO), Desmond Bane (25.8) (ORL), Caleb Wilson (36.4) (CHI), Paul George (39.3) (BOS), Yaxel Lendeborg (39.2) (GS), Fred VanVleet (32.4) (HOU), Paul Reed (28.9) (DET), Payton Pritchard (30.2) (BOS)</p></section></main><footer class="wrap">Built by <code>council/run_report.py</code> from the run's reports, <code>council/roster.csv</code> and <code>council/news_overrides.csv</code>. Figures are the scripts'; the page adds only margins and the plan line.</footer><script>
+(function () {
+  if (window.RunPage) return;
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+  function f(n) { return Math.round(n).toLocaleString('en-US'); }
+  function sgn(n) { n = Math.round(n); return (n > 0 ? '+' : n < 0 ? '\u2212' : '\u00b1') + Math.abs(n).toLocaleString('en-US'); }
+  function niceStep(span, count) {
+    var raw = span / count, mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), r = raw / mag;
+    return (r <= 1 ? 1 : r <= 2 ? 2 : r <= 2.5 ? 2.5 : r <= 5 ? 5 : 10) * mag;
+  }
+  var SERIES = [
+    { v: function (p) { return p.proj ? p.proj[0] : null; }, c: 'var(--us)', dash: '', name: 'Us', end: true, dot: true },
+    { v: function (p) { return p.proj ? p.proj[1] : null; }, c: 'var(--them)', dash: '', name: 'Them', end: true, dot: true },
+    { v: function (p) { return p.plan; }, c: 'var(--us)', dash: '7 5', name: 'Plan', end: true, dot: true },
+    { v: function (p) { return p.score ? p.score[0] : null; }, c: 'var(--us)', dash: '0.1 6', name: '', end: false, dot: false },
+    { v: function (p) { return p.score ? p.score[1] : null; }, c: 'var(--them)', dash: '0.1 6', name: '', end: false, dot: false }
+  ];
+  function draw(box) {
+    var d;
+    try { d = JSON.parse(box.getAttribute('data-chart')); } catch (e) { return; }
+    var W = box.clientWidth, H = box.clientHeight;
+    if (!W || !H || !d.points.length) return;
+    var pts = d.points, n = pts.length, narrow = W < 520;
+    var M = { l: 46, r: narrow ? 86 : 108, t: 12, b: 30 };
+    var all = [1];
+    pts.forEach(function (p) { SERIES.forEach(function (s) { var v = s.v(p); if (v != null) all.push(v); }); });
+    var hi = Math.max.apply(null, all), step = niceStep(hi, 4), top = Math.ceil(hi * 1.04 / step) * step;
+    var iw = W - M.l - M.r, ih = H - M.t - M.b;
+    function X(i) { return n === 1 ? M.l + iw / 2 : M.l + 14 + i * (iw - 28) / (n - 1); }
+    function Y(v) { return M.t + ih * (1 - v / top); }
+    var s = '';
+    for (var t = 0; t <= top + 1e-9; t += step) {
+      s += '<line class="g' + (t === 0 ? ' z' : '') + '" x1="' + M.l + '" x2="' + (W - M.r + 4) + '" y1="' + Y(t) + '" y2="' + Y(t) + '"/>';
+      s += '<text x="' + (M.l - 8) + '" y="' + (Y(t) + 4) + '" text-anchor="end">' + f(t) + '</text>';
+    }
+    var every = narrow && n > 4 ? 2 : 1;
+    pts.forEach(function (p, i) {
+      if ((n - 1 - i) % every) return;
+      s += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + esc(p.tick || p.label) + '</text>';
+    });
+    SERIES.forEach(function (sr) {
+      var seg = '', pen = false;
+      pts.forEach(function (p, i) {
+        var v = sr.v(p);
+        if (v == null) { pen = false; return; }
+        seg += (pen ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1); pen = true;
+      });
+      if (seg) s += '<path d="' + seg + '" fill="none" stroke="' + sr.c + '" stroke-width="' + (sr.dot ? 2 : 2.6) + '" stroke-linecap="round" stroke-linejoin="round"' + (sr.dash ? ' stroke-dasharray="' + sr.dash + '"' : '') + '/>';
+      pts.forEach(function (p, i) { var v = sr.v(p); if (v != null) s += '<circle class="mk" cx="' + X(i) + '" cy="' + Y(v) + '" r="' + (sr.dot ? 4.5 : 3.5) + '" fill="' + sr.c + '"/>'; });
+    });
+    var last = pts[n - 1], labs = [];
+    SERIES.forEach(function (sr) { if (sr.end && sr.v(last) != null) labs.push({ y: Y(sr.v(last)), t: sr.name + ' ' + f(sr.v(last)) }); });
+    labs.sort(function (a, b) { return a.y - b.y; });
+    for (var k = 1; k < labs.length; k++) if (labs[k].y - labs[k - 1].y < 15) labs[k].y = labs[k - 1].y + 15;
+    labs.forEach(function (l) { s += '<text class="end" x="' + (X(n - 1) + 10) + '" y="' + (l.y + 4) + '">' + esc(l.t) + '</text>'; });
+    s += '<line class="guide" x1="0" x2="0" y1="' + M.t + '" y2="' + (M.t + ih) + '" visibility="hidden"/>';
+    s += '<rect class="hit" x="' + M.l + '" y="' + M.t + '" width="' + Math.max(iw, 1) + '" height="' + ih + '" fill="transparent"/>';
+    box.innerHTML = '<svg width="' + W + '" height="' + H + '" aria-hidden="true">' + s + '</svg><div class="tip" hidden></div>';
+    var svg = box.firstChild, tip = box.lastChild, guide = svg.querySelector('.guide');
+    box._show = function (i) {
+      var p = pts[i], x = X(i), h = '<b>' + esc(p.label + ', ' + p.time) + ' Melbourne</b>';
+      if (p.score) h += '<div>Score ' + f(p.score[0]) + ' \u2013 ' + f(p.score[1]) + '</div>';
+      if (p.proj) h += '<div>Projected final ' + f(p.proj[0]) + ' \u2013 ' + f(p.proj[1]) + ' (' + sgn(p.proj[0] - p.proj[1]) + ')</div>';
+      if (p.plan != null) h += '<div>With the plan ' + f(p.plan) + (p.gain ? ' (' + esc(p.gain) + ')' : '') + '</div>';
+      guide.setAttribute('x1', x); guide.setAttribute('x2', x); guide.setAttribute('visibility', 'visible');
+      tip.innerHTML = h; tip.hidden = false;
+      var tw = tip.offsetWidth, left = x + 12;
+      if (left + tw > W) left = x - tw - 12;
+      tip.style.left = Math.max(0, left) + 'px'; tip.style.top = M.t + 'px';
+      box._i = i;
+    };
+    box._hide = function () { guide.setAttribute('visibility', 'hidden'); tip.hidden = true; };
+    box._n = n;
+    var hit = svg.querySelector('.hit');
+    hit.addEventListener('pointermove', function (ev) {
+      var r = svg.getBoundingClientRect(), x = ev.clientX - r.left, best = 0, bd = 1e9;
+      for (var i = 0; i < n; i++) { var dd = Math.abs(X(i) - x); if (dd < bd) { bd = dd; best = i; } }
+      box._show(best);
+    });
+    hit.addEventListener('pointerleave', function () { box._hide(); });
+  }
+  function init(root) {
+    (root || document).querySelectorAll('.chart[data-chart]').forEach(function (box) {
+      draw(box);
+      if (!box._ro && window.ResizeObserver) { box._ro = new ResizeObserver(function () { draw(box); }); box._ro.observe(box); }
+      if (!box._kb) {
+        box._kb = 1;
+        box.addEventListener('keydown', function (e) {
+          if (!box._show || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
+          e.preventDefault();
+          var i = box._i == null ? box._n - 1 : box._i + (e.key === 'ArrowRight' ? 1 : -1);
+          box._show(Math.max(0, Math.min(box._n - 1, i)));
+        });
+        box.addEventListener('blur', function () { if (box._hide) box._hide(); });
+      }
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    if (!id || /^r-\d/.test(id) || id === 'all') return;
+    var root = a.closest('#reader, #indexview') || document;
+    var el = root.querySelector('[id="' + id.replace(/["\\]/g, '') + '"]');
+    if (!el) return;
+    e.preventDefault();
+    for (var p = el; p; p = p.parentElement) if (p.tagName === 'DETAILS') p.open = true;
+    var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({ block: 'start', behavior: calm ? 'auto' : 'smooth' });
+  });
+  window.RunPage = { init: init };
+})();
+RunPage.init(document);</script></body></html>

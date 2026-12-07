@@ -211,7 +211,9 @@
    {
     "day": "Fri 27 Nov",
     "drop": "Matas Buzelis",
+    "drop_rate": "",
     "add": "Charles Bassey",
+    "add_rate": "",
     "team": "GS",
     "by_et": "07:00PM ET",
     "by_mel": "Sat 28 11:00AM",
@@ -226,7 +228,9 @@
    {
     "day": "Sat 28 Nov",
     "drop": "Brook Lopez",
+    "drop_rate": "",
     "add": "Norman Powell",
+    "add_rate": "",
     "team": "CHI",
     "by_et": "05:00PM ET",
     "by_mel": "Sun 29 09:00AM",
@@ -245,7 +249,9 @@
    {
     "day": "Sun 29 Nov",
     "drop": "Norman Powell",
+    "drop_rate": "",
     "add": "Saddiq Bey",
+    "add_rate": "",
     "team": "NO",
     "by_et": "03:30PM ET",
     "by_mel": "Mon 30 07:30AM",
@@ -269,7 +275,443 @@
   "holding": "Charles Bassey (GS, 1 games next week), Saddiq Bey (NO, 2 games next week), Myles Turner (MIL, 2 games next week).",
   "plan_title": "Plan (07:30 UTC 26 Nov, after the news watch): three adds left",
   "plan_md": "\n**Where things stand:**\n- **Score after Wed 25:** **488 to 734**, down 246. Wednesday went 110 to 343. Jalen Smith sat with an illness.\n- **Roster moves recorded (ESPN sync):** none. The Wednesday move (Queta \u2192 Bassey) was missed.\n- **Adds:** 3 used this matchup of 6, so **3 left** (the script's *Adds* line).\n- **With no more moves:** our lineup 837 over Fri\u2013Sun, theirs 711. Final about **1,325 to 1,445**.\n- **Pending trades:** none of them holds up any move below (standing rule).\n\n**Research that shapes the plan** (news and injury watch, 26 Nov):\n- **Charles Bassey** started again Wed (22 min, 24 FP). Kerr hopes the start lasts \"for the season\". Role row: 24 min (role rate 33.5 \u2021, rate 27.8). He plays Fri and Sun.\n- **Norman Powell:** no re-evaluation result, and no source says he plays Sat (*ESPN est.* 28 Nov). Chicago's Saturday report comes Friday afternoon ET, which is Saturday morning in Melbourne, before Saturday's add deadline. If he is out, **Buddy Hield** starts in his place.\n- **Saddiq Bey** comes off New Orleans' bench at about 30 min on Sunday.\n- **Cade Cunningham** (knee; no timetable reported; *ESPN est.* 27 Nov) and **Jalen Duren** (no timetable reported; *ESPN est.* 30 Nov) could both return this weekend. The projection counts Cunningham Fri and Sun and Duren not at all.\n- **Jalen Smith** (illness; no timetable reported; *ESPN est.* 28 Nov) is counted for Saturday.\n- **Myles Turner** may rest Sat (second night). **Anthony Black** may rest Sun (second night).\n- **Jakob Poeltl** starts for Toronto (Fri and Sun), unless Collin Murray-Boyles takes the job back.\n\n**The plans scored** (`council/matchup.py --from D --end D --swap ...` on each day's roster):\n\n| Plan | **Fri 27** \u00b7 adds by **Sat 11:00 AM** | **Sat 28** \u00b7 by **Sun 9:00 AM** | **Sun 29** \u00b7 by **Mon 7:30 AM** | Adds | Fri\u2013Sun | Final |\n|---|---|---|---|---:|---:|---|\n| **The plan** | Drop Buzelis now (no game until Sat) \u2192 add **Bassey** | Drop Lopez after his game vs NO \u2192 add **Powell** (Hield if Powell is out) | Drop Powell after his game vs IND \u2192 add **Bey** | 3 | **918** | **about 1,406 to 1,445** |\n| Hield on Saturday | Drop Buzelis now \u2192 add Bassey | Drop Lopez after his game vs NO \u2192 add Hield | Drop Hield after his game vs IND \u2192 add Bey | 3 | 913 | about 1,401 to 1,445 |\n| Poeltl for Bassey | Drop Buzelis now \u2192 add Poeltl | Drop Lopez after his game vs NO \u2192 add Powell | Drop Powell after his game vs IND \u2192 add Bey | 3 | 912 | about 1,400 to 1,445 |\n| Two adds | Drop Buzelis now \u2192 add Oubre | \u2014 | Drop Oubre after his game @CHI \u2192 add Bassey | 2 | 899 | about 1,387 to 1,445 |\n| One add | Drop Buzelis now \u2192 add Bassey | \u2014 | \u2014 | 1 | 877 | about 1,365 to 1,445 |\n| No moves | \u2014 | \u2014 | \u2014 | 0 | 837 | about 1,325 to 1,445 |\n\nBy day (our lineup):\n\n| Plan | Fri 27 | Sat 28 | Sun 29 |\n|---|---:|---:|---:|\n| The plan | 387 | 137 | 394 |\n| Hield on Saturday | 387 | 132 | 394 |\n| Poeltl for Bassey | 384 | 137 | 391 |\n| No moves | 352 | 134 | 351 |\n\n**Verdict:**\n- **Buzelis \u2192 Bassey on Friday** is the main move. It's +35 Fri, \u221230 Sat (Buzelis's Saturday game) and +35 Sun. Buzelis plays only Saturday from here, and Bassey plays Friday and Sunday.\n- **Lopez \u2192 Powell on Saturday, then Powell \u2192 Bey on Sunday** adds a Saturday game and puts Bey in Lopez's Sunday spot. Hield is the same move if Powell is ruled out, 5 lower.\n- **Even the best plan leaves us about 39 short.** The script's searches over three and four slots (`--rotate ... --beam`) find nothing better (+79.9). Closing the gap needs help:\n  - Duren returning;\n  - Turner playing Saturday;\n  - Indiana resting Siakam or Nembhard on its back-to-back, or Haliburton's return cutting their shots.\n- **Black + Kawhi for McDaniels**, if accepted before Friday's lock, adds about 3 this week (offer expires 12:52 PM Fri Melbourne).\n- **Black + Kawhi for Amen Thompson** (our offer to the Foxies, expires 2:57 PM Sat Melbourne) works against us this week. It costs 23 on our side (895 Fri\u2013Sun against 918), and it hands our opponent Black's Saturday and Sunday games for Amen's one Saturday game.\n\n**Steps, Melbourne time** (adds close at each US day's first tip-off):\n1. **Friday:** drop **Matas Buzelis** now. His next game is Saturday vs IND, so there's nothing to wait for. Add **Charles Bassey** before **11:00 AM Sat 28**. Bassey's first game is @POR at 1:30 PM Sat.\n2. **Saturday:** drop **Brook Lopez** after his game vs NO (tips 1:30 PM Sat). Before **9:00 AM Sun 29**, add **Norman Powell** if Chicago's Saturday report lists him available, or **Buddy Hield** if Powell is out.\n3. **Sunday:** drop **Powell** (or Hield) after his game vs IND (tips 12:00 PM Sun), then add **Saddiq Bey** before **7:30 AM Mon 30**. Check Detroit's Sunday report first: if Duren is active, our Sunday is full, and Bey only replaces our lowest starter.\n\n**Next week:** dropping Buzelis and Lopez costs their 2 games each next week. We'd hold Bassey (1 game next week), Bey (2) and Turner (2).\n\n**Risks:**\n- **Powell** may not be cleared. Chicago's report decides it before the Saturday deadline.\n- **Bassey's** start is Kerr's choice: Horford is healthy.\n- **Cunningham's knee:** if he sits Friday, we lose about 47 and have no spare add.\n- **Turner** (Sat) and **Black** (Sun) are on the second night of back-to-backs.\n\n**Form:**\n\n| Player | Rate | Season | L7 | L15 | L30 | ESPN proj. |\n|---|---:|---:|---:|---:|---:|---:|\n| Charles Bassey | 27.8 (role 33.5 \u2021) | 23.3 (16) | 35.2 (4) | 26.7 (7) | 23.0 (15) | 14.5 |\n| Norman Powell | 32.2 | 30.1 (13) \u2192 32.2 (12) | 28.0 (2), small sample | 36.2 (5) | 30.7 (10) \u2192 33.7 (9) | 36.0 |\n| Buddy Hield | 27.4 | 21.2 (16) | 33.0 (5) | 29.8 (8) | 23.0 (13) | 16.9 |\n| Saddiq Bey | 34.2 | 29.6 (19) \u2192 31.3 (18) | 25.5 (4) \u2192 34.0 (3) | 32.6 (8) \u2192 37.3 (7) | 30.8 (16) \u2192 32.8 (15) | 25.9 |\n| Jakob Poeltl | 32.2 | 27.4 (15) | 38.7 (3) | 27.9 (7) | 30.8 (12) | 31.7 |\n| Kelly Oubre Jr. | 28.6 | 23.5 (16) | 30.0 (4) | 31.7 (7) | 25.3 (13) | 23.2 |\n| Matas Buzelis | 30.0 | 26.0 (18) | 32.6 (5) | 30.3 (9) | 27.0 (15) | 32.5 |\n| Brook Lopez | 26.4 | 29.1 (17) | 23.5 (4) | 29.4 (8) | 27.3 (14) | 26.2 |\n\n**Why the L7s are 5+ off the season:**\n- **Bassey, +11.9:** starting, 23.8 min against 16.0.\n- **Poeltl, +11.3:** starting, 29.7 min against 24.2.\n- **Hield, +11.8:** starting for Powell, 27.2 min against 19.0.\n- **Buzelis, +6.6:** 30.8 min against 28.2 with Caleb Wilson out (re-evaluation about 3 Dec; *ESPN est.* 13 Dec).\n- **Oubre, +6.5:** same minutes; no cause found.\n- **Lopez, \u22125.6:** 22.8 min against 24.0; no other cause found.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Scottie Barnes": "56.0",
+   "Jamal Murray": "49.7",
+   "Cade Cunningham": "46.7",
+   "Jalen Duren": "44.1 \u2020",
+   "Paul George": "42.1",
+   "Jalen Smith": "41.5",
+   "Yaxel Lendeborg": "33.3",
+   "Neemias Queta": "33.3",
+   "Trey Murphy III": "32.3",
+   "Myles Turner": "32.1",
+   "Anthony Black": "30.9",
+   "Matas Buzelis": "30.0",
+   "Brook Lopez": "26.4",
+   "Shai Gilgeous-Alexander": "51.1",
+   "Cooper Flagg": "46.9",
+   "Day'Ron Sharpe": "39.3",
+   "Amen Thompson": "39.3",
+   "Pascal Siakam": "39.0",
+   "Brandon Miller": "35.4",
+   "Miles Bridges": "34.9",
+   "Naz Reid": "30.8",
+   "Damian Lillard": "30.5",
+   "Darryn Peterson": "30.2",
+   "Andrew Nembhard": "29.1",
+   "Brandin Podziemski": "27.4",
+   "De'Aaron Fox": "23.5"
+  },
+  "opponent": "Matt Wright's Foxies",
+  "week": [
+   {
+    "day": "Fri 27 Nov",
+    "mel": "Sat 28",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 352,
+    "theirs_n": 9,
+    "their_lineup": 301
+   },
+   {
+    "day": "Sat 28 Nov",
+    "mel": "Sun 29",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 134,
+    "theirs_n": 7,
+    "their_lineup": 264
+   },
+   {
+    "day": "Sun 29 Nov",
+    "mel": "Mon 30",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 351,
+    "theirs_n": 5,
+    "their_lineup": 146
+   }
+  ],
+  "locks": {
+   "Fri 27": "Sat 28 11:00AM",
+   "Sat 28": "Sun 29 09:00AM",
+   "Sun 29": "Mon 30 07:30AM"
+  },
+  "tips": {
+   "BOS|Fri 27": "Sat 28 12:00PM",
+   "BOS|Sun 29": "Mon 30 08:00AM",
+   "CHI|Sat 28": "Sun 29 12:00PM",
+   "DEN|Fri 27": "Sat 28 01:30PM",
+   "DEN|Sun 29": "Mon 30 10:00AM",
+   "DET|Fri 27": "Sat 28 11:30AM",
+   "DET|Sun 29": "Mon 30 10:00AM",
+   "GS|Fri 27": "Sat 28 01:30PM",
+   "GS|Sun 29": "Mon 30 12:30PM",
+   "IND|Fri 27": "Sat 28 11:30AM",
+   "IND|Sat 28": "Sun 29 12:00PM",
+   "LAC|Fri 27": "Sat 28 01:30PM",
+   "LAC|Sun 29": "Mon 30 12:30PM",
+   "LAL|Fri 27": "Sat 28 01:30PM",
+   "LAL|Sun 29": "Mon 30 08:00AM",
+   "MIL|Fri 27": "Sat 28 11:30AM",
+   "MIL|Sat 28": "Sun 29 12:00PM",
+   "MIN|Fri 27": "Sat 28 12:30PM",
+   "MIN|Sun 29": "Mon 30 01:00PM",
+   "NO|Fri 27": "Sat 28 01:30PM",
+   "NO|Sun 29": "Mon 30 10:00AM",
+   "ORL|Sat 28": "Sun 29 09:00AM",
+   "ORL|Sun 29": "Mon 30 10:00AM",
+   "PHX|Fri 27": "Sat 28 01:00PM",
+   "PHX|Sun 29": "Mon 30 09:00AM",
+   "SAC|Sun 29": "Mon 30 01:00PM",
+   "TOR|Fri 27": "Sat 28 11:30AM",
+   "TOR|Sun 29": "Mon 30 10:00AM"
+  },
+  "ours": [
+   {
+    "player": "Scottie Barnes",
+    "rate": "56.0",
+    "team": "TOR",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "49.7",
+    "team": "DEN",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "46.7",
+    "team": "DET",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": "day-to-day, ESPN est. 27 Nov"
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Fri 27": "o",
+     "Sun 29": "o"
+    },
+    "status": "out, ESPN est. 30 Nov"
+   },
+   {
+    "player": "Paul George",
+    "rate": "42.1",
+    "team": "BOS",
+    "days": {
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "41.5",
+    "team": "CHI",
+    "days": {
+     "Sat 28": "x"
+    },
+    "status": "day-to-day, ESPN est. 28 Nov"
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "33.3",
+    "team": "GS",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Neemias Queta",
+    "rate": "33.3",
+    "team": "BOS",
+    "days": {
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "32.3",
+    "team": "NO",
+    "days": {
+     "Fri 27": "x+",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Myles Turner",
+    "rate": "32.1",
+    "team": "MIL",
+    "days": {
+     "Fri 27": "x",
+     "Sat 28": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "30.9",
+    "team": "ORL",
+    "days": {
+     "Sat 28": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Matas Buzelis",
+    "rate": "30.0",
+    "team": "CHI",
+    "days": {
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brook Lopez",
+    "rate": "26.4",
+    "team": "LAC",
+    "days": {
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Shai Gilgeous-Alexander",
+    "rate": "51.1",
+    "team": "OKC",
+    "days": {
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cooper Flagg",
+    "rate": "46.9",
+    "team": "DAL",
+    "days": {
+     "Fri 27": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Day'Ron Sharpe",
+    "rate": "39.3",
+    "team": "BKN",
+    "days": {
+     "Fri 27": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Amen Thompson",
+    "rate": "39.3",
+    "team": "HOU",
+    "days": {
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Pascal Siakam",
+    "rate": "39.0",
+    "team": "IND",
+    "days": {
+     "Fri 27": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brandon Miller",
+    "rate": "35.4",
+    "team": "CHA",
+    "days": {
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Miles Bridges",
+    "rate": "34.9",
+    "team": "PHX",
+    "days": {
+     "Fri 27": "x\u2212",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Naz Reid",
+    "rate": "30.8",
+    "team": "CHA",
+    "days": {
+     "Sat 28": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Damian Lillard",
+    "rate": "30.5",
+    "team": "POR",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darryn Peterson",
+    "rate": "30.2",
+    "team": "UTAH",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Andrew Nembhard",
+    "rate": "29.1",
+    "team": "IND",
+    "days": {
+     "Fri 27": "x",
+     "Sat 28": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brandin Podziemski",
+    "rate": "27.4",
+    "team": "GS",
+    "days": {
+     "Fri 27": "x\u2212",
+     "Sun 29": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "De'Aaron Fox",
+    "rate": "23.5",
+    "team": "SA",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 27 Nov"
+   }
+  ],
+  "streamers": {
+   "Fri 27 Nov": [],
+   "Sat 28 Nov": [],
+   "Sun 29 Nov": []
+  },
+  "days": [
+   {
+    "day": "Fri 27 Nov",
+    "occ": [
+     {
+      "name": "Charles Bassey",
+      "rate": "",
+      "team": "GS",
+      "opp": "@POR"
+     },
+     {
+      "name": "Brook Lopez",
+      "rate": "",
+      "team": "LAC",
+      "opp": "NO"
+     },
+     {
+      "name": "Myles Turner",
+      "rate": "",
+      "team": "MIL",
+      "opp": "@DET"
+     }
+    ],
+    "lineup": 387,
+    "gain": "+35.0"
+   },
+   {
+    "day": "Sat 28 Nov",
+    "occ": [
+     {
+      "name": "Charles Bassey",
+      "rate": "",
+      "team": "GS",
+      "opp": null
+     },
+     {
+      "name": "Norman Powell",
+      "rate": "",
+      "team": "CHI",
+      "opp": "IND"
+     },
+     {
+      "name": "Myles Turner",
+      "rate": "",
+      "team": "MIL",
+      "opp": "OKC"
+     }
+    ],
+    "lineup": 137,
+    "gain": "+2.2"
+   },
+   {
+    "day": "Sun 29 Nov",
+    "occ": [
+     {
+      "name": "Charles Bassey",
+      "rate": "",
+      "team": "GS",
+      "opp": "LAC"
+     },
+     {
+      "name": "Saddiq Bey",
+      "rate": "",
+      "team": "NO",
+      "opp": "@POR"
+     },
+     {
+      "name": "Myles Turner",
+      "rate": "",
+      "team": "MIL",
+      "opp": null
+     }
+    ],
+    "lineup": 394,
+    "gain": "+42.8"
+   }
+  ],
+  "alternatives": []
  },
  "news-watch": {
   "flags": [
@@ -608,16 +1050,19 @@
   "flagged": [
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.1"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-11.6"
    },
    {
     "player": "Brandon Ingram",
+    "rate": "",
     "fantasy": "Melbourne poopoo",
     "gap": "-17.0"
    }

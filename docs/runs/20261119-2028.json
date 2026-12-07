@@ -187,7 +187,9 @@
    {
     "day": "Thu 19 Nov",
     "drop": "Mo Bamba",
+    "drop_rate": "",
     "add": "Derrick Jones Jr.",
+    "add_rate": "",
     "team": "LAC",
     "by_et": "08:00PM ET",
     "by_mel": "Fri 20 12:00PM",
@@ -196,12 +198,15 @@
      "day": "Thu 19 Nov",
      "opp": "@SA",
      "tip_mel": "Fri 20 12:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Fri 20 Nov",
     "drop": "Rudy Gobert",
+    "drop_rate": "",
     "add": "Quentin Grimes",
+    "add_rate": "",
     "team": "LAL",
     "by_et": "10:00PM ET",
     "by_mel": "Sat 21 02:00PM",
@@ -214,12 +219,15 @@
      "day": "Fri 20 Nov",
      "opp": "SAC",
      "tip_mel": "Sat 21 02:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Fri 20 Nov",
     "drop": "Derrick Jones Jr.",
+    "drop_rate": "",
     "add": "Trey Murphy III",
+    "add_rate": "",
     "team": "NO",
     "by_et": "08:00PM ET",
     "by_mel": "Sat 21 12:00PM",
@@ -232,12 +240,15 @@
      "day": "Fri 20 Nov",
      "opp": "@OKC",
      "tip_mel": "Sat 21 12:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Sat 21 Nov",
     "drop": "Quentin Grimes",
+    "drop_rate": "",
     "add": "Neemias Queta",
+    "add_rate": "",
     "team": "BOS",
     "by_et": "10:00PM ET",
     "by_mel": "Sun 22 02:00PM",
@@ -250,12 +261,15 @@
      "day": "Sat 21 Nov",
      "opp": "@SAC",
      "tip_mel": "Sun 22 02:00PM"
-    }
+    },
+    "lock_mel": ""
    },
    {
     "day": "Sun 22 Nov",
     "drop": "Trey Murphy III",
+    "drop_rate": "",
     "add": "Matas Buzelis",
+    "add_rate": "",
     "team": "CHI",
     "by_et": "07:00PM ET",
     "by_mel": "Mon 23 11:00AM",
@@ -268,7 +282,8 @@
      "day": "Sun 22 Nov",
      "opp": "DEN",
      "tip_mel": "Mon 23 11:00AM"
-    }
+    },
+    "lock_mel": ""
    }
   ],
   "best": {
@@ -278,7 +293,446 @@
   "holding": "Neemias Queta (BOS, 3 games next week), Matas Buzelis (CHI, 3 games next week).",
   "plan_title": "Update (22:30 UTC 19 Nov): the user's plan, keeping Murphy",
   "plan_md": "\n**ESPN sync:** Mo Bamba dropped, Kel'el Ware added (19 Nov).\n\n**Both plans scored by `matchup.py`.** Each day was run on that day's roster with `--swap ... --from --end`. The table shows our lineup by day; 19 Nov is the same in both (84).\n\n| Day | User's plan | Earlier plan |\n|---|---:|---:|\n| 20 Nov | 394 (Murphy, Queen) | 401 (Murphy, Grimes) |\n| 21 Nov | 162 (Murphy, Queen) | 166 (Murphy, Queta) |\n| 22 Nov | 353 (Murphy, Buzelis, Mara) | 354 (Buzelis, Queta) |\n| 19\u201322 Nov | **993** | 1,005 |\n\n**What it means:**\n- They score 864 over the same days, so the user's plan projects about **1,814 to 1,641**.\n- It uses all 7 adds.\n- It keeps Murphy past this week, and it doesn't depend on Reaves.\n\n**Drop Bey, not Missi, on 22 Nov.**\n- Both give 353 that day, since neither plays.\n- Bey starts only while Murphy is out ([CBS/RotoWire, 15 Nov](https://www.cbssports.com/fantasy/basketball/news/pelicans-trey-murphy-wont-play-monday/)).\n\n**Murphy:** still out; no timetable reported; *ESPN est.* 20 Nov.\n- NO's report is due by about 10:00 AM Fri 20 Melbourne.\n- If he sits 20\u201321 Nov, holding him costs about 60 against a streamer. The margin absorbs that.\n\n**The moves** (Melbourne times):\n1. **20 Nov:** drop Ware after his 19 Nov game. Add **Trey Murphy III** before NO @OKC (12:00 PM Sat 21).\n2. **20 Nov:** drop Gobert after his 19 Nov game. Add **Derik Queen** before the same game.\n3. **22 Nov:** drop Queen after NO @SA (tip-off 12:00 PM Sun 22). Add **Matas Buzelis** before CHI vs DEN (11:00 AM Mon 23).\n4. **22 Nov:** drop Bey after NO @SA. Add **Aday Mara** before OKC @MIA (10:00 AM Mon 23).\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Cade Cunningham": "57.2",
+   "Jamal Murray": "49.5",
+   "Scottie Barnes": "48.0",
+   "Jalen Smith": "42.2",
+   "Kawhi Leonard": "41.7 \u2020",
+   "Daniss Jenkins": "36.5",
+   "Paul George": "36.3",
+   "Anthony Black": "35.2",
+   "Saddiq Bey": "34.9",
+   "Mo Bamba": "34.3",
+   "Yaxel Lendeborg": "33.1",
+   "Yves Missi": "27.6",
+   "Rudy Gobert": "25.9",
+   "Deni Avdija": "48.8",
+   "Jayson Tatum": "45.5",
+   "Jalen Johnson": "45.2",
+   "Donovan Clingan": "43.2",
+   "Devin Booker": "43.2",
+   "Kyrie Irving": "43.0",
+   "Walker Kessler": "42.5",
+   "Jaylen Brown": "42.4",
+   "Cedric Coward": "41.7",
+   "Dyson Daniels": "40.3",
+   "Kyshawn George": "35.0",
+   "Fred VanVleet": "31.7",
+   "Tyler Herro": "30.2"
+  },
+  "opponent": "Snow Time Lakers",
+  "week": [
+   {
+    "day": "Thu 19 Nov",
+    "mel": "Fri 20",
+    "ours_n": 2,
+    "open": 8,
+    "overfull": false,
+    "our_lineup": 59,
+    "theirs_n": 4,
+    "their_lineup": 164
+   },
+   {
+    "day": "Fri 20 Nov",
+    "mel": "Sat 21",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 365,
+    "theirs_n": 6,
+    "their_lineup": 238
+   },
+   {
+    "day": "Sat 21 Nov",
+    "mel": "Sun 22",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 125,
+    "theirs_n": 6,
+    "their_lineup": 253
+   },
+   {
+    "day": "Sun 22 Nov",
+    "mel": "Mon 23",
+    "ours_n": 8,
+    "open": 2,
+    "overfull": false,
+    "our_lineup": 324,
+    "theirs_n": 5,
+    "their_lineup": 209
+   }
+  ],
+  "locks": {},
+  "tips": {
+   "BOS|Sat 21": "Sun 22 02:00PM",
+   "BOS|Sun 22": "Mon 23 12:30PM",
+   "CHI|Fri 20": "Sat 21 12:00PM",
+   "CHI|Sun 22": "Mon 23 11:00AM",
+   "DAL|Sat 21": "Sun 22 12:00PM",
+   "DAL|Sun 22": "Mon 23 11:00AM",
+   "IND|Fri 20": "Sat 21 11:30AM",
+   "IND|Sun 22": "Mon 23 12:00PM",
+   "LAC|Thu 19": "Fri 20 12:00PM",
+   "LAC|Sat 21": "Sun 22 12:00PM",
+   "LAL|Fri 20": "Sat 21 02:00PM",
+   "MIN|Thu 19": "Fri 20 12:00PM",
+   "MIN|Sat 21": "Sun 22 12:00PM",
+   "NO|Fri 20": "Sat 21 12:00PM",
+   "NO|Sat 21": "Sun 22 12:00PM",
+   "NY|Thu 19": "Fri 20 12:00PM",
+   "NY|Sat 21": "Sun 22 11:30AM",
+   "NY|Sun 22": "Mon 23 12:00PM",
+   "OKC|Fri 20": "Sat 21 12:00PM",
+   "OKC|Sun 22": "Mon 23 10:00AM",
+   "UTAH|Fri 20": "Sat 21 01:30PM",
+   "UTAH|Sun 22": "Mon 23 11:00AM"
+  },
+  "ours": [
+   {
+    "player": "Cade Cunningham",
+    "rate": "57.2",
+    "team": "DET",
+    "days": {
+     "Fri 20": "x\u2212",
+     "Sun 22": "x+"
+    },
+    "status": "day-to-day, ESPN est. 20 Nov"
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "49.5",
+    "team": "DEN",
+    "days": {
+     "Fri 20": "x",
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "48.0",
+    "team": "TOR",
+    "days": {
+     "Fri 20": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 20 Nov"
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "42.2",
+    "team": "CHI",
+    "days": {
+     "Fri 20": "x+",
+     "Sun 22": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kawhi Leonard",
+    "rate": "41.7 \u2020",
+    "team": "TOR",
+    "days": {
+     "Fri 20": "o"
+    },
+    "status": "out, ESPN est. 27 Nov"
+   },
+   {
+    "player": "Daniss Jenkins",
+    "rate": "36.5 \u2021",
+    "team": "DET",
+    "days": {
+     "Fri 20": "x\u2212",
+     "Sun 22": "x+"
+    },
+    "status": "news: 35 min, role rate 36.5 \u2021 (rate 33.8)"
+   },
+   {
+    "player": "Paul George",
+    "rate": "36.3",
+    "team": "BOS",
+    "days": {
+     "Sat 21": "x",
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "35.2",
+    "team": "ORL",
+    "days": {
+     "Fri 20": "x\u2212",
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Saddiq Bey",
+    "rate": "34.9 \u2021",
+    "team": "NO",
+    "days": {
+     "Fri 20": "x",
+     "Sat 21": "x\u2212"
+    },
+    "status": "news: 34 min, role rate 34.9 \u2021 (rate 34.8)"
+   },
+   {
+    "player": "Mo Bamba",
+    "rate": "34.3",
+    "team": "UTAH",
+    "days": {
+     "Fri 20": "x",
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "33.1",
+    "team": "GS",
+    "days": {
+     "Thu 19": "x+",
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yves Missi",
+    "rate": "27.6",
+    "team": "NO",
+    "days": {
+     "Fri 20": "x\u2212",
+     "Sat 21": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Rudy Gobert",
+    "rate": "25.9",
+    "team": "MIN",
+    "days": {
+     "Thu 19": "x",
+     "Sat 21": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Deni Avdija",
+    "rate": "48.8",
+    "team": "POR",
+    "days": {
+     "Thu 19": "x",
+     "Sat 21": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 19 Nov"
+   },
+   {
+    "player": "Jayson Tatum",
+    "rate": "45.5",
+    "team": "BOS",
+    "days": {
+     "Sat 21": "x",
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Johnson",
+    "rate": "45.2",
+    "team": "ATL",
+    "days": {
+     "Fri 20": "x",
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Donovan Clingan",
+    "rate": "43.2",
+    "team": "POR",
+    "days": {
+     "Thu 19": "x+",
+     "Sat 21": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Devin Booker",
+    "rate": "43.2",
+    "team": "PHX",
+    "days": {
+     "Fri 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kyrie Irving",
+    "rate": "43.0",
+    "team": "DAL",
+    "days": {
+     "Sat 21": "x+",
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Walker Kessler",
+    "rate": "42.5",
+    "team": "LAL",
+    "days": {
+     "Fri 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jaylen Brown",
+    "rate": "42.4",
+    "team": "PHI",
+    "days": {
+     "Sat 21": "o"
+    },
+    "status": "out, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Cedric Coward",
+    "rate": "41.7",
+    "team": "MEM",
+    "days": {
+     "Thu 19": "x",
+     "Sat 21": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dyson Daniels",
+    "rate": "40.3",
+    "team": "ATL",
+    "days": {
+     "Fri 20": "x",
+     "Sun 22": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kyshawn George",
+    "rate": "35.0",
+    "team": "WSH",
+    "days": {
+     "Fri 20": "x+",
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Fred VanVleet",
+    "rate": "31.7",
+    "team": "HOU",
+    "days": {
+     "Fri 20": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Tyler Herro",
+    "rate": "30.2",
+    "team": "MIL",
+    "days": {
+     "Thu 19": "x\u2212",
+     "Sat 21": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Thu 19 Nov": [],
+   "Fri 20 Nov": [],
+   "Sat 21 Nov": [],
+   "Sun 22 Nov": []
+  },
+  "days": [
+   {
+    "day": "Thu 19 Nov",
+    "occ": [
+     {
+      "name": "Rudy Gobert",
+      "rate": "",
+      "team": "MIN",
+      "opp": "NY"
+     },
+     {
+      "name": "Derrick Jones Jr.",
+      "rate": "",
+      "team": "LAC",
+      "opp": "@SA"
+     }
+    ],
+    "lineup": 85,
+    "gain": "+26.0"
+   },
+   {
+    "day": "Fri 20 Nov",
+    "occ": [
+     {
+      "name": "Quentin Grimes",
+      "rate": "",
+      "team": "LAL",
+      "opp": "SAC"
+     },
+     {
+      "name": "Trey Murphy III",
+      "rate": "",
+      "team": "NO",
+      "opp": "@OKC"
+     }
+    ],
+    "lineup": 401,
+    "gain": "+36.0"
+   },
+   {
+    "day": "Sat 21 Nov",
+    "occ": [
+     {
+      "name": "Neemias Queta",
+      "rate": "",
+      "team": "BOS",
+      "opp": "@SAC"
+     },
+     {
+      "name": "Trey Murphy III",
+      "rate": "",
+      "team": "NO",
+      "opp": "@SA"
+     }
+    ],
+    "lineup": 166,
+    "gain": "+41.3"
+   },
+   {
+    "day": "Sun 22 Nov",
+    "occ": [
+     {
+      "name": "Neemias Queta",
+      "rate": "",
+      "team": "BOS",
+      "opp": "@GS"
+     },
+     {
+      "name": "Matas Buzelis",
+      "rate": "",
+      "team": "CHI",
+      "opp": "DEN"
+     }
+    ],
+    "lineup": 354,
+    "gain": "+29.8"
+   }
+  ],
+  "alternatives": []
  },
  "files": [
   "20261119c-matchup5.md"

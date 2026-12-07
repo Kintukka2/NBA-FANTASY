@@ -112,62 +112,88 @@
    {
     "day": "Wed 28 Oct",
     "drop": "Payton Pritchard",
+    "drop_rate": "",
     "add": "CJ McCollum",
+    "add_rate": "",
     "team": "ATL",
     "by_et": "07:00PM ET",
     "by_mel": "Thu 29 10:00AM",
-    "drop_after": null,
-    "add_before": null
+    "drop_after": {
+     "day": "Tue 27 Oct",
+     "opp": null,
+     "tip_mel": "Wed 28 10:30AM"
+    },
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Thu 29 Oct",
     "drop": "Fred VanVleet",
+    "drop_rate": "",
     "add": "Onyeka Okongwu",
+    "add_rate": "",
     "team": "ATL",
     "by_et": "08:00PM ET",
     "by_mel": "Fri 30 11:00AM",
-    "drop_after": null,
-    "add_before": null
+    "drop_after": {
+     "day": "Wed 28 Oct",
+     "opp": null,
+     "tip_mel": "Thu 29 11:00AM"
+    },
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Fri 30 Oct",
     "drop": "CJ McCollum",
+    "drop_rate": "",
     "add": "Reed Sheppard",
+    "add_rate": "",
     "team": "HOU",
     "by_et": "08:00PM ET",
     "by_mel": "Sat 31 11:00AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Fri 30 Oct",
     "drop": "Onyeka Okongwu",
+    "drop_rate": "",
     "add": "Grayson Allen",
+    "add_rate": "",
     "team": "CHA",
     "by_et": "07:00PM ET",
     "by_mel": "Sat 31 10:00AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sun 01 Nov",
     "drop": "Reed Sheppard",
+    "drop_rate": "",
     "add": "Ja'Kobe Walter",
+    "add_rate": "",
     "team": "TOR",
     "by_et": "09:00PM ET",
     "by_mel": "Mon 02 01:00PM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sun 01 Nov",
     "drop": "Grayson Allen",
+    "drop_rate": "",
     "add": "Obi Toppin",
+    "add_rate": "",
     "team": "IND",
     "by_et": "05:00PM ET",
     "by_mel": "Mon 02 09:00AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    }
   ],
   "best": {
@@ -177,7 +203,522 @@
   "holding": "Ja'Kobe Walter (TOR, 3 games next week), Obi Toppin (IND, 3 games next week).",
   "plan_title": "Plan",
   "plan_md": "\n**The add limit is a matchup total, not a daily cap.**\n- ESPN's transaction log shows teams making several adds in one scoring period. We made three in period 5 (Sat 24 Oct at 3:58 pm and 10:13 pm ET, then 12:47 am Sun ET). Melbourne poopoo made four on Mon 26 Oct.\n- That leaves **6 adds**, usable on any day.\n- *Corrected 28 Oct, 01:30 UTC: an earlier version of this report assumed 1 add per US day.*\n\n**Both slots stream, and VanVleet goes after Milwaukee.**\n\n| # | US day | Deadline, Melbourne (ET) | Move |\n|---|---|---|---|\n| 1 | Wed 28 | **10:00 am Thu 29** (7:00 pm Wed) | Drop Pritchard, add **Onyeka Okongwu** (ATL) |\n| 2 | Thu 29 | **11:00 am Fri 30** (8:00 pm Thu) | Drop VanVleet, add **CJ McCollum** (ATL) |\n| 3 | Fri 30 | **10:00 am Sat 31** (7:00 pm Fri) | Drop McCollum, add **Grayson Allen** (CHA) |\n| 4 | Fri 30 | **11:00 am Sat 31** (8:00 pm Fri) | Drop Okongwu, add **Reed Sheppard** (HOU) |\n| 5 | Sun 1 | **9:00 am Mon 2** (5:00 pm Sun) | Drop Allen, add **Obi Toppin** (IND) |\n| 6 | Sun 1 | **1:00 pm Mon 2** (9:00 pm Sun) | Drop Sheppard, add **Ja'Kobe Walter** (TOR) |\n\nWhat it's worth, against keeping both slots:\n- **If Lendeborg plays Wednesday: +114.2.** This is the *Okongwu first* run below.\n  - McCollum first is worth +114.8, so taking Okongwu first costs 0.6.\n  - Bane sits Wednesday.\n- **If Lendeborg sits Wednesday: +139.9.** This is the *Lendeborg sits* run, which finds exactly this plan.\n  - Okongwu fills his slot, and nobody sits.\n  - That case is why Okongwu goes first: Lendeborg's status may not be known before Atlanta tips off.\n- Thursday is where the plan pays off: both Atlanta players play into our open slots, for **+58.5** that day.\n\nVanVleet, against the other options:\n- **Keeping him all week is worth +72.6.**\n- **Keeping him through Saturday and dropping him Sunday is worth +101.4.**\n- **His Milwaukee game barely moves this.**\n  - Keeping him past Wednesday beats dropping him only while his rate is above **39.4**. It is 32.4 now.\n  - It takes a **72 FP** game against Milwaukee to lift it that high (*Break-even*).\n  - Short of that, drop him on Thursday.\n- **The Saturday rest stops mattering.**\n  - If he would sit Sat 31, dropping him Thursday is worth even more: +147.2 (*VanVleet rests Saturday* run).\n- **Cost:** both drops are permanent.\n  - VanVleet has 3 games next week, and Pritchard has 4.\n  - We end the week holding Walter (3 games next week) and Toppin (3).\n\n**Where it leaves us:**\n- As rostered, the projected final is **1,451 to 1,731**. The plan adds +114.2, or +139.9 if Lendeborg sits.\n- This read came while three games were live. The gains compare like with like; the totals will move.\n\n**Swing factors:**\n- **Lendeborg** (left foot soreness): questionable Wednesday at MIN, no timetable reported; ESPN est. 28 Oct.\n- **Toppin** (left hand sprain): probable Wednesday vs PHI, no timetable reported; ESPN est. 28 Oct.\n- **Allen's role** lasts while Charlotte is without:\n  - Kon Knueppel (left hamstring): no timetable reported; ESPN est. 2 Nov.\n  - Coby White (left calf strain): no timetable reported; ESPN est. 2 Nov.\n- **Walter starts while Kawhi Leonard is out.** Leonard (left knee swelling) is out at least a week per the Raptors and several weeks per Shams; ESPN est. 23 Nov.\n- **Duren** (IR, hamstring): re-evaluated in 2 weeks; ESPN est. 9 Nov.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Cade Cunningham": "46.3",
+   "Kawhi Leonard": "45.0",
+   "Dejounte Murray": "44.8",
+   "Jamal Murray": "44.4",
+   "Scottie Barnes": "39.4",
+   "Yaxel Lendeborg": "39.2",
+   "Caleb Wilson": "36.4",
+   "Paul George": "35.8",
+   "Fred VanVleet": "32.4",
+   "Trey Murphy III": "32.1",
+   "Paul Reed": "30.4",
+   "Payton Pritchard": "27.2",
+   "Desmond Bane": "25.8",
+   "Luka Doncic": "57.4",
+   "Tyrese Maxey": "51.4",
+   "Domantas Sabonis": "49.8",
+   "Trae Young": "42.6",
+   "Chet Holmgren": "40.3",
+   "Ja Morant": "37.8",
+   "Jabari Smith Jr.": "37.6",
+   "Moussa Diabate": "37.5",
+   "Jarrett Allen": "36.5",
+   "Michael Porter Jr.": "36.0",
+   "James Harden": "35.2",
+   "Alex Sarr": "31.1",
+   "Darius Acuff Jr.": "26.3"
+  },
+  "opponent": "Team Nic Kerr",
+  "week": [
+   {
+    "day": "Tue 27 Oct",
+    "mel": "Wed 28",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 140,
+    "theirs_n": 5,
+    "their_lineup": 207
+   },
+   {
+    "day": "Wed 28 Oct",
+    "mel": "Thu 29",
+    "ours_n": 10,
+    "open": 0,
+    "overfull": false,
+    "our_lineup": 371,
+    "theirs_n": 8,
+    "their_lineup": 329
+   },
+   {
+    "day": "Thu 29 Oct",
+    "mel": "Fri 30",
+    "ours_n": 2,
+    "open": 8,
+    "overfull": false,
+    "our_lineup": 77,
+    "theirs_n": 5,
+    "their_lineup": 186
+   },
+   {
+    "day": "Fri 30 Oct",
+    "mel": "Sat 31",
+    "ours_n": 10,
+    "open": 0,
+    "overfull": false,
+    "our_lineup": 357,
+    "theirs_n": 7,
+    "their_lineup": 294
+   },
+   {
+    "day": "Sat 31 Oct",
+    "mel": "Sun 01",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 109,
+    "theirs_n": 9,
+    "their_lineup": 352
+   },
+   {
+    "day": "Sun 01 Nov",
+    "mel": "Mon 02",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 167,
+    "theirs_n": 2,
+    "their_lineup": 93
+   }
+  ],
+  "locks": {},
+  "tips": {
+   "ATL|Wed 28": "Thu 29 10:00AM",
+   "ATL|Thu 29": "Fri 30 11:00AM",
+   "ATL|Sat 31": "Sun 01 10:00AM",
+   "BOS|Tue 27": "Wed 28 10:30AM",
+   "BOS|Fri 30": "Sat 31 10:30AM",
+   "BOS|Sun 01": "Mon 02 07:30AM",
+   "CHA|Wed 28": "Thu 29 10:00AM",
+   "CHA|Fri 30": "Sat 31 10:00AM",
+   "CHA|Sat 31": "Sun 01 09:00AM",
+   "CLE|Wed 28": "Thu 29 10:00AM",
+   "CLE|Thu 29": "Fri 30 11:00AM",
+   "CLE|Sat 31": "Sun 01 11:00AM",
+   "HOU|Wed 28": "Thu 29 11:00AM",
+   "HOU|Fri 30": "Sat 31 11:00AM",
+   "HOU|Sat 31": "Sun 01 11:30AM",
+   "IND|Wed 28": "Thu 29 10:00AM",
+   "IND|Fri 30": "Sat 31 11:00AM",
+   "IND|Sun 01": "Mon 02 09:00AM",
+   "MEM|Thu 29": "Fri 30 01:00PM",
+   "MEM|Sat 31": "Sun 01 11:00AM",
+   "TOR|Wed 28": "Thu 29 10:30AM",
+   "TOR|Fri 30": "Sat 31 10:30AM",
+   "TOR|Sun 01": "Mon 02 01:00PM"
+  },
+  "ours": [
+   {
+    "player": "Cade Cunningham",
+    "rate": "46.3",
+    "team": "DET",
+    "days": {
+     "Tue 27": "x",
+     "Wed 28": "x",
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kawhi Leonard",
+    "rate": "45.0",
+    "team": "TOR",
+    "days": {
+     "Wed 28": "o",
+     "Fri 30": "o",
+     "Sun 01": "o"
+    },
+    "status": "out, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Dejounte Murray",
+    "rate": "44.8",
+    "team": "NO",
+    "days": {
+     "Wed 28": "x",
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "44.4",
+    "team": "DEN",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "39.4",
+    "team": "TOR",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "39.2",
+    "team": "GS",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": "day-to-day, ESPN est. 28 Oct"
+   },
+   {
+    "player": "Caleb Wilson",
+    "rate": "36.4",
+    "team": "CHI",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "35.8",
+    "team": "BOS",
+    "days": {
+     "Tue 27": "x",
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Fred VanVleet",
+    "rate": "32.4",
+    "team": "HOU",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "32.1",
+    "team": "NO",
+    "days": {
+     "Wed 28": "x",
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul Reed",
+    "rate": "30.4",
+    "team": "DET",
+    "days": {
+     "Tue 27": "x",
+     "Wed 28": "x",
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Payton Pritchard",
+    "rate": "27.2",
+    "team": "BOS",
+    "days": {
+     "Tue 27": "x",
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Desmond Bane",
+    "rate": "25.8",
+    "team": "ORL",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Luka Doncic",
+    "rate": "57.4",
+    "team": "LAL",
+    "days": {
+     "Tue 27": "x",
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Tyrese Maxey",
+    "rate": "51.4",
+    "team": "PHI",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Domantas Sabonis",
+    "rate": "49.8",
+    "team": "SAC",
+    "days": {
+     "Tue 27": "x",
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trae Young",
+    "rate": "42.6",
+    "team": "WSH",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Chet Holmgren",
+    "rate": "40.3",
+    "team": "OKC",
+    "days": {
+     "Wed 28": "o",
+     "Sat 31": "x"
+    },
+    "status": "out, ESPN est. 31 Oct"
+   },
+   {
+    "player": "Ja Morant",
+    "rate": "37.8",
+    "team": "POR",
+    "days": {
+     "Tue 27": "x",
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jabari Smith Jr.",
+    "rate": "37.6",
+    "team": "HOU",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Moussa Diabate",
+    "rate": "37.5",
+    "team": "CHA",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jarrett Allen",
+    "rate": "36.5",
+    "team": "CLE",
+    "days": {
+     "Wed 28": "x",
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Michael Porter Jr.",
+    "rate": "36.0",
+    "team": "BKN",
+    "days": {
+     "Tue 27": "x",
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "James Harden",
+    "rate": "35.2",
+    "team": "CLE",
+    "days": {
+     "Wed 28": "x",
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Alex Sarr",
+    "rate": "31.1",
+    "team": "WSH",
+    "days": {
+     "Wed 28": "x",
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darius Acuff Jr.",
+    "rate": "26.3",
+    "team": "SAC",
+    "days": {
+     "Tue 27": "x",
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Tue 27 Oct": [],
+   "Wed 28 Oct": [],
+   "Thu 29 Oct": [],
+   "Fri 30 Oct": [],
+   "Sat 31 Oct": [],
+   "Sun 01 Nov": []
+  },
+  "days": [
+   {
+    "day": "Wed 28 Oct",
+    "occ": [
+     {
+      "name": "CJ McCollum",
+      "rate": "",
+      "team": "ATL",
+      "opp": null
+     },
+     {
+      "name": "Fred VanVleet",
+      "rate": "",
+      "team": "HOU",
+      "opp": null
+     }
+    ],
+    "lineup": 375,
+    "gain": "+3.8",
+    "sits": [
+     [
+      "Desmond Bane",
+      ""
+     ]
+    ]
+   },
+   {
+    "day": "Thu 29 Oct",
+    "occ": [
+     {
+      "name": "CJ McCollum",
+      "rate": "",
+      "team": "ATL",
+      "opp": null
+     },
+     {
+      "name": "Onyeka Okongwu",
+      "rate": "",
+      "team": "ATL",
+      "opp": null
+     }
+    ],
+    "lineup": 135,
+    "gain": "+58.5"
+   },
+   {
+    "day": "Fri 30 Oct",
+    "occ": [
+     {
+      "name": "Reed Sheppard",
+      "rate": "",
+      "team": "HOU",
+      "opp": null
+     },
+     {
+      "name": "Grayson Allen",
+      "rate": "",
+      "team": "CHA",
+      "opp": null
+     }
+    ],
+    "lineup": 354,
+    "gain": "-3.0"
+   },
+   {
+    "day": "Sat 31 Oct",
+    "occ": [
+     {
+      "name": "Reed Sheppard",
+      "rate": "",
+      "team": "HOU",
+      "opp": null
+     },
+     {
+      "name": "Grayson Allen",
+      "rate": "",
+      "team": "CHA",
+      "opp": null
+     }
+    ],
+    "lineup": 133,
+    "gain": "+24.2"
+   },
+   {
+    "day": "Sun 01 Nov",
+    "occ": [
+     {
+      "name": "Ja'Kobe Walter",
+      "rate": "",
+      "team": "TOR",
+      "opp": null
+     },
+     {
+      "name": "Obi Toppin",
+      "rate": "",
+      "team": "IND",
+      "opp": null
+     }
+    ],
+    "lineup": 199,
+    "gain": "+31.2"
+   }
+  ],
+  "alternatives": []
  },
  "files": [
   "20261028-matchup2-rotation.md",

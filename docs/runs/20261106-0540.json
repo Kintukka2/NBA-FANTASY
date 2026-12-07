@@ -121,32 +121,41 @@
    {
     "day": "Fri 06 Nov",
     "drop": "Dillon Brooks",
+    "drop_rate": "",
     "add": "Santi Aldama",
+    "add_rate": "",
     "team": "DAL",
     "by_et": "08:00PM ET",
     "by_mel": "Sat 07 12:00PM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sat 07 Nov",
     "drop": "Santi Aldama",
+    "drop_rate": "",
     "add": "Christian Braun",
+    "add_rate": "",
     "team": "DEN",
     "by_et": "05:00PM ET",
     "by_mel": "Sun 08 09:00AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sun 08 Nov",
     "drop": "Christian Braun",
+    "drop_rate": "",
     "add": "Nic Claxton",
+    "add_rate": "",
     "team": "CHI",
     "by_et": "03:30PM ET",
     "by_mel": "Mon 09 07:30AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    }
   ],
   "best": {
@@ -158,37 +167,426 @@
   "plan_md": "\nThe owner is also happy to drop Anthony Black. Brooks and Black each have one game left this week, both on Sat 7. With the Allen claim taking the third add, **3 adds are left**.\n\n**The moves: 3 adds, +86.5**, from the robust run with Watson and Claxton sitting (*What-if: Brooks and Black, robust* below):\n\n| # | US day | Deadline, Melbourne (ET) | Move |\n|---|---|---|---|\n| \u2014 | Fri 6 | 7:00 pm Fri 6 (claim processes) | Gafford \u2192 **Jarrett Allen** (waiver claim) |\n| 1 | Fri 6 | **2:00 pm Sat 7** (10:00 pm Fri) | Drop Dillon Brooks, add **Toumani Camara** (POR), for Fri and Sat |\n| 2 | Sun 8 | **11:30 am Mon 9** (7:30 pm Sun) | Drop Camara, add **Santi Aldama** (DAL) |\n| 3 | Sun 8 | **11:30 am Mon 9** (7:30 pm Sun) | Drop Anthony Black (after his Sat game), add **Naji Marshall** (DAL) |\n\n- **The script's top 3-add row is +91.7:** Watson on Fri\u2013Sat, then Aldama and Claxton on Sunday. It depends on Watson (questionable) and Claxton (an unconfirmed debut). Take it only if both are confirmed.\n- **The 2-add version is +65.8:** Aldama from Friday, then Marshall for Black on Sunday. It keeps one add spare.\n- **If Aldama does not debut Friday,** use Rudy Gobert (MIN, +30 on Sunday) in his place.\n- **What the drops cost next week:** Brooks's 4 games and Black's 3.\n- **If the Allen claim fails** (a team higher in the waiver order claims him), Gafford stays and 4 adds remain. Re-run the plan then.\n",
   "swaps": [
    "Daniel Gafford \u2192 Jarrett Allen"
-  ]
+  ],
+  "rates": {
+   "Cade Cunningham": "50.2",
+   "Jamal Murray": "47.5",
+   "Scottie Barnes": "46.5",
+   "Paul George": "41.6",
+   "Dejounte Murray": "41.3",
+   "Jalen Duren": "38.9",
+   "Yaxel Lendeborg": "38.5",
+   "Caleb Wilson": "36.6",
+   "Jarrett Allen": "34.9",
+   "Anthony Black": "33.0",
+   "Trey Murphy III": "32.7",
+   "Isaiah Hartenstein": "31.0",
+   "Dillon Brooks": "29.7",
+   "Anthony Edwards": "50.6",
+   "Anthony Davis": "46.7",
+   "Karl-Anthony Towns": "45.0",
+   "Ty Jerome": "42.3",
+   "Zion Williamson": "42.3",
+   "Jalen Brunson": "39.1",
+   "Davion Mitchell": "36.4",
+   "Jaden McDaniels": "34.5",
+   "Stephon Castle": "33.6",
+   "Dylan Harper": "32.9",
+   "VJ Edgecombe": "32.4",
+   "Jeremiah Fears": "27.2",
+   "Klay Thompson": "20.2"
+  },
+  "opponent": "Melbourne poopoo",
+  "week": [
+   {
+    "day": "Fri 06 Nov",
+    "mel": "Sat 07",
+    "ours_n": 6,
+    "open": 4,
+    "overfull": false,
+    "our_lineup": 228,
+    "theirs_n": 8,
+    "their_lineup": 292
+   },
+   {
+    "day": "Sat 07 Nov",
+    "mel": "Sun 08",
+    "ours_n": 6,
+    "open": 4,
+    "overfull": false,
+    "our_lineup": 215,
+    "theirs_n": 5,
+    "their_lineup": 197
+   },
+   {
+    "day": "Sun 08 Nov",
+    "mel": "Mon 09",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 202,
+    "theirs_n": 6,
+    "their_lineup": 193
+   }
+  ],
+  "locks": {},
+  "tips": {
+   "BOS|Fri 06": "Sat 07 11:00AM",
+   "BOS|Sun 08": "Mon 09 12:00PM",
+   "CHI|Sun 08": "Mon 09 07:30AM",
+   "CLE|Fri 06": "Sat 07 11:30AM",
+   "CLE|Sat 07": "Sun 08 12:00PM",
+   "DAL|Fri 06": "Sat 07 12:00PM",
+   "DAL|Sun 08": "Mon 09 11:30AM",
+   "DEN|Sat 07": "Sun 08 09:00AM",
+   "MIL|Fri 06": "Sat 07 12:00PM",
+   "MIL|Sun 08": "Mon 09 12:00PM",
+   "MIN|Fri 06": "Sat 07 12:00PM",
+   "MIN|Sun 08": "Mon 09 11:00AM",
+   "NO|Fri 06": "Sat 07 12:00PM",
+   "NO|Sun 08": "Mon 09 01:00PM",
+   "PHX|Sat 07": "Sun 08 01:00PM",
+   "POR|Fri 06": "Sat 07 02:00PM",
+   "POR|Sat 07": "Sun 08 02:00PM",
+   "SAC|Fri 06": "Sat 07 02:00PM",
+   "SAC|Sun 08": "Mon 09 01:00PM",
+   "UTAH|Fri 06": "Sat 07 12:00PM",
+   "UTAH|Sun 08": "Mon 09 11:00AM"
+  },
+  "ours": [
+   {
+    "player": "Cade Cunningham",
+    "rate": "50.2",
+    "team": "DET",
+    "days": {
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "47.5",
+    "team": "DEN",
+    "days": {
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "46.5",
+    "team": "TOR",
+    "days": {
+     "Fri 06": "x"
+    },
+    "status": "day-to-day, ESPN est. 06 Nov"
+   },
+   {
+    "player": "Paul George",
+    "rate": "41.6",
+    "team": "BOS",
+    "days": {
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dejounte Murray",
+    "rate": "41.3",
+    "team": "NO",
+    "days": {
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "38.9",
+    "team": "DET",
+    "days": {
+     "Sun 08": "o"
+    },
+    "status": "out, ESPN est. 09 Nov"
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "38.5",
+    "team": "GS",
+    "days": {
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Caleb Wilson",
+    "rate": "36.6",
+    "team": "CHI",
+    "days": {
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jarrett Allen",
+    "rate": "34.9",
+    "team": "CLE",
+    "days": {
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": "day-to-day, ESPN est. 06 Nov"
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "33.0",
+    "team": "ORL",
+    "days": {
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "32.7",
+    "team": "NO",
+    "days": {
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": "day-to-day, ESPN est. 06 Nov"
+   },
+   {
+    "player": "Isaiah Hartenstein",
+    "rate": "31.0",
+    "team": "OKC",
+    "days": {
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dillon Brooks",
+    "rate": "29.7",
+    "team": "PHX",
+    "days": {
+     "Sat 07": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Anthony Edwards",
+    "rate": "50.6",
+    "team": "MIN",
+    "days": {
+     "Fri 06": "o",
+     "Sun 08": "o"
+    },
+    "status": "out, ESPN est. 21 Dec"
+   },
+   {
+    "player": "Anthony Davis",
+    "rate": "46.7",
+    "team": "WSH",
+    "days": {
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": "day-to-day, ESPN est. 06 Nov"
+   },
+   {
+    "player": "Karl-Anthony Towns",
+    "rate": "45.0",
+    "team": "NY",
+    "days": {
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ty Jerome",
+    "rate": "42.3",
+    "team": "MEM",
+    "days": {
+     "Fri 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Zion Williamson",
+    "rate": "42.3",
+    "team": "NO",
+    "days": {
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Brunson",
+    "rate": "39.1",
+    "team": "NY",
+    "days": {
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Davion Mitchell",
+    "rate": "36.4",
+    "team": "MIA",
+    "days": {
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jaden McDaniels",
+    "rate": "34.5",
+    "team": "MIN",
+    "days": {
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Stephon Castle",
+    "rate": "33.6",
+    "team": "SA",
+    "days": {
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dylan Harper",
+    "rate": "32.9",
+    "team": "SA",
+    "days": {
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "VJ Edgecombe",
+    "rate": "32.4",
+    "team": "PHI",
+    "days": {
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jeremiah Fears",
+    "rate": "27.2",
+    "team": "NO",
+    "days": {
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Klay Thompson",
+    "rate": "20.2",
+    "team": "MIA",
+    "days": {
+     "Sun 08": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Fri 06 Nov": [],
+   "Sat 07 Nov": [],
+   "Sun 08 Nov": []
+  },
+  "days": [
+   {
+    "day": "Fri 06 Nov",
+    "occ": [
+     {
+      "name": "Santi Aldama",
+      "rate": "",
+      "team": "DAL",
+      "opp": null
+     }
+    ],
+    "lineup": 260,
+    "gain": "+32.4"
+   },
+   {
+    "day": "Sat 07 Nov",
+    "occ": [
+     {
+      "name": "Christian Braun",
+      "rate": "",
+      "team": "DEN",
+      "opp": null
+     }
+    ],
+    "lineup": 216,
+    "gain": "+1.0"
+   },
+   {
+    "day": "Sun 08 Nov",
+    "occ": [
+     {
+      "name": "Nic Claxton",
+      "rate": "",
+      "team": "CHI",
+      "opp": null
+     }
+    ],
+    "lineup": 236,
+    "gain": "+33.3"
+   }
+  ],
+  "alternatives": []
  },
  "slump-watch": {
   "flagged": [
    {
     "player": "Ivica Zubac",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-16.2"
    },
    {
     "player": "Darius Garland",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-11.8"
    },
    {
     "player": "Desmond Bane",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-10.5"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-18.9"
    },
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.1"
    },
    {
     "player": "Jaren Jackson Jr.",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-11.1"
    }

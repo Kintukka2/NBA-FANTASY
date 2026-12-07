@@ -124,42 +124,54 @@
    {
     "day": "Thu 29 Oct",
     "drop": "CJ McCollum",
+    "drop_rate": "",
     "add": "Robert Williams III",
+    "add_rate": "",
     "team": "POR",
     "by_et": "08:00PM ET",
     "by_mel": "Fri 30 11:00AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Fri 30 Oct",
     "drop": "Robert Williams III",
+    "drop_rate": "",
     "add": "Norman Powell",
+    "add_rate": "",
     "team": "CHI",
     "by_et": "07:30PM ET",
     "by_mel": "Sat 31 10:30AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sat 31 Oct",
     "drop": "Norman Powell",
+    "drop_rate": "",
     "add": "Isaiah Hartenstein",
+    "add_rate": "",
     "team": "OKC",
     "by_et": "08:30PM ET",
     "by_mel": "Sun 01 11:30AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sun 01 Nov",
     "drop": "Isaiah Hartenstein",
+    "drop_rate": "",
     "add": "Derrick Jones Jr.",
+    "add_rate": "",
     "team": "LAC",
     "by_et": "08:30PM ET",
     "by_mel": "Mon 02 12:30PM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    }
   ],
   "best": {
@@ -169,67 +181,489 @@
   "holding": "Derrick Jones Jr. (LAC, 3 games next week).",
   "plan_title": "Plan",
   "plan_md": "\nWe lead **755 to 734** after Wednesday. As rostered we project **1,486 to 1,672**. Paul Reed stays, as cover for Duren, so only McCollum's slot streams.\n\n**The moves, 3 adds, +65.5** (*Rotating* section, 3-add row):\n\n| # | US day | Deadline, Melbourne (ET) | Move |\n|---|---|---|---|\n| 1 | Fri 30 | **10:30 am Sat 31** (7:30 pm Fri) | Drop McCollum after his Thursday game, add **Norman Powell** (CHI) |\n| 2 | Sat 31 | **11:30 am Sun 1** (8:30 pm Sat) | Drop Powell, add **Isaiah Hartenstein** (OKC) |\n| 3 | Sun 1 | **12:30 pm Mon 2** (8:30 pm Sun) | Drop Hartenstein, add **Derrick Jones Jr.** (LAC) |\n\n- **McCollum plays Thursday at 8:00 pm ET (11:00 am Friday Melbourne) before the swap.** The 4-add version also streams Thursday, but gains only 1.1 more.\n- **Cheaper options:**\n  - 2 adds, +55.0: Friday McCollum \u2192 Grayson Allen, then Sunday Allen \u2192 Derrick Jones Jr.\n  - 1 add, +32.9: Friday McCollum \u2192 Derrick Jones Jr.\n- **Cost after this week:** McCollum has 4 games next week. Derrick Jones Jr., who we end the week holding, has 3.\n- **With the plan:** our lineup adds +65.5, which still leaves us behind as projected.\n- **What would swing it:**\n  - **VanVleet** sits one game of Houston's Friday\u2013Saturday back-to-back, per Udoka. If it's Saturday, our projection drops to 1,451 (a `--sit` run). Houston files its report by 1 p.m. CT, which is 5:00 am Sunday in Melbourne for Saturday's game.\n  - **Luka Don\u010di\u0107** (theirs, back tightness): sat Wednesday; the Lakers hope he plays Friday; ESPN est. 30 Oct.\n  - **Chet Holmgren** (theirs, patellar tendinitis): no timetable reported; ESPN est. 31 Oct. OKC plays Saturday, their 9-player day. His return would also cut Hartenstein's minutes.\n  - **They have all 7 adds left** and 8 open slots on Sunday.\n  - **Kawhi Leonard** (ours, left knee swelling): re-evaluated in one week from 27 Oct per the Raptors; ESPN est. 23 Nov.\n  - **Jalen Duren** (ours, IR, right hamstring): out at least two weeks from 25 Oct; ESPN est. 9 Nov.\n- **Lineups:** Friday has 9 of ours playing for 10 slots, and every other day has open slots. Start everyone with a game.\n\n### Notes\n\n- **Norman Powell** has started all 5 of Chicago's games (*Started* column). Chicago plays only Friday this week.\n- **Hartenstein** \"anchored\" OKC's frontcourt with Holmgren out: 15 and 13 on 26 Oct, then 10 and 14 on 28 Oct [CBS Sports](https://www.cbssports.com/fantasy/basketball/news/thunders-isaiah-hartenstein-double-doubles-in-win-536309/) [Yahoo Sports](https://sports.yahoo.com/articles/chet-holmgren-injury-okc-thunder-222229627.html).\n- **Derrick Jones Jr.** starts for the Clippers, at 28\u201335 minutes, with Ingram and Strus out at least another week from 29 Oct and Beal without a timetable (ESPN est. 8 Nov for all three) [Basketnews](https://basketnews.com/news-258395-la-clippers-provide-new-huge-injury-updates-on-brandon-ingram-others.html) [SI](https://www.si.com/nba/clippers/onsi/clippers-injury-report-thunder-latest-brandon-ingram-bradley-beal-01m5t411kj1v).\n- **VanVleet's rest:** Udoka confirmed he sits one game of each back-to-back early this season [Yahoo Sports](https://sports.yahoo.com/articles/fred-vanvleet-rests-marcus-smart-080047518.html).\n- **Don\u010di\u0107:** back tightness, and the Lakers hope he plays Friday at Golden State [Heavy](https://heavy.com/sports/nba/los-angeles-lakers/jj-redick-luka-doncic-ziaire-williams-injury-update/).\n- **Dybantsa claim:** ESPN's transaction log at 07:08 UTC shows Dr White Slong's claim executed, and ours and Cream Abdul-Yammar's failed.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Cade Cunningham": "48.1",
+   "Kawhi Leonard": "45.0",
+   "Jamal Murray": "45.0",
+   "Scottie Barnes": "44.3",
+   "Dejounte Murray": "40.9",
+   "Paul George": "39.8",
+   "Yaxel Lendeborg": "37.7",
+   "Caleb Wilson": "37.4",
+   "Fred VanVleet": "34.9",
+   "Paul Reed": "32.6",
+   "Trey Murphy III": "29.8",
+   "CJ McCollum": "28.6",
+   "Desmond Bane": "27.9",
+   "Luka Doncic": "59.9",
+   "Domantas Sabonis": "54.2",
+   "Tyrese Maxey": "49.3",
+   "Michael Porter Jr.": "41.8",
+   "Chet Holmgren": "40.3",
+   "Trae Young": "39.3",
+   "Jarrett Allen": "37.5",
+   "Ja Morant": "37.4",
+   "Jabari Smith Jr.": "35.8",
+   "Moussa Diabate": "34.9",
+   "James Harden": "34.0",
+   "Alex Sarr": "33.9",
+   "Darius Acuff Jr.": "27.3"
+  },
+  "opponent": "Team Nic Kerr",
+  "week": [
+   {
+    "day": "Thu 29 Oct",
+    "mel": "Fri 30",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 99,
+    "theirs_n": 5,
+    "their_lineup": 190
+   },
+   {
+    "day": "Fri 30 Oct",
+    "mel": "Sat 31",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 347,
+    "theirs_n": 7,
+    "their_lineup": 295
+   },
+   {
+    "day": "Sat 31 Oct",
+    "mel": "Sun 01",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 134,
+    "theirs_n": 9,
+    "their_lineup": 351
+   },
+   {
+    "day": "Sun 01 Nov",
+    "mel": "Mon 02",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 150,
+    "theirs_n": 2,
+    "their_lineup": 102
+   }
+  ],
+  "locks": {},
+  "tips": {
+   "ATL|Thu 29": "Fri 30 11:00AM",
+   "ATL|Sat 31": "Sun 01 10:00AM",
+   "BOS|Fri 30": "Sat 31 10:30AM",
+   "BOS|Sun 01": "Mon 02 07:30AM",
+   "CHI|Fri 30": "Sat 31 10:30AM",
+   "IND|Fri 30": "Sat 31 11:00AM",
+   "IND|Sun 01": "Mon 02 09:00AM",
+   "LAC|Fri 30": "Sat 31 11:00AM",
+   "LAC|Sun 01": "Mon 02 12:30PM",
+   "MEM|Thu 29": "Fri 30 01:00PM",
+   "MEM|Sat 31": "Sun 01 11:00AM",
+   "OKC|Sat 31": "Sun 01 11:30AM",
+   "POR|Thu 29": "Fri 30 01:00PM",
+   "POR|Sat 31": "Sun 01 06:00AM",
+   "SAC|Thu 29": "Fri 30 11:00AM",
+   "SAC|Sat 31": "Sun 01 11:00AM",
+   "TOR|Fri 30": "Sat 31 10:30AM",
+   "TOR|Sun 01": "Mon 02 01:00PM"
+  },
+  "ours": [
+   {
+    "player": "Cade Cunningham",
+    "rate": "48.1",
+    "team": "DET",
+    "days": {
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kawhi Leonard",
+    "rate": "45.0",
+    "team": "TOR",
+    "days": {
+     "Fri 30": "o",
+     "Sun 01": "o"
+    },
+    "status": "out, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "45.0",
+    "team": "DEN",
+    "days": {
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "44.3",
+    "team": "TOR",
+    "days": {
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dejounte Murray",
+    "rate": "40.9",
+    "team": "NO",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "39.8",
+    "team": "BOS",
+    "days": {
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "37.7",
+    "team": "GS",
+    "days": {
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Caleb Wilson",
+    "rate": "37.4",
+    "team": "CHI",
+    "days": {
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Fred VanVleet",
+    "rate": "34.9",
+    "team": "HOU",
+    "days": {
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul Reed",
+    "rate": "32.6",
+    "team": "DET",
+    "days": {
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "29.8",
+    "team": "NO",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "CJ McCollum",
+    "rate": "28.6",
+    "team": "ATL",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Desmond Bane",
+    "rate": "27.9",
+    "team": "ORL",
+    "days": {
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Luka Doncic",
+    "rate": "59.9",
+    "team": "LAL",
+    "days": {
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": "day-to-day, ESPN est. 30 Oct"
+   },
+   {
+    "player": "Domantas Sabonis",
+    "rate": "54.2",
+    "team": "SAC",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Tyrese Maxey",
+    "rate": "49.3",
+    "team": "PHI",
+    "days": {
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Michael Porter Jr.",
+    "rate": "41.8",
+    "team": "BKN",
+    "days": {
+     "Fri 30": "x",
+     "Sun 01": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Chet Holmgren",
+    "rate": "40.3",
+    "team": "OKC",
+    "days": {
+     "Sat 31": "x"
+    },
+    "status": "day-to-day, ESPN est. 31 Oct"
+   },
+   {
+    "player": "Trae Young",
+    "rate": "39.3",
+    "team": "WSH",
+    "days": {
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jarrett Allen",
+    "rate": "37.5",
+    "team": "CLE",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ja Morant",
+    "rate": "37.4",
+    "team": "POR",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jabari Smith Jr.",
+    "rate": "35.8",
+    "team": "HOU",
+    "days": {
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Moussa Diabate",
+    "rate": "34.9",
+    "team": "CHA",
+    "days": {
+     "Fri 30": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "James Harden",
+    "rate": "34.0",
+    "team": "CLE",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Alex Sarr",
+    "rate": "33.9",
+    "team": "WSH",
+    "days": {
+     "Fri 30": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darius Acuff Jr.",
+    "rate": "27.3",
+    "team": "SAC",
+    "days": {
+     "Thu 29": "x",
+     "Sat 31": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Thu 29 Oct": [],
+   "Fri 30 Oct": [],
+   "Sat 31 Oct": [],
+   "Sun 01 Nov": []
+  },
+  "days": [
+   {
+    "day": "Thu 29 Oct",
+    "occ": [
+     {
+      "name": "Robert Williams III",
+      "rate": "",
+      "team": "POR",
+      "opp": null
+     }
+    ],
+    "lineup": 100,
+    "gain": "+1.1"
+   },
+   {
+    "day": "Fri 30 Oct",
+    "occ": [
+     {
+      "name": "Norman Powell",
+      "rate": "",
+      "team": "CHI",
+      "opp": null
+     }
+    ],
+    "lineup": 380,
+    "gain": "+32.4"
+   },
+   {
+    "day": "Sat 31 Oct",
+    "occ": [
+     {
+      "name": "Isaiah Hartenstein",
+      "rate": "",
+      "team": "OKC",
+      "opp": null
+     }
+    ],
+    "lineup": 136,
+    "gain": "+2.4"
+   },
+   {
+    "day": "Sun 01 Nov",
+    "occ": [
+     {
+      "name": "Derrick Jones Jr.",
+      "rate": "",
+      "team": "LAC",
+      "opp": null
+     }
+    ],
+    "lineup": 180,
+    "gain": "+30.7"
+   }
+  ],
+  "alternatives": []
  },
  "slump-watch": {
   "flagged": [
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-18.8"
    },
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-18.4"
    },
    {
     "player": "Rudy Gobert",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-13.5"
    },
    {
     "player": "Lauri Markkanen",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-13.2"
    },
    {
     "player": "Darius Garland",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-11.6"
    },
    {
     "player": "Ivica Zubac",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-10.1"
    },
    {
     "player": "Desmond Bane",
+    "rate": "",
     "fantasy": "Come-in Cider (us)",
     "gap": "-14.2"
    },
    {
     "player": "Trey Murphy III",
+    "rate": "",
     "fantasy": "Come-in Cider (us)",
     "gap": "-12.0"
    },
    {
     "player": "Shai Gilgeous-Alexander",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-12.4"
    },
    {
     "player": "Jaren Jackson Jr.",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-11.1"
    },
    {
     "player": "Keegan Murray",
+    "rate": "",
     "fantasy": "Dr White Slong",
     "gap": "-17.3"
    },
    {
     "player": "James Harden",
+    "rate": "",
     "fantasy": "Team Nic Kerr",
     "gap": "-12.8"
    }

@@ -251,7 +251,9 @@
    {
     "day": "Sun 22 Nov",
     "drop": "Yves Missi",
+    "drop_rate": "",
     "add": "Aday Mara",
+    "add_rate": "",
     "team": "OKC",
     "by_et": "",
     "by_mel": "Mon 23 10:00AM",
@@ -275,7 +277,350 @@
   "holding": null,
   "plan_title": "Plan (07:40 UTC 21 Nov, after the news watch): one add left, and the lead is thin",
   "plan_md": "\n**Where things stand:**\n- **Score after Fri 20 Nov:** **1,167 to 1,129**, up 38.\n- **Roster moves recorded (ESPN sync):** Quentin Grimes dropped, Trey Murphy III added. Grimes' Friday game (26 FP) still counted, because the add came after Friday's first tip-off and Friday's roster had locked.\n- **Adds:** 6 used this matchup of 7, so **1 left**.\n- **With no more moves:** our lineup 442 over Sat\u2013Sun, theirs 469, final **1,609 to 1,598**. That is a margin of 11.\n- **Saturday is thin:** 4 of ours play (Murphy, Bey, Missi, Paul George), against their 6.\n\n**Research that moves the plan** (news watch, 21 Nov):\n- **Trey Murphy III** played Fri (29 min, 17 pts) under a minutes restriction. **Saturday at SA is the second night of a back-to-back** and is unannounced; he sat the second night of his last one. If he sits, we lose about 36: the final is about **1,573 to 1,598** with no moves.\n- **Jalen Smith** sat out Fri with a gastrointestinal illness. No timetable reported; *ESPN est.* 22 Nov. If he misses Sunday, we lose about 42.\n- **Aday Mara** is a fixture in OKC's starting lineup at about 27 min with Chet Holmgren out (*ESPN est.* 2 Jan). His role row (\u2021 35.5) is applied. OKC plays Sun at MIA, the first night of a back-to-back.\n- **Neemias Queta** is not on Boston's Saturday report. **Sunday at GS is the second night** of Boston's back-to-back, and he rested 1 of 4.\n- **Their side:**\n  - **Jaylen Brown** is out Saturday, and Philadelphia has no Sunday game. He is re-evaluated this weekend; *ESPN est.* 23 Nov.\n  - **Jayson Tatum** is questionable for rest Saturday. That is not in their projection: if he sits, they lose about 46.\n  - **Kyrie Irving** is a Sunday rest risk (2 of his 3 back-to-backs).\n\n**The plans scored** (`council/matchup.py`; our lineup over Sat\u2013Sun, theirs 469):\n\n| Plan | **Sat 21** \u00b7 adds by **Sun 5:00 AM** | **Sun 22** \u00b7 adds by **Mon 7:30 AM** | Lineup | Final |\n|---|---|---|---:|---|\n| **Mara on Sunday (the plan)** | \u2014 | Missi \u2192 Mara | **477.5** (442 + 35.5) | **about 1,645 to 1,598** |\n| Queta on Saturday | Missi \u2192 Queta | \u2014 | 482.3 (442 + 40.3) | about 1,649 to 1,598 |\n| Queta on Saturday, rests Sunday | Missi \u2192 Queta | \u2014 | 450 | about 1,617 to 1,598 |\n| Pritchard on Saturday | Missi \u2192 Pritchard | \u2014 | 475 | about 1,642 to 1,598 |\n| Most points: IR swap | Drop Kawhi (IR); Duren \u2192 IR; add Queta | \u2014 | 506 | about 1,673 to 1,598 |\n| No moves | \u2014 | \u2014 | 442 | 1,609 to 1,598 |\n\n**Verdict:**\n- **Mara on Sunday.** It is within 5 of Queta on Saturday, and it carries no back-to-back risk. Queta could rest Sunday, and that would drop his line to 450.\n- **Mara keeps Missi's Saturday game.** It also leaves the add open until 7:30 AM Mon, after Saturday's games and Sunday's injury reports.\n- **The IR swap is the only move worth clearly more:** about +28 over Mara. Drop Kawhi Leonard from IR, move Jalen Duren (out) into the IR slot, and add Queta before 5:00 AM Sun.\n  - **What it costs:** Kawhi, who has patellar tendinopathy and is out at least two more weeks from 20 Nov (Charania; *ESPN est.* 3 Dec).\n  - That is a season-long cost, so it is the user's call.\n- **Plan line:** 1 add.\n\n**Steps, Melbourne time:**\n1. **Saturday:** no move. Keep Missi for NO @SA (tip-off 12:00 PM Sun 22).\n2. **Sunday:** after NO @SA ends, drop **Yves Missi** and add **Aday Mara**, before **7:30 AM Mon 23**, Sunday's first tip-off (DET @ ATL, 3:30 PM ET). OKC @ MIA tips off at 10:00 AM Mon.\n   - **If Mara is listed out:** add **Kevin Huerter** (DET, starting at 36 min) or **Jaxson Hayes** (UTAH, starting) instead.\n3. **IR swap instead** (only if you choose it): by **5:00 AM Sun 22**, drop Kawhi Leonard, move Jalen Duren to IR, and add **Neemias Queta**. Then no Sunday add is left.\n\n**Form:**\n\n| Player | Rate | Season | L7 | L15 | L30 | ESPN proj. |\n|---|---:|---:|---:|---:|---:|---:|\n| Aday Mara | 35.5 \u2021 (rate 36.4) | 29.5 (16) | 42.0 (4) | 37.2 (8) | 30.5 (15) | \u2014 |\n| Neemias Queta | 31.9 | 27.3 (14) | 38.0 (2), small sample | 29.3 (6) | 27.8 (13) | 27.2 |\n| Payton Pritchard | 28.2 | 26.3 (15) | 29.0 (3) | 28.0 (7) | 26.4 (14) | 31.6 |\n| Yves Missi | 23.6 | 28.0 (6) | 21.2 (4) | 21.2 (4) | 28.0 (6) | 24.7 |\n| Trey Murphy III | 36.2 | 31.7 (10) | 38.0 (1), small sample | 38.3 (3) | 31.7 (10) | 36.8 |\n| Jalen Smith | 42.2 | 36.1 (13) \u2192 38.3 (12) | 45.7 (3) | 46.8 (5) | 36.1 (13) \u2192 38.3 (12) | 22.4 |\n\n**Why the L7s are 5+ off the season:**\n- **Mara, +12.5:** four starts in five games at 25.8 min.\n- **Queta, +10.7:** two games, a small sample.\n- **Smith, +9.6:** starting at center, at 27.0 min against 24.6 for the season.\n- **Murphy, +6.3:** one game, a small sample.\n- **Missi, \u22126.8:** minutes unchanged (21.2, against 20.7); no other reason found.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Cade Cunningham": "50.1",
+   "Scottie Barnes": "49.5",
+   "Jamal Murray": "46.6",
+   "Jalen Duren": "44.1 \u2020",
+   "Jalen Smith": "42.2",
+   "Daniss Jenkins": "37.2",
+   "Trey Murphy III": "36.2",
+   "Anthony Black": "36.0",
+   "Paul George": "35.5",
+   "Saddiq Bey": "35.0",
+   "Yaxel Lendeborg": "34.4",
+   "Matas Buzelis": "29.5",
+   "Yves Missi": "23.6",
+   "Deni Avdija": "49.1",
+   "Jalen Johnson": "48.0",
+   "Jayson Tatum": "45.7",
+   "Kyrie Irving": "45.7",
+   "Jaylen Brown": "44.1",
+   "Dyson Daniels": "43.0",
+   "Walker Kessler": "42.3",
+   "Cedric Coward": "41.1",
+   "Donovan Clingan": "40.6",
+   "Devin Booker": "38.5",
+   "Kyshawn George": "34.5",
+   "Fred VanVleet": "33.8",
+   "Tyler Herro": "30.1"
+  },
+  "opponent": "Snow Time Lakers",
+  "week": [
+   {
+    "day": "Sat 21 Nov",
+    "mel": "Sun 22",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 130,
+    "theirs_n": 6,
+    "their_lineup": 252
+   },
+   {
+    "day": "Sun 22 Nov",
+    "mel": "Mon 23",
+    "ours_n": 8,
+    "open": 2,
+    "overfull": false,
+    "our_lineup": 311,
+    "theirs_n": 5,
+    "their_lineup": 217
+   }
+  ],
+  "locks": {
+   "Sat 21": "Sun 22 05:00AM",
+   "Sun 22": "Mon 23 07:30AM"
+  },
+  "tips": {
+   "BOS|Sat 21": "Sun 22 02:00PM",
+   "BOS|Sun 22": "Mon 23 12:30PM",
+   "CHI|Sun 22": "Mon 23 11:00AM",
+   "DAL|Sat 21": "Sun 22 12:00PM",
+   "DAL|Sun 22": "Mon 23 11:00AM",
+   "DEN|Sun 22": "Mon 23 11:00AM",
+   "DET|Sun 22": "Mon 23 07:30AM",
+   "GS|Sun 22": "Mon 23 12:30PM",
+   "MEM|Sat 21": "Sun 22 12:00PM",
+   "MIL|Sat 21": "Sun 22 05:00AM",
+   "NO|Sat 21": "Sun 22 12:00PM",
+   "NY|Sat 21": "Sun 22 11:30AM",
+   "NY|Sun 22": "Mon 23 12:00PM",
+   "OKC|Sun 22": "Mon 23 10:00AM",
+   "ORL|Sun 22": "Mon 23 11:00AM",
+   "SAC|Sat 21": "Sun 22 02:00PM"
+  },
+  "ours": [
+   {
+    "player": "Cade Cunningham",
+    "rate": "50.1",
+    "team": "DET",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "49.5",
+    "team": "TOR",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "46.6",
+    "team": "DEN",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Sun 22": "o"
+    },
+    "status": "out, ESPN est. 24 Nov; news: back 24 Nov"
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "42.2",
+    "team": "CHI",
+    "days": {
+     "Sun 22": "x\u2212"
+    },
+    "status": "out, ESPN est. 22 Nov"
+   },
+   {
+    "player": "Daniss Jenkins",
+    "rate": "37.2 \u2021",
+    "team": "DET",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": "news: 37 min, role rate 37.2 \u2021 (rate 33.3)"
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "36.2",
+    "team": "NO",
+    "days": {
+     "Sat 21": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "36.0",
+    "team": "ORL",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "35.5",
+    "team": "BOS",
+    "days": {
+     "Sat 21": "x",
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Saddiq Bey",
+    "rate": "35.0",
+    "team": "NO",
+    "days": {
+     "Sat 21": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "34.4",
+    "team": "GS",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Matas Buzelis",
+    "rate": "29.5",
+    "team": "CHI",
+    "days": {
+     "Sun 22": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yves Missi",
+    "rate": "23.6",
+    "team": "NO",
+    "days": {
+     "Sat 21": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Deni Avdija",
+    "rate": "49.1",
+    "team": "POR",
+    "days": {
+     "Sat 21": "x"
+    },
+    "status": "day-to-day, ESPN est. 21 Nov"
+   },
+   {
+    "player": "Jalen Johnson",
+    "rate": "48.0",
+    "team": "ATL",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jayson Tatum",
+    "rate": "45.7",
+    "team": "BOS",
+    "days": {
+     "Sat 21": "x",
+     "Sun 22": "x"
+    },
+    "status": "day-to-day, ESPN est. 21 Nov"
+   },
+   {
+    "player": "Kyrie Irving",
+    "rate": "45.7",
+    "team": "DAL",
+    "days": {
+     "Sat 21": "x+",
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jaylen Brown",
+    "rate": "44.1",
+    "team": "PHI",
+    "days": {
+     "Sat 21": "o"
+    },
+    "status": "out, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Dyson Daniels",
+    "rate": "43.0",
+    "team": "ATL",
+    "days": {
+     "Sun 22": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Walker Kessler",
+    "rate": "42.3",
+    "team": "LAL",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Cedric Coward",
+    "rate": "41.1",
+    "team": "MEM",
+    "days": {
+     "Sat 21": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Donovan Clingan",
+    "rate": "40.6",
+    "team": "POR",
+    "days": {
+     "Sat 21": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Devin Booker",
+    "rate": "38.5",
+    "team": "PHX",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Kyshawn George",
+    "rate": "34.5",
+    "team": "WSH",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Fred VanVleet",
+    "rate": "33.8",
+    "team": "HOU",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Tyler Herro",
+    "rate": "30.1",
+    "team": "MIL",
+    "days": {
+     "Sat 21": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Sat 21 Nov": [],
+   "Sun 22 Nov": []
+  },
+  "days": [],
+  "alternatives": [
+   {
+    "plan": "Mara on Sunday (the plan)",
+    "lineup": 478,
+    "chosen": true
+   },
+   {
+    "plan": "Queta on Saturday",
+    "lineup": 482,
+    "chosen": false
+   },
+   {
+    "plan": "Queta on Saturday, rests Sunday",
+    "lineup": 450,
+    "chosen": false
+   },
+   {
+    "plan": "Pritchard on Saturday",
+    "lineup": 475,
+    "chosen": false
+   },
+   {
+    "plan": "Most points: IR swap",
+    "lineup": 506,
+    "chosen": false
+   },
+   {
+    "plan": "No moves",
+    "lineup": 442,
+    "chosen": false
+   }
+  ]
  },
  "news-watch": {
   "flags": [
@@ -606,11 +951,13 @@
   "flagged": [
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-14.9"
    },
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.2"
    }

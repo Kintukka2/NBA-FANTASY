@@ -220,7 +220,9 @@
    {
     "day": "Sat 28 Nov",
     "drop": "Brook Lopez",
+    "drop_rate": "",
     "add": "Tristan da Silva",
+    "add_rate": "",
     "team": "ORL",
     "by_et": "",
     "by_mel": "Sun 29 09:00AM",
@@ -246,7 +248,430 @@
   "plan_md": "\n**Where things stand:**\n- **Score after Mon 23:** **238 to 338**, down 100. They had 11 players going Monday.\n- **Roster moves recorded (ESPN sync):** Yves Missi dropped, Neemias Queta added (24 Nov). Dr White Slong picked up **Zach LaVine**, so the Sunday LaVine plan is off.\n- **Adds:** 3 used this matchup of 6, so **3 left**.\n- **With no more moves:** our lineup 1,241 over Tue\u2013Sun, theirs 1,058. Final about **1,479 to 1,396**.\n- **Pending trades:** none of them holds up any move below (standing rule).\n\n**Research that shapes the plan** (news watch, 24 Nov):\n- **Queta** keeps about 30 min on Tuesday: Mitchell Robinson is out again (*ESPN est.* 27 Nov). Role row: 30 min, Tue only.\n- **Charles Bassey** starts for Golden State as Steve Kerr's choice, ongoing until Kristaps Porzingis is back (*ESPN est.* 2 Jan). Role row: 24 min. Golden State plays Wed, Fri and Sun.\n- **De'Andre Hunter** starts with or without Precious Achiuwa: 35\u201341 min in four straight games. Sacramento plays Sun 29.\n- **Quentin Grimes** goes back to the bench (20\u201326 min) when Austin Reaves returns, expected Fri 27 (*ESPN est.* 27 Nov). His rate (32.8) counts his starts, so he is a weak Sunday stream. The script's Sunday pick is Grimes; Hunter replaces him here.\n- **Myles Turner:** Sat 28 is the second night of a back-to-back, and he rested on 11 Nov. Nothing has been announced.\n- **Paul George** plays all three Boston games. Sunday's \"injury\" was rest.\n\n**The plans scored** (`council/matchup.py --from D --end D --swap ...` on each day's roster; Tuesday is the same for all: 210):\n\n| Plan | **Wed 25** \u00b7 adds by **Thu 9:00 AM** | **Fri 27** \u00b7 by **Sat 11:00 AM** | **Sat 28** \u00b7 by **Sun 9:00 AM** | **Sun 29** \u00b7 by **Mon 7:30 AM** | Adds | Tue\u2013Sun | Final |\n|---|---|---|---|---|---:|---:|---|\n| **The plan** | Queta \u2192 **Bassey** | \u2014 | Lopez \u2192 **da Silva** (or Suggs) | Turner \u2192 **Hunter** | 3 | **1,327** | **about 1,565 to 1,396** |\n| Two adds | Queta \u2192 Bassey | \u2014 | \u2014 | Turner \u2192 Hunter | 2 | 1,310 | about 1,548 to 1,396 |\n| Your earlier plan (Rollins, Suggs, Grimes) | Queta \u2192 Rollins | \u2014 | Lopez \u2192 Suggs | Turner \u2192 Grimes | 3 | about 1,293 | about 1,531 to 1,396 |\n| No moves | \u2014 | \u2014 | \u2014 | \u2014 | 0 | 1,241 | about 1,479 to 1,396 |\n\nBy day (our lineup):\n\n| Plan | Tue 24 | Wed 25 | Fri 27 | Sat 28 | Sun 29 |\n|---|---:|---:|---:|---:|---:|\n| The plan | 210 | 206 | 358 | 166 | 387 |\n| No moves | 210 | 170 | 357 | 143 | 361 |\n\n**Verdict:**\n- **Queta \u2192 Bassey on Wednesday** is worth +36 that day: Bassey adds a Wednesday game and keeps Queta's Friday and Sunday.\n- **Lopez \u2192 da Silva on Saturday** adds Orlando's Sat and Sun games (+23 Sat, \u22126 Sun from losing Lopez's Sunday). Suggs is the same value. da Silva is a free agent; Suggs comes off waivers.\n- **Turner \u2192 Hunter on Sunday** fills the open Sunday slot (+26\u201332). Turner has no Sunday game.\n- **Plan line:** 1 add.\n\n**Steps, Melbourne time** (adds close at each US day's first tip-off):\n1. **Wednesday:** after Boston's Tuesday game (tip-off 12:00 PM Wed), drop **Queta** and add **Charles Bassey** before **9:00 AM Thu 26**.\n2. **Saturday:** after the Clippers' Friday game (tip-off 1:30 PM Sat), drop **Lopez** and add **Tristan da Silva** (or Suggs) before **9:00 AM Sun 29**, when Orlando plays Saturday's first game.\n3. **Sunday:** after MIL vs OKC (tip-off 12:00 PM Sun), drop **Turner** and add **De'Andre Hunter** before **7:30 AM Mon 30**.\n\n**Risks:**\n- **Bassey's** start is a coach's choice; Kerr has not committed long term.\n- **da Silva's** minutes fall when Banchero returns. That is about 3 Dec by his own target (row: 1 Dec, a floor; *ESPN est.* 29 Nov).\n- **Hunter's** 35\u201341 min came with Sacramento shorthanded. They hold with Achiuwa back, per the research.\n\n**Form:**\n\n| Player | Rate | Season | L7 | L15 | L30 | ESPN proj. |\n|---|---:|---:|---:|---:|---:|---:|\n| Charles Bassey | 26.9 (role 24 \u2021) | 23.3 (15) | 31.2 (4) | 28.4 (7) | 23.3 (15) | 14.5 |\n| De'Andre Hunter | 31.3 | 25.6 (15) | 36.5 (4) | 32.7 (7) | 27.8 (13) | 23.9 |\n| Tristan da Silva | 23.9 | 24.7 (14) | 23.2 (4) | 24.7 (6) | 24.3 (13) | 17.2 |\n| Jalen Suggs | 23.7 | 23.0 (8) | 25.2 (4) | 21.0 (5) | 21.3 (6) | 29.2 |\n| Quentin Grimes | 32.8 | 24.1 (16) | 40.0 (4) | 37.2 (6) | 23.1 (14) | 28.1 |\n| Neemias Queta | 31.1 | 27.2 (16) | 34.3 (3) | 31.3 (7) | 27.4 (14) | 27.2 |\n| Brook Lopez | 29.7 | 29.8 (16) | 30.8 (4) | 31.9 (8) | 27.9 (14) | 26.2 |\n| Myles Turner | 32.7 | 28.9 (16) | 39.3 (3) | 30.0 (7) | 28.9 (14) | 28.4 |\n\n**Why the L7s are 5+ off the season:**\n- **Bassey, +8.0:** starting, 22.2 min against 15.6.\n- **Hunter, +10.9:** 37.8 min against 33.9.\n- **Grimes, +15.9:** starting with Reaves out.\n- **Queta, +7.1:** 29 min with Robinson out.\n- **Turner, +10.5:** one 54-FP shooting night; same minutes.\n",
   "swaps": [
    "Neemias Queta \u2192 Charles Bassey"
-  ]
+  ],
+  "rates": {
+   "Scottie Barnes": "53.3",
+   "Jamal Murray": "53.0",
+   "Cade Cunningham": "46.1",
+   "Jalen Duren": "44.1 \u2020",
+   "Jalen Smith": "42.8",
+   "Paul George": "39.0",
+   "Anthony Black": "36.7",
+   "Charles Bassey": "35.8",
+   "Yaxel Lendeborg": "34.8",
+   "Trey Murphy III": "33.7",
+   "Myles Turner": "32.7",
+   "Matas Buzelis": "30.4",
+   "Brook Lopez": "29.7",
+   "Shai Gilgeous-Alexander": "52.0",
+   "Cooper Flagg": "48.3",
+   "Pascal Siakam": "40.0",
+   "Amen Thompson": "38.0",
+   "Miles Bridges": "37.4",
+   "Naz Reid": "35.2",
+   "Day'Ron Sharpe": "34.4",
+   "Brandon Miller": "32.2",
+   "Darryn Peterson": "29.9",
+   "Andrew Nembhard": "29.6",
+   "Damian Lillard": "27.2",
+   "Brandin Podziemski": "26.6",
+   "De'Aaron Fox": "23.7"
+  },
+  "opponent": "Matt Wright's Foxies",
+  "week": [
+   {
+    "day": "Tue 24 Nov",
+    "mel": "Wed 25",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 175,
+    "theirs_n": 1,
+    "their_lineup": 48
+   },
+   {
+    "day": "Wed 25 Nov",
+    "mel": "Thu 26",
+    "ours_n": 6,
+    "open": 4,
+    "overfull": false,
+    "our_lineup": 206,
+    "theirs_n": 9,
+    "their_lineup": 307
+   },
+   {
+    "day": "Fri 27 Nov",
+    "mel": "Sat 28",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 358,
+    "theirs_n": 9,
+    "their_lineup": 297
+   },
+   {
+    "day": "Sat 28 Nov",
+    "mel": "Sun 29",
+    "ours_n": 4,
+    "open": 6,
+    "overfull": false,
+    "our_lineup": 143,
+    "theirs_n": 7,
+    "their_lineup": 261
+   },
+   {
+    "day": "Sun 29 Nov",
+    "mel": "Mon 30",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 362,
+    "theirs_n": 5,
+    "their_lineup": 145
+   }
+  ],
+  "locks": {
+   "Tue 24": "Wed 25 11:00AM",
+   "Wed 25": "Thu 26 09:00AM",
+   "Fri 27": "Sat 28 11:00AM",
+   "Sat 28": "Sun 29 09:00AM",
+   "Sun 29": "Mon 30 07:30AM"
+  },
+  "tips": {
+   "BOS|Tue 24": "Wed 25 12:00PM",
+   "BOS|Fri 27": "Sat 28 12:00PM",
+   "BOS|Sun 29": "Mon 30 08:00AM",
+   "CHI|Wed 25": "Thu 26 11:00AM",
+   "CHI|Sat 28": "Sun 29 12:00PM",
+   "DAL|Tue 24": "Wed 25 02:00PM",
+   "DAL|Fri 27": "Sat 28 01:00PM",
+   "DEN|Tue 24": "Wed 25 02:00PM",
+   "DEN|Fri 27": "Sat 28 01:30PM",
+   "DEN|Sun 29": "Mon 30 10:00AM",
+   "DET|Tue 24": "Wed 25 11:00AM",
+   "DET|Fri 27": "Sat 28 11:30AM",
+   "DET|Sun 29": "Mon 30 10:00AM",
+   "GS|Wed 25": "Thu 26 02:00PM",
+   "GS|Fri 27": "Sat 28 01:30PM",
+   "GS|Sun 29": "Mon 30 12:30PM",
+   "LAC|Wed 25": "Thu 26 12:00PM",
+   "LAC|Fri 27": "Sat 28 01:30PM",
+   "LAC|Sun 29": "Mon 30 12:30PM",
+   "LAL|Fri 27": "Sat 28 01:30PM",
+   "LAL|Sun 29": "Mon 30 08:00AM",
+   "MEM|Wed 25": "Thu 26 12:00PM",
+   "MEM|Fri 27": "Sat 28 12:30PM",
+   "MEM|Sun 29": "Mon 30 08:00AM",
+   "MIA|Wed 25": "Thu 26 09:00AM",
+   "MIA|Fri 27": "Sat 28 11:00AM",
+   "MIA|Sun 29": "Mon 30 07:30AM",
+   "MIL|Wed 25": "Thu 26 12:00PM",
+   "MIL|Fri 27": "Sat 28 11:30AM",
+   "MIL|Sat 28": "Sun 29 12:00PM",
+   "MIN|Wed 25": "Thu 26 11:30AM",
+   "MIN|Fri 27": "Sat 28 12:30PM",
+   "MIN|Sun 29": "Mon 30 01:00PM",
+   "NO|Fri 27": "Sat 28 01:30PM",
+   "NO|Sun 29": "Mon 30 10:00AM",
+   "ORL|Tue 24": "Wed 25 11:00AM",
+   "ORL|Sat 28": "Sun 29 09:00AM",
+   "ORL|Sun 29": "Mon 30 10:00AM",
+   "PHX|Wed 25": "Thu 26 12:30PM",
+   "PHX|Fri 27": "Sat 28 01:00PM",
+   "PHX|Sun 29": "Mon 30 09:00AM",
+   "SA|Wed 25": "Thu 26 02:00PM",
+   "SA|Fri 27": "Sat 28 01:30PM",
+   "SA|Sun 29": "Mon 30 08:00AM",
+   "TOR|Fri 27": "Sat 28 11:30AM",
+   "TOR|Sun 29": "Mon 30 10:00AM"
+  },
+  "ours": [
+   {
+    "player": "Scottie Barnes",
+    "rate": "53.3",
+    "team": "TOR",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "53.0",
+    "team": "DEN",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "46.1",
+    "team": "DET",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": "day-to-day, ESPN est. 24 Nov"
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Tue 24": "o",
+     "Fri 27": "o",
+     "Sun 29": "o"
+    },
+    "status": "out, ESPN est. 30 Nov; news: back 01 Dec"
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "42.8",
+    "team": "CHI",
+    "days": {
+     "Wed 25": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "39.0",
+    "team": "BOS",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "36.7",
+    "team": "ORL",
+    "days": {
+     "Tue 24": "x\u2212",
+     "Sat 28": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Charles Bassey",
+    "rate": "35.8 \u2021",
+    "team": "GS",
+    "days": {
+     "Wed 25": "x",
+     "Fri 27": "x",
+     "Sun 29": "x+"
+    },
+    "status": "news: 24 min, role rate 35.8 \u2021 (rate 26.9)"
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "34.8",
+    "team": "GS",
+    "days": {
+     "Wed 25": "x",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "33.7",
+    "team": "NO",
+    "days": {
+     "Fri 27": "x+",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Myles Turner",
+    "rate": "32.7",
+    "team": "MIL",
+    "days": {
+     "Wed 25": "x+",
+     "Fri 27": "x",
+     "Sat 28": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Matas Buzelis",
+    "rate": "30.4",
+    "team": "CHI",
+    "days": {
+     "Wed 25": "x\u2212",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brook Lopez",
+    "rate": "29.7",
+    "team": "LAC",
+    "days": {
+     "Wed 25": "x+",
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Shai Gilgeous-Alexander",
+    "rate": "52.0",
+    "team": "OKC",
+    "days": {
+     "Wed 25": "x",
+     "Sat 28": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cooper Flagg",
+    "rate": "48.3",
+    "team": "DAL",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Pascal Siakam",
+    "rate": "40.0",
+    "team": "IND",
+    "days": {
+     "Fri 27": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Amen Thompson",
+    "rate": "38.0",
+    "team": "HOU",
+    "days": {
+     "Wed 25": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Miles Bridges",
+    "rate": "37.4",
+    "team": "PHX",
+    "days": {
+     "Wed 25": "x",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Naz Reid",
+    "rate": "35.2",
+    "team": "CHA",
+    "days": {
+     "Wed 25": "x",
+     "Sat 28": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Day'Ron Sharpe",
+    "rate": "34.4",
+    "team": "BKN",
+    "days": {
+     "Wed 25": "x+",
+     "Fri 27": "x",
+     "Sat 28": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brandon Miller",
+    "rate": "32.2",
+    "team": "CHA",
+    "days": {
+     "Wed 25": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darryn Peterson",
+    "rate": "29.9",
+    "team": "UTAH",
+    "days": {
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Andrew Nembhard",
+    "rate": "29.6",
+    "team": "IND",
+    "days": {
+     "Fri 27": "x",
+     "Sat 28": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Damian Lillard",
+    "rate": "27.2",
+    "team": "POR",
+    "days": {
+     "Wed 25": "x",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brandin Podziemski",
+    "rate": "26.6",
+    "team": "GS",
+    "days": {
+     "Wed 25": "x",
+     "Fri 27": "x\u2212",
+     "Sun 29": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "De'Aaron Fox",
+    "rate": "23.7",
+    "team": "SA",
+    "days": {
+     "Wed 25": "x\u2212",
+     "Fri 27": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 25 Nov"
+   }
+  ],
+  "streamers": {
+   "Tue 24 Nov": [],
+   "Wed 25 Nov": [],
+   "Fri 27 Nov": [],
+   "Sat 28 Nov": [],
+   "Sun 29 Nov": []
+  },
+  "days": [],
+  "alternatives": []
  },
  "news-watch": {
   "flags": [
@@ -577,16 +1002,19 @@
   "flagged": [
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.5"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-11.9"
    },
    {
     "player": "Brandon Ingram",
+    "rate": "",
     "fantasy": "Melbourne poopoo",
     "gap": "-15.5"
    }

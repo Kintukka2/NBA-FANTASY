@@ -134,10 +134,11 @@ remaining US game day, in date order:
 - Each day's header gives the US date and the add deadline in Melbourne time
   (that day's first tip-off).
 - The last columns are the lineup projection and the final score.
-- Below the table, list the steps for the chosen plan, one per move, in the
-  same words: "Drop **X** after his game against **OPP** (tips DAY TIME
-  Melbourne), then add **Y** before DEADLINE". Use the opponent ESPN's schedule
-  shows (`@GS`, `vs NO`).
+- Below the table, list the steps for the chosen plan, two lines per move:
+  "Drop **X** after his game at **OPP** ends (DAY, tip-off DAY TIME Melbourne)."
+  and "Add **Y** before DEADLINE Melbourne, that day's first NBA tip-off." The
+  added player's own tip-off is left out. Use the opponent ESPN's schedule
+  shows (`@GS`, `vs NO`). The matchup skill sets the plan's headings.
 
 | Plan | Fri 20 · adds by Sat 11:00 AM | Sat 21 · by Sun 5:00 AM | Sun 22 · by Mon 7:30 AM | Lineup | Final |
 |---|---|---|---|---:|---|
