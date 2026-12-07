@@ -161,7 +161,8 @@ def main():
            "- **Team he left:** his role there, and who has taken his minutes since (games without him against "
            "games with him, from ESPN's box scores). **Team he joined:** long absences at his positions "
            f"(ESPN expects them out more than {args.min_days} days), the depth there, and whose minutes he takes.",
-           "- **Rate** is the weighted, outlier-adjusted rate (`council/gamelog.py`). L7 / L15 / L30 are FP/g "
+           "- **Rate** is the v2 rate (`council/gamelog.py`: decay over this season's games, last season as 3 "
+           "games, games cut short left out, league exit trim). L7 / L15 / L30 are FP/g "
            "over the last 7, 15 and 30 days, games in brackets.", ""]
     dump = []
     if not moved:

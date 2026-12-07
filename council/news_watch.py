@@ -20,7 +20,7 @@ news ESPN's fantasy app shows for each player (RotoWire's notes) and flags:
            night of an earlier back-to-back while playing the other.
   gap      ESPN lists him out with no return date, or with no news for days.
 
-Role rate: FP per minute this season (outlier games left out, as in
+Role rate: FP per minute this season (games cut short left out, as in
 council/gamelog.py) times his minutes in the new role (his starts, his bench
 games, or his last 3 games). It is shown beside the rate, never in place of
 it: council/matchup.py only uses it once the news watch research confirms the
@@ -173,9 +173,8 @@ def overrides(today, path=OVERRIDES):
 
 
 def fp_per_min(r, log):
-    """FP per minute this season with the outlier games left out (council/gamelog.py)."""
-    from gamelog import outliers
-    drops = r.get("drops") if r.get("log") else outliers(log)
+    """FP per minute this season with the games cut short left out (council/gamelog.py, council/exits.py)."""
+    drops = r.get("drops")
     kept = [g for g in log if g[3] not in (drops or {})]
     if kept and sum(g[1] for g in kept):
         return sum(g[2] for g in kept) / sum(g[1] for g in kept)
@@ -273,10 +272,9 @@ def check(r, items, inj, log, starts, team_days, today, args):
     if role:
         flags.append(("role", f"news {role}"))
 
-    # minutes: last 3 games against the season, outlier games left out
+    # minutes: last 3 games against the season, games cut short left out
     if len(log) >= 5:
-        from gamelog import outliers
-        drops = r.get("drops") if r.get("log") else outliers(log)
+        drops = r.get("drops")
         kept = [g for g in log if g[3] not in (drops or {})]
         if len(kept) >= 5:
             m3, ms = sum(g[1] for g in kept[-3:]) / 3, sum(g[1] for g in kept) / len(kept)
@@ -404,8 +402,8 @@ def main():
            f"out of the starting lineup; *minutes*: last 3 games {args.min_change:g}+ min off the season, or a "
            f"minutes limit; *rest*: a back-to-back in the next {args.ahead} days with a rest signal; *gap*: out with "
            f"no date, or no news in {args.stale} days.",
-           "- **Rate** is the weighted, outlier-adjusted rate (`council/gamelog.py`). **Role rate** is FP per minute "
-           "this season (outliers out) times his minutes in the new role. The plans use it only once the research "
+           "- **Rate** is the v2 rate (`council/gamelog.py`). **Role rate** is FP per minute "
+           "this season (games cut short left out) times his minutes in the new role. The plans use it only once the research "
            "confirms the role and records it in `council/news_overrides.csv`.", ""]
     link = lambda u: f"[link]({u})" if u.startswith("http") else (u or "—")
     if live_ov or old_ov:
@@ -441,7 +439,7 @@ def main():
                        f'{r.get("wrate") or 0:.1f}{" †" if r.get("small") else ""} | '
                        f'{"—" if rrate is None else f"{rrate:.1f}"} | {status(r)} |')
     out.append("")
-    out.append("† Small sample: the rate rests on 2 games or fewer this season (after any dropped outlier).")
+    out.append("† Small sample: the rate rests on 2 games or fewer this season (after any game cut short is left out).")
     out.append("")
 
     dump = []

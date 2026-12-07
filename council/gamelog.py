@@ -1,41 +1,52 @@
 #!/usr/bin/env python3
-"""Game logs from ESPN box scores, the two outlier rules, and the weighted rate.
+"""Game logs from ESPN box scores, games cut short, and the rate (v2).
 
-Stdlib only and read-only. Every completed game this season is read once
-from ESPN's box scores (cached in council/.cache/box by injury_watch.box) and
+Stdlib only and read-only. Every completed game this season is read from
+ESPN's box scores (cached in council/.cache/box by injury_watch.box) and
 league-scored, which gives each player a game log: date, minutes, FP.
 
-The log is checked against ESPN's own splits: a player's season must hold
-the same number of games as ESPN's, or he keeps ESPN's splits and no
-outliers. For L7, L15 and L30 the box scores decide which games fall in the
-window: ESPN keeps an injured player's last game in his L7 and L15 after he
-stops playing, so where ESPN's game count differs, the log's window replaces
-ESPN's. Windows are the N
-days ending on the last day with a completed game, inclusive, as ESPN counts
-them, or ending today once ESPN has rolled its day over (window_end picks the
-end date whose game counts agree with ESPN's). ESPN's totals stay the source of truth (its later stat corrections can
-move a cached box score by a point or two): an adjusted average is ESPN's
-window total minus the dropped games' logged FP, over the games left. A
-player whose game counts do not match keeps ESPN's splits, with no outliers.
+**Stat corrections.** ESPN corrects box scores after the final. Boxes from the
+last 3 days are re-read on every run, and a player whose log no longer adds up
+to ESPN's season total (1+ FP off) has all his boxes re-read. Any mismatch
+left over is reported in the notes.
 
-Outlier rules, on the season's games (at most one game each):
-  - Bad game: with 3+ games, the worst FP game is dropped when it is 12+ FP
-    below the second worst. A single bad night (foul trouble, an off night)
-    should not drag the average. Good games are never dropped.
-  - Short game: with 2+ games, the game with the fewest minutes is dropped
-    when it is more than 10 minutes below the second fewest. It catches early
-    injury exits and ejections.
-Each window (season, L30, L15, L7) is then averaged again without the dropped
-games: the *adjusted* averages. Both are shown; the rate uses the adjusted.
+The log is checked against ESPN's own splits: a player's season must hold the
+same number of games as ESPN's. For L7, L15 and L30 the box scores decide
+which games fall in the window: ESPN keeps an injured player's last game in
+his L7 and L15 after he stops playing, so where ESPN's game count differs, the
+log's window replaces ESPN's. Windows are the N days ending on the last day
+with a completed game, inclusive, as ESPN counts them, or ending today once
+ESPN has rolled its day over (window_end picks the end date whose game counts
+agree with ESPN's).
 
-Small sample: a rate whose season part rests on 2 games or fewer (after any
-dropped outlier) is flagged, and every report says so beside it.
+**Games cut short** (`council/exits.py`) are left out of the player's own rate:
+under 60% of his usual minutes, with an ejection, 5+ fouls, or leaving the floor
+for good before the 4th quarter outside a blowout. Each window (season, L30,
+L15, L7) is also averaged without them: the *adjusted* averages, shown as
+**A → B**. An adjusted average is ESPN's window total minus the dropped games'
+logged FP, over the games left.
 
-Weighted rate per game (the projection every report uses):
-    last season x1 (ESPN's projection if there is no last season)
-    this season x2, last 30 days x3, last 15 days x4, last 7 days x5
-using the adjusted averages, and skipping any part with no games. A player
-with no game this season is rated on last season, else the projection.
+**The rate (v2)**, the projection every report uses, validated by
+`council/rate_audit.py` (docs/analysis/20261207-rate-v2-validation.md):
+
+    rate = (sum of w_i x FP_i + 3 x base) / (sum of w_i + 3) x league exit trim
+
+  - FP_i: each game this season, games cut short left out;
+  - w_i = 0.5 ^ (games back / 8): a game's weight halves every 8 games;
+  - base: last season's FP/g, else ESPN's projection (no base: k = 0);
+  - league exit trim: all games' mean FP over the kept games' mean, league-wide
+    (about 0.98). No one is charged for his own exit; everyone pays the
+    league's average cost of exits.
+
+A player with no game this season is rated on last season, else the
+projection (no trim: those averages already include their exits).
+
+Small sample: a rate resting on 2 games or fewer this season (after any game
+cut short is left out) is flagged, and every report says so beside it.
+
+v1 (last season x1, season x2, L30 x3, L15 x4, L7 x5 over nested windows, with
+a bad-game and a short-game rule) is kept as `wrate_v1` for the rate audit, and
+its `outliers` rule for the opponent factor's baseline.
 
 Usage (a player's log, averages and rate):
   python council/gamelog.py "Rui Hachimura"
@@ -49,23 +60,33 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from slump_watch import ET, FANTASY, get  # noqa: E402
 
-BAD_GAME_FP = 12     # worst game this far below the second worst is dropped
-SHORT_GAME_MIN = 10  # fewest minutes more than this below the second fewest is dropped
-SMALL_SAMPLE = 2   # a rate whose season part rests on this many games or fewer is flagged
-WEIGHTS = {"base": 1, "current": 2, "l30": 3, "l15": 4, "l7": 5}
+HALF_LIFE = 8        # games: a game's weight halves this many games back
+PRIOR_GAMES = 3      # last season (or ESPN's projection) counts as this many games
+REFRESH_DAYS = 3     # boxes from the last 3 days are re-read every run (ESPN's stat corrections)
+TOTAL_TOLERANCE = 1.0  # FP: a log this far off ESPN's season total has its boxes re-read
+SMALL_SAMPLE = 2     # a rate resting on this many games or fewer is flagged
+TRIM = [1.0]         # the league exit trim of the last attach()
+TOTALS_OFF = []      # players whose box scores still differ from ESPN's season total after re-reading
+BAD_GAME_FP = 12     # v1 only: worst game this far below the second worst is dropped
+SHORT_GAME_MIN = 10  # v1 only: fewest minutes more than this below the second fewest is dropped
+WEIGHTS = {"base": 1, "current": 2, "l30": 3, "l15": 4, "l7": 5}  # v1 only
 DAYS = {"l7": 7, "l15": 15, "l30": 30}
 FIXED = []  # windows where ESPN's split disagreed with the box scores and the log replaced it
 
 
-def season_logs(now=None):
-    """({player id: [(ET date, minutes, FP, game id)]}, last completed ET date) from final box scores."""
+def season_logs(now=None, refresh=None):
+    """({player id: [(ET date, minutes, FP, game id)]}, last completed ET date) from final box scores.
+
+    Boxes from the last REFRESH_DAYS days, and any game id in `refresh`, are re-read from ESPN."""
     from injury_watch import box  # imported here: injury_watch imports this module
     now = now or dt.datetime.now(dt.timezone.utc)
     stamp = now.timestamp() * 1000
     games = {g["id"]: g["date"] for t in get(f"{FANTASY}?view=proTeamSchedules_wl")["settings"]["proTeams"]
              for gs in t.get("proGamesByScoringPeriod", {}).values() for g in gs if g["date"] < stamp}
+    recent = stamp - REFRESH_DAYS * 86400000
+    again = {gid for gid, d in games.items() if d >= recent} | set(refresh or ())
     with ThreadPoolExecutor(8) as ex:
-        boxes = dict(zip(games, ex.map(box, games)))
+        boxes = dict(zip(games, ex.map(lambda gid: box(gid, refresh=gid in again), games)))
     logs, last = {}, None
     for gid, b in boxes.items():
         if not b.get("final"):
@@ -81,7 +102,7 @@ def season_logs(now=None):
 
 
 def outliers(log):
-    """The games the two rules drop, as {game id: reason}."""
+    """v1's two rules (bad game, short game), as {game id: reason}: the opponent factor and the rate audit's v1."""
     out = {}
     if len(log) >= 2:
         by_min = sorted(log, key=lambda g: g[1])
@@ -130,8 +151,28 @@ def window_end(rows, logs, last, now=None):
     return max((last, today), key=agree)
 
 
+def rate(log, base, drops=(), trim=1.0):
+    """v2: games cut short left out, each game's weight halving every HALF_LIFE games, base worth PRIOR_GAMES games."""
+    kept = [g for g in log if g[3] not in drops]
+    if not log:
+        return base or 0.0
+    k = PRIOR_GAMES if base is not None else 0
+    ws = [0.5 ** ((len(kept) - 1 - i) / HALF_LIFE) for i in range(len(kept))]
+    den = sum(ws) + k
+    if not den:
+        return 0.0
+    return (sum(w * g[2] for w, g in zip(ws, kept)) + k * (base or 0)) / den * trim
+
+
+def league_trim(logs, drops):
+    """All games' mean FP over the mean of the games kept, league-wide. drops: {(player id, ET date)}."""
+    allg = [g[2] for log in logs.values() for g in log]
+    kept = [g[2] for pid, log in logs.items() for g in log if (pid, g[0]) not in drops]
+    return (sum(allg) / len(allg)) / (sum(kept) / len(kept)) if allg and kept and sum(kept) else 1.0
+
+
 def weighted_rate(r, use_adjusted=True):
-    """The weighted rate for one pool row (after attach)."""
+    """v1's weighted rate for one pool row (after attach), kept as wrate_v1 for the rate audit."""
     base = (r.get("last") or r.get("projected") or {}).get("fpg")
     if not r.get("current"):
         return base or 0.0
@@ -144,16 +185,35 @@ def weighted_rate(r, use_adjusted=True):
     return sum(w * x for w, x in parts) / sum(w for w, _ in parts)
 
 
+def _season_total_off(r, log):
+    cur = r.get("current")
+    if not cur or len(log) != cur["gp"]:
+        return None
+    off = sum(g[2] for g in log) - cur["fpg"] * cur["gp"]
+    return off if abs(off) >= TOTAL_TOLERANCE else None
+
+
 def attach(rows, now=None):
-    """Add 'log', 'drops', 'adj' and 'wrate' to each row (an iterable of pool rows). Returns mismatch notes."""
+    """Add 'log', 'drops', 'adj', 'wrate', 'wrate_v1' and 'small' to each pool row. Returns mismatch notes."""
+    import exits
     rows = list(rows)
     logs, last = season_logs(now)
+    from injury_watch import CACHE as BOX_CACHE
+    day_ago = (now or dt.datetime.now(dt.timezone.utc)).timestamp() - 86400
+    stale = {g[3] for r in rows if _season_total_off(r, logs.get(r["id"], [])) for g in logs.get(r["id"], [])
+             if not (BOX_CACHE / f"{g[3]}.json").exists() or (BOX_CACHE / f"{g[3]}.json").stat().st_mtime < day_ago}
+    if stale:  # a stat correction older than REFRESH_DAYS: re-read that player's boxes (once a day)
+        logs, last = season_logs(now, refresh=stale)
     last = window_end(rows, logs, last, now)
+    found = exits.find(logs, {r["id"]: r for r in rows})
+    TRIM[0] = league_trim(logs, set(found))
     notes = []
     FIXED.clear()
+    TOTALS_OFF.clear()
     for r in rows:
         r["adj"], r["drops"], r["log"] = {}, {}, None
         log = logs.get(r["id"], [])
+        base = (r.get("last") or r.get("projected") or {}).get("fpg")
         if r.get("current") and last:
             w = windows(log, last)
             ok = len(w["current"]) == r["current"]["gp"]
@@ -161,24 +221,49 @@ def attach(rows, now=None):
                 notes.append(f'{r["player"]}: {len(w["current"])} games in the box scores, '
                              f'{r["current"]["gp"]} in ESPN\'s season split')
             else:
+                off = _season_total_off(r, log)
+                if off:
+                    TOTALS_OFF.append((r["player"], off))
                 for k in DAYS:  # ESPN keeps a stale last game in a window the player has not played in
                     espn = r.get(k)
                     if len(w[k]) != (espn["gp"] if espn else 0):
                         r[k] = _avg(w[k])
                         FIXED.append(f'{r["player"]} {k}')
+            v1_drops = outliers(log) if ok else {}
+            r["drops"] = {g[3]: found[(r["id"], g[0])]["why"] for g in log if (r["id"], g[0]) in found}
             if ok:
                 r["log"] = log
-                r["drops"] = outliers(log)
+            for drops, key in ((v1_drops, "adj_v1"), (r["drops"] if ok else {}, "adj")):
+                r[key] = {}
                 for k, games in w.items():
-                    out = [g for g in games if g[3] in r["drops"]]
+                    out = [g for g in games if g[3] in drops]
                     if out:
                         espn, left = r[k], len(games) - len(out)
-                        r["adj"][k] = ({"gp": left, "fpg": (espn["fpg"] * espn["gp"] - sum(g[2] for g in out)) / left}
-                                       if left else None)
-        r["wrate"] = weighted_rate(r)
-        season = r["adj"]["current"] if "current" in r["adj"] else r.get("current")
-        r["small"] = bool(r.get("current")) and (season or {}).get("gp", 0) <= SMALL_SAMPLE
+                        r[key][k] = ({"gp": left, "fpg": (espn["fpg"] * espn["gp"] - sum(g[2] for g in out)) / left}
+                                     if left else None)
+        r["wrate_v1"] = weighted_rate({**r, "adj": r.get("adj_v1") or {}})
+        r["wrate"] = rate(log, base, r["drops"], TRIM[0]) if log else (
+            r["wrate_v1"] if r.get("current") else (base or 0.0))
+        kept = len(log) - len(r["drops"]) if log else (r.get("current") or {}).get("gp", 0)
+        r["small"] = bool(r.get("current")) and kept <= SMALL_SAMPLE
     return notes
+
+
+def rate_text():
+    """One sentence for report headers: how the rate is built, with today's trim."""
+    return (f"this season's games, each weighted half as much every {HALF_LIFE} games back, plus last season (or "
+            f"ESPN's projection) counted as {PRIOR_GAMES} games, × the league exit trim ({TRIM[0]:.3f}). Games cut "
+            "short are left out (`council/exits.py`: under 60% of his usual minutes with an ejection, 5+ fouls, or "
+            "leaving for good before the 4th outside a blowout)")
+
+
+def totals_note():
+    """Header bullet on box scores that still differ from ESPN's season totals, or ''."""
+    if not TOTALS_OFF:
+        return ""
+    worst = max(abs(x) for _, x in TOTALS_OFF)
+    return (f"- **Box scores against ESPN:** {len(TOTALS_OFF)} players' box scores, re-read, still differ from ESPN's "
+            f"season totals by up to {worst:.0f} FP over the season; the rate uses the box scores.")
 
 
 def adj_cell(r, k):
@@ -203,21 +288,24 @@ def drops_note(r):
 def main():
     from injury_watch import player_pool
     from form import find
+    import gamelog  # the module injury_watch filled (this file runs as __main__)
+    TRIM[0] = None
     if len(sys.argv) < 2:
         sys.exit(__doc__.split("Usage")[1])
     pool, _ = player_pool()
+    TRIM[0] = gamelog.TRIM[0]
     for name in sys.argv[1:]:
         for r in find(pool, name):
             print(f'## {r["player"]}')
             for d, m, fp, _ in r.get("log") or []:
                 print(f'- {d:%a %d %b}: {fp:.1f} FP in {m} min' + (" (dropped)" if _ in r["drops"] else ""))
-            print("- Dropped: " + (drops_note(r) or "none"))
+            print("- Cut short, left out: " + (drops_note(r) or "none"))
             for k, lab in (("current", "Season"), ("l30", "L30"), ("l15", "L15"), ("l7", "L7")):
                 print(f"- {lab}: {adj_cell(r, k)}")
             base = (r.get("last") or r.get("projected") or {}).get("fpg")
             print(f'- Base (last season, else projection): {base:.1f}' if base is not None else "- Base: none")
-            print(f'- Weighted rate: {r["wrate"]:.1f} (all games: {weighted_rate(r, False):.1f})'
-                  + (" — small sample: the season part rests on 2 games or fewer" if r.get("small") else ""))
+            print(f'- Rate (v2): {r["wrate"]:.1f}, league exit trim x{TRIM[0]:.3f} (v1 was {r["wrate_v1"]:.1f})'
+                  + (" — small sample: it rests on 2 games or fewer" if r.get("small") else ""))
 
 
 if __name__ == "__main__":

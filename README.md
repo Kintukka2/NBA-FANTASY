@@ -68,7 +68,9 @@ council/      members.json          personas, skills, sources, vote weights
               matchup.py            this week (or --next week) day by day; best streams for our slot
               rookies.py            rookies' actual output against projection; estimate for one
               form.py               any player's L7 / L15 / L30 FP/g beside season and projection, and the rate
-              gamelog.py            game logs from box scores, outlier games, the weighted rate
+              gamelog.py            game logs from box scores, games cut short, the rate (v2)
+              exits.py              games cut short: ejections, foul trouble, early exits (play-by-play)
+              rate_audit.py         replays the season to test rate formulas against real results
               opponents.py          FP each team gives up by position, against opponents' own averages;
                                     --audit replays the season to test it against real results
               news_watch.py         ESPN player news against injury labels and box scores: injury,

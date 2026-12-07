@@ -14,15 +14,15 @@ team's projected total, the open slots each day, and the value of any roster
 change. A streamer is worth the change in our optimised total, not his
 average: a game on a day our slots are full adds nothing.
 
-Rate per game (council/gamelog.py): a weighted average of last season x1
-(ESPN's projection when there is no last season), this season x2, the last
-30 days x3, the last 15 days x4 and the last 7 days x5, each without its
-outlier games (a bad game 12+ FP under the next worst, a short game 10+
-minutes under the next fewest). Parts with no games are skipped; a player
-with no game yet is rated on last season, else the projection.
+Rate per game (council/gamelog.py, v2): this season's games, each weighted
+half as much every 8 games back, plus last season (ESPN's projection when there
+is no last season) counted as 3 games, times the league exit trim. Games cut
+short (council/exits.py: an ejection, 5+ fouls, or leaving for good before the
+4th outside a blowout, under 60% of usual minutes) are left out. A player with
+no game yet is rated on last season, else the projection.
 A player listed OUT is left out until ESPN's estimated return date.
-Each player table shows FP/g over the last 7, 15 and 30 days, with any
-outlier-adjusted value after an arrow.
+Each player table shows FP/g over the last 7, 15 and 30 days, with the value
+after an arrow when a game cut short is left out.
 
 Matchups are taken as weeks running Monday to Sunday (US time), because
 ESPN publishes no matchup calendar. --end overrides the last day, for
@@ -53,7 +53,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from injuries import injuries as injury_feed  # noqa: E402
-from gamelog import FIXED  # noqa: E402
+from gamelog import FIXED, rate_text, totals_note  # noqa: E402
 from injury_watch import LOG_NOTES, box, player_pool  # noqa: E402
 from news_watch import overrides as news_overrides, role_rate  # noqa: E402
 from opponents import audit as opponent_audit, audit_line, compute as opponent_compute, game_factor, load_games, pct  # noqa: E402
@@ -70,7 +70,7 @@ def rate(r):
         return r["rate"]
     if r.get("role_rate") is not None:  # council/news_overrides.csv: a role the news watch confirmed
         return r["role_rate"]
-    if r.get("wrate") is not None:  # council/gamelog.py: weighted, outlier-adjusted
+    if r.get("wrate") is not None:  # council/gamelog.py: the v2 rate
         return r["wrate"]
     cur, other = r["current"], (r["last"] or r["projected"] or {}).get("fpg")
     if cur and cur["gp"] >= 3:
@@ -390,9 +390,7 @@ def main():
               if args.swap and limit is not None else "")
            + " Free agents arrive at once; waiver players take 24 hours.",
            f"- **Method:** an exact optimiser fills the 10 starting slots each day. **Rate** per game "
-           "(`council/gamelog.py`): last season ×1 (or ESPN's projection), this season ×2, last 30 days ×3, "
-           "last 15 ×4, last 7 ×5, each without its outlier games (a bad game 12+ FP under the next worst, "
-           "a short game 10+ minutes under the next fewest). "
+           f"(`council/gamelog.py`, v2): {rate_text()}. "
            + ("**What-if (`--opp`):** each game is worth the rate × the **opponent factor** at the player's "
               "positions (`council/opponents.py`), which its audit has not certified. "
               if args.opp else "Each game is valued at the plain rate. The **opponent factor** beside each game "
@@ -405,10 +403,10 @@ def main():
            f"- **Checks:** {'**games were live** (--allow-live)' if live else 'no NBA game was in progress'}. "
            f"All {len(pool)} pool players' current, L7, L15, L30, projected and 2026 averages re-score with "
            "`scripts/league_scoring.py` (0 mismatches).",
-           windows_note(ours + theirs + fa) + " The rate uses the outlier-adjusted values.",
+           windows_note(ours + theirs + fa),
            f"- {audit_line(opp_audit)}",
-           "- **† Small sample:** the player's rate rests on 2 games or fewer this season (after any dropped "
-           "outlier), so it can swing far from his true level.",
+           "- **† Small sample:** the player's rate rests on 2 games or fewer this season (after any game cut "
+           "short is left out), so it can swing far from his true level.",
            *([f"- **News overrides** (`council/news_overrides.csv`, confirmed by the news watch research), applied "
               "in place of ESPN's label and the rate: " + "; ".join(
                   f'{by_name[n]["player"]}: {news_note(by_name[n])}' for n in news if n in by_name)
@@ -416,7 +414,8 @@ def main():
               + (f" Not in the player pool, so ignored: {', '.join(unknown)}." if unknown else "")]
              if news else []),
            *([f"- **Game logs:** {len(LOG_NOTES)} pool players' box-score logs do not match ESPN's season "
-              "splits; they keep ESPN's averages and no outliers."] if LOG_NOTES else []),
+              "splits; their windows keep ESPN's averages, with no game left out."] if LOG_NOTES else []),
+           *([totals_note()] if totals_note() else []),
            *([f"- **Stale ESPN windows:** {len(FIXED)} L7/L15/L30 windows (injured players who have not played "
               "in them) are taken from the box scores instead of ESPN's split."] if FIXED else []),
            f"- Times are ET and {args.tz.split('/')[-1].replace('_', ' ')}."]
