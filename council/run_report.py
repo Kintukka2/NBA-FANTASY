@@ -598,11 +598,27 @@ def parse_injury(md):
     for t, b in sections(md):
         if t == "Shortlist":
             for line in b.split("\n"):
-                m = re.match(r"^\s*(?:- |\| )\*\*([^*]+)\*\*", line)
+                m = re.match(r"^\s*(?:- |\| |\d+\. )\*\*([^*]+)\*\*", line)
                 if m and m.group(1).strip() not in names:
                     names.append(m.group(1).strip())
     m = re.search(r"\*\*Injuries:\*\* (\d+) players", md)
-    return {"shortlist": names, "injuries": int(m.group(1)) if m else None}
+    return {"shortlist": names, "injuries": int(m.group(1)) if m else None, "loose": loose_injured(md)}
+
+
+def loose_injured(md):
+    """'Injured and on no roster, by rate': [{player, rate, team, est, days, back, league}], highest rate first."""
+    for t, b in sections(md):
+        if t.startswith("Injured and on no roster"):
+            out = []
+            for c in table_rows(b):
+                if len(c) < 7:
+                    continue
+                name, rate = untag(plain(c[0]))
+                days = int(c[5]) if re.fullmatch(r"-?\d+", c[5]) else None
+                out.append({"player": name, "rate": rate, "team": c[1], "est": c[4], "days": days,
+                            "back": "back" in c[6].lower(), "league": plain(c[-3]) if len(c) >= 14 else ""})
+            return out
+    return []
 
 
 def parse_trade(md):
@@ -1141,7 +1157,7 @@ CSS += """
 /* Header: the run's name on the left, the four watches as expanding cards on the right. */
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 18px 28px; align-items: stretch; }
 .hero h1 { margin-top: 2px; }
-.skills { display: flex; gap: 6px; min-height: 224px; padding: 6px; border-radius: 10px; background: var(--sunken); border: 1px solid var(--line); }
+.skills { display: flex; gap: 6px; min-height: 252px; padding: 6px; border-radius: 10px; background: var(--sunken); border: 1px solid var(--line); }
 .sk { flex: 1 1 0; min-width: 46px; position: relative; overflow: hidden; cursor: pointer; border-radius: 7px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); transition: flex-grow .5s ease, border-color .2s; }
 .sk:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .sk-tab { position: absolute; left: 50%; top: 50%; width: 16em; text-align: center; transform: translate(-50%, -50%) rotate(-90deg); transition: transform .5s, opacity .25s; font: 600 12px/1.2 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
@@ -1151,6 +1167,7 @@ CSS += """
 .sk-body .big { font: 700 28px/1 var(--font-display); font-variant-numeric: tabular-nums; }
 .sk-body .big small { font: 500 13px/1.3 var(--font-body); color: var(--muted); margin-left: 6px; }
 .sk-body ul { margin: 0; padding-left: 16px; font-size: 13px; line-height: 1.4; display: grid; gap: 3px; }
+.sk-body .sub { margin: 0; font-size: 12px; font-weight: 600; color: var(--muted); }
 .sk-body .go { font-size: 13px; font-weight: 600; }
 .sk-body .when3 { font-size: 12px; color: var(--muted); }
 .sk:hover, .sk:focus-within, .skills:not(:hover):not(:focus-within) .sk.lead { flex-grow: 4.2; border-color: var(--accent); }
@@ -1326,7 +1343,7 @@ def skill_card(snap, rates, statuses=None):
         rep = present.get(kind)
         if not rep or kind not in snap:
             continue
-        d = snap[kind]
+        d, sub = snap[kind], ""
         st = lambda n: f' · {statuses[n]}' if INJURED.search((statuses or {}).get(n, "")) else ""
         rt = lambda n, own="": who(n, rates.get(n) or own)
         if kind == "news-watch":
@@ -1336,8 +1353,13 @@ def skill_card(snap, rates, statuses=None):
             items = [f'{rt(f["player"], f.get("rate", ""))}: {f["flags"]}{st(f["player"])}' for f in ours[:3]]
         elif kind == "injury-watch":
             count, unit = d.get("injuries") or 0, "injured players across the league"
-            items = ([f"Shortlist: {rt(n)}{st(n)}" for n in d.get("shortlist", [])[:3]]
-                     or ["No pickup shortlisted this run."])
+            back = [r for r in d.get("loose", []) if r["back"]][:3]
+            short = d.get("shortlist", [])
+            sub = "Best due back soon, on no roster" if back else ""
+            items = [f'{who(r["player"], r["rate"])} ({r["team"]}{", waivers" if r["league"] == "Waivers" else ""}): '
+                     f'ESPN est. {r["est"]}' for r in back]
+            items += ([f'Shortlist: {", ".join(rt(n) + st(n) for n in short[:2])}'] if short
+                      else [] if back else ["No pickup shortlisted this run."])
         elif kind == "slump-watch":
             fl = d.get("flagged", [])
             count, unit = len(fl), "rostered players 10+ FP/g under projection"
@@ -1350,6 +1372,7 @@ def skill_card(snap, rates, statuses=None):
         cards.append(f'<div class="sk{" lead" if not cards else ""}" tabindex="0" aria-label="{esc(label)}: {count} {esc(unit)}">'
                      f'<span class="sk-tab" aria-hidden="true">{esc(label)}<b>{count}</b></span>'
                      f'<div class="sk-body"><h3>{esc(label)}</h3><div class="big">{count:,}<small>{esc(unit)}</small></div>'
+                     + (f'<p class="sub">{esc(sub)}</p>' if sub else "")
                      + (f'<ul>{"".join(f"<li>{esc(t)}</li>" for t in items)}</ul>' if items else "")
                      + f'<a class="go" href="#rep-{esc(kind)}">Read the report ↓</a>'
                      + (f'<span class="when3">Run {esc(gen)} Melbourne</span>' if gen else "") + "</div></div>")

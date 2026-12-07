@@ -29,6 +29,7 @@ Options. Pass any the user gives, e.g. `/injury-watch --soon 21`:
 | `--games` | 10 | how many recent team games to read |
 | `--pickup-fp` | 20 | FP/g a pickup must be scoring in the games without the absentee |
 | `--value` | 25 | FP/g that makes a returning player worth listing |
+| `--watch-rate` | 15 | rate an injured free agent or waiver player needs to appear in *Injured and on no roster, by rate* |
 | `--absent NAME ...` | — | with `--min-days` above 0, count these injured players whatever ESPN estimates |
 
 By default every injury counts, short ones included, so a with/without split
@@ -49,6 +50,7 @@ What the script reports:
 |---|---|
 | **Pickups for us** | Free agents and waiver players getting 18+ minutes and `--pickup-fp`+ FP/g since an absence opened their role, set against our five lowest current FP/g. |
 | **Injured and available, back soon** | Injured free agents and waiver players ESPN expects back within `--soon` days, with our IR slot's status. |
+| **Injured and on no roster, by rate** | Every injured free agent and waiver player rated `--watch-rate`+, highest plan rate first (the rate beside each name), with status, ESPN est., days, a **back** mark for an ESPN est. within `--soon` days, form windows, projection and league status: the players to watch and stash. The run page's Injury watch card previews the best of those marked **back**. |
 | **Yet to play this season** | Injured players with no game yet this season (free agents, waivers and rostered), worth `--value`+ FP/g on ESPN's projection or last season, by expected return. They have no L7, L15 or L30, so the report says so and values them on 2026 and the projection. |
 | **Who takes the minutes** | Per team, each teammate's minutes, starts and FP in games without the absentees, against games with them (or against ESPN's projection when they have been out all season). *Also out* names short-term absences in those same games, which inflate the gain. |
 | **Every injury** | All players in ESPN's feed, with ESPN's estimate. |
@@ -90,6 +92,11 @@ two bullets.
 5. **Every player in Injured and available, back soon.**
    - Find their reported timeline, any minutes restriction on return, and
      their role once back.
+6. **Injured and on no roster, by rate:** every player rated within 5 of
+   our five-lowest floor (the section's intro gives it) or above, and every
+   player marked **back** among the top ten. Give the reported timeline
+   beside ESPN's estimate; one bullet each, pointing to an earlier bullet in
+   the report instead of repeating it.
 
 Rules for the bullets:
 

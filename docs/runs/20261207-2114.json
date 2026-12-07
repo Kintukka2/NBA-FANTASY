@@ -1377,8 +1377,394 @@
   "headline": "2 rostered players are 10+"
  },
  "injury-watch": {
-  "shortlist": [],
-  "injuries": 91
+  "shortlist": [
+   "Jakob Poeltl",
+   "Norman Powell",
+   "Derik Queen",
+   "Isaiah Joe",
+   "Daniel Gafford"
+  ],
+  "injuries": 91,
+  "loose": [
+   {
+    "player": "Jimmy Butler III",
+    "rate": "41.6",
+    "team": "GS",
+    "est": "02 Jan",
+    "days": 26,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Lauri Markkanen",
+    "rate": "39.4",
+    "team": "UTAH",
+    "est": "04 Jan",
+    "days": 28,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Chet Holmgren",
+    "rate": "39.4",
+    "team": "OKC",
+    "est": "02 Jan",
+    "days": 26,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Caleb Wilson",
+    "rate": "34.3",
+    "team": "CHI",
+    "est": "13 Dec",
+    "days": 6,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "OG Anunoby",
+    "rate": "34.0",
+    "team": "NY",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Waivers"
+   },
+   {
+    "player": "Kon Knueppel",
+    "rate": "33.5 \u2020",
+    "team": "CHA",
+    "est": "12 Dec",
+    "days": 5,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jaren Jackson Jr.",
+    "rate": "33.3",
+    "team": "UTAH",
+    "est": "14 Dec",
+    "days": 7,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Kristaps Porzingis",
+    "rate": "32.3",
+    "team": "GS",
+    "est": "02 Jan",
+    "days": 26,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Mark Williams",
+    "rate": "31.9",
+    "team": "PHX",
+    "est": "03 Feb",
+    "days": 58,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Shaedon Sharpe",
+    "rate": "31.2",
+    "team": "POR",
+    "est": "02 Mar",
+    "days": 85,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jalen Williams",
+    "rate": "31.0",
+    "team": "OKC",
+    "est": "02 Mar",
+    "days": 85,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Zach LaVine",
+    "rate": "30.5",
+    "team": "SAC",
+    "est": "16 Dec",
+    "days": 9,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jrue Holiday",
+    "rate": "30.5",
+    "team": "POR",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Norman Powell",
+    "rate": "30.4",
+    "team": "CHI",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "CJ McCollum",
+    "rate": "30.4",
+    "team": "ATL",
+    "est": "19 Dec",
+    "days": 12,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Donte DiVincenzo",
+    "rate": "29.4",
+    "team": "MIN",
+    "est": "03 Jan",
+    "days": 27,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Myles Turner",
+    "rate": "29.0",
+    "team": "MIL",
+    "est": "12 Jan",
+    "days": 36,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Tobias Harris",
+    "rate": "28.0",
+    "team": "SA",
+    "est": "08 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Justin Champagnie",
+    "rate": "27.3",
+    "team": "WSH",
+    "est": "25 Feb",
+    "days": 80,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Moses Moody",
+    "rate": "24.8",
+    "team": "GS",
+    "est": "30 Dec",
+    "days": 23,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Damian Lillard",
+    "rate": "23.8",
+    "team": "POR",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Meleek Thomas",
+    "rate": "23.6",
+    "team": "CLE",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jerami Grant",
+    "rate": "23.5",
+    "team": "MEM",
+    "est": "12 Dec",
+    "days": 5,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Cason Wallace",
+    "rate": "23.4 \u2020",
+    "team": "OKC",
+    "est": "02 Mar",
+    "days": 85,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Nolan Traore",
+    "rate": "23.2",
+    "team": "BKN",
+    "est": "27 Jan",
+    "days": 51,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Caleb Martin",
+    "rate": "22.6",
+    "team": "DAL",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Ben Simmons",
+    "rate": "22.0",
+    "team": "SAC",
+    "est": "01 Oct",
+    "days": 298,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Quenton Jackson",
+    "rate": "21.4",
+    "team": "IND",
+    "est": "26 Feb",
+    "days": 81,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Dereck Lively II",
+    "rate": "21.3",
+    "team": "DAL",
+    "est": "22 Dec",
+    "days": 15,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jordan Miller",
+    "rate": "20.4",
+    "team": "LAC",
+    "est": "02 Mar",
+    "days": 85,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Luguentz Dort",
+    "rate": "20.3",
+    "team": "ATL",
+    "est": "17 Dec",
+    "days": 10,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jamir Watkins",
+    "rate": "19.4",
+    "team": "WSH",
+    "est": "02 Apr",
+    "days": 116,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Scotty Pippen Jr.",
+    "rate": "18.7",
+    "team": "MEM",
+    "est": "12 Dec",
+    "days": 5,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Dean Wade",
+    "rate": "18.6",
+    "team": "PHI",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "GG Jackson",
+    "rate": "18.5",
+    "team": "MEM",
+    "est": "18 Jan",
+    "days": 42,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Javonte Green",
+    "rate": "18.2",
+    "team": "DET",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Moritz Wagner",
+    "rate": "17.8",
+    "team": "BKN",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Tristan Vukcevic",
+    "rate": "17.3",
+    "team": "WSH",
+    "est": "14 Dec",
+    "days": 7,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Svi Mykhailiuk",
+    "rate": "16.9",
+    "team": "UTAH",
+    "est": "10 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Ben Sheppard",
+    "rate": "15.7 \u2020",
+    "team": "IND",
+    "est": "02 Jan",
+    "days": 26,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Mouhamed Gueye",
+    "rate": "15.3",
+    "team": "ATL",
+    "est": "19 Dec",
+    "days": 12,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Julian Reese",
+    "rate": "15.2",
+    "team": "NO",
+    "est": "11 Dec",
+    "days": 4,
+    "back": true,
+    "league": "Free agent"
+   }
+  ]
  },
  "trade-watch": {
   "trades": [
