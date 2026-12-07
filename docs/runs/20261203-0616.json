@@ -228,7 +228,360 @@
   "holding": null,
   "plan_title": "Plan",
   "plan_md": "\n**Command:** `python council/matchup.py --drop \"Dominick Barlow\" --top 40`. It now applies the `sit` row for Barlow on Fri 4.\n\n**This week is lost.** We lead 537\u2013533 after Wednesday, but the projection is **857 to 1114**. They play 6 on Thu 3 and 6 on Sun 6, to our 3 and 3. **2 adds left.**\n\n**Barlow has no game left this week.** PHI ruled him out (back) for Fri 4 @ATL, its only game ([FanDuel/RotoWire, 3 Dec](https://www.fanduel.com/research/nba/player-news/injuries/dominick-barlow-out-december-4-2026-against-hawks-back)). No timetable reported; *ESPN est. 4 Dec*. Keeping him is worth **0.0**.\n\n**The question:** who goes in Barlow's slot for a game on the 5th or 6th, Melbourne time, before he is dropped for Jalen Green.\n\n- Those dates are the US Fri 4 and Sat 5 games, the NBA Cup quarterfinals.\n- These are the last games that finish before Sun 6's lock (Mon 7 7:30 AM Melbourne). A player dropped after a US Sun 6 game leaves the Green add counting against next week's 4.\n\n**Pick: Toumani Camara (POR).** He plays Thu 3 vs UTAH (Fri 4 2:00 PM Melbourne) and Sat 5 vs MEM (Sun 6 2:00 PM Melbourne). That is two games, **+54.2**, the most of any free agent (*One add, now*). The best one-game options on those days (*Best streamer each day*):\n\n| Free agent | Games | Gain | Season (GP) | L7 | L15 | L30 | Proj. | Rate |\n|---|---|---:|---:|---:|---:|---:|---:|---:|\n| **Toumani Camara** (POR) | Thu 3 vs UTAH, Sat 5 vs MEM | **+54.2** | 24.9 (21) | 30.8 (4) | 26.4 (8) | 23.0 (16) | 23.8 | 27.1 |\n| Isaiah Joe (DET) | Sat 5 vs BOS | +37 | 28.3 (11) \u2192 30.9 (10) | 44.8 (4) | 34.8 (8) | 34.8 (8) | 20.1 | 36.6 |\n| Neemias Queta (BOS) | Sat 5 @DET | +28 | 27.6 (21) | 23.8 (4) | 30.8 (8) | 29.4 (15) | 27.2 | 27.9 |\n| P.J. Washington (DAL) | Fri 4 vs SA | +28 | 27.8 (19) | 23.7 (3) | 32.6 (5) | 27.9 (13) | 26.9 | 27.9 |\n\n*Form from `python council/form.py`, 3 Dec 06:08 UTC.*\n\n**The better use of both adds** is two pre-loads for next week: Barlow \u2192 Melton and George \u2192 Bassey. They are worth 45 more next week than your plan (1,365 against 1,320 with 2 adds next week; `20261203b-matchup8.md`). Camara adds 54 to a week projected lost by 257.\n\n### Calendar\n\nThe deadline is each day's first NBA tip-off (Melbourne).\n\n| Plan | Thu 3 \u00b7 adds by Fri 4 11:30 AM | Fri 4 \u00b7 by Sat 5 11:00 AM | Sat 5 \u00b7 by Sun 6 11:30 AM | Sun 6 \u00b7 by Mon 7 7:30 AM | Lineup | Final |\n|---|---|---|---|---|---:|---|\n| **Your plan** | Drop Barlow now (ruled out for his only game, @ATL) \u2192 add Camara | \u2014 | \u2014 | Drop Camara after his game vs MEM \u2192 add Green | 374 | about 911\u20131114 |\n| Recommended (pre-load next week) | \u2014 | \u2014 | \u2014 | Drop Barlow now (ruled out for his only game, @ATL) \u2192 add Melton; drop George after his game @DET \u2192 add Bassey | 320 | about 857\u20131114 |\n\n### Steps for your plan\n\n1. **Now:** drop **Dominick Barlow** (no game until next week's Sat 12) and add **Toumani Camara** before **Fri 4 11:30 AM**, so Camara gets Thursday's game vs UTAH.\n   - Barlow: season 32.0 (5), L7 38.0 (3), L15 32.0 (5), L30 32.0 (5), no projection, rate 33.3. His L7 is 6.0 over his season because he started for Jaylen Brown.\n   - Camara: L7 30.8 (4) is 5.9 over his season. He played 37 min with six threes (26 points) on 1 Dec, against 31 min on 27 Nov, and scored 8 or fewer in four of his previous five games. That is shooting and minutes, not a new role: he has started all 21 games.\n2. Drop **Camara** after his game against **MEM** (tips Sun 6 2:00 PM Melbourne), then add **Jalen Green** before **Mon 7 7:30 AM**.\n   - Green: season 22.2 (20), L7 19.5 (4), L15 25.6 (7), L30 23.4 (16), projected 32.4, rate 22.8. Day-to-day with an illness, no timetable reported, *ESPN est. 7 Dec*. The trade isn't official yet (`20261203-trade-watch.md`).\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Scottie Barnes": "59.7",
+   "Jamal Murray": "49.3",
+   "Cade Cunningham": "46.5",
+   "Jalen Duren": "44.1 \u2020",
+   "Kel'el Ware": "42.7",
+   "Jusuf Nurkic": "41.3",
+   "Trey Murphy III": "39.9",
+   "Yaxel Lendeborg": "36.9",
+   "Coby White": "36.5",
+   "Jalen Smith": "36.0",
+   "Dominick Barlow": "33.3",
+   "Matas Buzelis": "33.3",
+   "Paul George": "29.5",
+   "Giannis Antetokounmpo": "58.8",
+   "Donovan Mitchell": "46.1",
+   "Joel Embiid": "45.1",
+   "Jarrett Allen": "37.8",
+   "RJ Barrett": "37.4",
+   "Julius Randle": "37.0",
+   "Josh Hart": "33.2",
+   "AJ Dybantsa": "32.7",
+   "Ja Morant": "32.0",
+   "Derrick White": "30.5",
+   "Ace Bailey": "30.2",
+   "Nickeil Alexander-Walker": "28.4",
+   "Jonathan Kuminga": "27.8"
+  },
+  "opponent": "Dr White Slong",
+  "week": [
+   {
+    "day": "Thu 03 Dec",
+    "mel": "Fri 04",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 111,
+    "theirs_n": 6,
+    "their_lineup": 238
+   },
+   {
+    "day": "Fri 04 Dec",
+    "mel": "Sat 05",
+    "ours_n": 0,
+    "open": 10,
+    "overfull": false,
+    "our_lineup": 0,
+    "theirs_n": 2,
+    "their_lineup": 74
+   },
+   {
+    "day": "Sat 05 Dec",
+    "mel": "Sun 06",
+    "ours_n": 2,
+    "open": 8,
+    "overfull": false,
+    "our_lineup": 76,
+    "theirs_n": 2,
+    "their_lineup": 63
+   },
+   {
+    "day": "Sun 06 Dec",
+    "mel": "Mon 07",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 133,
+    "theirs_n": 6,
+    "their_lineup": 208
+   }
+  ],
+  "locks": {
+   "Thu 03": "Fri 04 11:30AM",
+   "Fri 04": "Sat 05 11:00AM",
+   "Sat 05": "Sun 06 11:30AM",
+   "Sun 06": "Mon 07 07:30AM"
+  },
+  "tips": {
+   "BOS|Sat 05": "Sun 06 11:30AM",
+   "CHI|Thu 03": "Fri 04 12:00PM",
+   "CLE|Thu 03": "Fri 04 12:00PM",
+   "CLE|Sun 06": "Mon 07 10:00AM",
+   "DAL|Fri 04": "Sat 05 01:30PM",
+   "DEN|Sun 06": "Mon 07 01:00PM",
+   "DET|Sat 05": "Sun 06 11:30AM",
+   "HOU|Sun 06": "Mon 07 07:30AM",
+   "LAC|Sun 06": "Mon 07 11:00AM",
+   "MIL|Sun 06": "Mon 07 09:00AM",
+   "MIN|Sun 06": "Mon 07 11:00AM",
+   "NY|Sun 06": "Mon 07 10:00AM",
+   "OKC|Sun 06": "Mon 07 11:00AM",
+   "ORL|Sun 06": "Mon 07 10:00AM",
+   "PHI|Fri 04": "Sat 05 11:00AM",
+   "PHX|Sun 06": "Mon 07 07:30AM",
+   "POR|Thu 03": "Fri 04 02:00PM",
+   "POR|Sat 05": "Sun 06 02:00PM",
+   "SA|Fri 04": "Sat 05 01:30PM",
+   "UTAH|Thu 03": "Fri 04 02:00PM",
+   "UTAH|Sun 06": "Mon 07 09:00AM",
+   "WSH|Thu 03": "Fri 04 11:30AM",
+   "WSH|Sun 06": "Mon 07 10:00AM"
+  },
+  "ours": [
+   {
+    "player": "Scottie Barnes",
+    "rate": "59.7",
+    "team": "TOR",
+    "days": {},
+    "status": "day-to-day, ESPN est. 07 Dec"
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "49.3",
+    "team": "DEN",
+    "days": {
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "46.5",
+    "team": "DET",
+    "days": {
+     "Sat 05": "x\u2212"
+    },
+    "status": "out, ESPN est. 05 Dec"
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Sat 05": "o"
+    },
+    "status": "out, ESPN est. 13 Dec"
+   },
+   {
+    "player": "Kel'el Ware",
+    "rate": "42.7 \u2021",
+    "team": "MIL",
+    "days": {
+     "Sun 06": "x\u2212"
+    },
+    "status": "news: 29 min through 15 Dec, role rate 42.7 \u2021 (rate 41.7)"
+   },
+   {
+    "player": "Jusuf Nurkic",
+    "rate": "41.3",
+    "team": "UTAH",
+    "days": {
+     "Thu 03": "x",
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "39.9",
+    "team": "NO",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "36.9",
+    "team": "GS",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Coby White",
+    "rate": "36.5",
+    "team": "CHA",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "36.0",
+    "team": "CHI",
+    "days": {
+     "Thu 03": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dominick Barlow",
+    "rate": "33.3",
+    "team": "PHI",
+    "days": {
+     "Fri 04": "o"
+    },
+    "status": "day-to-day, ESPN est. 04 Dec; news: sits 04 Dec"
+   },
+   {
+    "player": "Matas Buzelis",
+    "rate": "33.3",
+    "team": "CHI",
+    "days": {
+     "Thu 03": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "29.5",
+    "team": "BOS",
+    "days": {
+     "Sat 05": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Giannis Antetokounmpo",
+    "rate": "58.8",
+    "team": "MIA",
+    "days": {
+     "Thu 03": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Donovan Mitchell",
+    "rate": "46.1",
+    "team": "CLE",
+    "days": {
+     "Thu 03": "x+",
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Joel Embiid",
+    "rate": "45.1",
+    "team": "PHI",
+    "days": {
+     "Fri 04": "x+"
+    },
+    "status": "day-to-day, ESPN est. 04 Dec"
+   },
+   {
+    "player": "Jarrett Allen",
+    "rate": "37.8",
+    "team": "CLE",
+    "days": {
+     "Thu 03": "x",
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "RJ Barrett",
+    "rate": "37.4",
+    "team": "TOR",
+    "days": {},
+    "status": "out, ESPN est. 13 Dec; news: back 04 Dec"
+   },
+   {
+    "player": "Julius Randle",
+    "rate": "37.0",
+    "team": "BKN",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Josh Hart",
+    "rate": "33.2",
+    "team": "NY",
+    "days": {
+     "Sun 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "AJ Dybantsa",
+    "rate": "32.7",
+    "team": "WSH",
+    "days": {
+     "Thu 03": "x+",
+     "Sun 06": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ja Morant",
+    "rate": "32.0",
+    "team": "POR",
+    "days": {
+     "Thu 03": "x",
+     "Sat 05": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Derrick White",
+    "rate": "30.5",
+    "team": "BOS",
+    "days": {
+     "Sat 05": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ace Bailey",
+    "rate": "30.2",
+    "team": "UTAH",
+    "days": {
+     "Thu 03": "x",
+     "Sun 06": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Nickeil Alexander-Walker",
+    "rate": "28.4",
+    "team": "ATL",
+    "days": {
+     "Fri 04": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jonathan Kuminga",
+    "rate": "27.8",
+    "team": "MIN",
+    "days": {
+     "Sun 06": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Thu 03 Dec": [],
+   "Fri 04 Dec": [],
+   "Sat 05 Dec": [],
+   "Sun 06 Dec": []
+  },
+  "days": [],
+  "alternatives": [
+   {
+    "plan": "Your plan",
+    "lineup": 374,
+    "chosen": true
+   },
+   {
+    "plan": "Recommended (pre-load next week)",
+    "lineup": 320,
+    "chosen": false
+   }
+  ]
  },
  "trade-watch": {
   "trades": [

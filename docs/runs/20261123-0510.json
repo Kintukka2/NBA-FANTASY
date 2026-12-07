@@ -214,7 +214,9 @@
    {
     "day": "Tue 24 Nov",
     "drop": "Yves Missi",
+    "drop_rate": "",
     "add": "Neemias Queta",
+    "add_rate": "",
     "team": "BOS",
     "by_et": "",
     "by_mel": "Wed 25 12:00PM",
@@ -233,7 +235,9 @@
    {
     "day": "Wed 25 Nov",
     "drop": "Neemias Queta",
+    "drop_rate": "",
     "add": "Brook Lopez",
+    "add_rate": "",
     "team": "LAC",
     "by_et": "",
     "by_mel": "Thu 26 12:00PM",
@@ -260,6 +264,490 @@
   "swaps": [
    "Kevin Huerter \u2192 Myles Turner",
    "Daniss Jenkins \u2192 Ryan Rollins"
+  ],
+  "rates": {
+   "Jamal Murray": "52.3",
+   "Scottie Barnes": "49.8",
+   "Cade Cunningham": "46.0",
+   "Jalen Smith": "45.7",
+   "Jalen Duren": "44.1 \u2020",
+   "Paul George": "37.9",
+   "Anthony Black": "37.5",
+   "Trey Murphy III": "37.3",
+   "Yaxel Lendeborg": "35.2",
+   "Matas Buzelis": "31.0",
+   "Myles Turner": "27.8",
+   "Ryan Rollins": "26.9",
+   "Yves Missi": "24.4",
+   "Shai Gilgeous-Alexander": "51.5",
+   "Cooper Flagg": "46.4",
+   "Pascal Siakam": "40.0",
+   "Amen Thompson": "39.7",
+   "Miles Bridges": "36.0",
+   "Day'Ron Sharpe": "35.9",
+   "Naz Reid": "33.6",
+   "Darryn Peterson": "30.0",
+   "Brandon Miller": "28.9",
+   "Andrew Nembhard": "28.0",
+   "Brandin Podziemski": "27.2",
+   "Damian Lillard": "26.6",
+   "De'Aaron Fox": "24.1"
+  },
+  "opponent": "Matt Wright's Foxies",
+  "week": [
+   {
+    "day": "Mon 23 Nov",
+    "mel": "Tue 24",
+    "ours_n": 7,
+    "open": 3,
+    "overfull": false,
+    "our_lineup": 243,
+    "theirs_n": 11,
+    "their_lineup": 350
+   },
+   {
+    "day": "Tue 24 Nov",
+    "mel": "Wed 25",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 218,
+    "theirs_n": 1,
+    "their_lineup": 46
+   },
+   {
+    "day": "Wed 25 Nov",
+    "mel": "Thu 26",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 167,
+    "theirs_n": 9,
+    "their_lineup": 303
+   },
+   {
+    "day": "Fri 27 Nov",
+    "mel": "Sat 28",
+    "ours_n": 10,
+    "open": 0,
+    "overfull": false,
+    "our_lineup": 382,
+    "theirs_n": 9,
+    "their_lineup": 294
+   },
+   {
+    "day": "Sat 28 Nov",
+    "mel": "Sun 29",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 169,
+    "theirs_n": 7,
+    "their_lineup": 258
+   },
+   {
+    "day": "Sun 29 Nov",
+    "mel": "Mon 30",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 365,
+    "theirs_n": 5,
+    "their_lineup": 144
+   }
+  ],
+  "locks": {
+   "Mon 23": "Tue 24 11:00AM",
+   "Tue 24": "Wed 25 11:00AM",
+   "Wed 25": "Thu 26 09:00AM",
+   "Fri 27": "Sat 28 11:00AM",
+   "Sat 28": "Sun 29 09:00AM",
+   "Sun 29": "Mon 30 07:30AM"
+  },
+  "tips": {
+   "BOS|Tue 24": "Wed 25 12:00PM",
+   "BOS|Fri 27": "Sat 28 12:00PM",
+   "BOS|Sun 29": "Mon 30 08:00AM",
+   "CHA|Mon 23": "Tue 24 11:00AM",
+   "CHA|Wed 25": "Thu 26 11:00AM",
+   "CHA|Sat 28": "Sun 29 10:00AM",
+   "CHI|Mon 23": "Tue 24 12:00PM",
+   "CHI|Wed 25": "Thu 26 11:00AM",
+   "CHI|Sat 28": "Sun 29 12:00PM",
+   "DEN|Tue 24": "Wed 25 02:00PM",
+   "DEN|Fri 27": "Sat 28 01:30PM",
+   "DEN|Sun 29": "Mon 30 10:00AM",
+   "DET|Tue 24": "Wed 25 11:00AM",
+   "DET|Fri 27": "Sat 28 11:30AM",
+   "DET|Sun 29": "Mon 30 10:00AM",
+   "GS|Wed 25": "Thu 26 02:00PM",
+   "GS|Fri 27": "Sat 28 01:30PM",
+   "GS|Sun 29": "Mon 30 12:30PM",
+   "LAC|Mon 23": "Tue 24 12:30PM",
+   "LAC|Wed 25": "Thu 26 12:00PM",
+   "LAC|Fri 27": "Sat 28 01:30PM",
+   "LAC|Sun 29": "Mon 30 12:30PM",
+   "LAL|Mon 23": "Tue 24 02:00PM",
+   "LAL|Fri 27": "Sat 28 01:30PM",
+   "LAL|Sun 29": "Mon 30 08:00AM",
+   "MEM|Mon 23": "Tue 24 11:00AM",
+   "MEM|Wed 25": "Thu 26 12:00PM",
+   "MEM|Fri 27": "Sat 28 12:30PM",
+   "MEM|Sun 29": "Mon 30 08:00AM",
+   "MIL|Mon 23": "Tue 24 11:30AM",
+   "MIL|Wed 25": "Thu 26 12:00PM",
+   "MIL|Fri 27": "Sat 28 11:30AM",
+   "MIL|Sat 28": "Sun 29 12:00PM",
+   "MIN|Mon 23": "Tue 24 11:30AM",
+   "MIN|Wed 25": "Thu 26 11:30AM",
+   "MIN|Fri 27": "Sat 28 12:30PM",
+   "MIN|Sun 29": "Mon 30 01:00PM",
+   "NO|Mon 23": "Tue 24 12:00PM",
+   "NO|Fri 27": "Sat 28 01:30PM",
+   "NO|Sun 29": "Mon 30 10:00AM",
+   "ORL|Tue 24": "Wed 25 11:00AM",
+   "ORL|Sat 28": "Sun 29 09:00AM",
+   "ORL|Sun 29": "Mon 30 10:00AM",
+   "PHI|Mon 23": "Tue 24 11:00AM",
+   "PHI|Wed 25": "Thu 26 09:00AM",
+   "PHI|Fri 27": "Sat 28 11:30AM",
+   "PHI|Sat 28": "Sun 29 12:30PM",
+   "PHX|Mon 23": "Tue 24 12:00PM",
+   "PHX|Wed 25": "Thu 26 12:30PM",
+   "PHX|Fri 27": "Sat 28 01:00PM",
+   "PHX|Sun 29": "Mon 30 09:00AM",
+   "POR|Mon 23": "Tue 24 11:00AM",
+   "POR|Wed 25": "Thu 26 02:00PM",
+   "POR|Fri 27": "Sat 28 01:30PM",
+   "POR|Sun 29": "Mon 30 10:00AM",
+   "SA|Mon 23": "Tue 24 02:00PM",
+   "SA|Wed 25": "Thu 26 02:00PM",
+   "SA|Fri 27": "Sat 28 01:30PM",
+   "SA|Sun 29": "Mon 30 08:00AM",
+   "TOR|Mon 23": "Tue 24 11:30AM",
+   "TOR|Fri 27": "Sat 28 11:30AM",
+   "TOR|Sun 29": "Mon 30 10:00AM"
+  },
+  "ours": [
+   {
+    "player": "Jamal Murray",
+    "rate": "52.3",
+    "team": "DEN",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "49.8",
+    "team": "TOR",
+    "days": {
+     "Mon 23": "x+",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "46.0",
+    "team": "DET",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "45.7",
+    "team": "CHI",
+    "days": {
+     "Mon 23": "x",
+     "Wed 25": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": "out, ESPN est. 24 Nov; news: back 24 Nov"
+   },
+   {
+    "player": "Paul George",
+    "rate": "37.9",
+    "team": "BOS",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": "out, ESPN est. 24 Nov"
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "37.5",
+    "team": "ORL",
+    "days": {
+     "Tue 24": "x\u2212",
+     "Sat 28": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "37.3",
+    "team": "NO",
+    "days": {
+     "Mon 23": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "35.2",
+    "team": "GS",
+    "days": {
+     "Wed 25": "x",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Matas Buzelis",
+    "rate": "31.0",
+    "team": "CHI",
+    "days": {
+     "Mon 23": "x",
+     "Wed 25": "x\u2212",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Myles Turner",
+    "rate": "27.8",
+    "team": "MIL",
+    "days": {
+     "Mon 23": "x\u2212",
+     "Wed 25": "x+",
+     "Fri 27": "x",
+     "Sat 28": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ryan Rollins",
+    "rate": "26.9",
+    "team": "MIL",
+    "days": {
+     "Mon 23": "x",
+     "Wed 25": "x\u2212",
+     "Fri 27": "x\u2212",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yves Missi",
+    "rate": "24.4",
+    "team": "NO",
+    "days": {
+     "Mon 23": "x",
+     "Fri 27": "x+",
+     "Sun 29": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Shai Gilgeous-Alexander",
+    "rate": "51.5",
+    "team": "OKC",
+    "days": {
+     "Mon 23": "x+",
+     "Wed 25": "x\u2212",
+     "Sat 28": "x+"
+    },
+    "status": "out, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Cooper Flagg",
+    "rate": "46.4",
+    "team": "DAL",
+    "days": {
+     "Tue 24": "x",
+     "Fri 27": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Pascal Siakam",
+    "rate": "40.0",
+    "team": "IND",
+    "days": {
+     "Mon 23": "x",
+     "Fri 27": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Amen Thompson",
+    "rate": "39.7",
+    "team": "HOU",
+    "days": {
+     "Mon 23": "x+",
+     "Wed 25": "x",
+     "Sat 28": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Miles Bridges",
+    "rate": "36.0",
+    "team": "PHX",
+    "days": {
+     "Mon 23": "x+",
+     "Wed 25": "x",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Day'Ron Sharpe",
+    "rate": "35.9",
+    "team": "BKN",
+    "days": {
+     "Mon 23": "x",
+     "Wed 25": "x+",
+     "Fri 27": "x\u2212",
+     "Sat 28": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Naz Reid",
+    "rate": "33.6",
+    "team": "CHA",
+    "days": {
+     "Mon 23": "x+",
+     "Wed 25": "x",
+     "Sat 28": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darryn Peterson",
+    "rate": "30.0",
+    "team": "UTAH",
+    "days": {
+     "Mon 23": "x",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brandon Miller",
+    "rate": "28.9",
+    "team": "CHA",
+    "days": {
+     "Mon 23": "x",
+     "Wed 25": "x+",
+     "Sat 28": "x"
+    },
+    "status": "day-to-day, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Andrew Nembhard",
+    "rate": "28.0",
+    "team": "IND",
+    "days": {
+     "Mon 23": "x",
+     "Fri 27": "x",
+     "Sat 28": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Brandin Podziemski",
+    "rate": "27.2",
+    "team": "GS",
+    "days": {
+     "Wed 25": "x",
+     "Fri 27": "x\u2212",
+     "Sun 29": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Damian Lillard",
+    "rate": "26.6",
+    "team": "POR",
+    "days": {
+     "Mon 23": "x",
+     "Wed 25": "x",
+     "Fri 27": "x",
+     "Sun 29": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "De'Aaron Fox",
+    "rate": "24.1",
+    "team": "SA",
+    "days": {
+     "Mon 23": "x",
+     "Wed 25": "x\u2212",
+     "Fri 27": "x",
+     "Sun 29": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 23 Nov"
+   }
+  ],
+  "streamers": {
+   "Mon 23 Nov": [],
+   "Tue 24 Nov": [],
+   "Wed 25 Nov": [],
+   "Fri 27 Nov": [],
+   "Sat 28 Nov": [],
+   "Sun 29 Nov": []
+  },
+  "days": [],
+  "alternatives": [
+   {
+    "plan": "User's plan",
+    "lineup": 1660,
+    "chosen": true
+   },
+   {
+    "plan": "User's plan, no Sunday swaps",
+    "lineup": 1625,
+    "chosen": false
+   },
+   {
+    "plan": "Lopez + Goodwin (earlier plan)",
+    "lineup": 1575,
+    "chosen": false
+   }
   ]
  },
  "news-watch": {
@@ -631,11 +1119,13 @@
   "flagged": [
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.2"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-11.3"
    }

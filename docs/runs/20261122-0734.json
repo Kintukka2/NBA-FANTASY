@@ -251,7 +251,9 @@
    {
     "day": "Sun 22 Nov",
     "drop": "Yves Missi",
+    "drop_rate": "",
     "add": "Kevin Huerter",
+    "add_rate": "",
     "team": "DET",
     "by_et": "",
     "by_mel": "Mon 23 07:30AM",
@@ -271,7 +273,311 @@
   "holding": null,
   "plan_title": "Plan (07:40 UTC 22 Nov, after the news watch): one day, one add, 93 behind on projection",
   "plan_md": "\n**Where things stand:**\n- **Score after Sat 21 Nov:** **1,248 to 1,411**, down 163.\n- **Saturday:** we scored 81, they scored 282.\n  - Ours: Paul George 45, Yves Missi 35, Saddiq Bey 1, Trey Murphy III 0.\n  - Theirs: Tyler Herro 95, Donovan Clingan 66, Deni Avdija 44, Cedric Coward 41, Kyrie Irving 36.\n- **Roster moves recorded (ESPN sync):** none for us. Snow Time Lakers picked up **Aday Mara** (21 Nov).\n- **Adds:** 6 used this matchup of 7, so **1 left**.\n- **With no more moves:** 8 of ours play Sunday (320) against 6 of theirs (250). The final is **1,568 to 1,661**.\n\n**Research that matters for Sunday** (news watch, 22 Nov):\n- **Murphy's 0** was planned knee maintenance on the back-to-back. He is back Mon 23 Nov (*ESPN est.* 23 Nov).\n- **Bey's 1** came from 1-of-12 shooting in 32 minutes, not an injury.\n- **Jalen Smith** is questionable with a gastrointestinal illness: a game-time call. No timetable reported; *ESPN est.* 22 Nov. If he sits, the final drops to about **1,525 to 1,661**.\n- **Cade Cunningham** is probable. **Paul George**'s Sunday is the second night of Boston's back-to-back, and nothing has been announced.\n- **Their side:**\n  - **Kyrie Irving** is a Sunday rest risk: he sat the second night of 2 of 3 back-to-backs. If he sits, they lose about 44.\n  - **Herro, Kessler and Brown** have no Sunday game.\n\n**The plans scored** (`council/matchup.py`; theirs 250):\n\n| Plan | **Sun 22** \u00b7 adds by **Mon 7:30 AM** | Lineup | Final |\n|---|---|---:|---|\n| **Huerter (the plan)** | Missi \u2192 Kevin Huerter | **351.3** (320 + 31.3) | **about 1,599 to 1,661** |\n| Queta | Missi \u2192 Neemias Queta | 350.9 | about 1,599 to 1,661 |\n| Hayes | Missi \u2192 Jaxson Hayes | 350.2 | about 1,598 to 1,661 |\n| Pritchard | Missi \u2192 Payton Pritchard | 347.3 | about 1,595 to 1,661 |\n| No moves | \u2014 | 320 | 1,568 to 1,661 |\n\n**Verdict:**\n- **Missi \u2192 Kevin Huerter.** He is a confirmed starter at 36 min, with no back-to-back. Queta is level on projection but could rest on the second night.\n- **Winning now needs about 62 points over projection on Sunday.** An Irving rest would cover about 44 of that, so big nights from our side are needed too.\n- **Plan line:** 1 add.\n\n**Steps, Melbourne time:**\n1. **Drop Yves Missi** any time: he has no game Sunday.\n2. **Add Kevin Huerter before 7:30 AM Mon 23.** DET @ ATL, his game, is Sunday's first tip-off (3:30 PM ET), so his tip-off is also the deadline.\n3. **Lineup:** start every Sunday player. With Huerter, 9 play for 10 slots.\n   - Jalen Smith is a game-time call (CHI vs DEN, 11:00 AM Mon).\n   - We have no bench player with a Sunday game to swap in, so leave him in.\n\n**Form:**\n\n| Player | Rate | Season | L7 | L15 | L30 | ESPN proj. |\n|---|---:|---:|---:|---:|---:|---:|\n| Kevin Huerter | 31.3 \u2021 (rate 28.4) | 23.9 (15) | 30.0 (4) | 32.6 (7) | 24.9 (14) | 22.9 |\n| Neemias Queta | 30.9 | 27.4 (15) | 35.0 (3) | 29.3 (7) | 27.9 (14) | 27.2 |\n| Jaxson Hayes | 30.2 \u2021 (rate 29.7) | 28.3 (14) | 34.5 (2), small sample | 28.7 (7) | 27.0 (13) | 16.5 |\n| Jalen Smith | 43.0 | 36.1 (13) \u2192 38.3 (12) | 48.0 (2), small sample | 46.8 (5) | 36.4 (12) \u2192 38.8 (11) | 22.4 |\n| Saddiq Bey | 33.8 | 29.4 (18) \u2192 31.1 (17) | 29.6 (5) \u2192 36.8 (4) | 29.9 (10) \u2192 33.1 (9) | 30.2 (17) \u2192 32.1 (16) | 25.9 |\n| Trey Murphy III | 36.6 | 31.7 (10) | 38.0 (1), small sample | 38.3 (3) | 33.4 (9) | 36.8 |\n\n**Why the L7s are 5+ off the season:**\n- **Huerter, +6.1:** starting at 36.5 min, against 26.7 for the season.\n- **Queta, +7.6:** more minutes (24.0 against 22.8) and a 29-FP start on Saturday.\n- **Hayes, +6.2:** back in the starting five; two games, a small sample.\n- **Smith, +11.9:** two games, a small sample.\n- **Murphy, +6.3:** one game, a small sample.\n- **Bey:** his 1-FP game is dropped as an outlier (29.6 \u2192 36.8).\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Cade Cunningham": "50.1",
+   "Scottie Barnes": "49.8",
+   "Jamal Murray": "46.6",
+   "Jalen Duren": "44.1 \u2020",
+   "Jalen Smith": "43.0",
+   "Anthony Black": "38.6",
+   "Yaxel Lendeborg": "37.4",
+   "Daniss Jenkins": "37.2",
+   "Paul George": "37.1",
+   "Trey Murphy III": "36.6",
+   "Saddiq Bey": "33.8",
+   "Matas Buzelis": "29.8",
+   "Yves Missi": "24.3",
+   "Jalen Johnson": "47.0",
+   "Deni Avdija": "46.5",
+   "Jayson Tatum": "45.7",
+   "Dyson Daniels": "43.9",
+   "Kyrie Irving": "43.6",
+   "Donovan Clingan": "43.4",
+   "Walker Kessler": "42.2",
+   "Cedric Coward": "41.8",
+   "Tyler Herro": "41.5",
+   "Devin Booker": "38.0",
+   "Aday Mara": "35.5",
+   "Kyshawn George": "34.5",
+   "Fred VanVleet": "33.9"
+  },
+  "opponent": "Snow Time Lakers",
+  "week": [
+   {
+    "day": "Sun 22 Nov",
+    "mel": "Mon 23",
+    "ours_n": 8,
+    "open": 2,
+    "overfull": false,
+    "our_lineup": 320,
+    "theirs_n": 6,
+    "their_lineup": 250
+   }
+  ],
+  "locks": {
+   "Sun 22": "Mon 23 07:30AM"
+  },
+  "tips": {
+   "ATL|Sun 22": "Mon 23 07:30AM",
+   "BOS|Sun 22": "Mon 23 12:30PM",
+   "CHI|Sun 22": "Mon 23 11:00AM",
+   "DAL|Sun 22": "Mon 23 11:00AM",
+   "DEN|Sun 22": "Mon 23 11:00AM",
+   "DET|Sun 22": "Mon 23 07:30AM",
+   "GS|Sun 22": "Mon 23 12:30PM",
+   "IND|Sun 22": "Mon 23 12:00PM",
+   "MIA|Sun 22": "Mon 23 10:00AM",
+   "ORL|Sun 22": "Mon 23 11:00AM",
+   "UTAH|Sun 22": "Mon 23 11:00AM"
+  },
+  "ours": [
+   {
+    "player": "Cade Cunningham",
+    "rate": "50.1",
+    "team": "DET",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": "day-to-day, ESPN est. 22 Nov"
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "49.8",
+    "team": "TOR",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "46.6",
+    "team": "DEN",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "44.1 \u2020",
+    "team": "DET",
+    "days": {
+     "Sun 22": "o"
+    },
+    "status": "out, ESPN est. 24 Nov; news: back 24 Nov"
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "43.0",
+    "team": "CHI",
+    "days": {
+     "Sun 22": "x\u2212"
+    },
+    "status": "day-to-day, ESPN est. 22 Nov"
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "38.6",
+    "team": "ORL",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "37.4",
+    "team": "GS",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Daniss Jenkins",
+    "rate": "37.2 \u2021",
+    "team": "DET",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": "news: 37 min, role rate 37.2 \u2021 (rate 33.3)"
+   },
+   {
+    "player": "Paul George",
+    "rate": "37.1",
+    "team": "BOS",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "36.6",
+    "team": "NO",
+    "days": {},
+    "status": "out, ESPN est. 23 Nov"
+   },
+   {
+    "player": "Saddiq Bey",
+    "rate": "33.8",
+    "team": "NO",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Matas Buzelis",
+    "rate": "29.8",
+    "team": "CHI",
+    "days": {
+     "Sun 22": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yves Missi",
+    "rate": "24.3",
+    "team": "NO",
+    "days": {},
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Jalen Johnson",
+    "rate": "47.0",
+    "team": "ATL",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Deni Avdija",
+    "rate": "46.5",
+    "team": "POR",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Jayson Tatum",
+    "rate": "45.7",
+    "team": "BOS",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": "out, ESPN est. 22 Nov"
+   },
+   {
+    "player": "Dyson Daniels",
+    "rate": "43.9",
+    "team": "ATL",
+    "days": {
+     "Sun 22": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kyrie Irving",
+    "rate": "43.6",
+    "team": "DAL",
+    "days": {
+     "Sun 22": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Donovan Clingan",
+    "rate": "43.4",
+    "team": "POR",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Walker Kessler",
+    "rate": "42.2",
+    "team": "LAL",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Cedric Coward",
+    "rate": "41.8",
+    "team": "MEM",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Tyler Herro",
+    "rate": "41.5",
+    "team": "MIL",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Devin Booker",
+    "rate": "38.0",
+    "team": "PHX",
+    "days": {},
+    "status": ""
+   },
+   {
+    "player": "Aday Mara",
+    "rate": "35.5 \u2021",
+    "team": "OKC",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": "news: 27 min, role rate 35.5 \u2021 (rate 38.4)"
+   },
+   {
+    "player": "Kyshawn George",
+    "rate": "34.5",
+    "team": "WSH",
+    "days": {
+     "Sun 22": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Fred VanVleet",
+    "rate": "33.9",
+    "team": "HOU",
+    "days": {},
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Sun 22 Nov": []
+  },
+  "days": [],
+  "alternatives": [
+   {
+    "plan": "Huerter (the plan)",
+    "lineup": 351,
+    "chosen": true
+   },
+   {
+    "plan": "Queta",
+    "lineup": 351,
+    "chosen": false
+   },
+   {
+    "plan": "Hayes",
+    "lineup": 350,
+    "chosen": false
+   },
+   {
+    "plan": "Pritchard",
+    "lineup": 347,
+    "chosen": false
+   },
+   {
+    "plan": "No moves",
+    "lineup": 320,
+    "chosen": false
+   }
+  ]
  },
  "news-watch": {
   "flags": [
@@ -602,11 +908,13 @@
   "flagged": [
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-14.9"
    },
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.2"
    }

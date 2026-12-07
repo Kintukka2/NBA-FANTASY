@@ -124,42 +124,54 @@
    {
     "day": "Thu 05 Nov",
     "drop": "Fred VanVleet",
+    "drop_rate": "",
     "add": "Collin Gillespie",
+    "add_rate": "",
     "team": "PHX",
     "by_et": "09:00PM ET",
     "by_mel": "Fri 06 01:00PM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Fri 06 Nov",
     "drop": "Collin Gillespie",
+    "drop_rate": "",
     "add": "Jusuf Nurkic",
+    "add_rate": "",
     "team": "UTAH",
     "by_et": "08:00PM ET",
     "by_mel": "Sat 07 12:00PM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sat 07 Nov",
     "drop": "Jusuf Nurkic",
+    "drop_rate": "",
     "add": "Christian Braun",
+    "add_rate": "",
     "team": "DEN",
     "by_et": "05:00PM ET",
     "by_mel": "Sun 08 09:00AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    },
    {
     "day": "Sun 08 Nov",
     "drop": "Christian Braun",
+    "drop_rate": "",
     "add": "Nic Claxton",
+    "add_rate": "",
     "team": "CHI",
     "by_et": "03:30PM ET",
     "by_mel": "Mon 09 07:30AM",
     "drop_after": null,
-    "add_before": null
+    "add_before": null,
+    "lock_mel": ""
    }
   ],
   "best": {
@@ -169,47 +181,583 @@
   "holding": "Nic Claxton (CHI, 3 games next week).",
   "plan_title": "Plan",
   "plan_md": "\n**Projection: 1,416 to 1,487 as rostered, 45 lower for us than this morning's 1,461.** Three of ours sit Monday, none of them injured:\n- **Dejounte Murray:** away after the birth of his son.\n- **Paul George** and **Anthony Black:** resting on the second night of a back-to-back.\n\nTheir ESPN estimates (4, 4 and 5 Nov) keep them out of the optimiser until then.\n\n**The moves: 3 adds, +93.9, all in VanVleet's slot**, ending the week holding Nurkic (*Rotating* section):\n\n| # | US day | Deadline, Melbourne (ET) | Move |\n|---|---|---|---|\n| 1 | Thu 5 | **1:00 pm Fri 6** (9:00 pm Thu) | Drop Fred VanVleet, add **Collin Gillespie** (PHX) |\n| 2 | Fri 6 | **2:00 pm Sat 7** (10:00 pm Fri) | Drop Gillespie, add **Toumani Camara** (POR), for Fri and Sat |\n| 3 | Sun 8 | **11:00 am Mon 9** (7:00 pm Sun) | Drop Camara, add **Jusuf Nurkic** (UTAH) |\n\n- **This morning's plan was the same, except Friday's add was Peyton Watson.**\n  - Watson was still questionable on Monday (right hamstring) with no pregame decision found, and Cleveland plays a Fri\u2013Sat back-to-back ([Cavaliers Nation, 2 Nov](https://cavaliersnation.com/2026/11/02/cavs-release-full-injury-report-ahead-of-mondays-matchup-vs-thunder/)).\n  - Camara has started every Portland game this season and played 24, 26 and 31 minutes in his last three ([RotoWire](https://rotowire.com/basketball/player/toumani-camara-5987)). Form: 31.0 (5); L7 28.3 (3), L15 31.0 (5), L30 31.0 (5).\n- **Gillespie** is healthy and comes off the bench at about 26.5 minutes ([RotoWire, 2 Nov](https://www.rotowire.com/basketball/article/fantasy-basketball-buy-low-sell-high-week-3-trade-drop-targets-145002)). Form: 31.5 (4); L7 41.0 (2), which is noise; L15 31.5 (4), L30 31.5 (4).\n- **Nurkic is the risk.**\n  - He was out again Monday (toe) ([Yahoo Sports, 2 Nov](https://sports.yahoo.com/articles/spurs-vs-jazz-gameday-betting-153428767.html)).\n  - The only timeline is \"at least four weeks\" from 7 Oct ([CBS Sports](https://www.cbssports.com/nba/players/2135553/jusuf-nurkic/fantasy/)), and no re-evaluation result has been found (*ESPN est.* 4 Nov).\n  - Decide Sunday's add on Saturday from a fresh `matchup.py` run. The listed Sunday alternatives are each unconfirmed:\n    - **Claxton:** out Monday, \"isn't ready to appear in games yet\" ([NBC Sports, 2 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-02/nic-claxton-hamstring-downgraded-to-out-monday)); *ESPN est.* 4 Nov.\n    - **Aldama:** doubtful Monday, \"very close\" ([Dallas Sports Journal, 2 Nov](https://dallassportsjournal.com/kyrie-irving-doubtful-mavericks-kings-injury-report/)); *ESPN est.* 2 Nov.\n    - **Missi:** left knee bone bruise ([RotoWire](https://www.rotowire.com/basketball/player/yves-missi-6268)); *ESPN est.* 8 Nov.\n- **The 4-add row (+98.7)** gains 4.8 more. It adds Nurkic on Friday and drops him after one game, so it depends on him being cleared by Wednesday.\n- **Lineups:**\n  - Monday has 9 of ours playing for 10 slots. The empty slot can only be filled by dropping one of the players who are out, and none of them is worth dropping.\n  - **Barnes** is questionable Monday at LAC (left hip tightness, \"doesn't sound overly serious\") ([NBC Sports/Rotoworld, 2 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-02/scottie-barnes-hip-questionable-monday-vs-lac)). Our bench is Duren, George and Black, all out, so nothing can replace him.\n  - After Monday, start everyone with a game.\n- **Watch for:**\n  - **Kawhi Leonard** (ours, IR): Rajakovic says he is \"doing well\", with the next update on Tue 3 Nov ([Basketnews, 2 Nov](https://basketnews.com/news-258646-kawhi-leonard-injury-update-raptors-coach-offers-promising-news.html)). Haynes says \"at least three to four weeks\"; *ESPN est.* 23 Nov.\n  - **Jalen Duren** (ours, bench): no update ([RotoWire DET](https://www.rotowire.com/basketball/news.php?team=DET)); *ESPN est.* 9 Nov.\n  - **Trey Murphy III** (ours): available Monday ([NBC Sports/Rotoworld, 2 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-02/trey-murphy-knee-available-monday-vs-memphis)).\n- **Melbourne poopoo:**\n  - **Anthony Edwards** had arthroscopic right knee surgery on 29 Oct. He is out \"up to two months\" ([FOX 9, 29 Oct](https://www.fox9.com/sports/anthony-edwards-has-successful-knee-surgery-expected-make-full-recovery)), possibly January per Krawczynski ([Hoops Rumors, 29 Oct](https://www.hoopsrumors.com/2026/10/anthony-edwards-needs-knee-surgery-could-miss-two-months.html)); *ESPN est.* 21 Dec.\n  - **Ty Jerome** is off the injury report ([NBC Sports/Rotoworld, 1 Nov](https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-01/ty-jerome-back-removed-from-injury-report)).\n  - **Brandon Ingram** is in the G League for \"a few days\" ([RotoWire, 1 Nov](https://www.rotowire.com/basketball/headlines/brandon-ingram-injury-assigned-to-g-league-537060)), no timetable reported; *ESPN est.* 8 Nov.\n- **Trades:**\n  - Snow Time Lakers declined our Brown, Booker and Daniels offers.\n  - The Smith Jr., Harden, Brunson and Thompson offers still send Black, and most also send VanVleet. If one goes through, this plan changes.\n  - The council's verdict is to keep only Thompson (`council/sessions/20261102-070000-black-offers.json`).\n  - Thompson: only HotTakes reports an eye knock on 31 Oct, with no missed time ([HotTakes, 31 Oct](https://hottakes.com/articles/amen-thompson-heads-to-locker-room-with-eye-injury-as-rockets-keep-rolli-ce6532f8-5b8a-492e-bcee-1f930198a956)). Treat it as unconfirmed.\n",
-  "swaps": []
+  "swaps": [],
+  "rates": {
+   "Jamal Murray": "47.7",
+   "Scottie Barnes": "46.6",
+   "Cade Cunningham": "46.0",
+   "Paul George": "41.8",
+   "Dejounte Murray": "40.9",
+   "Jalen Duren": "38.9",
+   "Yaxel Lendeborg": "38.5",
+   "Caleb Wilson": "38.5",
+   "Fred VanVleet": "34.8",
+   "Anthony Black": "34.6",
+   "Trey Murphy III": "31.9",
+   "Desmond Bane": "31.4",
+   "Isaiah Hartenstein": "30.3",
+   "Anthony Edwards": "50.6",
+   "Karl-Anthony Towns": "47.0",
+   "Anthony Davis": "43.7",
+   "Zion Williamson": "41.7",
+   "Ty Jerome": "41.3",
+   "Jalen Brunson": "38.5",
+   "Jaden McDaniels": "36.0",
+   "Davion Mitchell": "35.4",
+   "Stephon Castle": "33.8",
+   "Dylan Harper": "32.7",
+   "VJ Edgecombe": "31.5",
+   "Norman Powell": "31.2",
+   "Jeremiah Fears": "27.9"
+  },
+  "opponent": "Melbourne poopoo",
+  "week": [
+   {
+    "day": "Mon 02 Nov",
+    "mel": "Tue 03",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 346,
+    "theirs_n": 12,
+    "their_lineup": 382
+   },
+   {
+    "day": "Wed 04 Nov",
+    "mel": "Thu 05",
+    "ours_n": 9,
+    "open": 1,
+    "overfull": false,
+    "our_lineup": 358,
+    "theirs_n": 12,
+    "their_lineup": 382
+   },
+   {
+    "day": "Thu 05 Nov",
+    "mel": "Fri 06",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 104,
+    "theirs_n": 1,
+    "their_lineup": 35
+   },
+   {
+    "day": "Fri 06 Nov",
+    "mel": "Sat 07",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 191,
+    "theirs_n": 8,
+    "their_lineup": 289
+   },
+   {
+    "day": "Sat 07 Nov",
+    "mel": "Sun 08",
+    "ours_n": 6,
+    "open": 4,
+    "overfull": false,
+    "our_lineup": 217,
+    "theirs_n": 5,
+    "their_lineup": 196
+   },
+   {
+    "day": "Sun 08 Nov",
+    "mel": "Mon 09",
+    "ours_n": 5,
+    "open": 5,
+    "overfull": false,
+    "our_lineup": 199,
+    "theirs_n": 6,
+    "their_lineup": 204
+   }
+  ],
+  "locks": {},
+  "tips": {
+   "CHI|Mon 02": "Tue 03 11:30AM",
+   "CHI|Wed 04": "Thu 05 11:30AM",
+   "CHI|Sun 08": "Mon 09 07:30AM",
+   "DAL|Mon 02": "Tue 03 12:00PM",
+   "DAL|Wed 04": "Thu 05 01:30PM",
+   "DAL|Fri 06": "Sat 07 12:00PM",
+   "DAL|Sun 08": "Mon 09 11:30AM",
+   "DEN|Mon 02": "Tue 03 01:00PM",
+   "DEN|Wed 04": "Thu 05 01:00PM",
+   "DEN|Sat 07": "Sun 08 09:00AM",
+   "MIL|Mon 02": "Tue 03 12:00PM",
+   "MIL|Wed 04": "Thu 05 11:30AM",
+   "MIL|Fri 06": "Sat 07 12:00PM",
+   "MIL|Sun 08": "Mon 09 12:00PM",
+   "MIN|Mon 02": "Tue 03 12:00PM",
+   "MIN|Wed 04": "Thu 05 12:30PM",
+   "MIN|Fri 06": "Sat 07 12:00PM",
+   "MIN|Sun 08": "Mon 09 11:00AM",
+   "NO|Mon 02": "Tue 03 12:00PM",
+   "NO|Wed 04": "Thu 05 12:00PM",
+   "NO|Fri 06": "Sat 07 12:00PM",
+   "NO|Sun 08": "Mon 09 01:00PM",
+   "OKC|Mon 02": "Tue 03 11:00AM",
+   "OKC|Wed 04": "Thu 05 12:00PM",
+   "OKC|Fri 06": "Sat 07 12:00PM",
+   "OKC|Sat 07": "Sun 08 12:00PM",
+   "PHX|Mon 02": "Tue 03 02:00PM",
+   "PHX|Wed 04": "Thu 05 01:00PM",
+   "PHX|Thu 05": "Fri 06 01:00PM",
+   "PHX|Sat 07": "Sun 08 01:00PM",
+   "POR|Mon 02": "Tue 03 01:00PM",
+   "POR|Wed 04": "Thu 05 01:00PM",
+   "POR|Fri 06": "Sat 07 02:00PM",
+   "POR|Sat 07": "Sun 08 02:00PM",
+   "SA|Mon 02": "Tue 03 12:30PM",
+   "SA|Wed 04": "Thu 05 01:30PM",
+   "SA|Fri 06": "Sat 07 02:00PM",
+   "SA|Sat 07": "Sun 08 02:00PM",
+   "UTAH|Mon 02": "Tue 03 12:30PM",
+   "UTAH|Wed 04": "Thu 05 12:00PM",
+   "UTAH|Fri 06": "Sat 07 12:00PM",
+   "UTAH|Sun 08": "Mon 09 11:00AM"
+  },
+  "ours": [
+   {
+    "player": "Jamal Murray",
+    "rate": "47.7",
+    "team": "DEN",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Scottie Barnes",
+    "rate": "46.6",
+    "team": "TOR",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x"
+    },
+    "status": "day-to-day, ESPN est. 02 Nov"
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "46.0",
+    "team": "DET",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "41.8",
+    "team": "BOS",
+    "days": {
+     "Mon 02": "o",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": "out, ESPN est. 04 Nov"
+   },
+   {
+    "player": "Dejounte Murray",
+    "rate": "40.9",
+    "team": "NO",
+    "days": {
+     "Mon 02": "o",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": "out, ESPN est. 04 Nov"
+   },
+   {
+    "player": "Jalen Duren",
+    "rate": "38.9",
+    "team": "DET",
+    "days": {
+     "Mon 02": "o",
+     "Wed 04": "o",
+     "Sun 08": "o"
+    },
+    "status": "out, ESPN est. 09 Nov"
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "38.5",
+    "team": "GS",
+    "days": {
+     "Mon 02": "x",
+     "Thu 05": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Caleb Wilson",
+    "rate": "38.5",
+    "team": "CHI",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Fred VanVleet",
+    "rate": "34.8",
+    "team": "HOU",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Anthony Black",
+    "rate": "34.6",
+    "team": "ORL",
+    "days": {
+     "Mon 02": "o",
+     "Thu 05": "x",
+     "Sat 07": "x"
+    },
+    "status": "out, ESPN est. 05 Nov"
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "31.9",
+    "team": "NO",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Desmond Bane",
+    "rate": "31.4",
+    "team": "ORL",
+    "days": {
+     "Mon 02": "x",
+     "Thu 05": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Isaiah Hartenstein",
+    "rate": "30.3",
+    "team": "OKC",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Anthony Edwards",
+    "rate": "50.6",
+    "team": "MIN",
+    "days": {
+     "Mon 02": "o",
+     "Wed 04": "o",
+     "Fri 06": "o",
+     "Sun 08": "o"
+    },
+    "status": "out, ESPN est. 21 Dec"
+   },
+   {
+    "player": "Karl-Anthony Towns",
+    "rate": "47.0",
+    "team": "NY",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Anthony Davis",
+    "rate": "43.7",
+    "team": "WSH",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Zion Williamson",
+    "rate": "41.7",
+    "team": "NO",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ty Jerome",
+    "rate": "41.3",
+    "team": "MEM",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Brunson",
+    "rate": "38.5",
+    "team": "NY",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jaden McDaniels",
+    "rate": "36.0",
+    "team": "MIN",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Davion Mitchell",
+    "rate": "35.4",
+    "team": "MIA",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Thu 05": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Stephon Castle",
+    "rate": "33.8",
+    "team": "SA",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dylan Harper",
+    "rate": "32.7",
+    "team": "SA",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sat 07": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "VJ Edgecombe",
+    "rate": "31.5",
+    "team": "PHI",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Norman Powell",
+    "rate": "31.2",
+    "team": "CHI",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jeremiah Fears",
+    "rate": "27.9",
+    "team": "NO",
+    "days": {
+     "Mon 02": "x",
+     "Wed 04": "x",
+     "Fri 06": "x",
+     "Sun 08": "x"
+    },
+    "status": ""
+   }
+  ],
+  "streamers": {
+   "Mon 02 Nov": [],
+   "Wed 04 Nov": [],
+   "Thu 05 Nov": [],
+   "Fri 06 Nov": [],
+   "Sat 07 Nov": [],
+   "Sun 08 Nov": []
+  },
+  "days": [
+   {
+    "day": "Mon 02 Nov",
+    "occ": [
+     {
+      "name": "Fred VanVleet",
+      "rate": "",
+      "team": "HOU",
+      "opp": null
+     }
+    ],
+    "lineup": 346,
+    "gain": "+0.0"
+   },
+   {
+    "day": "Wed 04 Nov",
+    "occ": [
+     {
+      "name": "Fred VanVleet",
+      "rate": "",
+      "team": "HOU",
+      "opp": null
+     }
+    ],
+    "lineup": 358,
+    "gain": "+0.0"
+   },
+   {
+    "day": "Thu 05 Nov",
+    "occ": [
+     {
+      "name": "Collin Gillespie",
+      "rate": "",
+      "team": "PHX",
+      "opp": null
+     }
+    ],
+    "lineup": 136,
+    "gain": "+31.3"
+   },
+   {
+    "day": "Fri 06 Nov",
+    "occ": [
+     {
+      "name": "Jusuf Nurkic",
+      "rate": "",
+      "team": "UTAH",
+      "opp": null
+     }
+    ],
+    "lineup": 228,
+    "gain": "+36.7"
+   },
+   {
+    "day": "Sat 07 Nov",
+    "occ": [
+     {
+      "name": "Christian Braun",
+      "rate": "",
+      "team": "DEN",
+      "opp": null
+     }
+    ],
+    "lineup": 214,
+    "gain": "-2.7"
+   },
+   {
+    "day": "Sun 08 Nov",
+    "occ": [
+     {
+      "name": "Nic Claxton",
+      "rate": "",
+      "team": "CHI",
+      "opp": null
+     }
+    ],
+    "lineup": 232,
+    "gain": "+33.3"
+   }
+  ],
+  "alternatives": []
  },
  "slump-watch": {
   "flagged": [
    {
     "player": "Lauri Markkanen",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-13.1"
    },
    {
     "player": "Darius Garland",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-11.7"
    },
    {
     "player": "Ivica Zubac",
+    "rate": "",
     "fantasy": "Lauri Birds",
     "gap": "-10.1"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-19.8"
    },
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-15.6"
    },
    {
     "player": "Shai Gilgeous-Alexander",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-13.3"
    },
    {
     "player": "Jaren Jackson Jr.",
+    "rate": "",
     "fantasy": "Matt Wright's Foxies",
     "gap": "-11.1"
    },
    {
     "player": "James Harden",
+    "rate": "",
     "fantasy": "Team Nic Kerr",
     "gap": "-11.2"
    }

@@ -259,7 +259,9 @@
    {
     "day": "Thu 10 Dec",
     "drop": "Charles Bassey",
+    "drop_rate": "",
     "add": "Rudy Gobert",
+    "add_rate": "",
     "team": "MIN",
     "by_et": "07:00PM ET",
     "by_mel": "Fri 11 11:00AM",
@@ -278,7 +280,9 @@
    {
     "day": "Sun 13 Dec",
     "drop": "Rudy Gobert",
+    "drop_rate": "",
     "add": "Derik Queen",
+    "add_rate": "",
     "team": "NO",
     "by_et": "03:00PM ET",
     "by_mel": "Mon 14 07:00AM",
@@ -304,6 +308,491 @@
   "plan_md": "\nESPN's schedule doesn't list the **NBA Cup semifinals** yet, so this report has 4 game days and 4 adds. The semifinals are on **Tue 8 Dec**:\n- **East:** ATL vs the winner of BOS @DET.\n- **West:** SA vs the winner of MEM @POR.\n\nBoth quarterfinals are tonight. Once ESPN adds Tue 8, the limit becomes **5** (`matchup.py`, 1 per game day). Every figure below with a semifinal comes from `matchup.py --game` runs: tip-off and the add deadline are taken as 7:00 PM ET until the times are set. The Cup final (Fri 11) doesn't count.\n\n**Cream Abdul-Yammar** has Wembanyama (SA) and Okongwu (ATL) in the semifinals. That lifts their projection from 961 to **1070**. Dejounte Murray is likely to debut Thu 10 (override back 10 Dec; *ESPN est.* 6 Dec).\n\n### The plan, by quarterfinal result\n\n- **The pre-load is the same in every outcome:** drop Scoot Henderson after tonight's game and add **Charles Bassey**.\n  - With no rotation, Bassey and Derik Queen project within 1 point of each other as the pre-load (1217 vs 1218 when BOS and POR win).\n  - Bassey is better with one add: one move (Bassey \u2192 Queen on Sun 13) gains +33.6, while Queen gains +1.2 with one.\n  - Dropping Paul George instead projects 5 to 36 points lower, except when DET and POR win (+21).\n- **The Tue 8 streamer depends only on MEM @POR:**\n  - POR wins: Toumani Camara.\n  - MEM wins: Julian Champagnie (SA).\n- **BOS @DET only decides whether Paul George plays the semifinal.** He plays Sun 13 either way.\n\n| Plan | Sun 6 \u00b7 adds by Mon 7 7:30 AM | Mon 7 \u00b7 by Tue 8 11:00 AM | Tue 8 (semis) \u00b7 by Wed 9 11:00 AM | Thu 10 \u00b7 by Fri 11 11:00 AM | Sat 12 \u00b7 by Sun 13 9:00 AM | Sun 13 \u00b7 by Mon 14 7:00 AM | Lineup | Final |\n|---|---|---|---|---|---|---|---:|---|\n| **POR beats MEM** | Drop Scoot Henderson after his game vs MEM \u2192 add Bassey | \u2014 | Drop Bassey after his game @NO \u2192 add Camara | Drop Camara after his semifinal @SA \u2192 add Gobert | \u2014 | Drop Gobert after his game @PHX \u2192 add Queen | 1282 (BOS wins) / 1251 (DET wins) | 1282\u20131070 / 1251\u20131070 |\n| **MEM beats POR** | Drop Scoot Henderson after his game vs MEM \u2192 add Bassey | \u2014 | Drop Bassey after his game @NO \u2192 add Champagnie | Drop Champagnie after his semifinal vs MEM \u2192 add Gobert | \u2014 | Drop Gobert after his game @PHX \u2192 add Queen | 1280 (BOS) / 1249 (DET) | 1280\u20131070 / 1249\u20131070 |\n| ESPN's schedule as it stands (no semis) | Drop Scoot Henderson after his game vs MEM \u2192 add Bassey | \u2014 | \u2014 | Drop Bassey after his game @NO \u2192 add Gobert | \u2014 | Drop Gobert after his game @PHX \u2192 add Queen | 1221 | 1221\u2013961 |\n| Not taken: also stream George's slot (BOS and POR win) | Drop Scoot Henderson after his game vs MEM \u2192 add Bassey | Drop George now (no game until Tue 8) \u2192 add Oubre | Drop Oubre after his game vs MIA \u2192 add Camara | Drop Camara after his semifinal @SA \u2192 add Gobert | \u2014 | Drop Bassey after his game @CLE \u2192 add Queen; drop Gobert after his game @PHX \u2192 add Poeltl | 1320 | 1320\u20131070 |\n\n- **The plan uses 3 adds of 5**, which leaves 2 spare for an injury or a rest day.\n- **George stays.** Streaming his slot as well adds +38 (1320 against 1282 when BOS and POR win), but loses him for the season.\n  - Paul George: season 38.2 (18) \u00b7 L7 25.0 (2, small sample) \u00b7 L15 32.8 (5) \u00b7 L30 34.5 (11) \u00b7 projected 38.5 \u00b7 rate 31.5.\n  - His L7 is 13.2 under his season. The reason is a rest day (30 Nov) and one 1-rebound game; no injury has been reported (slump watch).\n  - With the plan we lead next week by 179 to 212.\n- **The sit:** Matas Buzelis on Thu 10, when all 10 slots are full.\n\nSteps, POR and BOS winning (the other outcomes change only the names in the table):\n\n1. Drop **Scoot Henderson** after his game against **MEM** (tips Sun 6 2:00 PM Melbourne), then add **Charles Bassey** before **Mon 7 7:30 AM** Melbourne. This is a pre-load on this week's last add.\n2. Drop **Charles Bassey** after his game against **NO** (tips Tue 8 12:00 PM Melbourne), then add **Toumani Camara** before **Wed 9 11:00 AM**. That deadline assumes a 7:00 PM ET semifinal; use the real tip-off once ESPN sets it.\n   - **MEM wins:** add **Julian Champagnie** instead.\n3. Drop **Camara** (or **Champagnie**) after his semifinal against **SA** (Champagnie: against **MEM**), then add **Rudy Gobert** before **Fri 11 11:00 AM**.\n   - Gobert has right foot soreness: day-to-day, no timetable reported; *ESPN est.* 6 Dec ([HoopsNightly, 5 Dec](https://hoopsnightly.com/games/2026-12-06-lac-at-min)).\n   - Make this move only after he plays Sun 6 vs LAC. If he sits, re-run `matchup.py --next` before Thu 10.\n4. Drop **Gobert** after his game against **PHX** (tips Sun 13 1:00 PM Melbourne), then add **Derik Queen** before **Mon 14 7:00 AM**.\n   - Queen plays Sun 13 @SAC and has 4 games the week after.\n\n### The streamers\n\n| Player | NBA | Season FP/g (GP) | L7 | L15 | L30 | Projected | Rate | Games for us |\n|---|---|---:|---:|---:|---:|---:|---:|---|\n| Charles Bassey | GS | 24.1 (19) | 32.5 (2) \u2020 | 31.0 (5) | 26.9 (13) | 14.5 | 28.9 \u00b7 role 33.6 \u2021 | Mon 7 @NO |\n| Toumani Camara | POR | 26.1 (22) | 36.0 (3) | 27.3 (7) | 26.3 (15) | 23.8 | 29.9 | Tue 8 @SA (semifinal) |\n| Julian Champagnie | SA | 25.4 (24) | 29.5 (4) | 28.5 (8) | 25.8 (16) | 23.3 | 27.7 | Tue 8 vs MEM (semifinal) |\n| Rudy Gobert | MIN | 28.0 (21) | 39.0 (2) \u2020 | 34.3 (6) | 28.8 (13) | 34.3 | 34.2 | Thu 10 @SAC, Sat 12 @PHX |\n| Derik Queen | NO | 28.3 (23) \u2192 29.5 (22) | 40.0 (3) | 32.1 (7) | 26.9 (15) \u2192 28.6 (14) | 30.5 | 33.6 | Sun 13 @SAC |\n\n\u2020 2 games, small sample. The figures come from `form.py` (05 Dec, 18:51 and 18:58 UTC).\n\n- **L7 over the season** (`form.py`):\n  - **Camara** (+9.9): his minutes rose from 30.7 to 35.0 while Lillard is out (no timetable reported; *ESPN est.* 12 Dec).\n  - **Gobert** (+11.0): 2 games, small sample. He played through foot soreness on 29 Nov, then sat on 2 Dec ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers)). No reason for the jump found.\n  - **Queen** (+11.7): his minutes are flat (22.0 season, 23.3 L7), so the rise is production. No reason found. His minutes depend on Yves Missi's health ([NBC, 2 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/pelicans-start-fears-bryce-murphy-zion-missi)), and Jalen Green's arrival doesn't touch them (trade watch).\n  - **Bassey** (+8.4): his minutes rose from 17.1 to 22.5 in Kerr's lineup.\n  - **Oubre** (not taken; +13.0): his minutes rose from 25.2 to 30.7 while he started for Haliburton. He is back on the bench since 1 Dec (news watch).\n- **Our injured players:**\n  - **Cade Cunningham** (right knee tendinopathy): ruled out tonight. Bickerstaff has \"nothing yet\" on a timeline ([Detroit News via Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/pistons-cade-cunningham-nba-cup-225906327.html)). No timetable reported; *ESPN est.* 13 Dec. The plan counts him for Sun 13 only. If he plays the semifinal (DET wins), that is a bonus of about 44.\n  - **Kawhi Leonard:** override back 14 Dec, from TSN's Mon 14 @CHA ([TSN, 1 Dec](https://www.tsn.ca/nba/article/raptors-leonard-expected-to-be-cleared-for-live-contact-this-week/)). *ESPN est.* 13 Dec. No games next week.\n  - **Jalen Duren** (IR, left ankle): re-evaluated about 9 Dec ([NBA.com, 2 Dec](https://www.nba.com/news/jalen-duren-suffers-ankle-sprain)). *ESPN est.* 13 Dec.\n- A scheduled re-run fires at **Sun 6 5:15 PM Melbourne**, after both quarterfinals. It reprices the plan with the real semifinal pairings.\n",
   "swaps": [
    "Scoot Henderson \u2192 Charles Bassey"
+  ],
+  "rates": {
+   "Scottie Barnes": "63.3",
+   "Jamal Murray": "47.9",
+   "Cade Cunningham": "44.3",
+   "Kawhi Leonard": "43.3 \u2020",
+   "Kel'el Ware": "42.7",
+   "Jusuf Nurkic": "42.3",
+   "Coby White": "38.9",
+   "Trey Murphy III": "38.2",
+   "Yaxel Lendeborg": "37.7",
+   "Jalen Smith": "37.6",
+   "Charles Bassey": "33.6",
+   "Matas Buzelis": "32.2",
+   "Paul George": "31.5",
+   "Victor Wembanyama": "77.2",
+   "Alperen Sengun": "52.5",
+   "LeBron James": "47.7",
+   "Franz Wagner": "46.8",
+   "Immanuel Quickley": "42.4",
+   "Keyonte George": "36.5",
+   "Josh Giddey": "36.2",
+   "Jeremiah Fears": "35.7",
+   "Ayo Dosunmu": "33.7",
+   "Desmond Bane": "33.4",
+   "Austin Reaves": "32.2",
+   "Onyeka Okongwu": "31.7",
+   "Dejounte Murray": "23.5"
+  },
+  "opponent": "Cream Abdul-Yammar",
+  "week": [
+   {
+    "day": "Mon 07 Dec",
+    "mel": "Tue 08",
+    "ours_n": 7,
+    "open": 3,
+    "overfull": false,
+    "our_lineup": 282,
+    "theirs_n": 3,
+    "their_lineup": 114
+   },
+   {
+    "day": "Thu 10 Dec",
+    "mel": "Fri 11",
+    "ours_n": 10,
+    "open": 0,
+    "overfull": false,
+    "our_lineup": 414,
+    "theirs_n": 10,
+    "their_lineup": 349
+   },
+   {
+    "day": "Sat 12 Dec",
+    "mel": "Sun 13",
+    "ours_n": 6,
+    "open": 4,
+    "overfull": false,
+    "our_lineup": 243,
+    "theirs_n": 7,
+    "their_lineup": 253
+   },
+   {
+    "day": "Sun 13 Dec",
+    "mel": "Mon 14",
+    "ours_n": 6,
+    "open": 4,
+    "overfull": false,
+    "our_lineup": 247,
+    "theirs_n": 5,
+    "their_lineup": 244
+   }
+  ],
+  "locks": {
+   "Mon 07": "Tue 08 11:00AM",
+   "Thu 10": "Fri 11 11:00AM",
+   "Sat 12": "Sun 13 09:00AM",
+   "Sun 13": "Mon 14 07:00AM"
+  },
+  "tips": {
+   "BOS|Sun 13": "Mon 14 07:00AM",
+   "CHA|Mon 07": "Tue 08 11:30AM",
+   "CHA|Thu 10": "Fri 11 11:00AM",
+   "CHA|Sat 12": "Sun 13 11:00AM",
+   "CHI|Mon 07": "Tue 08 12:00PM",
+   "CHI|Thu 10": "Fri 11 11:00AM",
+   "CHI|Sun 13": "Mon 14 10:00AM",
+   "DEN|Thu 10": "Fri 11 02:00PM",
+   "DEN|Sat 12": "Sun 13 01:30PM",
+   "DET|Sun 13": "Mon 14 09:00AM",
+   "GS|Mon 07": "Tue 08 12:00PM",
+   "GS|Thu 10": "Fri 11 02:00PM",
+   "GS|Sat 12": "Sun 13 12:00PM",
+   "IND|Mon 07": "Tue 08 11:00AM",
+   "IND|Thu 10": "Fri 11 11:00AM",
+   "IND|Sun 13": "Mon 14 09:00AM",
+   "LAC|Thu 10": "Fri 11 02:30PM",
+   "LAC|Sun 13": "Mon 14 11:00AM",
+   "MIL|Thu 10": "Fri 11 12:00PM",
+   "MIL|Sat 12": "Sun 13 09:00AM",
+   "MIN|Thu 10": "Fri 11 02:00PM",
+   "MIN|Sat 12": "Sun 13 01:00PM",
+   "NO|Mon 07": "Tue 08 12:00PM",
+   "NO|Thu 10": "Fri 11 11:30AM",
+   "NO|Sun 13": "Mon 14 01:00PM",
+   "TOR|Mon 07": "Tue 08 11:30AM",
+   "TOR|Thu 10": "Fri 11 12:00PM",
+   "TOR|Sun 13": "Mon 14 07:30AM",
+   "UTAH|Thu 10": "Fri 11 02:00PM",
+   "UTAH|Sat 12": "Sun 13 01:30PM"
+  },
+  "ours": [
+   {
+    "player": "Scottie Barnes",
+    "rate": "63.3",
+    "team": "TOR",
+    "days": {
+     "Mon 07": "x",
+     "Thu 10": "x+",
+     "Sun 13": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "47.9",
+    "team": "DEN",
+    "days": {
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "44.3",
+    "team": "DET",
+    "days": {
+     "Sun 13": "x+"
+    },
+    "status": "out, ESPN est. 13 Dec"
+   },
+   {
+    "player": "Kawhi Leonard",
+    "rate": "43.3 \u2020",
+    "team": "TOR",
+    "days": {
+     "Mon 07": "o",
+     "Thu 10": "o",
+     "Sun 13": "o"
+    },
+    "status": "out, ESPN est. 13 Dec; news: back 14 Dec"
+   },
+   {
+    "player": "Kel'el Ware",
+    "rate": "42.7 \u2021",
+    "team": "MIL",
+    "days": {
+     "Thu 10": "x\u2212",
+     "Sat 12": "x"
+    },
+    "status": "news: 29 min through 19 Dec, role rate 42.7 \u2021 (rate 47.8)"
+   },
+   {
+    "player": "Jusuf Nurkic",
+    "rate": "42.3",
+    "team": "UTAH",
+    "days": {
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Coby White",
+    "rate": "38.9",
+    "team": "CHA",
+    "days": {
+     "Mon 07": "x",
+     "Thu 10": "x\u2212",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "38.2",
+    "team": "NO",
+    "days": {
+     "Mon 07": "x+",
+     "Thu 10": "x",
+     "Sun 13": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "37.7",
+    "team": "GS",
+    "days": {
+     "Mon 07": "x",
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "37.6",
+    "team": "CHI",
+    "days": {
+     "Mon 07": "x+",
+     "Thu 10": "x",
+     "Sun 13": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Charles Bassey",
+    "rate": "33.6 \u2021",
+    "team": "GS",
+    "days": {
+     "Mon 07": "x+",
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": "news: 24 min through 13 Dec, role rate 33.6 \u2021 (rate 28.9)"
+   },
+   {
+    "player": "Matas Buzelis",
+    "rate": "32.2",
+    "team": "CHI",
+    "days": {
+     "Mon 07": "x+",
+     "Thu 10": "x",
+     "Sun 13": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Paul George",
+    "rate": "31.5",
+    "team": "BOS",
+    "days": {
+     "Sun 13": "x+"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Victor Wembanyama",
+    "rate": "77.2",
+    "team": "SA",
+    "days": {
+     "Sun 13": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Alperen Sengun",
+    "rate": "52.5",
+    "team": "HOU",
+    "days": {
+     "Thu 10": "x+",
+     "Sun 13": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "LeBron James",
+    "rate": "47.7",
+    "team": "PHI",
+    "days": {
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Franz Wagner",
+    "rate": "46.8",
+    "team": "ORL",
+    "days": {
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Immanuel Quickley",
+    "rate": "42.4",
+    "team": "TOR",
+    "days": {
+     "Mon 07": "x",
+     "Thu 10": "x+",
+     "Sun 13": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Keyonte George",
+    "rate": "36.5",
+    "team": "UTAH",
+    "days": {
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Josh Giddey",
+    "rate": "36.2",
+    "team": "CHI",
+    "days": {
+     "Mon 07": "x",
+     "Thu 10": "x",
+     "Sun 13": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jeremiah Fears",
+    "rate": "35.7",
+    "team": "NO",
+    "days": {
+     "Mon 07": "x",
+     "Thu 10": "x",
+     "Sun 13": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Ayo Dosunmu",
+    "rate": "33.7",
+    "team": "MIN",
+    "days": {
+     "Thu 10": "x+",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Desmond Bane",
+    "rate": "33.4",
+    "team": "ORL",
+    "days": {
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Austin Reaves",
+    "rate": "32.2",
+    "team": "LAL",
+    "days": {
+     "Thu 10": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Onyeka Okongwu",
+    "rate": "31.7",
+    "team": "ATL",
+    "days": {
+     "Sat 12": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dejounte Murray",
+    "rate": "23.5",
+    "team": "PHX",
+    "days": {
+     "Thu 10": "x",
+     "Sat 12": "x"
+    },
+    "status": "out, ESPN est. 06 Dec; news: back 10 Dec"
+   }
+  ],
+  "streamers": {
+   "Mon 07 Dec": [],
+   "Thu 10 Dec": [],
+   "Sat 12 Dec": [],
+   "Sun 13 Dec": []
+  },
+  "days": [
+   {
+    "day": "Mon 07 Dec",
+    "occ": [
+     {
+      "name": "Charles Bassey",
+      "rate": "",
+      "team": "GS",
+      "opp": "@NO"
+     }
+    ],
+    "lineup": 282,
+    "gain": "+0.0"
+   },
+   {
+    "day": "Thu 10 Dec",
+    "occ": [
+     {
+      "name": "Rudy Gobert",
+      "rate": "",
+      "team": "MIN",
+      "opp": "@SAC"
+     }
+    ],
+    "lineup": 415,
+    "gain": "+0.6"
+   },
+   {
+    "day": "Sat 12 Dec",
+    "occ": [
+     {
+      "name": "Rudy Gobert",
+      "rate": "",
+      "team": "MIN",
+      "opp": "@PHX"
+     }
+    ],
+    "lineup": 244,
+    "gain": "+0.6"
+   },
+   {
+    "day": "Sun 13 Dec",
+    "occ": [
+     {
+      "name": "Derik Queen",
+      "rate": "",
+      "team": "NO",
+      "opp": "@SAC"
+     }
+    ],
+    "lineup": 281,
+    "gain": "+33.6"
+   }
+  ],
+  "alternatives": [
+   {
+    "plan": "POR beats MEM",
+    "lineup": 1282,
+    "chosen": true
+   },
+   {
+    "plan": "MEM beats POR",
+    "lineup": 1280,
+    "chosen": true
+   },
+   {
+    "plan": "ESPN's schedule as it stands (no semis)",
+    "lineup": 1221,
+    "chosen": false
+   },
+   {
+    "plan": "Not taken: also stream George's slot (BOS and POR win)",
+    "lineup": 1320,
+    "chosen": false
+   },
+   {
+    "plan": "Charles Bassey",
+    "lineup": 29,
+    "chosen": false
+   },
+   {
+    "plan": "Toumani Camara",
+    "lineup": 30,
+    "chosen": false
+   },
+   {
+    "plan": "Julian Champagnie",
+    "lineup": 28,
+    "chosen": false
+   },
+   {
+    "plan": "Rudy Gobert",
+    "lineup": 34,
+    "chosen": false
+   },
+   {
+    "plan": "Derik Queen",
+    "lineup": 34,
+    "chosen": false
+   }
   ]
  },
  "news-watch": {
@@ -499,11 +988,13 @@
   "flagged": [
    {
     "player": "LaMelo Ball",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-12.1"
    },
    {
     "player": "Josh Giddey",
+    "rate": "",
     "fantasy": "Cream Abdul-Yammar",
     "gap": "-11.9"
    }
