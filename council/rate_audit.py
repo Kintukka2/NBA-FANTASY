@@ -11,7 +11,10 @@ candidates against the FP he actually scored:
     played 5+ earlier games and 10+ minutes in the game itself (an injury exit
     is a different question: no rate predicts it);
   - **next week:** each Monday, the mean FP of the player's games Mon-Sun,
-    the unit the matchup plans decide on.
+    the unit the matchup plans decide on: his games of 10+ minutes, and
+    again with every game he played (the matchup's own total, and the table
+    the exit rule is chosen on, since the 10-minute filter hides the very
+    games the rule leaves out).
 
 Candidates:
   - the current rate (`council/gamelog.py`): last season x1, season x2,
@@ -23,9 +26,14 @@ Candidates:
     prior, the minutes with a short one (role changes show in minutes first);
   - the best decay without the outlier rule, with the short-game rule only,
     and a hybrid that switches to the minutes model on a 5-minute shift;
-  - decay with **external exits** left out (injury exits and ejections,
-    `council/exits.py`) in place of both outlier rules: v2, the CANDIDATE that
-    `--ours` compares. An exit counts only from the day it became certain.
+  - decay with **games cut short** left out (an injury, an ejection or foul
+    trouble, `council/exits.py`) in place of both outlier rules, each variant
+    of that rule side by side. An exit counts only from the day it is certain;
+  - the same with the **league exit trim**: the player's own exits stay out,
+    and every rate is scaled by what such games cost the league on average
+    (all games' mean FP over the kept games' mean, earlier games only, about
+    0.98). No one is charged for his own exit, and the total stays honest.
+    This is v2, the CANDIDATE that `--ours` compares.
 
 Only players with a last season or a projection are scored, so every
 candidate is tested on the same rows. Tables are ranked by RMSE: the plans add
@@ -53,6 +61,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from slump_watch import ET  # noqa: E402
 from gamelog import outliers  # noqa: E402
+import exits  # noqa: E402
 
 MIN_PRIOR = 5        # earlier games a player needs before his games are scored
 MIN_MINUTES = 10     # a scored game needs this many minutes (injury exits are left out)
@@ -66,8 +75,10 @@ NESTED = {  # (last season, season, L30, L15, L7), over nested windows like game
     "1/2/1/1/1": (1, 2, 1, 1, 1),
     "1/5/3/2/1": (1, 5, 3, 2, 1),
 }
-CANDIDATE = "decay h=8 k=3, external exits"  # v2: the backtest's best, compared by --ours and names
-EXITS = {}  # {(player id, ET date): {'why', 'known'}} from council/exits.py, filled by main()
+CANDIDATE = f"decay h=8 k=3, exits: {exits.RULE}, league trim"  # v2, compared by --ours and names
+EXITS = {}  # {rule: {(player id, ET date): {'why', 'known'}}} from council/exits.py, filled by main()
+ALL = []    # [(ET date, player id, FP)] every game played, set by replay() and compare() for league_trim()
+_TRIM = {}
 DECAY_H = (3, 5, 8, 12, 20, 40, 1e9)   # half-lives in games (1e9: no decay)
 DECAY_K = (0, 3, 6, 10, 15, 25)        # games of last season mixed in
 PPM_H = (10, 20, 1e9)                  # per-minute half-life
@@ -86,6 +97,22 @@ def logs_from(games):
     for v in logs.values():
         v.sort()
     return logs
+
+
+def league_trim(day, rule=None):
+    """All games' mean FP over the mean of the games the exit rule keeps, from games before `day` (about 0.98)."""
+    rule = rule or exits.RULE
+    if (rule, day) not in _TRIM:
+        ex = EXITS.get(rule, {})
+        allg = [fp for d, _, fp in ALL if d < day]
+        kept = [fp for d, pid, fp in ALL if d < day and not ((pid, d) in ex and ex[(pid, d)]["known"] < day)]
+        _TRIM[(rule, day)] = _mean(allg) / _mean(kept) if allg and kept and _mean(kept) else 1.0
+    return _TRIM[(rule, day)]
+
+
+def _set_all(logs):
+    ALL[:] = sorted((g[0], pid, g[2]) for pid, log in logs.items() for g in log)
+    _TRIM.clear()
 
 
 def _mean(xs):
@@ -159,17 +186,22 @@ def candidates(prior, day, row):
         sg = [g for g in prior if g[3] not in short]
         ws = [0.5 ** ((len(sg) - 1 - i) / 8) for i in range(len(sg))]
         out["decay h=8 k=3, short-game rule only"] = (sum(w * g[2] for w, g in zip(ws, sg)) + 3 * base) / (sum(ws) + 3)
-    if base is not None:  # external exits (injury exits, ejections: council/exits.py) instead of the two rules
+    if base is not None:  # games cut short left out (council/exits.py), each rule in place of the two old rules
         pid = row.get("id")
-        ext = [g for g in prior if not ((pid, g[0]) in EXITS and EXITS[(pid, g[0])]["known"] < day)]
-        for h, k in ((8, 3), (5, 3), (12, 3), (8, 6), (20, 6)):
-            ws = [0.5 ** ((len(ext) - 1 - i) / h) for i in range(len(ext))]
-            out[f"decay h={h} k={k}, external exits"] = (sum(w * g[2] for w, g in zip(ws, ext)) + k * base) / (sum(ws) + k)
         short = {k for k, v in drops.items() if v.startswith("short")}
-        both = [g for g in ext if g[3] not in short]
-        ws = [0.5 ** ((len(both) - 1 - i) / 8) for i in range(len(both))]
-        out["decay h=8 k=3, external exits + short-game rule"] = (
-            (sum(w * g[2] for w, g in zip(ws, both)) + 3 * base) / (sum(ws) + 3))
+        for rule, ex in EXITS.items():
+            keep = [g for g in prior if not ((pid, g[0]) in ex and ex[(pid, g[0])]["known"] < day)]
+            grid = ((8, 3), (5, 3), (12, 3), (8, 6), (20, 6)) if rule == exits.RULE else ((8, 3),)
+            for h, k in grid:
+                ws = [0.5 ** ((len(keep) - 1 - i) / h) for i in range(len(keep))]
+                out[f"decay h={h} k={k}, exits: {rule}"] = (
+                    (sum(w * g[2] for w, g in zip(ws, keep)) + k * base) / (sum(ws) + k))
+            out[f"decay h=8 k=3, exits: {rule}, league trim"] = out[f"decay h=8 k=3, exits: {rule}"] * league_trim(day, rule)
+            if rule == exits.RULE:
+                both = [g for g in keep if g[3] not in short]
+                ws = [0.5 ** ((len(both) - 1 - i) / 8) for i in range(len(both))]
+                out[f"decay h=8 k=3, exits: {rule} + short-game rule"] = (
+                    (sum(w * g[2] for w, g in zip(ws, both)) + 3 * base) / (sum(ws) + 3))
     if n and base is not None and pbase is not None:
         m3 = _mean([g[1] for g in kept[-3:]])
         mall = _mean([g[1] for g in kept])
@@ -180,13 +212,14 @@ def candidates(prior, day, row):
 
 
 def replay(games, pool):
-    """([(target, {name: pred}, meta)] next-game rows, [...] next-week rows)."""
+    """([(target, {name: pred}, meta)] next-game rows, [...] next-week rows, [...] next-week rows on every game)."""
     logs = logs_from(games)
+    _set_all(logs)
     days = sorted({d for d, _ in games})
     if not days:
-        return [], []
+        return [], [], []
     start = days[0] + dt.timedelta(days=START_DAYS)
-    game_rows, week_rows = [], []
+    game_rows, week_rows, all_rows = [], [], []
     for pid, log in logs.items():
         row = pool.get(pid)
         if row is None:
@@ -201,13 +234,16 @@ def replay(games, pool):
                               {"pid": pid, "player": row["player"], "day": g[0], "min": g[1], "prior": len(prior)}))
         mondays = sorted({d - dt.timedelta(days=d.weekday()) for d in days if d >= start})
         for m in mondays:
-            wk = [x for x in log if m <= x[0] < m + dt.timedelta(days=7) and x[1] >= MIN_MINUTES]
+            wa = [x for x in log if m <= x[0] < m + dt.timedelta(days=7)]
+            wk = [x for x in wa if x[1] >= MIN_MINUTES]
             prior = [x for x in log if x[0] < m]
-            if wk and len(prior) >= MIN_PRIOR:
-                week_rows.append((_mean([x[2] for x in wk]), candidates(prior, m, row),
-                                  {"pid": pid, "player": row["player"], "day": m, "games": len(wk),
-                                   "prior": len(prior)}))
-    return game_rows, week_rows
+            if wa and len(prior) >= MIN_PRIOR:
+                c = candidates(prior, m, row)
+                meta = {"pid": pid, "player": row["player"], "day": m, "games": len(wk), "prior": len(prior)}
+                all_rows.append((_mean([x[2] for x in wa]), c, dict(meta, games=len(wa))))
+                if wk:
+                    week_rows.append((_mean([x[2] for x in wk]), c, meta))
+    return game_rows, week_rows, all_rows
 
 
 def scored(rows):
@@ -242,26 +278,36 @@ def table(res, top=None, pick=None):
     return lines
 
 
-def report(game_rows, week_rows, now):
+def report(game_rows, week_rows, all_rows, now):
     keep = ["nested current 1/2/3/4/5", "nested current, no outlier rule", "season", "season (raw)", "L30", "L15",
             "L7", "last season", "ESPN projection (leaks)"] + [f"nested {k}" for k in NESTED]
-    g, w = score(game_rows), score(week_rows)
-    game_rows, week_rows = scored(game_rows), scored(week_rows)
+    g, w, wa = score(game_rows), score(week_rows), score(all_rows)
+    game_rows, week_rows, all_rows = scored(game_rows), scored(week_rows), scored(all_rows)
     out = [f"# Rate backtest: {now.astimezone(ET):%d %b %Y}", "",
            f"- Generated {now:%Y-%m-%d %H:%M} UTC by `council/rate_audit.py`. The season is replayed one game day "
            "at a time; every rate is built from earlier games only and scored against what the player then scored.",
            f"- **Next game:** {len(game_rows)} player-games (5+ earlier games, 10+ minutes, from the third week). "
-           f"**Next week:** {len(week_rows)} player-weeks (each Monday, the mean of that week's games). "
+           f"**Next week:** {len(week_rows)} player-weeks (each Monday, the mean of that week's games of 10+ "
+           f"minutes), and {len(all_rows)} counting every game played. "
            "Players with no last season and no projection are left out, so every rate is scored on the same rows.",
            "- Ranked by **RMSE**: plans add rates into weekly totals, and RMSE rewards the right mean.",
            "- **MAE** and **RMSE** are in FP per game; **bias** is predicted minus actual (+ = too high). **Gain** is "
            "how much closer than the current rate, in absolute error per game; **t** above 2 is a real difference.",
            "- ESPN's projection is read today and may have been revised in-season, so its row has seen the "
-           "future; it is shown for reference only.", "",
+           "future; it is shown for reference only.",
+           f"- **v2** is `{CANDIDATE}`: the exit rule and the trim are chosen on the every-game table, since the "
+           "10-minute filter hides the very games the rule leaves out.", "",
            "## Next week (the unit the plans decide on)", "", "Best 12, then the reference rows:", ""]
-    out += table(w, top=12, pick=keep)
+    out += table(w, top=12, pick=keep + [CANDIDATE])
+    rules = [f"decay h=8 k=3, exits: {r}" for r in exits.RULES]
+    out += ["", "## Next week, every game counted (the matchup's own total)", "",
+            "Every game a player played counts, injury exits included: what a matchup adds up. The exit rule "
+            "(`council/exits.py`) and its variants, with and without the league exit trim, then the reference "
+            "rows:", ""]
+    out += table(wa, top=0, pick=keep[:1] + rules + [f"{r}, league trim" for r in rules]
+                 + ["decay h=8 k=3, short-game rule only", "decay h=8 k=3, no outlier rule"])
     out += ["", "## Next game", "", "Best 12, then the reference rows:", ""]
-    out += table(g, top=12, pick=keep)
+    out += table(g, top=12, pick=keep + [CANDIDATE])
     return "\n".join(out) + "\n"
 
 
@@ -269,6 +315,7 @@ def compare(pool, games, names, ours, now):
     """Markdown rows: each named player's current rate beside the backtest's best (CANDIDATE), from all his games."""
     from form import find
     logs = logs_from(games)
+    _set_all(logs)
     from injury_watch import TEAM_ID
     picked = [r for r in pool.values() if r.get("owner") == TEAM_ID] if ours else []
     for name in names:
@@ -280,7 +327,7 @@ def compare(pool, games, names, ours, now):
         base = ((r.get("last") or r.get("projected") or {}).get("fpg"))
         new = candidates(log, tomorrow, r).get(CANDIDATE) if log else base
         if new is not None and r.get("wrate") is not None:
-            out_games = [d for (pid, d) in EXITS if pid == r["id"]]
+            out_games = [d for (pid, d) in EXITS.get(exits.RULE, {}) if pid == r["id"]]
             rows.append((r, len(log), r["wrate"], new, out_games))
     rank1 = {id(x[0]): i + 1 for i, x in enumerate(sorted(rows, key=lambda x: -x[2]))}
     rank2 = {id(x[0]): i + 1 for i, x in enumerate(sorted(rows, key=lambda x: -x[3]))}
@@ -310,14 +357,16 @@ def main():
     from opponents import load_games
     pool, _ = player_pool()
     now = dt.datetime.now(dt.timezone.utc)
-    import exits
     import gamelog
-    EXITS.update(exits.find(gamelog.season_logs(now)[0], pool))
+    logs = gamelog.season_logs(now)[0]
+    facts = exits.flags(logs, pool)
+    for rule in exits.RULES:
+        EXITS[rule] = exits.find(logs, pool, rule, facts)
     if args.players or args.ours:
         print(compare(pool, load_games(now), args.players, args.ours, now))
         return
-    game_rows, week_rows = replay(load_games(now), pool)
-    text = report(game_rows, week_rows, now)
+    game_rows, week_rows, all_rows = replay(load_games(now), pool)
+    text = report(game_rows, week_rows, all_rows, now)
     if args.csv:
         week_rows, game_rows = scored(week_rows), scored(game_rows)
         names = sorted(set.intersection(*(set(c) for _, c, _ in week_rows + game_rows)))
