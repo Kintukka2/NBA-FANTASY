@@ -5,6 +5,7 @@
   - a replay of the whole season: 1,433 player-weeks and 3,870 player-games, each predicted from earlier games only (`python council/rate_audit.py`, full tables in [20261207-rate-backtest.md](20261207-rate-backtest.md));
   - data checks on all 1,104 pool players;
   - a sourced review of how projection systems and fantasy sites weigh recent form ([docs/research/20261207-rate-weighting-methods.md](../research/20261207-rate-weighting-methods.md)).
+- **Update (same day):** [20261207-rate-v2-validation.md](20261207-rate-v2-validation.md) re-validates v2. It replaces both outlier rules with **external exits** (injury exits and ejections, `council/exits.py`) and has the v1-against-v2 roster table.
 - **Scorecard:** [20261207-rate-audit-scorecard.md](20261207-rate-audit-scorecard.md). **Shareable report:** [20261207-rate-audit.html](20261207-rate-audit.html).
 
 ## Verdict
