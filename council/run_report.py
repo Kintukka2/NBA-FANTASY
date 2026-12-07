@@ -450,7 +450,8 @@ def parse_slump(md):
                 continue
             for r in table_rows(tb):
                 gap = next((plain(c) for c in r if re.fullmatch(r"\*\*[−-][\d.]+\*\*", c)), "")
-                flagged.append({"player": plain(r[0]), "fantasy": m.group(1), "gap": gap.replace("−", "-")})
+                name, tag = untag(plain(r[0]))
+                flagged.append({"player": name, "rate": tag, "fantasy": m.group(1), "gap": gap.replace("−", "-")})
     m = re.search(r"\*\*(\d+) rostered players? (?:is|are) 10\+", md)
     return {"flagged": flagged, "headline": m.group(0).replace("**", "") if m else None}
 
@@ -620,11 +621,11 @@ def diff(prev, cur):
         ps = {r["player"] for r in prev["slump-watch"]["flagged"]}
         for r in cur["slump-watch"]["flagged"]:
             if r["player"] not in ps:
-                g.append(("added", f"{r['player']} ({r['fantasy']}) {r['gap']}"))
+                g.append(("added", f"{who(r['player'], r.get('rate', ''))} ({r['fantasy']}) {r['gap']}"))
         cs = {r["player"] for r in cur["slump-watch"]["flagged"]}
         for r in prev["slump-watch"]["flagged"]:
             if r["player"] not in cs:
-                g.append(("removed", f"{r['player']} ({r['fantasy']}) is back within 10"))
+                g.append(("removed", f"{who(r['player'], r.get('rate', ''))} ({r['fantasy']}) is back within 10"))
     out.append(("Slump flags", g))
 
     g = []
