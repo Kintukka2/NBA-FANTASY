@@ -79,6 +79,10 @@ to `sys.path`). Never re-derive the formula from prose.
   5+ FP/g off the season, give the reason from the briefing, or say none
   was found. If your prompt names no form table, say the windows were not
   available.
+- **Rate beside every name** (CLAUDE.md). Write each player you name with
+  his rate in brackets right after the name, from the form table's Rate
+  column: `Zach Edey (27.0)`, `Charles Bassey (33.9 ‡ (23.9))` for a role
+  rate. Never compute a rate yourself.
 - Cite what you used: file plus column or section, with the number.
 
 ## Your ballot

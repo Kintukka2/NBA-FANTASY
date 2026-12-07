@@ -52,6 +52,7 @@ Usage (a player's log, averages and rate):
   python council/gamelog.py "Rui Hachimura"
 """
 import datetime as dt
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -264,6 +265,44 @@ def totals_note():
     worst = max(abs(x) for _, x in TOTALS_OFF)
     return (f"- **Box scores against ESPN:** {len(TOTALS_OFF)} players' box scores, re-read, still differ from ESPN's "
             f"season totals by up to {worst:.0f} FP over the season; the rate uses the box scores.")
+
+
+def rate_tag(r, value=None):
+    """The rate as it goes beside a name: '27.0', '33.9 ‡ (23.9)' for a role rate, '29.6 †' on a small sample.
+
+    `value` overrides the main figure (matchup.py's own rate() for rows without a v2 rate). '' when there is none."""
+    plain = r.get("wrate")
+    role = r.get("role_rate")
+    main = value if value is not None else (role if role is not None else plain)
+    if main is None:
+        return ""
+    tag = f"{main:.1f}"
+    if role is not None and plain is not None and abs(role - main) < 0.05:
+        tag += f" ‡ ({plain:.1f})"
+    return tag + (" †" if r.get("small") else "")
+
+
+def named(r, name=None, value=None, bold=False):
+    """'Zach Edey (27.0)': a player's name with his rate attached, the rule in CLAUDE.md for every report.
+
+    `name` replaces the full name (e.g. a surname); `value` as in rate_tag; `bold` gives '**Zach Edey** (27.0)'."""
+    tag = rate_tag(r, value)
+    who = name or r.get("player") or r.get("name") or ""
+    who = f"**{who}**" if bold else who
+    return f"{who} ({tag})" if tag else who
+
+
+NAME_TAG = re.compile(r" \((\d+\.\d)(?: ‡ \(\d+\.\d\))?(?: †)?\)")
+
+
+def untag(s):
+    """('Zach Edey', '27.0'): a name with its rate tag split off, for parsers that key on names."""
+    m = None
+    for m in NAME_TAG.finditer(s):
+        pass
+    if m and m.end() == len(s.rstrip()):
+        return s[:m.start()].rstrip(), m.group(0)[2:-1]
+    return s.strip(), ""
 
 
 def adj_cell(r, k):

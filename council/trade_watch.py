@@ -89,6 +89,8 @@ def main():
                  + "\n  ".join(live) + "\nRun again once they are final, or pass --allow-live.")
     from injuries import injuries as injury_feed
     from injury_watch import box, league_label, player_pool, team_split
+    from gamelog import named
+    from news_watch import role_rates
 
     now = dt.datetime.now(dt.timezone.utc)
     today = now.astimezone(ET).date()
@@ -96,6 +98,7 @@ def main():
     if mismatches:
         sys.exit("league_scoring.py no longer reproduces ESPN:\n  " + "\n  ".join(mismatches[:20]))
     feed = injury_feed()
+    role_rates(pool.values(), today)  # names carry the role rate where the news watch confirmed a role
     teams = {t["id"]: t["name"].strip() for t in get(f"{LEAGUE}?view=mTeam", cookies=True)["teams"]}
     pro = get(f"{FANTASY}?view=proTeamSchedules_wl")["settings"]["proTeams"]
     abbrev = {t["id"]: t["abbrev"] for t in pro}
@@ -183,7 +186,7 @@ def main():
         r, old, new = m["r"], m["old"], m["new"]
         pos = positions(r)
         l7, l15, l30 = window_cells(r)
-        out += [f'## {r["player"]}: {abbrev.get(old, "?")} → {abbrev.get(new)} ({m["date"]:%d %b})', "",
+        out += [f'## {named(r)}: {abbrev.get(old, "?")} → {abbrev.get(new)} ({m["date"]:%d %b})', "",
                 f'- ESPN: "{m["text"]}"',
                 f'- {r["pos"]} · {label(r)} · rate **{r.get("wrate") or 0:.1f}**'
                 + (" (small sample)" if r.get("small") else "")
@@ -250,7 +253,7 @@ def main():
             for x, i in sorted(gap, key=lambda t: -((t[0].get("current") or t[0].get("last") or {}).get("min") or 0)):
                 c = x.get("current") or x.get("last") or {}
                 ret = f'{i["return"]:%d %b}' if i["return"] else "—"
-                out.append(f'| {x["player"]} | {x["pos"]} | {i["injury"]} | {ret} | {c.get("min", 0):.1f} | '
+                out.append(f'| {named(x)} | {x["pos"]} | {i["injury"]} | {ret} | {c.get("min", 0):.1f} | '
                            f'{c.get("fpg", 0):.1f} |')
             freed = sum(((x.get("current") or x.get("last") or {}).get("min") or 0) for x, _ in gap)
             out += ["", f"- About **{freed:.0f} minutes a game** at his positions are out long-term (their season "
@@ -275,7 +278,7 @@ def main():
             losers = sorted((x for x in mates if x.get("gain") is not None and x["base"] == "with"),
                             key=lambda x: x["gain"], reverse=True)[:6]
             out += [f"- **Whose minutes he takes** ({n_w} games with him, {n_wo} before him): minutes before / with him.", ""]
-            out += [f'  - {x["player"]} ({label(x)}): {x["wo_min"]:.1f} → {x["base_min"]:.1f} min' for x in losers
+            out += [f'  - {named(x)} ({label(x)}): {x["wo_min"]:.1f} → {x["base_min"]:.1f} min' for x in losers
                     if x["gain"] > 1]
             out.append("")
         entry["new_team_gap"] = [{"player": x["player"], "injury": i["injury"], "return": str(i["return"]),
@@ -300,7 +303,7 @@ def main():
         out += ["## Waived rotation players", "",
                 f"Released after playing {args.min_minutes:g}+ minutes a game for the team that waived them: those "
                 "minutes are open.", "", "| Date | Player | Team | Role there | Now |", "|---|---|---|---|---|"]
-        out += [f'| {t["date"]:%d %b} | {r["player"]} | {t["team"]} | {fmt_role(s_)} | '
+        out += [f'| {t["date"]:%d %b} | {named(r)} | {t["team"]} | {fmt_role(s_)} | '
                 f'{abbrev.get(r["pro"], "?")}, {label(r)} |' for t, r, s_ in waived]
         out.append("")
 
