@@ -59,7 +59,6 @@ VJ Edgecombe
 Zion Williamson
 RJ Barrett
 Joel Embiid
-Alex Sarr
 Brandin Podziemski
 Ivica Zubac
 Walker Kessler
@@ -111,3 +110,4 @@ Rudy Gobert
 Ryan Rollins
 Charles Bassey
 Collin Murray-Boyles
+Bones Hyland
