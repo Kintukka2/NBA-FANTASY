@@ -17,7 +17,7 @@ candidates against the FP he actually scored:
     games the rule leaves out).
 
 Candidates:
-  - the current rate (`council/gamelog.py`): last season x1, season x2,
+  - v1, the rate until 7 Dec 2026 (`council/gamelog.py` wrate_v1): last season x1, season x2,
     L30 x3, L15 x4, L7 x5 over nested windows, outlier games out;
   - other weights on the same five parts;
   - exponential decay: every earlier game weighted 0.5^(age/h), h games the
@@ -48,7 +48,7 @@ Usage:
   python council/rate_audit.py                        # summary to stdout
   python council/rate_audit.py --out docs/analysis/20261207-rate-backtest.md
   python council/rate_audit.py --csv /tmp/rate.csv    # every player-game's candidates, for analysis
-  python council/rate_audit.py --ours "Isaiah Joe"     # current rate beside the best candidate, now
+  python council/rate_audit.py --ours "Isaiah Joe"     # v1 beside the live v2, now
 """
 import argparse
 import csv
@@ -292,7 +292,7 @@ def report(game_rows, week_rows, all_rows, now):
            "Players with no last season and no projection are left out, so every rate is scored on the same rows.",
            "- Ranked by **RMSE**: plans add rates into weekly totals, and RMSE rewards the right mean.",
            "- **MAE** and **RMSE** are in FP per game; **bias** is predicted minus actual (+ = too high). **Gain** is "
-           "how much closer than the current rate, in absolute error per game; **t** above 2 is a real difference.",
+           "how much closer than v1 (the rate until 7 Dec), in absolute error per game; **t** above 2 is a real difference.",
            "- ESPN's projection is read today and may have been revised in-season, so its row has seen the "
            "future; it is shown for reference only.",
            f"- **v2** is `{CANDIDATE}`: the exit rule and the trim are chosen on the every-game table, since the "
@@ -312,7 +312,7 @@ def report(game_rows, week_rows, all_rows, now):
 
 
 def compare(pool, games, names, ours, now):
-    """Markdown rows: each named player's current rate beside the backtest's best (CANDIDATE), from all his games."""
+    """Markdown rows: each named player's v1 rate (retired, kept as wrate_v1) beside his live v2 rate."""
     from form import find
     logs = logs_from(games)
     _set_all(logs)
@@ -325,14 +325,14 @@ def compare(pool, games, names, ours, now):
     for r in picked:
         log = logs.get(r["id"], [])
         base = ((r.get("last") or r.get("projected") or {}).get("fpg"))
-        new = candidates(log, tomorrow, r).get(CANDIDATE) if log else base
-        if new is not None and r.get("wrate") is not None:
+        new = r.get("wrate")  # production v2 (council/gamelog.py), with ESPN's latest stat corrections
+        if new is not None and r.get("wrate_v1") is not None:
             out_games = [d for (pid, d) in EXITS.get(exits.RULE, {}) if pid == r["id"]]
-            rows.append((r, len(log), r["wrate"], new, out_games))
+            rows.append((r, len(log), r["wrate_v1"], new, out_games))
     rank1 = {id(x[0]): i + 1 for i, x in enumerate(sorted(rows, key=lambda x: -x[2]))}
     rank2 = {id(x[0]): i + 1 for i, x in enumerate(sorted(rows, key=lambda x: -x[3]))}
-    out = [f"v2 = {CANDIDATE}", "",
-           "| Player | Games | v1 (current) | v2 | Change | Rank v1 → v2 | External exits left out |",
+    out = [f"v2 = {CANDIDATE} (live in council/gamelog.py since 7 Dec 2026)", "",
+           "| Player | Games | v1 (retired) | v2 | Change | Rank v1 → v2 | Games cut short, left out |",
            "|---|---:|---:|---:|---:|---|---|"]
     for r, n, cur, new, ex in sorted(rows, key=lambda x: -x[3]):
         flag = " (small sample)" if n <= 2 else ""

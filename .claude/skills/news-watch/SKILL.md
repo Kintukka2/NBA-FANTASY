@@ -48,7 +48,7 @@ What the script flags:
 |---|---|
 | **injury** | ESPN expects him back within `--soon` days but the news talks of weeks, no timetable, surgery or a re-evaluation; or ESPN's date has passed; or he played after being listed out; or newer news points to a return; or a fresh note names an injury ESPN's feed does not list. |
 | **role** | The box scores show him moving into the starting lineup (started 1+ of his last 2 games after 25% or fewer before) or out of it, or a headline announces it. |
-| **minutes** | His last 3 games' minutes are `--min-change`+ off his season's (outlier games left out), or the news mentions a minutes limit or a bigger or smaller role. |
+| **minutes** | His last 3 games' minutes are `--min-change`+ off his season's (games cut short left out), or the news mentions a minutes limit or a bigger or smaller role. |
 | **rest** | His team has a back-to-back in the next `--ahead` days and the news mentions rest or load management, or he sat one night of an earlier back-to-back while playing the games either side. |
 | **gap** | Listed out with no ESPN return date, or (when due back within 14 days) with no news in `--stale` days. |
 
@@ -58,7 +58,7 @@ Scope:
 - this week's and next week's opponents, with every flag
 - every other team's roster, with injury and gap flags only
 
-**Role rate** = FP per minute this season (outlier games left out) × his
+**Role rate** = FP per minute this season (games cut short left out) × his
 minutes in the new role. The report shows it beside the rate. The plans use it
 only after step 3 records the role.
 

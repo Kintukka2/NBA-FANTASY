@@ -28,7 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from injuries import injuries as injury_feed  # noqa: E402
-from gamelog import FIXED, drops_note  # noqa: E402
+from gamelog import FIXED, drops_note, rate_text, totals_note  # noqa: E402
 from injury_watch import LOG_NOTES, player_pool  # noqa: E402
 from slump_watch import ET, FANTASY, LEAGUE, TEAM_ID, get, live_games, season_cell, signed, window_cells, windows_note  # noqa: E402
 
@@ -103,10 +103,10 @@ def main():
            windows_note(rows),
            "- **L7 − season** is the last 7 days' FP/g minus the season's. ESPN's projection leaves out OREB, DREB, "
            "DD and TD, so it reads low for players who earn them.",
-           "- **Rate** is the weighted, outlier-adjusted rate the matchup plans use (`council/gamelog.py`): "
-           "last season ×1 (or the projection), season ×2, L30 ×3, L15 ×4, L7 ×5.",
+           f"- **Rate** is the rate the matchup plans use (`council/gamelog.py`, v2): {rate_text()}.",
            *([f"- **Game logs:** {len(LOG_NOTES)} pool players' box-score logs do not match ESPN's season splits; "
-              "they keep ESPN's averages and no outliers."] if LOG_NOTES else []),
+              "their windows keep ESPN's averages, with no game left out."] if LOG_NOTES else []),
+           *([totals_note()] if totals_note() else []),
            *([f"- **Stale ESPN windows:** {len(FIXED)} L7/L15/L30 windows (injured players who have not played in "
               "them) are taken from the box scores instead of ESPN's split."] if FIXED else []), "",
            "| Player | NBA | League | Season FP/g (GP) | L7 | L15 | L30 | L7 − season | Min: season / L7 | "
@@ -123,7 +123,7 @@ def main():
         if drops_note(r):
             dropped.append(f'- **{r["player"]}:** {drops_note(r)}.')
     if dropped:
-        out += ["", "## Outlier games dropped", ""] + dropped
+        out += ["", "## Games cut short, left out", ""] + dropped
     import notes as notebook  # council/notes.csv: findings the user recorded
     from news_watch import overrides as news_overrides
     today = now.astimezone(ET).date()

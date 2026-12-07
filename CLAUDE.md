@@ -61,22 +61,30 @@ average and ESPN's projection:
 - State the sample: a window of 1 or 2 games is noise and is called that.
   Early in the season L15 and L30 equal the season average, and the scripts
   say so.
-- **Outlier games** (`council/gamelog.py`): a bad game (worst FP, 12+ under
-  the next worst, 3+ games) and a short game (fewest minutes, more than 10
-  under the next fewest, 2+ games) are dropped. The scripts show such a
-  window as **A → B**, B being the average without the outlier. Quote both.
-  Good games are never dropped.
+- **Games cut short** (`council/exits.py`) are dropped: under 60% of his
+  usual minutes (15+), with an ejection, 5+ fouls, or leaving the floor for
+  good before the 4th quarter outside a blowout (margin under 20). Nothing has
+  to confirm it. Bad games and blowouts count. The scripts show such a window
+  as **A → B**, B being the average without the game. Quote both.
 
 **Small samples, always flagged.** When a player's rate or an average rests on
-2 games or fewer (after any dropped outlier), say "small sample" beside it,
-in every reply, report, plan and ballot. The scripts mark these rates with
-**†** or "(small sample)". Example: Yves Missi's rate rests on one 68-FP
-game after his 9-minute injury exit was dropped.
+2 games or fewer (after any game cut short is dropped), say "small sample"
+beside it, in every reply, report, plan and ballot. The scripts mark these
+rates with **†** or "(small sample)". Example: Jalen Duren's rate rests on one
+44-FP game after his 23 Oct exit (10 minutes, out in Q2) was dropped.
 
-**The rate every plan uses** (`council/gamelog.py`, used by `matchup.py`):
-last season ×1 (ESPN's projection if none), this season ×2, L30 ×3, L15 ×4,
-L7 ×5, each outlier-adjusted, skipping parts with no games. `form.py` prints
-it as **Rate**. Never compute it by hand.
+**The rate every plan uses** (v2, `council/gamelog.py`, used by `matchup.py`):
+
+- each game this season, weighted half as much every 8 games back;
+- plus last season (ESPN's projection if none), counted as 3 games;
+- games cut short dropped;
+- times the league exit trim (about 0.98), so that nobody is charged for
+  his own exit and everyone pays the league's average cost of exits.
+
+`form.py` prints it as **Rate**. Never compute it by hand. It was validated by
+`council/rate_audit.py` against v1 (the old nested windows), whose rate stays
+on each row as `wrate_v1` (docs/analysis/20261207-rate-v2-validation.md).
+Re-run `python council/rate_audit.py` in mid-January 2027 to re-tune it.
 
 **Opponent factor: information only.** `matchup.py` shows each game's
 **opponent factor** (`council/opponents.py`: what opponents score against

@@ -93,10 +93,10 @@ def player_pool():
 LOG_NOTES = []  # players whose box-score log does not match ESPN's splits (gamelog.attach)
 
 
-def box(gid):
-    """{team id: {player id: [minutes, FP, started]}} for one game, cached once final."""
+def box(gid, refresh=False):
+    """{team id: {player id: [minutes, FP, started]}} for one game, cached once final (refresh: read ESPN again)."""
     path = CACHE / f"{gid}.json"
-    if path.exists():
+    if path.exists() and not refresh:
         return json.loads(path.read_text())
     s = get(f"{SITE}/summary?event={gid}")
     final = s["header"]["competitions"][0]["status"]["type"]["state"] == "post"

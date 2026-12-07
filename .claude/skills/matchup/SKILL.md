@@ -61,9 +61,10 @@ Options:
 Both roster tables, the streamer table and every move carry **L7, L15 and
 L30** (FP/g over the last 7, 15 and 30 days, games in brackets). These are
 a hard rule (CLAUDE.md, "Recent form, always"). The rate the optimiser uses
-is built from them (`council/gamelog.py`): last season ×1 (or the
-projection), this season ×2, L30 ×3, L15 ×4, L7 ×5, each without its outlier
-games. A window shown as **A → B** had an outlier dropped.
+is v2 (`council/gamelog.py`): each game this season weighted half as much
+every 8 games back, last season (or the projection) counted as 3 games, games
+cut short (`council/exits.py`) left out, times the league exit trim. A window
+shown as **A → B** had a game cut short dropped.
 
 **Opponents: information only.** Each game is valued at the plain rate.
 Beside it, the report shows the **opponent factor** (`council/opponents.py`):

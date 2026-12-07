@@ -83,8 +83,8 @@ Checks run with pandas on a 1,104-row export of the rate inputs, applying the sa
 
 | Action | Owner | Due date | Status |
 |---|---|---|---|
-| Replace `gamelog.weighted_rate` with v2: decay with a half-life of 8 games, 3 games of last season, games cut short left out (`council/exits.py`), the league exit trim ([validation](20261207-rate-v2-validation.md)) | Claude Code | on approval | Open |
-| Re-read the last 3 days of box scores on every run, so ESPN's stat corrections reach v2 | Claude Code | with the swap | Open |
-| Update the rate text in CLAUDE.md, README.md, form.py and matchup.py headers | Claude Code | with the swap | Open |
-| Re-run the matchup on v2 before Mon 7's add deadline (Tue 8 11:00 AM Melbourne) | Claude Code | on approval | Open |
+| Replace `gamelog.weighted_rate` with v2: decay with a half-life of 8 games, 3 games of last season, games cut short left out (`council/exits.py`), the league exit trim ([validation](20261207-rate-v2-validation.md)) | Claude Code | on approval | Done 7 Dec (v1 kept as `wrate_v1`) |
+| Re-read the last 3 days of box scores on every run, so ESPN's stat corrections reach v2 | Claude Code | with the swap | Done 7 Dec (plus a once-a-day re-read for players 1+ FP off ESPN's season total) |
+| Update the rate text in CLAUDE.md, README.md, form.py and matchup.py headers | Claude Code | with the swap | Done 7 Dec (also the skill files and every report script) |
+| Re-run the matchup on v2 before Mon 7's add deadline (Tue 8 11:00 AM Melbourne) | Claude Code | on approval | Done 7 Dec ([matchup 8](20261207-matchup8.md)) |
 | Re-run the replay gate and re-tune | Claude Code | mid-January 2027 | Open |

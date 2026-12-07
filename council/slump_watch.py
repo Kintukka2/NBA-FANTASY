@@ -221,7 +221,7 @@ def signed(x, plus=False):
 
 
 def adj_cell(r, k):
-    """'23.3 (6)', or '23.3 (6) → 28.6 (5)' when council/gamelog.py drops an outlier from that window."""
+    """'23.3 (6)', or '23.3 (6) → 28.6 (5)' when a game cut short (council/exits.py) is left out of that window."""
     s, adj = r.get(k), r.get("adj") or {}
     if not s:
         return "—"
@@ -232,12 +232,12 @@ def adj_cell(r, k):
 
 
 def window_cells(r):
-    """FP/g over the last 7, 15 and 30 days, games in brackets, as table cells (with any outlier-adjusted value)."""
+    """FP/g over the last 7, 15 and 30 days, games in brackets, as table cells (with any adjusted value)."""
     return [adj_cell(r, k) for k in WINDOWS]
 
 
 def season_cell(r):
-    """This season's FP/g, with the outlier-adjusted value when there is one."""
+    """This season's FP/g, with the adjusted value (games cut short left out) when there is one."""
     return adj_cell(r, "current")
 
 
@@ -252,8 +252,9 @@ def windows_note(rows):
         note += (f" {' and '.join(whole)} cover{'s' if len(whole) == 1 else ''} every game so far for every "
                  "player listed, so they equal the season average for now.")
     if any(r.get("adj") for r in rows):
-        note += (" **A → B** means `council/gamelog.py` dropped an outlier from that window (a bad game 12+ FP "
-                 "under the next worst, or a short game 10+ minutes under the next fewest); B is the average "
+        note += (" **A → B** means a game cut short (`council/exits.py`: under 60% of his usual minutes with an "
+                 "ejection, 5+ fouls, or leaving for good before the 4th outside a blowout) is left out of that "
+                 "window; B is the average "
                  "without it.")
     return note
 
