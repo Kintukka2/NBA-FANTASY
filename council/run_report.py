@@ -152,10 +152,43 @@ def who(name, tag):
     return f"{name} ({tag})" if tag else name
 
 
+NAMED = re.compile(r"(?<![\w'’.-])((?:[A-Z][\w'’.-]* ){1,3}[A-Z][\w'’.-]*)(?:\*\*)? \((%s)\)" % TAG)
+
+
+def rates_of(s):
+    """{name: rate tag} for a run: its matchup report's, plus the league pool's for names it left untagged."""
+    return {**(s.get("rates") or {}), **((s.get("matchup") or {}).get("rates") or {})}
+
+
+def fill_rates(snap, prev):
+    """Give snap['rates'] the plans' rate, from the league pool now, for every name this run's change list or
+    roster panel shows that its reports left untagged (e.g. a pickup only an older, untagged report named).
+    Only the run being built calls it, so an archived run keeps the rates it had. Offline, names stand alone."""
+    names = {r["player"] for s in (snap, prev or {}) for r in s.get("roster", []) + s.get("overrides", [])}
+    names |= {m[k] for s in (snap, prev or {}) for m in (s.get("matchup") or {}).get("moves", []) for k in ("drop", "add")}
+    have = {**rates_of(prev or {}), **rates_of(snap)}
+    missing = sorted(n for n in names if n and not have.get(n))
+    if not missing:
+        return
+    try:
+        import sys
+        sys.path.insert(0, os.path.join(ROOT, "council"))
+        from gamelog import rate_tag
+        from injury_watch import player_pool
+        from news_watch import role_rates
+        from notes import norm
+        pool, _ = player_pool()
+        role_rates(pool.values(), dt.datetime.now(ZoneInfo("America/New_York")).date())
+        by = {norm(r["player"]): r for r in pool.values()}
+        snap["rates"] = {n: rate_tag(by[norm(n)]) for n in missing if norm(n) in by and rate_tag(by[norm(n)])}
+    except Exception as e:  # noqa: BLE001 - the page still builds; those names stand alone
+        print(f"Rate tags: league pool unavailable ({e}); {len(missing)} names stand alone.")
+
+
 def rate_map(md):
     """{name: rate tag} from a matchup report: the roster tables, then the fuller tags in the
     news-overrides line, the move list and the plan's day table."""
-    out = {}
+    out = {g.group(1): g.group(2) for g in NAMED.finditer(md)}
     for line in md.split("\n"):
         m = re.match(r"^\| ([^|*]+?) \| [A-Z]+ \| (\d+\.\d(?: [†‡])*) \|", line.strip())
         if m:
@@ -545,7 +578,7 @@ def diff(prev, cur):
         return {key(r): r for r in rows}
 
     g = []
-    rates = {**((prev.get("matchup") or {}).get("rates") or {}), **((cur.get("matchup") or {}).get("rates") or {})}
+    rates = {**rates_of(prev), **rates_of(cur)}
     rt = lambda n: who(n, rates.get(n, ""))
     pr, cr = by(prev.get("roster", []), lambda r: r["player"]), by(cur.get("roster", []), lambda r: r["player"])
     for p in cr:
@@ -1038,11 +1071,12 @@ def ledger(changes, prev):
             f'<div class="ledger">{body}</div></section>')
 
 
-def moves_list(moves, other_adds):
+def moves_list(moves, other_adds, rates=None):
     if not moves:
         return '<p class="quiet">No move list in this run\'s matchup report.</p>'
     lis = []
     for mv in moves:
+        mv = {**mv, **{k + "_rate": mv.get(k + "_rate") or (rates or {}).get(mv[k], "") for k in ("drop", "add")}}
         new = (' <span class="chip new">new</span>' if other_adds is not None and mv["add"] not in other_adds else "")
         lis.append(f'<li class="move"><b>{esc(mv["day"])}:</b> drop {esc(who(mv["drop"], mv.get("drop_rate")))}, add <b>{esc(mv["add"])}</b>{esc(" (" + mv["add_rate"] + ")" if mv.get("add_rate") else "")} ({esc(mv["team"])}){new}'
                    f'<span class="by">{esc(drop_text(mv))} {esc(add_text(mv))}</span></li>')
@@ -1055,14 +1089,15 @@ def compare(snap, prev):
     if not cm and not pm:
         return ""
     prev_adds = {m["add"] for m in pm.get("moves", [])} if prev else None
+    rates = {**rates_of(prev or {}), **rates_of(snap)}
     left = (f'<div><h3>Suggested now</h3><p class="when2">{esc(cm.get("title") or "")}'
             + (f' · best plan {cm["best"]["gain"]} with {cm["best"]["adds"]} adds' if cm.get("best") else "")
-            + f"</p>{moves_list(cm.get('moves'), prev_adds)}"
+            + f"</p>{moves_list(cm.get('moves'), prev_adds, rates)}"
             + (f'<p class="when2">Left holding: {esc(cm["holding"])}</p>' if cm.get("holding") else "") + "</div>")
     if prev:
         right = (f'<div><h3>Suggested at the last run · {esc(short_label(prev))}</h3><p class="when2">{esc(pm.get("title") or "")}'
                  + (f' · best plan {pm["best"]["gain"]} with {pm["best"]["adds"]} adds' if pm.get("best") else "")
-                 + f"</p>{moves_list(pm.get('moves'), None)}</div>")
+                 + f"</p>{moves_list(pm.get('moves'), None, rates)}</div>")
     else:
         right = ""
     return f'<section class="panel"><h2>Moves: now and last run</h2><div class="compare">{left}{right}</div></section>'
@@ -1128,7 +1163,7 @@ def run_page(snap, chosen, prev, nxt, standalone=True):
         reps.append(f'<details class="report" id="rep-{esc(r["kind"])}"{" open" if r["kind"] == "matchup" else ""}>'
                     f'<summary><span class="t">{esc(r["title"])}</span><span class="d">{esc(digest(r["kind"], snap, rep))}</span></summary>'
                     f'<div class="md"><p class="quiet">Generated {esc(gen)} · source {src}{vers}</p>{md_to_html(rep["md"])}</div></details>')
-    rates = m.get("rates") or {}
+    rates = rates_of(snap)
     roster = ", ".join(esc(f"{who(p['player'], rates.get(p['player'], ''))} ({p['team']}{', ' + p['slot'] if p['slot'] not in ('', 'roster') else ''})") for p in snap["roster"])
     body = (f'{bar}<main id="run" class="wrap">{head}{tiles(snap)}{ledger(diff(prev, snap), prev)}{compare(snap, prev)}{call}'
             f'<section><h2 style="margin-bottom:10px">Reports</h2><nav class="toc" aria-label="Reports">{toc}</nav>'
@@ -1252,6 +1287,8 @@ def build(dates, today):
                     if os.path.exists(os.path.join(RUNS, f[:-5] + ".html")):
                         os.remove(os.path.join(RUNS, f[:-5] + ".html"))
         snap["files"] = [r["file"] for r in snap["reports"]]
+        if date == today:
+            fill_rates(snap, next((s for s in reversed(load_snaps()) if s["key"] < snap["key"]), None))
         json.dump(snap, open(os.path.join(RUNS, snap["key"] + ".json"), "w", encoding="utf-8"), indent=1)
         built[snap["key"]] = chosen
     snaps = load_snaps()
