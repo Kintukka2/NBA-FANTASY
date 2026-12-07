@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate Quality Audit</title>
+<style>
+  :root { --fg:#1a1a1a; --muted:#666; --line:#e5e5e5; --cell:#eee; --head:#f4f4f4; --zebra:#fafafa; --bg:#fff; --card:#f0f9ff; --cardline:#bae6fd; --accent:#1d4ed8; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --fg:#e8e8e8; --muted:#a0a0a0; --line:#333; --cell:#2a2a2a; --head:#222; --zebra:#1c1c1c; --bg:#121212; --card:#10233a; --cardline:#1e3a5f; --accent:#7aa7ff; } }
+  :root[data-theme="dark"] { --fg:#e8e8e8; --muted:#a0a0a0; --line:#333; --cell:#2a2a2a; --head:#222; --zebra:#1c1c1c; --bg:#121212; --card:#10233a; --cardline:#1e3a5f; --accent:#7aa7ff; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 960px; margin: 0 auto; padding: 32px 16px; color: var(--fg); background: var(--bg); line-height: 1.45; }
+  h1 { font-size: 1.6rem; font-weight: 700; margin-bottom: 4px; }
+  h2 { font-size: 1.1rem; font-weight: 600; margin-top: 32px; margin-bottom: 8px; border-bottom: 2px solid var(--line); padding-bottom: 4px; }
+  h3 { font-size: 0.95rem; font-weight: 600; margin-top: 20px; color: var(--muted); }
+  a { color: var(--accent); }
+  .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 24px; }
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+  .pass  { background: #d1fae5; color: #065f46; }
+  .warn  { background: #fef3c7; color: #92400e; }
+  .fail  { background: #fee2e2; color: #991b1b; }
+  .skip  { background: #f3f4f6; color: #6b7280; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.85rem; margin-top: 8px; }
+  th { background: var(--head); font-weight: 600; padding: 8px 10px; text-align: left; border: 1px solid var(--line); }
+  td { padding: 6px 10px; border: 1px solid var(--cell); vertical-align: top; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:nth-child(even) { background: var(--zebra); }
+  .score-box { display: flex; gap: 12px; flex-wrap: wrap; margin: 12px 0; }
+  .score-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; min-width: 110px; text-align: center; flex: 1 1 110px; }
+  .score-card .label { font-size: 0.75rem; color: var(--muted); margin-bottom: 4px; }
+  .score-card .value { font-size: 1.8rem; font-weight: 700; }
+  .overall { background: var(--card); border-color: var(--cardline); }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.82rem; }
+  pre { background: var(--head); padding: 12px; border-radius: 6px; overflow-x: auto; }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+
+<h1>Rate Quality Audit</h1>
+<div class="meta">
+  <strong>Dataset:</strong> the weighted rate, <code>council/gamelog.py</code>, and its inputs &nbsp;|&nbsp;
+  <strong>Assessed by:</strong> Claude Code &nbsp;|&nbsp;
+  <strong>Date:</strong> 2026-12-07 &nbsp;|&nbsp;
+  <strong>Rows assessed:</strong> 1,104 pool players · 1,433 player-weeks · 3,870 player-games replayed
+</div>
+
+<h2>Overall Quality Score</h2>
+<div class="score-box">
+  <div class="score-card overall"><div class="label">Overall</div><div class="value" style="color:var(--accent)">7.1</div><div class="label">/ 10</div></div>
+  <div class="score-card"><div class="label">Completeness</div><div class="value">8.0</div></div>
+  <div class="score-card"><div class="label">Accuracy</div><div class="value">4.0</div></div>
+  <div class="score-card"><div class="label">Consistency</div><div class="value">6.0</div></div>
+  <div class="score-card"><div class="label">Timeliness</div><div class="value">8.5</div></div>
+  <div class="score-card"><div class="label">Uniqueness</div><div class="value">10</div></div>
+  <div class="score-card"><div class="label">Validity</div><div class="value">7.0</div></div>
+</div>
+
+<p><strong>Verdict:</strong> <span class="badge warn">CONDITIONAL: inputs approved; replace the formula</span></p>
+<p>The data behind the rate is sound, but the formula is not. The current rate puts <strong>54% of Paul George's rate on his last 3 games</strong> and 0.7% on each of his first 7. In a replay of the season it ranks <strong>97th of 107</strong> formulas.</p>
+<p>The best formula, <strong>v2</strong>, is closer by <strong>0.40 FP/g per player-week</strong> (t&nbsp;=&nbsp;5.7), and it picks the better player in close drop decisions 58.8% of the time against 56.0%. Under v2 George is <strong>35.1</strong>, not 31.2.</p>
+
+<h2>Check Results</h2>
+
+<h3>1. Completeness: Null Audit (479 players with a game this season)</h3>
+<div class="wrap"><table>
+  <tr><th>Column</th><th class="n">Null %</th><th class="n">Threshold</th><th>Status</th><th>Notes</th></tr>
+  <tr><td>last season FP/g</td><td class="n">13.6%</td><td class="n">—</td><td><span class="badge pass">PASS</span></td><td>Rookies and players who missed last season; the projection stands in.</td></tr>
+  <tr><td>ESPN projection FP/g</td><td class="n">31.9%</td><td class="n">—</td><td><span class="badge warn">WARN</span></td><td>ESPN projects only some deep-bench players.</td></tr>
+  <tr><td>no base at all (both null)</td><td class="n">10.0%</td><td class="n">5%</td><td><span class="badge warn">WARN</span></td><td>48 players' rates have no anchor (F7).</td></tr>
+  <tr><td>L7 / L30</td><td class="n">22.1% / 4.8%</td><td class="n">—</td><td><span class="badge pass">PASS</span></td><td>Expected: players who have not played in the window.</td></tr>
+</table></div>
+
+<h3>2. Uniqueness: Duplicate Detection</h3>
+<div class="wrap"><table>
+  <tr><th>Check</th><th class="n">Count</th><th class="n">%</th><th>Status</th><th>Notes</th></tr>
+  <tr><td>Duplicate player ids</td><td class="n">0</td><td class="n">0%</td><td><span class="badge pass">PASS</span></td><td>1,104 rows</td></tr>
+  <tr><td>Duplicate player names</td><td class="n">0</td><td class="n">0%</td><td><span class="badge pass">PASS</span></td><td></td></tr>
+</table></div>
+
+<h3>3. Consistency: Referential Integrity</h3>
+<div class="wrap"><table>
+  <tr><th>Relationship</th><th class="n">Orphan / mismatched rows</th><th class="n">%</th><th>Status</th></tr>
+  <tr><td>box-score game log → ESPN season game count</td><td class="n">0</td><td class="n">0%</td><td><span class="badge pass">PASS</span></td></tr>
+  <tr><td>ESPN L7/L15/L30 windows → box scores</td><td class="n">106 windows replaced</td><td class="n">—</td><td><span class="badge warn">WARN</span></td></tr>
+  <tr><td><code>council/roster.csv</code> → pool</td><td class="n">0 of 14</td><td class="n">0%</td><td><span class="badge pass">PASS</span></td></tr>
+</table></div>
+
+<h3>4. Accuracy / Validity: Value Ranges and Formula Accuracy</h3>
+<div class="wrap"><table>
+  <tr><th>Column</th><th>Rule</th><th class="n">Violations</th><th>Status</th><th>Notes</th></tr>
+  <tr><td>FP/g (season, L7)</td><td>−5 to 130</td><td class="n">0</td><td><span class="badge pass">PASS</span></td><td>−4.0 to 78.7</td></tr>
+  <tr><td>minutes</td><td>0 to 48</td><td class="n">0</td><td><span class="badge pass">PASS</span></td><td>1.0 to 36.9</td></tr>
+  <tr><td>rate</td><td>beats a season-only average in the replay</td><td class="n">97th of 107</td><td><span class="badge fail">FAIL</span></td><td>RMSE 9.43 against 9.30 for a plain season average and 8.92 for v2</td></tr>
+</table></div>
+
+<h3>5. Timeliness: Freshness</h3>
+<div class="wrap"><table>
+  <tr><th>Timestamp column</th><th>Latest record</th><th>Lag</th><th>SLA</th><th>Status</th></tr>
+  <tr><td>final box scores</td><td>6 Dec ET</td><td>read 7 Dec 05:07 UTC</td><td>before each US day's first tip-off</td><td><span class="badge pass">PASS</span></td></tr>
+</table></div>
+
+<h2>Why George is lowest</h2>
+<p>The current rate is (last season ×1 + season ×2 + L30 ×3 + L15 ×4 + L7 ×5) / 15. The windows contain each other, so George's last 3 games are counted in all four and carry 54% of his rate.</p>
+<p><strong>George:</strong></p>
+<ul>
+  <li>Form: season 37.6 (19), L7 25.7 (3), L15 31.8 (6), L30 33.8 (12), projected 38.5, last season 36.0.</li>
+  <li>His L7 is 11.9 under his season. The cause is shooting: 0-5 from three and under 40% FG in 4 of 5.</li>
+  <li>His minutes are intact: 30.4 for the season, 31.0 over L7.</li>
+</ul>
+<div class="wrap"><table>
+  <tr><th>Game</th><th class="n">FP</th><th class="n">Current weight</th><th class="n">v2 weight</th></tr>
+  <tr><td>20 Oct</td><td class="n">72.0</td><td class="n">0.7%</td><td class="n">1.7%</td></tr>
+  <tr><td>23 Oct – 4 Nov (6 games)</td><td class="n">18–50</td><td class="n">0.7% each</td><td class="n">1.8–2.8%</td></tr>
+  <tr><td>6 Nov – 18 Nov (6 games)</td><td class="n">18–55</td><td class="n">2.4% each</td><td class="n">3.0–4.7%</td></tr>
+  <tr><td>21 / 24 / 27 Nov</td><td class="n">45 / 60 / 9</td><td class="n">6.8% each</td><td class="n">5.1–6.1%</td></tr>
+  <tr><td>29 Nov / 2 Dec / 5 Dec</td><td class="n">17 / 33 / 27</td><td class="n"><strong>17.9% each</strong></td><td class="n">6.6–7.9%</td></tr>
+  <tr><td>Last season</td><td class="n">36.0</td><td class="n">6.7%</td><td class="n"><strong>23.6%</strong></td></tr>
+  <tr><td><strong>Rate</strong></td><td></td><td class="n"><strong>31.2</strong></td><td class="n"><strong>35.1</strong></td></tr>
+</table></div>
+
+<h3>Slumps revert; the current rate bets they won't (next week, 1,433 player-weeks)</h3>
+<div class="wrap"><table>
+  <tr><th>L7 against season</th><th class="n">Player-weeks</th><th class="n">Season</th><th class="n">L7</th><th class="n">Next week</th><th class="n">Current rate</th><th class="n">v2</th></tr>
+  <tr><td>10+ under</td><td class="n">39</td><td class="n">27.1</td><td class="n">14.7</td><td class="n"><strong>27.8</strong></td><td class="n">22.2 (−5.6)</td><td class="n">26.1 (−1.7)</td></tr>
+  <tr><td>5–10 under</td><td class="n">154</td><td class="n">25.1</td><td class="n">18.2</td><td class="n">26.3</td><td class="n">22.6 (−3.7)</td><td class="n">25.1 (−1.2)</td></tr>
+  <tr><td>within 5</td><td class="n">931</td><td class="n">23.2</td><td class="n">23.4</td><td class="n">24.9</td><td class="n">23.7 (−1.3)</td><td class="n">24.2 (−0.8)</td></tr>
+  <tr><td>5–10 over</td><td class="n">228</td><td class="n">27.5</td><td class="n">34.6</td><td class="n">29.0</td><td class="n">31.1 (+2.2)</td><td class="n">28.8 (−0.2)</td></tr>
+  <tr><td>10+ over</td><td class="n">81</td><td class="n">28.9</td><td class="n">42.9</td><td class="n">32.5</td><td class="n">35.7 (+3.2)</td><td class="n">30.5 (−1.9)</td></tr>
+</table></div>
+
+<h2>Findings &amp; Recommendations</h2>
+<div class="wrap"><table>
+  <tr><th>#</th><th>Severity</th><th>Dimension</th><th>Finding</th><th>Recommendation</th><th>Owner</th></tr>
+  <tr><td>F1</td><td><span class="badge fail">CRITICAL</span></td><td>Accuracy</td><td>Nested windows with rising weights count a recent game up to 4 times, so about half of every rate rests on 3 games. A least-squares fit wants last season 0.34, season 0.45 and L30/L15/L7 0.05/0.08/0.09; the current formula uses 0.07/0.13/0.20/0.27/0.33.</td><td>Replace with v2: per-game decay plus a prior.</td><td>Claude Code</td></tr>
+  <tr><td>F2</td><td><span class="badge fail">HIGH</span></td><td>Accuracy</td><td>Slumps are underrated by 5.6 FP/g and hot streaks overrated by 3.2.</td><td>v2 (−1.7 / −1.9).</td><td>Claude Code</td></tr>
+  <tr><td>F3</td><td><span class="badge fail">HIGH</span></td><td>Accuracy</td><td>A 1-game window gets the full ×4 or ×5. 144 players have an L7 of 1–2 games. Cade's single 31-FP game is 40% of his rate.</td><td>v2 weights games, not windows.</td><td>Claude Code</td></tr>
+  <tr><td>F4</td><td><span class="badge fail">HIGH</span></td><td>Accuracy / Timeliness</td><td>Day-based windows make an absent player's rate drift: Cade 42.1, against a season of 48.8 and a projection of 50.4.</td><td>v2 counts in games: Cade 50.0.</td><td>Claude Code</td></tr>
+  <tr><td>F5</td><td><span class="badge warn">MEDIUM</span></td><td>Accuracy</td><td>The bad-game rule drops the worst game and never the best.</td><td>Retire it and keep the short-game rule (best in the replay).</td><td>Claude Code</td></tr>
+  <tr><td>F6</td><td><span class="badge warn">MEDIUM</span></td><td>Consistency</td><td>The rate had no audit, though the opponent factor has one.</td><td>Done: <code>council/rate_audit.py</code> is the gate (t ≥ 2).</td><td>Claude Code</td></tr>
+  <tr><td>F7</td><td><span class="badge warn">MEDIUM</span></td><td>Completeness</td><td>48 players (10%) have no last season and no projection.</td><td>Flag them as a small sample under v2.</td><td>Claude Code</td></tr>
+  <tr><td>F8</td><td><span class="badge skip">LOW</span></td><td>Validity</td><td>The projection stand-in leaves out OREB, DREB, DD and TD and may carry in-season revisions.</td><td>Document it; reference only in the replay.</td><td>—</td></tr>
+  <tr><td>F9</td><td><span class="badge skip">LOW</span></td><td>Timeliness</td><td>106 stale ESPN windows replaced by box scores.</td><td>Already handled; no longer matters under v2.</td><td>—</td></tr>
+  <tr><td>F10</td><td><span class="badge skip">LOW</span></td><td>Accuracy</td><td>Rates run 0.6–0.9 FP/g under next week (selection: 10+ minute games).</td><td>No fix.</td><td>—</td></tr>
+</table></div>
+
+<h2>What trusted sources weigh</h2>
+RESEARCH_HTML
+
+<h2>The replay (next week, 1,433 player-weeks · next game, 3,870)</h2>
+<div class="wrap"><table>
+  <tr><th>Rate</th><th class="n">Week MAE</th><th class="n">Week RMSE</th><th class="n">Gain</th><th class="n">t</th><th class="n">Game RMSE</th></tr>
+  <tr><td><strong>v2: decay, half-life 8 games, + 3 games of last season, short-game rule only</strong></td><td class="n"><strong>6.95</strong></td><td class="n"><strong>8.92</strong></td><td class="n">+0.398</td><td class="n">+5.67</td><td class="n">13.51</td></tr>
+  <tr><td>decay, half-life 40, + 6 games</td><td class="n">6.99</td><td class="n">8.95</td><td class="n">+0.357</td><td class="n">+4.08</td><td class="n">13.54</td></tr>
+  <tr><td>hybrid: minutes model on a 5-minute shift</td><td class="n">7.03</td><td class="n">8.98</td><td class="n">+0.316</td><td class="n">+4.88</td><td class="n">13.54</td></tr>
+  <tr><td>minutes × FP per minute (best)</td><td class="n">7.08</td><td class="n">9.08</td><td class="n">+0.268</td><td class="n">+3.95</td><td class="n">13.59</td></tr>
+  <tr><td>season average</td><td class="n">7.23</td><td class="n">9.30</td><td class="n">+0.114</td><td class="n">+1.63</td><td class="n">13.73</td></tr>
+  <tr><td><strong>current 1/2/3/4/5 nested</strong></td><td class="n">7.34</td><td class="n">9.43</td><td class="n">0</td><td class="n"></td><td class="n">13.85</td></tr>
+  <tr><td>L7 alone</td><td class="n">8.35</td><td class="n">10.67</td><td class="n">−1.005</td><td class="n">−12.51</td><td class="n">14.93</td></tr>
+</table></div>
+
+<h2>Recommendation: rate v2</h2>
+<pre>rate = (Σ wᵢ · FPᵢ + 3 · base) / (Σ wᵢ + 3)
+wᵢ   = 0.5 ^ (games since game i / 8)
+base = last season's FP/g, else ESPN's projection</pre>
+<ul>
+  <li><strong>Decay by games, not days.</strong> Nothing is double-counted, no window rests on 1 game, and absences don't move the rate.</li>
+  <li><strong>Last season is worth 3 games.</strong> It is 41% of the rate after 5 games, 24% after 19, and never below 20%.</li>
+  <li><strong>Keep the short-game rule; retire the bad-game rule.</strong></li>
+  <li><strong>Unchanged:</strong> the news watch's <code>role</code> and <code>sit</code> overrides, the notes, the opponent factor (information only), and the L7/L15/L30 columns on every report.</li>
+  <li><strong>Gate:</strong> <code>python council/rate_audit.py</code>. Any later change must beat the rate in use with t ≥ 2. Re-tune in mid-January.</li>
+</ul>
+
+<h3>Our roster now (<code>python council/rate_audit.py --ours</code>)</h3>
+<div class="wrap"><table>
+  <tr><th>Player</th><th>Status</th><th class="n">Season (GP)</th><th class="n">L7</th><th class="n">L15</th><th class="n">L30</th><th class="n">Current</th><th class="n">v2</th></tr>
+  <tr><td>Scottie Barnes</td><td>active</td><td class="n">52.4 (15) → 55.3 (14)</td><td class="n">71.0 (2), small sample</td><td class="n">67.8 (4)</td><td class="n">59.9 (7)</td><td class="n">64.2</td><td class="n">53.4</td></tr>
+  <tr><td>Cade Cunningham</td><td>out, no timetable reported (<a href="https://www.hoopsrumors.com/2026/12/pistons-notes-cunningham-okorie-nba-cup-duren.html">Hoops Rumors</a>); <em>ESPN est.</em> 10 Dec</td><td class="n">48.8 (15)</td><td class="n">—</td><td class="n">31.0 (1), small sample</td><td class="n">48.7 (7)</td><td class="n">42.1</td><td class="n">50.0</td></tr>
+  <tr><td>Jamal Murray</td><td>active</td><td class="n">48.3 (20) → 50.5 (19)</td><td class="n">41.7 (3)</td><td class="n">50.2 (6)</td><td class="n">48.8 (13)</td><td class="n">46.9</td><td class="n">47.8</td></tr>
+  <tr><td>Kawhi Leonard</td><td>out, beat target Mon 14 (<a href="https://www.tsn.ca/nba/article/raptors-leonard-expected-to-be-cleared-for-live-contact-this-week/">TSN</a>); <em>ESPN est.</em> 13 Dec</td><td class="n">40.0 (2), small sample</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">43.3 †</td><td class="n">45.9, small sample</td></tr>
+  <tr><td>Jalen Duren</td><td>out, no timetable reported (<a href="https://www.nba.com/news/jalen-duren-suffers-ankle-sprain">NBA.com</a>); <em>ESPN est.</em> 10 Dec</td><td class="n">33.5 (2) → 44.0 (1), small sample</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">44.1 †</td><td class="n">44.2, small sample</td></tr>
+  <tr><td>Kel'el Ware</td><td>active</td><td class="n">30.2 (24)</td><td class="n">53.0 (3)</td><td class="n">44.6 (8)</td><td class="n">32.6 (16)</td><td class="n">42.3</td><td class="n">35.2</td></tr>
+  <tr><td>Jalen Smith</td><td>active</td><td class="n">37.0 (18) → 38.6 (17)</td><td class="n">40.5 (2), small sample</td><td class="n">39.4 (5)</td><td class="n">43.1 (10)</td><td class="n">39.5</td><td class="n">36.0</td></tr>
+  <tr><td>Jusuf Nurkic</td><td>active</td><td class="n">32.6 (5) → 39.2 (4)</td><td class="n">31.8 (4) → 40.3 (3)</td><td class="n">32.6 (5) → 39.2 (4)</td><td class="n">32.6 (5) → 39.2 (4)</td><td class="n">39.4</td><td class="n">33.7</td></tr>
+  <tr><td>Trey Murphy III</td><td>active</td><td class="n">33.8 (14)</td><td class="n">38.5 (2), small sample</td><td class="n">39.0 (4)</td><td class="n">38.7 (7)</td><td class="n">38.3</td><td class="n">37.1</td></tr>
+  <tr><td>Yaxel Lendeborg</td><td>active</td><td class="n">37.6 (21)</td><td class="n">41.0 (2), small sample</td><td class="n">35.6 (5)</td><td class="n">35.4 (12)</td><td class="n">37.5</td><td class="n">36.1</td></tr>
+  <tr><td>Coby White</td><td>questionable Mon 7, no timetable reported (<a href="https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_11_00PM.pdf">NBA injury report</a>); <em>ESPN est.</em> 07 Dec</td><td class="n">27.2 (13)</td><td class="n">39.0 (2), small sample</td><td class="n">42.2 (5)</td><td class="n">30.9 (11)</td><td class="n">35.8</td><td class="n">30.3</td></tr>
+  <tr><td>Matas Buzelis</td><td>active</td><td class="n">27.3 (21)</td><td class="n">39.5 (2), small sample</td><td class="n">33.7 (6)</td><td class="n">32.0 (13)</td><td class="n">34.4</td><td class="n">30.7</td></tr>
+  <tr><td><strong>Paul George</strong></td><td>active</td><td class="n">37.6 (19)</td><td class="n">25.7 (3)</td><td class="n">31.8 (6)</td><td class="n">33.8 (12)</td><td class="n"><strong>31.2</strong></td><td class="n"><strong>35.1</strong></td></tr>
+  <tr><td>Charles Bassey</td><td>active</td><td class="n">24.1 (19)</td><td class="n">32.5 (2), small sample</td><td class="n">31.0 (5)</td><td class="n">27.0 (12)</td><td class="n">28.9</td><td class="n">24.1</td></tr>
+</table></div>
+<p>Under v2, George out-rates Poeltl (31.3), the Mon 7 add in Plan A. Plan A drops him for games, not rate: he plays 2 games next week, so his break-even was 66.4. If v2 is adopted, re-run the matchup before Mon 7's add deadline, Tue 8 11:00 AM Melbourne.</p>
+
+<p style="font-size:0.75rem;color:var(--muted);margin-top:32px">
+  Generated with the data-quality-audit skill from <code>council/rate_audit.py</code>, <code>council/form.py --ours</code> and the pool checks, read 2026-12-07 05:00–05:10 UTC. Full write-up: <code>docs/analysis/20261207-rate-audit.md</code>.
+</p>
+</body>
+</html>
