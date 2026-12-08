@@ -64,13 +64,13 @@
    "slot": "roster"
   },
   {
-   "player": "Matas Buzelis",
-   "team": "CHI",
+   "player": "Payton Pritchard",
+   "team": "BOS",
    "slot": "roster"
   },
   {
-   "player": "Payton Pritchard",
-   "team": "BOS",
+   "player": "Aaron Wiggins",
+   "team": "ATL",
    "slot": "roster"
   }
  ],
@@ -219,7 +219,18 @@
   "adds": {
    "used": 1,
    "limit": 5,
-   "left": 4
+   "left": 4,
+   "log": [
+    {
+     "day": "Tue 08 Dec",
+     "add": "Payton Pritchard",
+     "add_rate": "27.6",
+     "drop": "Charles Bassey",
+     "drop_rate": "24.8",
+     "how": "free agent",
+     "made_mel": "Tue 8 Dec, 1:13 PM"
+    }
+   ]
   },
   "swaps": [],
   "projection": [

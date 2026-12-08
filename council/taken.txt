@@ -102,7 +102,6 @@ Ja Morant
 Kel'el Ware
 Coby White
 Aday Mara
-Matas Buzelis
 Cameron Boozer
 Rudy Gobert
 Ryan Rollins
@@ -111,3 +110,4 @@ Jakob Poeltl
 Julian Champagnie
 Payton Pritchard
 Saddiq Bey
+Aaron Wiggins
