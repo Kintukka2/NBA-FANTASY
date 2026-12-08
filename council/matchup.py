@@ -57,7 +57,7 @@ from gamelog import FIXED, named, rate_tag, rate_text, totals_note  # noqa: E402
 from injury_watch import LOG_NOTES, box, player_pool  # noqa: E402
 from news_watch import overrides as news_overrides, role_rate  # noqa: E402
 from opponents import audit as opponent_audit, audit_line, compute as opponent_compute, game_factor, load_games, pct  # noqa: E402
-from slump_watch import (ET, FANTASY, LEAGUE, TEAM_ID, WINDOWS, get, live_games, signed,  # noqa: E402
+from slump_watch import (ET, FANTASY, LEAGUE, TEAM_ID, WINDOWS, get, live_games, signed, write_report,  # noqa: E402
                          window_cells, windows_note)
 
 SLOTS = (0, 1, 2, 3, 4, 5, 6, 11, 11, 11)  # PG SG SF PF C G F UTIL UTIL UTIL
@@ -84,6 +84,11 @@ def nm(r, name=None, bold=False):
     """The name with the rate attached (CLAUDE.md): 'Zach Edey (27.0)', '**Zach Edey** (27.0)' with bold."""
     v2 = r.get("wrate") is not None or r.get("role_rate") is not None
     return named(r, name, None if v2 else rate(r), bold)
+
+
+def tag(r):
+    """The rate tag nm() writes beside the name: '27.0', '33.9 ‡ (23.9)', '29.6 †'."""
+    return rate_tag(r, None if r.get("wrate") is not None or r.get("role_rate") is not None else rate(r))
 
 
 def slots_for(r):
@@ -302,7 +307,6 @@ def main():
           else e["playerPoolEntry"]["player"]["fullName"]
           for e in teams[TEAM_ID]["roster"]["entries"] if e["lineupSlotId"] == IR_SLOT]
     ours_by = {p: total(ours, p) for p in days}
-    theirs_by = {p: total(theirs, p) for p in days}
 
     # A game that has already tipped can't be gained or lost by a roster move:
     # the dropped player keeps it, and a streamer added now can't get it.
@@ -435,6 +439,21 @@ def main():
     out += ([f"- **What-if:** roster swaps {', '.join(s.replace('=', ' → ') for s in args.swap)}."] if args.swap else [])
     out += ([f"- **From {args.start}:** only days from this US date are counted."] if args.start else []) + [""]
 
+    loc = lambda when: f"{when.astimezone(local):%a %d %I:%M%p}"  # 'Wed 09 11:00AM', as the tip-off list writes it
+    unsign = lambda v: signed(v, True).replace("\u2212", "-")
+    data = {  # the figures council/run_report.py reads (<report>.json)
+        "title": f"Matchup {matchup}: {teams[TEAM_ID]['name'].strip()} vs {teams[opp]['name'].strip()}",
+        "opponent": teams[opp]["name"].strip(), "score": None if args.next else [round(score_us), round(score_them)],
+        "adds": None if limit is None else {"used": int(used), "limit": int(limit), "left": int(limit - used)},
+        "swaps": [s.replace("=", " → ") for s in args.swap], "projection": None, "best": None, "moves": [],
+        "holding": None, "lines": [], "days": [], "week": [], "streamers": {},
+        "locks": {f"{first[p].astimezone(ET):%a %d}": loc(first[p]) for p in days} if day_lock else {},
+        "tips": {}, "ours": [], "theirs": []}
+    if args.swap and not args.preload and limit is not None:
+        data["adds"]["plan"] = int(limit - used - len(args.swap))
+    mentioned = {r["id"]: r for r in ours + theirs + [pool[e["playerPoolEntry"]["player"]["id"]]  # their rates go to the run page
+                 for e in teams[TEAM_ID]["roster"]["entries"] if e["playerPoolEntry"]["player"]["id"] in pool]}
+
     import notes as notebook  # council/notes.csv: findings the user recorded
     absent_map = notebook.absent_from(feed, news, today)
     norm_r = {notebook.norm(r["player"]): r for r in pool.values()}
@@ -459,7 +478,12 @@ def main():
         a, b = label(p)
         out.append(f"| {a} | {b} | {n_us} | {max(0, len(SLOTS) - n_us)}{' (overfull)' if n_us > len(SLOTS) else ''} | "
                    f"{rem_us[p]:.0f} | {n_them} | {rem_them[p]:.0f} |")
+        data["week"].append({"day": a, "mel": b, "ours_n": n_us, "open": max(0, len(SLOTS) - n_us),
+                             "overfull": n_us > len(SLOTS), "our_lineup": round(rem_us[p]), "theirs_n": n_them,
+                             "their_lineup": round(rem_them[p])})
     rest_us, rest_them = sum(rem_us.values()), sum(rem_them.values())
+    if not args.start:
+        data["projection"] = [round(score_us + rest_us), round(score_them + rest_them)]
     out += ["", (f"**Projection from {args.start}:** {rest_us:.0f} for us and {rest_them:.0f} for them." if args.start else
                  f"**Projection:** {rest_us:.0f} more for us and {rest_them:.0f} for them, for a final of "
                  f"**{score_us + rest_us:.0f} to {score_them + rest_them:.0f}**."), ""]
@@ -479,6 +503,12 @@ def main():
             "| Player | Adds this week |", "|---|---:|"]
     adds = {nm(r): sum(ours_by[p] - total([x for x in ours if x is not r], p) for p in days) for r in ours}
     out += [f"| {n} | {v:.1f} |" for n, v in sorted(adds.items(), key=lambda kv: kv[1])]
+    cell = lambda r, p: mark(r, p) if plays(r, p) else ("o" if (r["pro"], p) in tips else "")
+    for side, roster_ in (("ours", ours), ("theirs", theirs)):
+        data[side] = [{"player": r["player"], "rate": f'{rate(r):.1f}{" †" if r.get("small") else ""}'
+                       f'{" ‡" if r.get("role_rate") is not None else ""}', "team": abbrev.get(r["pro"]),
+                       "days": {label(p)[0][:6]: cell(r, p) for p in days if cell(r, p)}, "status": est(r)}
+                      for r in sorted(roster_, key=rate, reverse=True)]
     out += ["", f"## {teams[opp]['name'].strip()}", "", head, rule]
     out += [f'| {r["player"]} | {abbrev.get(r["pro"])} | {rate(r):.1f}{" †" if r.get("small") else ""}{" ‡" if r.get("role_rate") is not None else ""} | ' + " | ".join(window_cells(r))
             + f' | {grid(r)} | {est(r)} |'
@@ -506,6 +536,7 @@ def main():
                 "|---|---|---|---|---:|---:|---:|---|---:|---:|---:|"]
         for x, m in ranked[:args.top]:
             shown.add(x["pro"])
+            mentioned[x["id"]] = x
             gd = ", ".join(f"{label(p)[0][:3]} {vs(x, p)}" for p in days
                            if plays(x, p) and not locked(x, p) and not locked(d, p))
             out.append(f'| {nm(x, bold=True)}{" (" + est(x) + ")" if est(x) else ""}{" small sample" if x.get("small") else ""} | {abbrev.get(x["pro"])} | {gd} | '
@@ -516,6 +547,10 @@ def main():
                 "If the slot turns over daily, these are the best adds for each day alone.", ""]
         for p in days:
             top = sorted(gain.values(), key=lambda g: -g[1][p])[:4]
+            mentioned.update((x["id"], x) for x, m in top if m[p] > 0.5)
+            if d is drops[0]:
+                data["streamers"][label(p)[0]] = [{"name": x["player"], "rate": tag(x), "team": abbrev.get(x["pro"]),
+                                                   "gain": f"+{m[p]:.0f}"} for x, m in top if m[p] > 0.5]
             out.append(f"- **{label(p)[0]}:** " + (", ".join(f'{nm(x)} ({abbrev.get(x["pro"])}, +{m[p]:.0f})'
                                                          for x, m in top if m[p] > 0.5) or "no streamer adds anything"))
         chains = []
@@ -540,6 +575,7 @@ def main():
                 "| First add | Until | Second add | From | vs keeping |", "|---|---|---|---|---:|"]
         for v, x, y, start in picked:
             shown.update({x["pro"], y["pro"]})
+            mentioned.update({x["id"]: x, y["id"]: y})
             prev = days[days.index(start) - 1]
             out.append(f'| {nm(x)} ({abbrev.get(x["pro"])}) | {label(prev)[0]} | {nm(y)} '
                        f'({abbrev.get(y["pro"])}) | {label(start)[0]} | **{signed(v, True)}** |')
@@ -638,6 +674,24 @@ def main():
             return best, sum(value(p, start) for p in rdays)
 
         best, hold = rotate(origs, frees)
+
+        def move_list(moves):
+            """The run page's moves: each with its add deadline, the dropped player's last game before it
+            (since he joined, for a streamer) and the added player's first game."""
+            joined, out_ = {}, []
+            for p, s, a, x in moves:
+                by = deadline(p, (a, x))
+                game_ = lambda r, q: {"day": label(q)[0], "opp": vs(r, q).split()[0], "tip_mel": loc(tips[(r["pro"], q)])}
+                before = [q for q in days if joined.get(a["id"], days[0]) <= q < p and plays(a, q)]
+                after = [q for q in days if q >= p and counts(x, q)]
+                out_.append({"day": label(p)[0], "drop": a["player"], "drop_rate": tag(a), "add": x["player"],
+                             "add_rate": tag(x), "team": abbrev.get(x["pro"]), "by_et": f"{by.astimezone(ET):%I:%M%p} ET",
+                             "by_mel": loc(by), "lock_mel": loc(first[p]) if day_lock else "",
+                             "drop_after": game_(a, before[-1]) if before else None,
+                             "add_before": game_(x, after[0]) if after else None})
+                joined[x["id"]] = p
+                mentioned.update({a["id"]: a, x["id"]: x})
+            return out_
         short = lambda r: r["player"].split(" ", 1)[-1]
         when = lambda p: f'{label(p)[0][:6]}'
         summary = lambda moves: "; ".join(f'{when(p)}: {nm(a, short(a))} → {nm(x)} ({abbrev.get(x["pro"])})'
@@ -659,6 +713,8 @@ def main():
         for b in range(1, budget + 1):
             if b in best and (prev is None or best[b][0] > prev + 0.05):
                 out.append(f"| {len(best[b][1])} | **{signed(best[b][0] - hold, True)}** | {summary(best[b][1])} |")
+                data["lines"].append({"adds": len(best[b][1]), "gain": unsign(best[b][0] - hold),
+                                      "moves": move_list(best[b][1])})
                 prev = best[b][0]
         top_total, top_moves = best[budget]
         for x in {id(x): x for _, _, _, x in top_moves}.values():
@@ -744,8 +800,14 @@ def main():
                                                          if (counts(o, p) if o is not origs[t] else plays(o, p))]
             v = best_lineup(tuple(sorted((value(r, p), slots_for(r)) for r in scoring)))
             k = best_lineup(tuple(sorted((value(r, p), slots_for(r)) for r in empty + origs if plays(r, p))))
-            sits = [nm(r) for r in scoring if len(scoring) > len(SLOTS) and abs(best_lineup(tuple(sorted(
+            sat = [r for r in scoring if len(scoring) > len(SLOTS) and abs(best_lineup(tuple(sorted(
                 (value(q, p), slots_for(q)) for q in scoring if q is not r))) - v) < 1e-6]
+            sits = [nm(r) for r in sat]
+            on = lambda o, t: counts(o, p) if o is not origs[t] else plays(o, p)
+            data["days"].append({"day": label(p)[0], "lineup": round(v), "gain": unsign(v - k),
+                                 "occ": [{"name": o["player"], "rate": tag(o), "team": abbrev.get(o["pro"]),
+                                          "opp": vs(o, p).split()[0] if on(o, t) else None} for t, o in enumerate(occupants)],
+                                 **({"sits": [[r["player"], tag(r)] for r in sat]} if sat else {})})
             cell = lambda o, t: (f'{nm(o)} ({abbrev.get(o["pro"])})'
                                  + (f" plays {vs(o, p)}" if (counts(o, p) if o is not origs[t] else plays(o, p))
                                     else ", idle"))
@@ -763,12 +825,16 @@ def main():
         out += ["", "Left holding at the end of the week: " + ", ".join(
             f'{nm(o)} ({abbrev.get(o["pro"])}, {later(o)} games next week)'
             for o in occupants) + ".", ""]
+        data.update(best={"adds": len(top_moves), "gain": unsign(top_total - hold)}, moves=move_list(top_moves),
+                    holding=out[-2].split(": ", 1)[1])
 
     out += ["## Tip-off times", "", f"For the teams named above. Times are ET / {args.tz.split('/')[-1].replace('_', ' ')}.", ""]
     if day_lock:
         out.append("- **First game of the day (adds lock):** " + "; ".join(
             f'{first[p].astimezone(ET):%a %d %I:%M%p} / {first[p].astimezone(local):%a %d %I:%M%p}' for p in days))
     for tid in sorted(shown | {d["pro"] for d in drops} | {r["pro"] for r in ours}, key=lambda t: abbrev.get(t, "")):
+        data["tips"].update({f'{abbrev.get(tid)}|{tips[(tid, p)].astimezone(ET):%a %d}': loc(tips[(tid, p)])
+                             for p in days if (tid, p) in tips})
         out.append(f"- **{abbrev.get(tid)}:** " + "; ".join(
             f'{tips[(tid, p)].astimezone(ET):%a %d %I:%M%p} / {tips[(tid, p)].astimezone(local):%a %d %I:%M%p}'
             for p in days if (tid, p) in tips))
@@ -778,7 +844,9 @@ def main():
 
     report = "\n".join(out)
     if args.out:
-        Path(args.out).write_text(report)
+        mentioned.update((by_name[n]["id"], by_name[n]) for n in news if n in by_name)
+        data["rates"] = {r["player"]: tag(r) for r in mentioned.values() if tag(r)}
+        write_report(args.out, report, data)
         print(f"Wrote {args.out}")
     else:
         print(report)

@@ -42,7 +42,7 @@ links to the run before and after it.
 | File | What it is |
 |---|---|
 | `<YYYYMMDD-HHMM>.html` | A run page. The key is the UTC time of the run's latest report. |
-| `<YYYYMMDD-HHMM>.json` | That run's snapshot: parsed figures, the roster and the overrides. The next run compares against it. |
+| `<YYYYMMDD-HHMM>.json` | That run's snapshot: the reports' figures, the roster and the overrides. The next run compares against it, and a rebuild of that run reads it. |
 | `index.html` | The archive, newest first. |
 | `viewer.html` | The archive as one page for the Artifact tool. It loads `runs/<key>.html` on demand. |
 
@@ -60,6 +60,12 @@ python council/run_report.py --backfill       # every date in docs/analysis
 **Which files a run uses:**
 - **Reports:** each date takes its latest report of each kind. The others are
   linked as "earlier today".
+- **Figures:** each report script writes `<report>.json` beside its `--out`
+  report (gitignored). The parts the skill writes afterwards (the matchup plan,
+  the injury shortlist, the news watch's *What changed for us*) are read from
+  the report. A report with no data file uses the figures its run's snapshot
+  stored. If neither exists, the build names the report: re-run its script with
+  `--out`.
 - **Roster and overrides, past dates:** read from git, as `council/roster.csv`
   and `council/news_overrides.csv` stood at the end of that day.
 - **Roster and overrides, today:** the working copies.

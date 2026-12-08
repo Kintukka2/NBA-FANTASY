@@ -98,6 +98,12 @@ def write_cache(path, data):
     tmp.replace(path)
 
 
+def write_report(out, md, data):
+    """The markdown report, and beside it <report>.json: the figures council/run_report.py reads (gitignored)."""
+    Path(out).write_text(md, encoding="utf-8")
+    Path(out).with_suffix(".json").write_text(json.dumps(data, indent=1, ensure_ascii=False, default=str), encoding="utf-8")
+
+
 def live_games():
     """Games in progress on yesterday's or today's US slate."""
     today = dt.datetime.now(ET).date()
@@ -277,8 +283,8 @@ def line(split):
 
 
 def render(rows, teams, pro, args, checks, pending, back):
-    """The whole report as markdown. Every name carries his rate (gamelog.named)."""
-    from gamelog import named  # imported here: gamelog imports this module
+    """(The whole report as markdown, the run page's figures). Every name carries his rate (gamelog.named)."""
+    from gamelog import named, rate_tag  # imported here: gamelog imports this module
     by_team = defaultdict(list)
     for r in rows:
         by_team[r["team_id"]].append(r)
@@ -332,10 +338,13 @@ def render(rows, teams, pro, args, checks, pending, back):
             "**Rank** is the player's rank on their fantasy roster by projection. **Min** is current / "
             "projected minutes. **Rate** is current FP/min as a share of projected FP/min. The driver line "
             "splits the gap into category shortfalls, in FP/g.", ""]
+    data = {"headline": f"{len(flagged)} rostered players are {args.threshold:g}+", "flagged": []}
     for tid in order:
         fl = sorted((r for r in flagged if r["team_id"] == tid), key=lambda r: r["gap"])
         nr = sorted((r for r in near if r["team_id"] == tid), key=lambda r: r["gap"])
         out += [f"### {name(tid)}: {len(fl)}", ""]
+        data["flagged"] += [{"player": r["player"], "rate": rate_tag(r), "fantasy": name(tid),
+                             "gap": signed(r["gap"]).replace("\u2212", "-")} for r in fl]
         if fl:
             out += ["| Player | NBA | Rank | GP | Min | Rate | Current | L7 | L15 | L30 | Projected | Gap | "
                     f"{SEASON - 1} | ESPN status |", "|---|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---|"]
@@ -434,7 +443,7 @@ def render(rows, teams, pro, args, checks, pending, back):
             f"read {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC.",
             "- ESPN NBA scoreboard and box scores (`site.api.espn.com`) for the live-game guard and the "
             "box-score check.", ""]
-    return "\n".join(out)
+    return "\n".join(out), data
 
 
 def main():
@@ -463,7 +472,7 @@ def main():
     from gamelog import attach  # imported here: gamelog imports this module
     from injury_watch import player_pool
     from news_watch import role_rates
-    log_notes = attach(rows)
+    attach(rows)
     pool, bad = player_pool()  # names carry the plans' rate: the league pool's, as attach on rosters alone trims differently
     if not bad:
         role_rates(pool.values(), dt.datetime.now(ET).date())  # and the role rate the news watch confirmed
@@ -491,9 +500,9 @@ def main():
                and any(TEAM_ID in (i["fromTeamId"], i["toTeamId"]) for i in tx.get("items", []))]
 
     back = {pid: i["return"] for pid, i in injury_feed().items()}
-    report = render(rows, teams, pro, args, checks, pending, back)
+    report, data = render(rows, teams, pro, args, checks, pending, back)
     if args.out:
-        Path(args.out).write_text(report)
+        write_report(args.out, report, data)
         print(f"Wrote {args.out}")
     else:
         print(report)

@@ -57,7 +57,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from slump_watch import (ET, FANTASY, LEAGUE, TEAM_ID, get, live_games, signed,  # noqa: E402
+from slump_watch import (ET, FANTASY, LEAGUE, TEAM_ID, get, live_games, signed, write_report,  # noqa: E402
                          window_cells, season_cell)
 
 NEWS = "https://site.api.espn.com/apis/fantasy/v2/games/fba/news/players?limit={n}&playerId={pid}"
@@ -446,9 +446,12 @@ def main():
 
     out += ["## Summary", "", "| Player | NBA | League | Flags | Rate | Role rate | ESPN status |",
             "|---|---|---|---|---:|---:|---|"]
+    summary = []  # the run page's flags (council/run_report.py)
     for title, keep in groups:
         for r, flags, rrate, _ in (x for x in rows if keep(x[0])):
             kinds = ", ".join(sorted({k for k, _ in flags}, key=order.get))
+            summary.append({"player": r["player"], "team": abbrev.get(r["pro"], ""), "league": label(r), "flags": kinds,
+                            "rate": f'{r.get("wrate") or 0:.1f}{" †" if r.get("small") else ""}', "status": status(r)})
             out.append(f'| **{r["player"]}** | {abbrev.get(r["pro"], "")} | {label(r)} | {kinds} | '
                        f'{r.get("wrate") or 0:.1f}{" †" if r.get("small") else ""} | '
                        f'{"—" if rrate is None else f"{rrate:.1f}"} | {status(r)} |')
@@ -500,7 +503,7 @@ def main():
             f"(`kona_player_info`, `mTeam`, `proTeamSchedules_wl`), read {now:%Y-%m-%d %H:%M} UTC.", ""]
     text = "\n".join(out)
     if args.out:
-        Path(args.out).write_text(text, encoding="utf-8")
+        write_report(args.out, text, {"flags": summary})
         print(f"Wrote {args.out}: {len(rows)} players flagged.")
     else:
         print(text)
