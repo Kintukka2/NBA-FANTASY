@@ -1798,12 +1798,13 @@ def load_snaps():
 def build(dates, today):
     os.makedirs(RUNS, exist_ok=True)
     built = {}
+    committed = set(subprocess.run(["git", "-C", ROOT, "ls-files", "docs/runs"], capture_output=True, text=True).stdout.split())
     for date in dates:
         snap, chosen = build_snapshot(date, use_git=(date != today))
         if not snap:
             continue
-        for f in os.listdir(RUNS):  # a same-day run whose reports moved on: keep only the latest key per date
-            if f.startswith(date + "-") and f[:13] != snap["key"] and f.endswith(".json"):
+        for f in os.listdir(RUNS):  # a rebuild within one run replaces its own snapshot; a committed earlier run stays
+            if f.startswith(date + "-") and f[:13] != snap["key"] and f.endswith(".json") and f"docs/runs/{f}" not in committed:
                 old = json.load(open(os.path.join(RUNS, f), encoding="utf-8"))
                 if old.get("files") == [r["file"] for r in snap["reports"]]:
                     os.remove(os.path.join(RUNS, f))
