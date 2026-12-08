@@ -44,6 +44,7 @@ import argparse
 import datetime as dt
 import json
 import sys
+import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -52,11 +53,10 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from injuries import injuries as injury_feed  # noqa: E402
 from slump_watch import (ET, FANTASY, LEAGUE, SITE, SPLIT, TEAM_ID, box_points,  # noqa: E402
-                         fantasy_points, get, live_games, signed, stat, window_cells, windows_note)
+                         fantasy_points, get, live_games, signed, stat, window_cells, windows_note, write_cache)
 
 CACHE = ROOT / ".cache" / "box"
 POS = {0: "PG", 1: "SG", 2: "SF", 3: "PF", 4: "C"}
-ROLE_MIN = 15    # minutes a game shown as an absentee's role ("Min left")
 PICKUP_MIN = 18  # minutes a game a pickup must be getting without the absentees
 GAIN_MIN = 3     # minutes gained that count as a bigger role
 
@@ -96,9 +96,11 @@ LOG_NOTES = []  # players whose box-score log does not match ESPN's splits (game
 
 
 def box(gid, refresh=False):
-    """{team id: {player id: [minutes, FP, started]}} for one game, cached once final (refresh: read ESPN again)."""
+    """{team id: {player id: [minutes, FP, started]}} for one game, cached once final.
+
+    refresh: read ESPN again, unless the cache was written in the last hour (an earlier script in this run)."""
     path = CACHE / f"{gid}.json"
-    if path.exists() and not refresh:
+    if path.exists() and not (refresh and time.time() - path.stat().st_mtime > 3600):
         return json.loads(path.read_text())
     s = get(f"{SITE}/summary?event={gid}")
     final = s["header"]["competitions"][0]["status"]["type"]["state"] == "post"
@@ -112,8 +114,7 @@ def box(gid, refresh=False):
         lines[str(team["team"]["id"])] = played
     out = {"final": final, "lines": lines}
     if final:
-        CACHE.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(out))
+        write_cache(path, out)
     return out
 
 

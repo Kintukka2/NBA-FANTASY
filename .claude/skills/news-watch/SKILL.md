@@ -68,6 +68,8 @@ If something goes wrong:
 
 ## 2. Research: required
 
+Skip what this run has already researched, and carry forward reported timelines under 24 hours old (CLAUDE.md, *Research once*).
+
 Every flag is a question, not a finding. Spawn research agents with the
 Agent tool (`general-purpose`), in parallel, in one message:
 
@@ -158,5 +160,4 @@ In the report file:
 - Say whether to re-run `/matchup`: always when an override touches this week's rosters.
 - Keep the CLAUDE.md rules in the reply too: injury timelines, L7/L15/L30, small samples.
 
-When the user asks to run all skills, run the news watch first, so the
-matchup plan uses its overrides.
+When the user asks to run all skills, follow the order in CLAUDE.md, *Run all skills*.

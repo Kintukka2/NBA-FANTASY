@@ -90,6 +90,14 @@ def get(url, cookies=False, fantasy_filter=None):
             sys.exit(f"{url} returned HTTP {e.code}. A 401 means the cookies expired: copy fresh ones.")
 
 
+def write_cache(path, data):
+    """Write whole or not at all, so scripts running side by side never read half a file."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(f".{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(data))
+    tmp.replace(path)
+
+
 def live_games():
     """Games in progress on yesterday's or today's US slate."""
     today = dt.datetime.now(ET).date()
