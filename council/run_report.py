@@ -57,7 +57,7 @@ KINDS = [  # (base kind, label)
     ("injury-watch", "Injury watch"),
     ("slump-watch", "Slump watch"),
     ("trade-watch", "Trade watch"),
-    ("rookies", "Rookies"),
+    ("rookies", "Rookies"),  # retired 8 Dec 2026 (council/rookies.py removed); kept so old runs still rebuild
 ]
 LABEL = dict(KINDS)
 FNAME = re.compile(r"^(\d{8})([a-z]?)-(.+)\.md$")

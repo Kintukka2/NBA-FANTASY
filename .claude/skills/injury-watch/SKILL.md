@@ -52,8 +52,8 @@ What the script reports:
 | **Injured and available, back soon** | Injured free agents and waiver players ESPN expects back within `--soon` days, with our IR slot's status. |
 | **Injured and on no roster, by rate** | Every injured free agent and waiver player rated `--watch-rate`+, highest plan rate first (the rate beside each name), with status, ESPN est., days, a **back** mark for an ESPN est. within `--soon` days, form windows, projection and league status: the players to watch and stash. The run page's Injury watch card previews the best of those marked **back**. |
 | **Yet to play this season** | Injured players with no game yet this season (free agents, waivers and rostered), worth `--value`+ FP/g on ESPN's projection or last season, by expected return. They have no L7, L15 or L30, so the report says so and values them on 2026 and the projection. |
-| **Who takes the minutes** | Per team, each teammate's minutes, starts and FP in games without the absentees, against games with them (or against ESPN's projection when they have been out all season). *Also out* names short-term absences in those same games, which inflate the gain. |
-| **Every injury** | All players in ESPN's feed, with ESPN's estimate. |
+| **Who takes the minutes** | Per team, an **Out** line (each absentee's injury, ESPN est., minutes a game and league), then each teammate's minutes, starts and FP in games without the absentees, against games with them (or against ESPN's projection when they have been out all season). Pickups are named on a **Pickups** line, their full rows being in *Pickups for us*; the table holds the other replacements. *Also out* names short-term absences in those same games, which inflate the gain. |
+| **Other injuries** | The injuries no team section lists (projected under `--min-proj`), with ESPN's estimate. Every injury appears once in the report. |
 
 The pickup, back-soon and replacement tables carry **L7, L15 and L30**
 (FP/g over the last 7, 15 and 30 days, games in brackets). These windows
@@ -77,8 +77,8 @@ two bullets.
    player in our pending trades.
    - Find the reported timeline: diagnosis, surgery, re-evaluation date,
      games missed.
-   - Write it in a **Reported timeline** line under that team's absentee
-     table, next to ESPN's estimate.
+   - Write it in a **Reported timeline** line under that team's **Out**
+     line, next to ESPN's estimate.
    - If nothing has been reported, write "no timetable reported" (CLAUDE.md).
 2. **Every player in Pickups for us** (at least the first ten).
    - Find their role news: starting or bench, minutes, coach comments, and
