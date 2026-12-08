@@ -53,7 +53,8 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from injuries import injuries as injury_feed  # noqa: E402
 from slump_watch import (ET, FANTASY, LEAGUE, SITE, SPLIT, TEAM_ID, box_points,  # noqa: E402
-                         fantasy_points, get, live_games, signed, stat, window_cells, windows_note, write_cache)
+                         fantasy_points, get, live_games, signed, stat, window_cells, windows_note, write_cache,
+                         write_report)
 
 CACHE = ROOT / ".cache" / "box"
 POS = {0: "PG", 1: "SG", 2: "SF", 3: "PF", 4: "C"}
@@ -229,7 +230,7 @@ def main():
         return (back(i) is None or back(i) > args.min_days) and i["status"].lower() != "day-to-day"
 
     from news_watch import overrides as news_overrides, role_rates
-    from gamelog import named  # imported here: gamelog imports this module
+    from gamelog import named, rate_tag  # imported here: gamelog imports this module
     import notes as notebook
     role_rates(pool.values(), today)  # names carry the role rate where the news watch confirmed a role
     who = lambda pid, name: named(pool.get(pid, {}), name)  # an injury-feed name, with his rate when he is in the pool
@@ -461,7 +462,10 @@ def main():
     body = notebook.section(notes, shown, absent_map, tag, rate_of=rate_of) + body
     report = "\n".join(hdr + body)
     if args.out:
-        Path(args.out).write_text(report)
+        write_report(args.out, report, {"injuries": len(feed), "loose": [  # the run page's figures
+            {"player": r["player"], "rate": rate_tag(r), "team": abbrev.get(r["pro"]), "est": est(r["inj"]),
+             "days": back(r["inj"]), "back": back(r["inj"]) is not None and 0 <= back(r["inj"]) <= args.soon,
+             "league": league_label(r, teams).replace("**", "")} for r in watch]})
         print(f"Wrote {args.out}")
     else:
         print(report)

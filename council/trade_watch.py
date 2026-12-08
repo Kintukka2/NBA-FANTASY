@@ -39,7 +39,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from slump_watch import ET, FANTASY, LEAGUE, TEAM_ID, get, live_games, season_cell, window_cells  # noqa: E402
+from slump_watch import ET, FANTASY, LEAGUE, get, live_games, season_cell, window_cells, write_report  # noqa: E402
 
 TX = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/transactions?limit=100&page={page}"
 TRADE = re.compile(r"\b(traded|acquired)\b", re.I)
@@ -134,7 +134,6 @@ def main():
         for name, r in by_name.items():
             if name in t["text"] and r["id"] not in moved:
                 new = r["pro"]
-                before = [(d, lines) for d, _, lines in games_of(t["team_id"]) if d <= t["date"]]
                 old = t["team_id"] if t["team_id"] != new else None
                 if old is None:  # the new team's entry: find the team he played for before
                     for tid in played:
@@ -167,7 +166,7 @@ def main():
            "- **Rate** is the v2 rate (`council/gamelog.py`: decay over this season's games, last season as 3 "
            "games, games cut short left out, league exit trim). L7 / L15 / L30 are FP/g "
            "over the last 7, 15 and 30 days, games in brackets.", ""]
-    dump = []
+    dump, trades = [], []  # trades: the run page's list (council/run_report.py)
     if not moved:
         out += ["No trade in the window involves a player in the league pool.", ""]
     else:
@@ -177,6 +176,8 @@ def main():
             r = m["r"]
             m["before"] = role(r["id"], m["old"], before=m["date"]) if m["old"] else {"gp": 0}
             m["after"] = role(r["id"], m["new"], after=m["date"])
+            trades.append({"date": f'{m["date"]:%d %b}', "player": r["player"],
+                           "move": f'{abbrev.get(m["old"], "?")} → {abbrev.get(m["new"])}'})
             out.append(f'| {m["date"]:%d %b} | **{r["player"]}** | {abbrev.get(m["old"], "?")} → {abbrev.get(m["new"])} | '
                        f'{fmt_role(m["before"])} | {fmt_role(m["after"])} | {r.get("wrate") or 0:.1f}'
                        f'{" †" if r.get("small") else ""} | {label(r)} |')
@@ -313,7 +314,7 @@ def main():
             f"(`kona_player_info`, `mTeam`, `proTeamSchedules_wl`), read {now:%Y-%m-%d %H:%M} UTC.", ""]
     text = "\n".join(out)
     if args.out:
-        Path(args.out).write_text(text, encoding="utf-8")
+        write_report(args.out, text, {"trades": trades})
         print(f"Wrote {args.out}: {len(moved)} traded players.")
     else:
         print(text)

@@ -27,14 +27,17 @@ Writes, under docs/runs/:
 - viewer.html: the same archive as one page for the Artifact tool, loading
   runs/<key>.html on demand.
 
-The figures come from the reports and from council/roster.csv and
-council/news_overrides.csv as they stood at the run (git history for past
-dates). Nothing is recomputed here; the page adds only margins and the plan line (the projected
-final plus the plan's gain).
+The figures come from the data file each report script writes beside its report (<report>.json,
+gitignored), plus the parts the skill writes afterwards (the matchup plan, the injury shortlist,
+the news watch's "What changed for us"), and from council/roster.csv and council/news_overrides.csv
+as they stood at the run (git history for past dates). The snapshot keeps them, so a past run
+rebuilds from docs/runs/<key>.json without its data files. Nothing is recomputed here; the page
+adds only margins and the plan line (the projected final plus the plan's gain).
 """
 import argparse
 import csv
 import datetime as dt
+import functools
 import html
 import io
 import json
@@ -121,29 +124,10 @@ def sections(md, level=2):
     return out
 
 
-def table_rows(body):
-    """Data rows of the first markdown table in body, as lists of cell text."""
-    rows, started = [], False
-    for line in body.split("\n"):
-        s = line.strip()
-        if s.startswith("|"):
-            cells = [c.strip() for c in s.strip("|").split("|")]
-            if all(re.fullmatch(r":?-+:?", c) for c in cells if c):
-                started = True
-                continue
-            if started:
-                rows.append(cells)
-        elif started:
-            break
-    return rows
-
 
 def plain(s):
     return re.sub(r"\*\*|\*|`", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)).strip()
 
-
-def num(s):
-    return int(s.replace(",", ""))
 
 
 def ival(s):
@@ -152,21 +136,12 @@ def ival(s):
     return int(round(float(m.group(0).replace(",", "")))) if m else 0
 
 
-TAG = r"\d+\.\d(?: ‡ \(\d+\.\d\))?(?: †)?"  # a rate beside a name (CLAUDE.md): 27.0, 33.9 ‡ (23.9), 29.6 †
-
-
-def untag(s):
-    """('Zach Edey', '27.0') from 'Zach Edey (27.0)'; ('Zach Edey', '') when the name has no rate."""
-    m = re.fullmatch(r"(.+?) \((%s)\)" % TAG, s.strip())
-    return (m.group(1).strip(), m.group(2)) if m else (s.strip(), "")
 
 
 def who(name, tag):
     """A name with its rate attached, the way every report writes it."""
     return f"{name} ({tag})" if tag else name
 
-
-NAMED = re.compile(r"(?<![\w'’.-])((?:[A-Z][\w'’.-]* ){1,3}[A-Z][\w'’.-]*)(?:\*\*)? \((%s)\)" % TAG)
 
 
 def rates_of(s):
@@ -199,70 +174,8 @@ def fill_rates(snap, prev):
         print(f"Rate tags: league pool unavailable ({e}); {len(missing)} names stand alone.")
 
 
-def rate_map(md):
-    """{name: rate tag} from a matchup report: the roster tables, then the fuller tags in the
-    news-overrides line, the move list and the plan's day table."""
-    out = {g.group(1): g.group(2) for g in NAMED.finditer(md)}
-    for line in md.split("\n"):
-        m = re.match(r"^\| ([^|*]+?) \| [A-Z]+ \| (\d+\.\d(?: [†‡])*) \|", line.strip())
-        if m:
-            out[m.group(1).strip()] = m.group(2).replace(" ‡", "").strip()
-    m = re.search(r"^- \*\*News overrides\*\*.*$", md, re.M)
-    for g in re.finditer(r"(?:: |; )([^;:()]+?) \((%s)\): news" % TAG, m.group(0) if m else ""):
-        out[g.group(1).strip()] = g.group(2)
-    return out
 
 
-def week_table(md):
-    """The rest of the week, one row per US day: our and their lineups and our open slots (matchup.py)."""
-    out = []
-    for t, b in sections(md):
-        if t != "The rest of the week":
-            continue
-        for r in table_rows(b):
-            if len(r) < 7 or not re.match(r"^\w{3} \d{1,2} \w{3}$", r[0]):
-                continue
-            o = re.match(r"(\d+)", r[3])
-            out.append({"day": r[0], "mel": r[1], "ours_n": ival(r[2]), "open": int(o.group(1)) if o else 0,
-                        "overfull": "overfull" in r[3], "our_lineup": ival(r[4]), "theirs_n": ival(r[5]),
-                        "their_lineup": ival(r[6])})
-    return out
-
-
-def roster_table(body):
-    """[{player, rate, team, days: {'Mon 07': 'x+'}, status}] from a roster table with one column per game day."""
-    lines = [l for l in body.split("\n") if l.strip().startswith("|")]
-    if len(lines) < 3:
-        return []
-    head = [c.strip() for c in lines[0].strip().strip("|").split("|")]
-    if head[:3] != ["Player", "NBA", "Rate"]:
-        return []
-    dcols = [(k, h) for k, h in enumerate(head) if re.fullmatch(r"\w{3} \d{2}", h)]
-    st = head.index("Status") if "Status" in head else None
-    out = []
-    for line in lines[2:]:
-        c = [x.strip() for x in line.strip().strip("|").split("|")]
-        if len(c) < len(head):
-            continue
-        out.append({"player": plain(c[0]), "rate": c[2], "team": c[1],
-                    "days": {h: c[k] for k, h in dcols if c[k]}, "status": plain(c[st]) if st is not None else ""})
-    return out
-
-
-def streamers(md):
-    """{'Mon 07 Dec': [{name, rate, team, gain}]}: the first Best streamer each day list (the best adds for an empty slot)."""
-    for t, b in sections(md, 3):
-        if t != "Best streamer each day":
-            continue
-        out = {}
-        for line in b.split("\n"):
-            m = re.match(r"^- \*\*(\w{3} \d{1,2} \w{3}):\*\* (.+)$", line.strip())
-            if not m:
-                continue
-            out[m.group(1)] = [{"name": g.group(1).strip(), "rate": g.group(2), "team": g.group(3), "gain": g.group(4)}
-                               for g in re.finditer(r"(?:^|, )([^,()]+?) \((%s)\) \(([A-Z]+), ([+\-−][\d.]+)\)" % TAG, m.group(2))]
-        return out
-    return {}
 
 
 def plan_alternatives(plan_md):
@@ -284,205 +197,12 @@ def plan_alternatives(plan_md):
     return out
 
 
-def parse_matchup(md):
-    d = {"title": None, "score": None, "adds": None, "projection": None, "moves": [],
-         "best": None, "holding": None, "plan_title": None, "plan_md": None}
-    m = re.search(r"^# (Matchup \d+: .+)$", md, re.M)
-    d["title"] = m.group(1).strip() if m else None
-    m = re.search(r"\*\*Score:\*\* ([\d,]+) to ([\d,]+)", md)
-    if m:
-        d["score"] = [num(m.group(1)), num(m.group(2))]
-    m = re.search(r"\*\*Adds:\*\* (\d+) used this matchup of (\d+), so \*\*(\d+) left", md)
-    if m:
-        d["adds"] = {"used": int(m.group(1)), "limit": int(m.group(2)), "left": int(m.group(3))}
-    m = re.search(r"leaving \*\*(\d+)\*\* for the plan below", md)
-    if m and d["adds"]:
-        d["adds"]["plan"] = int(m.group(1))
-    m = re.search(r"^- \*\*What-if:\*\* roster swaps (.+?)\.$", md, re.M)
-    d["swaps"] = [x.strip() for x in m.group(1).split(",")] if m else []
-    m = re.search(r"for a final of \*\*([\d,]+) to ([\d,]+)\*\*", md)
-    if m:
-        d["projection"] = [num(m.group(1)), num(m.group(2))]
-    m = re.search(r"^### Best plan: (\d+) adds?, ([+\-−][\d.]+)", md, re.M)
-    if m:
-        d["best"] = {"adds": int(m.group(1)), "gain": m.group(2).replace("−", "-")}
-    i = md.find("Moves, each made before")
-    if i >= 0:
-        for line in md[i:].split("\n")[1:]:
-            if not line.strip():
-                if d["moves"]:
-                    break
-                continue
-            mv = re.match(r"^\d+\. \*\*([^*]+?):\*\* drop (.+?), add \*\*([^*]+)\*\*(?: \((%s)\))? \(([A-Z]+)" % TAG, line)
-            if not mv:
-                break
-            by = re.search(r"By ([^/]+?) / ([^.]+)\.", line)
-            dname, dtag = untag(mv.group(2))
-            d["moves"].append({"day": mv.group(1).strip(), "drop": dname, "drop_rate": dtag, "add": mv.group(3).strip(),
-                               "add_rate": mv.group(4) or "", "team": mv.group(5), "by_et": by.group(1).strip() if by else "",
-                               "by_mel": by.group(2).strip() if by else ""})
-    m = re.search(r"^Left holding at the end of the week: (.+)$", md, re.M)
-    d["holding"] = m.group(1).strip() if m else None
-    d["rates"] = rate_map(md)
-    for mv in d["moves"]:
-        for k in ("drop", "add"):
-            if mv[k + "_rate"]:
-                d["rates"][mv[k]] = mv[k + "_rate"]
-    days = plan_days(md)
-    attach_games(d["moves"], days, tip_times(md))
-    fill_drop_after(d["moves"], md)
-    set_locks(d["moves"], md)
-    m = re.search(r"^# Matchup \d+: .+? vs (.+)$", md, re.M)
-    d["opponent"] = m.group(1).strip() if m else None
-    d["week"] = week_table(md)
-    d["locks"] = lock_times(md)
-    d["tips"] = {f"{t}|{day}": v[1] for (t, day), v in tip_times(md).items()}
-    tables = [(t, roster_table(b)) for t, b in sections(md)]
-    d["ours"] = next((r for t, r in tables if t == "Our roster" and r), [])
-    d["theirs"] = next((r for t, r in tables if t == d["opponent"] and r), [])
-    d["streamers"] = streamers(md)
-    d["days"] = days
-    plans = [(t, b) for t, b in sections(md) if re.match(r"(Plan|Update|Check-in)\b", t)]
-    if plans:
-        d["plan_title"], d["plan_md"] = plans[-1]
-        d["alternatives"] = plan_alternatives(d["plan_md"])
-        m = re.search(r"\*\*Plan line:\*\* (\d+) adds?", d["plan_md"])
-        if m:  # the plan chose a shorter line of the rotation table than the script's best plan
-            picked = rotation_line(md, int(m.group(1)))
-            if picked:
-                d["best"] = {"adds": int(m.group(1)), "gain": picked[0]}
-                d["moves"] = line_moves(picked[1], md)
-                set_locks(d["moves"], md)
-                d["holding"] = None
-                d["days"] = []  # the best plan's day table is not this line's
-    return d
 
 
-def rotation_line(md, n):
-    """(gain, moves text) of the n-add row of the rotation table."""
-    for line in md.split("\n"):
-        m = re.match(r"^\| (\d+) \| \*\*([+\-−][\d.]+)\*\* \| (.+) \|$", line.strip())
-        if m and int(m.group(1)) == n:
-            return m.group(2).replace("−", "-"), m.group(3)
-    return None
 
 
-def line_moves(text, md):
-    """Moves from a rotation-table row, with game timing from the tip-off list."""
-    days = week_days(md) or [d["day"] for d in plan_days(md)]
-    full_day = lambda short: next((d for d in days if d.startswith(short + " ")), short)
-    teams = {}
-    for t, b in sections(md):
-        if t == "Our roster":
-            for r in table_rows(b):
-                teams[plain(r[0])] = r[1]
-    tips = tip_times(md)
-    tip_days = lambda team: [d for d in days if (team, " ".join(d.split()[:2])) in tips]
-    moves, joined = [], {}
-    for seg in text.split("; "):
-        m = re.match(r"^(\w{3} \d{1,2}): (.+?) → (.+?) \(([A-Z]+)\)$", seg.strip())
-        if not m:
-            continue
-        day, team = full_day(m.group(1)), m.group(4)
-        (short, dtag), (add, atag) = untag(m.group(2)), untag(m.group(3))
-        drop = next((p for p in list(joined) + list(teams) if p == short or p.endswith(" " + short)), short)
-        mv = {"day": day, "drop": drop, "drop_rate": dtag, "add": add, "add_rate": atag, "team": team, "by_et": "", "by_mel": ""}
-        at = days.index(day) if day in days else len(days)
-        dteam = joined.get(drop, (teams.get(drop), 0))
-        if dteam[0]:  # no game left before the move reads as "drop any time"
-            before = [d for d in tip_days(dteam[0]) if dteam[1] <= days.index(d) < at]
-            mv["drop_after"] = None
-            if before:
-                tip = tips[(dteam[0], " ".join(before[-1].split()[:2]))]
-                mv["drop_after"] = {"day": before[-1], "opp": None, "tip_mel": tip[1]}
-        after = [d for d in tip_days(team) if days.index(d) >= at]
-        mv["add_before"] = None
-        if after:
-            tip = tips[(team, " ".join(after[0].split()[:2]))]
-            mv["add_before"] = {"day": after[0], "opp": None, "tip_mel": tip[1]}
-            mv["by_mel"] = tip[1]
-        joined[add] = (team, at)
-        moves.append(mv)
-    return moves
 
 
-def week_days(md):
-    """Every remaining day of the matchup ('Fri 20 Nov'), from The rest of the week table.
-
-    The rotation table can start later than the week (a slot freed on Sunday), and a dropped
-    player's last game may fall before it."""
-    for t, b in sections(md):
-        if t == "The rest of the week":
-            return [r[0] for r in table_rows(b) if re.match(r"^\w{3} \d{1,2} \w{3}$", r[0])]
-    return []
-
-
-def plan_days(md):
-    """The best plan's day table: [{day: 'Wed 18 Nov', occ: [{name, team, opp}]}]; opp is None when idle."""
-    i = md.find("### Best plan")
-    if i < 0:
-        return []
-    j = md.find("Moves, each made before", i)
-    lines = [l for l in md[i:j if j > 0 else None].split("\n") if l.strip().startswith("|")]
-    if len(lines) < 3:
-        return []
-    head = [c.strip() for c in lines[0].strip().strip("|").split("|")]
-    slots = [k for k, h in enumerate(head) if h.startswith("Slot")]
-    col = lambda name: head.index(name) if name in head else None
-    li, gi, si = col("Our lineup"), col("vs keeping"), col("Sits")
-    days = []
-    for line in lines[2:]:
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        occ = []
-        for k in slots:
-            m = re.match(r"^(.+?) \(([A-Z]+)\)(?:,? plays (@?[A-Z]+))?", cells[k]) if k < len(cells) else None
-            if m:
-                name, tag = untag(m.group(1))
-                occ.append({"name": name, "rate": tag, "team": m.group(2), "opp": m.group(3)})
-        day = {"day": cells[0], "occ": occ}
-        if li is not None and li < len(cells):
-            day["lineup"] = ival(cells[li])
-        if gi is not None and gi < len(cells):
-            day["gain"] = cells[gi].replace("−", "-")
-        if si is not None and si < len(cells) and cells[si] not in ("", "—"):
-            day["sits"] = [list(untag(x)) for x in re.split(r"(?<=\)), ", cells[si])]
-        days.append(day)
-    return days
-
-
-def tip_times(md):
-    """{(team, 'Wed 18'): (ET time, Melbourne day and time)} from the Tip-off times section."""
-    out = {}
-    for t, b in sections(md):
-        if t != "Tip-off times":
-            continue
-        for line in b.split("\n"):
-            m = re.match(r"^- \*\*([A-Z]+):\*\* (.+)$", line.strip())
-            if not m:
-                continue
-            for part in m.group(2).split(";"):
-                g = re.match(r"\s*(\w{3} \d{1,2}) (\d{1,2}:\d{2}[AP]M) / (\w{3} \d{1,2} \d{1,2}:\d{2}[AP]M)", part)
-                if g:
-                    out[(m.group(1), g.group(1))] = (g.group(2), g.group(3))
-    return out
-
-
-def lock_times(md):
-    """{'Fri 20': Melbourne day and time} of each day's first tip-off, when ESPN locks this league's adds."""
-    m = re.search(r"^- \*\*First game of the day \(adds lock\):\*\* (.+)$", md, re.M)
-    out = {}
-    for part in (m.group(1).split(";") if m else []):
-        g = re.match(r"\s*(\w{3} \d{1,2}) \d{1,2}:\d{2}[AP]M / (\w{3} \d{1,2} \d{1,2}:\d{2}[AP]M)", part)
-        if g:
-            out[g.group(1)] = g.group(2)
-    return out
-
-
-def set_locks(moves, md):
-    """Give each move the add deadline: the first tip-off of the day it lands."""
-    locks = lock_times(md)
-    for mv in moves:
-        mv["lock_mel"] = locks.get(" ".join(mv["day"].split()[:2]), "")
 
 
 def clock(s):
@@ -491,47 +211,7 @@ def clock(s):
                   lambda m: f"{(m.group(1) or '').strip()}{', ' if m.group(1) else ''}{int(m.group(2))}:{m.group(3)} {m.group(4)}", s)
 
 
-def game_tip(tips, occ, day):
-    """A game's tip-off from either team's line (the list names only some teams)."""
-    d = " ".join(day.split()[:2])
-    return tips.get((occ["team"], d)) or tips.get((occ["opp"].lstrip("@"), d))
 
-
-def attach_games(moves, days, tips):
-    """Give each move the dropped player's last game before it and the added player's first game."""
-    order = [d["day"] for d in days]
-    for mv in moves:
-        at = order.index(mv["day"]) if mv["day"] in order else None
-        mv["drop_after"] = mv["add_before"] = None
-        if at is None:
-            continue
-        for d in reversed(days[:at]):
-            o = next((x for x in d["occ"] if x["name"] == mv["drop"]), None)
-            if o and o["opp"]:
-                tip = game_tip(tips, o, d["day"])
-                mv["drop_after"] = {"day": d["day"], "opp": o["opp"], "tip_mel": tip[1] if tip else ""}
-                break
-        for d in days[at:]:
-            o = next((x for x in d["occ"] if x["name"] == mv["add"]), None)
-            if o and o["opp"]:
-                tip = game_tip(tips, o, d["day"])
-                mv["add_before"] = {"day": d["day"], "opp": o["opp"], "tip_mel": tip[1] if tip else ""}
-                break
-
-
-def fill_drop_after(moves, md):
-    """The dropped player's last game before the move, from the whole week, when the best plan's
-    day table starts later (a slot freed on Saturday) and so cannot show his earlier games."""
-    days, tips = week_days(md), tip_times(md)
-    teams = {plain(r[0]): r[1] for t, b in sections(md) if t == "Our roster" for r in table_rows(b)}
-    for mv in moves:
-        team = teams.get(mv["drop"])
-        if mv.get("drop_after") or not team or mv["day"] not in days:
-            continue
-        before = [d for d in days[:days.index(mv["day"])] if (team, " ".join(d.split()[:2])) in tips]
-        if before:
-            tip = tips[(team, " ".join(before[-1].split()[:2]))]
-            mv["drop_after"] = {"day": before[-1], "opp": None, "tip_mel": tip[1]}
 
 
 def versus(opp):
@@ -563,76 +243,55 @@ def add_text(mv):
     return f"Add {who(mv['add'], mv.get('add_rate'))}."
 
 
-def parse_news(md):
-    flags, changed = [], None
-    for t, b in sections(md):
-        if t == "Summary":
-            for r in table_rows(b):
-                if len(r) >= 7:
-                    flags.append({"player": plain(r[0]), "team": r[1], "league": r[2], "flags": r[3],
-                                  "rate": plain(r[4]), "status": plain(r[6])})
-        elif t.startswith("What changed for us"):
-            changed = b
-    return {"flags": flags, "changed_md": changed}
 
 
-def parse_slump(md):
-    flagged = []
-    for t, b in sections(md):
-        if t != "By team":
-            continue
-        for team, tb in sections(b, 3):
-            m = re.match(r"(.+): (\d+)$", team)
-            if not m or m.group(2) == "0":
-                continue
-            for r in table_rows(tb):
-                gap = next((plain(c) for c in r if re.fullmatch(r"\*\*[−-][\d.]+\*\*", c)), "")
-                name, tag = untag(plain(r[0]))
-                flagged.append({"player": name, "rate": tag, "fantasy": m.group(1), "gap": gap.replace("−", "-")})
-    m = re.search(r"\*\*(\d+) rostered players? (?:is|are) 10\+", md)
-    return {"flagged": flagged, "headline": m.group(0).replace("**", "") if m else None}
 
 
-def parse_injury(md):
-    names = []
-    for t, b in sections(md):
-        if t == "Shortlist":
-            for line in b.split("\n"):
+
+SCRIPTS = ("matchup", "news-watch", "slump-watch", "injury-watch", "trade-watch")  # the reports with a data file
+
+
+def script_data(rep):
+    """The figures its script wrote beside the report (<report>.json, gitignored), or None when there is none."""
+    path = os.path.join(ANALYSIS, rep["file"][:-3] + ".json")
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None
+
+
+@functools.lru_cache(maxsize=None)
+def stored():
+    """{(kind, report file): figures} as earlier builds recorded them in docs/runs/<key>.json: the record for
+    reports from before the data files, or whose data file stayed in another session."""
+    out = {}
+    for snap in load_snaps():
+        for r in snap.get("reports", []):
+            if r["kind"] in snap:
+                out[(r["kind"], r["file"])] = snap[r["kind"]]
+    return out
+
+
+def skill_parts(kind, md, d):
+    """Add what the skill writes into a report after its script ran: the matchup plan (and the rotation
+    line it chose), the injury shortlist, the news watch's 'What changed for us'."""
+    if kind == "matchup":
+        plans = [(t, b) for t, b in sections(md) if re.match(r"(Plan|Update|Check-in)\b", t)]
+        d["plan_title"], d["plan_md"] = plans[-1] if plans else (None, None)
+        if plans:
+            d["alternatives"] = plan_alternatives(d["plan_md"])
+            m = re.search(r"\*\*Plan line:\*\* (\d+) adds?", d["plan_md"])
+            line = next((x for x in d.get("lines", []) if m and x["adds"] == int(m.group(1))), None)
+            if line:  # a shorter line of the rotation table than the script's best plan
+                d.update(best={"adds": line["adds"], "gain": line["gain"]}, moves=line["moves"], holding=None, days=[])
+        d.pop("lines", None)
+    elif kind == "injury-watch":
+        d["shortlist"] = []
+        for t, b in sections(md):
+            for line in (b.split("\n") if t == "Shortlist" else []):
                 m = re.match(r"^\s*(?:- |\| |\d+\. )\*\*([^*]+)\*\*", line)
-                if m and m.group(1).strip() not in names:
-                    names.append(m.group(1).strip())
-    m = re.search(r"\*\*Injuries:\*\* (\d+) players", md)
-    return {"shortlist": names, "injuries": int(m.group(1)) if m else None, "loose": loose_injured(md)}
-
-
-def loose_injured(md):
-    """'Injured and on no roster, by rate': [{player, rate, team, est, days, back, league}], highest rate first."""
-    for t, b in sections(md):
-        if t.startswith("Injured and on no roster"):
-            out = []
-            for c in table_rows(b):
-                if len(c) < 7:
-                    continue
-                name, rate = untag(plain(c[0]))
-                days = int(c[5]) if re.fullmatch(r"-?\d+", c[5]) else None
-                out.append({"player": name, "rate": rate, "team": c[1], "est": c[4], "days": days,
-                            "back": "back" in c[6].lower(), "league": plain(c[-3]) if len(c) >= 14 else ""})
-            return out
-    return []
-
-
-def parse_trade(md):
-    trades = []
-    for t, b in sections(md):
-        if t == "Summary":
-            for r in table_rows(b):
-                if len(r) >= 3:
-                    trades.append({"date": r[0], "player": plain(r[1]), "move": plain(r[2])})
-    return {"trades": trades}
-
-
-PARSERS = {"matchup": parse_matchup, "news-watch": parse_news, "slump-watch": parse_slump,
-           "injury-watch": parse_injury, "trade-watch": parse_trade}
+                if m and m.group(1).strip() not in d["shortlist"]:
+                    d["shortlist"].append(m.group(1).strip())
+    elif kind == "news-watch":
+        d["changed_md"] = next((b for t, b in sections(md) if t.startswith("What changed for us")), None)
+    return d
 
 
 # ------------------------------------------------------------- csv state
@@ -675,9 +334,16 @@ def build_snapshot(date, use_git):
                          "generated": r["generated"].isoformat() if r["generated"] else None,
                          "versions": [x["file"] for x in reps[k][1:]]}
                         for k, r in sorted(chosen.items(), key=lambda kv: kind_rank(kv[0]))]}
-    for k, fn in PARSERS.items():
-        if k in chosen:
-            snap[k] = fn(chosen[k]["md"])
+    for k in SCRIPTS:
+        if k not in chosen:
+            continue
+        d, rec = script_data(chosen[k]), stored().get((k, chosen[k]["file"]))
+        if d is not None:
+            snap[k] = skill_parts(k, chosen[k]["md"], d)
+        elif rec is not None:
+            snap[k] = rec
+        else:
+            print(f"{chosen[k]['file']}: no data file beside it; re-run its script with --out, then build again.")
     return snap, chosen
 
 
@@ -1763,6 +1429,9 @@ STUBS = {  # matchup report sections the page shows elsewhere -> one line that l
     "Best plan": "The best plan's days and moves are in [This week](#sec-week), its steps in [The plan](#sec-plan).",
 }
 SENTENCE = re.compile(r"(?<!\bJr)(?<!\bSr)(?<!\bvs)(?<!\bSt)(?<!\bNo)\.\s+(?=[A-Z])")
+
+
+TAG = r"\d+\.\d(?: ‡ \(\d+\.\d\))?(?: †)?"  # a rate beside a name (CLAUDE.md): 27.0, 33.9 ‡ (23.9), 29.6 †
 
 
 def condense_notes(body):
