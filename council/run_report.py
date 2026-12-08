@@ -733,12 +733,12 @@ h2 { font-size: 24px; line-height: 1.15; }
 .pips { display: flex; gap: 5px; margin-top: 4px; }
 .pip { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--accent); }
 .pip.on { background: var(--accent); }
-.pip.used { position: relative; cursor: help; }
-.pip.used::after { content: ""; position: absolute; inset: -8px; }
+.pip.tipped { position: relative; cursor: help; }
+.pip.tipped::after { content: ""; position: absolute; inset: -8px; }
 .pip-tip { display: none; position: absolute; z-index: 3; left: -8px; top: calc(100% + 10px); width: max-content; max-width: min(260px, 70vw); padding: 8px 10px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); box-shadow: 0 4px 14px rgba(0, 0, 0, .18); font-size: 13px; line-height: 1.45; color: var(--ink); }
 .pip-tip b { display: block; font-weight: 600; }
 .pip-tip span { display: block; color: var(--muted); font-size: 12px; }
-.pip.used:hover .pip-tip, .pip.used:focus .pip-tip { display: block; }
+.pip.tipped:hover .pip-tip, .pip.tipped:focus .pip-tip { display: block; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; min-width: 0; }
 .panel > h2 { margin-bottom: 12px; }
 .ledger { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px 24px; }
@@ -1082,23 +1082,41 @@ def tiles(snap):
     if m.get("adds"):
         a = m["adds"]
         log = a.get("log") or []
+        nr = lambda nm_, r: esc(f"{nm_} ({r})" if r else nm_)
+        def tip_pip(cls, body):
+            """A pip that opens its add on hover, focus or tap."""
+            label_ = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body)).strip()
+            return (f'<span class="pip {cls} tipped" tabindex="0" aria-label="{label_}">'
+                    f'<span class="pip-tip" role="tooltip">{body}</span></span>')
         def used_pip(n):
-            """A used add: its pip opens what it was (ESPN's transaction log) on hover, focus or tap."""
+            """A used add: what it was, from ESPN's transaction log."""
             if not log:
                 return '<span class="pip"></span>'
             x = log[n] if n < len(log) else None
-            nr = lambda nm_, r: esc(f"{nm_} ({r})" if r else nm_)
-            body = (f'<b>Add {n + 1} · counts from {esc(x["day"])}</b>{nr(x["add"], x["add_rate"])} added'
-                    + (f' for {nr(x["drop"], x["drop_rate"])}' if x["drop"] else "")
-                    + f'<span>{esc(x["how"].capitalize())}' + (f' · made {esc(x["made_mel"])} Melbourne' if x["made_mel"] else "")
-                    + '</span>' if x else f'<b>Add {n + 1}</b>Used this matchup; ESPN\'s log has no detail for it.')
-            label_ = re.sub(r"<[^>]+>", " ", body).replace("  ", " ").strip()
-            return f'<span class="pip used" tabindex="0" aria-label="{label_}"><span class="pip-tip" role="tooltip">{body}</span></span>'
-        pips = "".join('<span class="pip on"></span>' if k < a["left"] else used_pip(k - a["left"]) for k in range(a["limit"]))
+            return tip_pip("used", f'<b>Add {n + 1} · counts from {esc(x["day"])}</b>{nr(x["add"], x["add_rate"])} added'
+                           + (f' for {nr(x["drop"], x["drop_rate"])}' if x["drop"] else "")
+                           + f'<span>{esc(x["how"].capitalize())}' + (f' · made {esc(x["made_mel"])} Melbourne' if x["made_mel"] else "")
+                           + '</span>' if x else f'<b>Add {n + 1}</b>Used this matchup; ESPN\'s log has no detail for it.')
+        # The adds left, in the order the plan spends them: any planned claim or swap first, then the moves.
+        planned = [("swap", s) for s in m.get("swaps", [])] + [("move", mv) for mv in m.get("moves", [])]
+        def left_pip(n):
+            """An add left: the planned move that spends it, or a spare."""
+            if not planned:
+                return '<span class="pip on"></span>'
+            k = a["used"] + n + 1
+            if n >= len(planned):
+                return tip_pip("on", f'<b>Add {k} · spare</b>The plan doesn\'t use it.')
+            kind, x = planned[n]
+            if kind == "swap":
+                return tip_pip("on", f'<b>Add {k} · planned first</b>{esc(x)}<span>A claim or swap the plan assumes.</span>')
+            lock = clock(x["lock_mel"]) if x.get("lock_mel") else ""
+            return tip_pip("on", f'<b>Add {k} · planned for {esc(x["day"])}</b>Drop {nr(x["drop"], x["drop_rate"])} → add '
+                           f'{nr(x["add"], x["add_rate"])}' + (f'<span>Add by {esc(lock)} Melbourne</span>' if lock else ""))
+        pips = "".join(left_pip(k) if k < a["left"] else used_pip(k - a["left"]) for k in range(a["limit"]))
         plan_note = (f'<span class="note">{a["left"] - a["plan"]} planned for {", ".join(esc(x) for x in m.get("swaps", []))}, '
                      f'{a["plan"]} for the moves</span>' if a.get("plan") is not None else "")
         out.append(f'<div class="tile"><span class="label">Adds left</span><span class="value">{a["left"]}<small> of {a["limit"]}</small></span>'
-                   f'<span class="pips" role="{"group" if log else "img"}" aria-label="{a["left"]} of {a["limit"]} adds left">{pips}</span>{plan_note}</div>')
+                   f'<span class="pips" role="{"group" if log or planned else "img"}" aria-label="{a["left"]} of {a["limit"]} adds left">{pips}</span>{plan_note}</div>')
     for sw in m.get("swaps", []):
         out_p, _, in_p = sw.partition(" → ")
         out.append(f'<div class="tile next"><span class="label">Planned first · claim or swap</span>'
