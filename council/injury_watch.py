@@ -14,7 +14,7 @@ every teammate's minutes, league-scored FP and starts into two groups:
   - games with them
 When the absence predates the season, there are no games with them, so the
 comparison is against ESPN's projection instead. From that split it reports:
-  - the best-placed replacements on each team
+  - each team's absentees on one **Out** line, and its best-placed replacements
   - free agents and waiver players among them, set against our weakest players
   - injured free agents and waiver players due back within --soon days (default 14)
   - every injured free agent and waiver player rated --watch-rate (default 15)
@@ -22,7 +22,7 @@ comparison is against ESPN's projection instead. From that split it reports:
   - injured players who have not played yet this season, any league status,
     valued on ESPN's projection and last season
   - our own injured players
-  - every injury in the league, with ESPN's estimated return
+  - every other injury in the league (those no team section lists), with ESPN's estimated return
 
 Guards, as in slump_watch.py:
   - It refuses to run while NBA games are live. --allow-live overrides this.
@@ -277,12 +277,9 @@ def main():
                     break
         also = [i for p, i in feed.items() if i["team_id"] == tid and p not in absent and proj(p) >= args.min_proj
                 and n_wo and missing(p)]
-        sec = [f"### {abbrev.get(tid, tid)}", "",
-               "| Out | Injury | ESPN est. | Min left | Season FP/g | League |", "|---|---|---|---:|---:|---|"]
-        for pid in sorted(absent, key=role, reverse=True):
-            i, r = feed[pid], pool.get(pid, {})
-            sec.append(f'| {who(pid, i["player"])} | {i["injury"]} | {est(i)} | {role(pid):.1f} | '
-                       f'{fmt((r.get("current") or r.get("last") or {}).get("fpg"))} | {league_label(r, teams)} |')
+        sec = [f"### {abbrev.get(tid, tid)}", "", "**Out:** " + "; ".join(
+            f'{who(pid, feed[pid]["player"])}: {feed[pid]["injury"].lower()}, ESPN est. {est(feed[pid])}, '
+            f'{role(pid):.1f} min, {league_label(pool.get(pid, {}), teams)}' for pid in sorted(absent, key=role, reverse=True)) + "."]
         basis = (f"{n_wo} game(s) without them, {n_w} with them" if n_w else
                  f"{n_wo} game(s) this season, all without them; compared with ESPN's projection")
         sec += ["", f"Last {len(games)} games: {basis}.{note}"]
@@ -306,15 +303,22 @@ def main():
                                    f'{r["current"]["fpg"]:.1f} FP/g, {league_label(r, teams)})' for r in inline) + ".")
         elif best:
             seen += [m["player"] for m in best]
-            sec += ["| Replacement | Pos | Games | Min without | Δ min | Starts | FP/g without | Baseline FP/g | L7 | L15 | L30 | League | Owned |",
-                    "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|"]
-            for m in best:
+            picks = [m for m in best if available(m) and m["wo_min"] >= PICKUP_MIN and m["wo_fp"] >= args.pickup_fp]
+            pickups += [{**m, "team": tid, "absent": split_on, "also": also} for m in picks]
+            others = [m for m in best if m not in picks]
+            if picks:  # their full rows are in Pickups for us
+                sec.append("**Pickups** (full rows in *Pickups for us*): " + ", ".join(
+                    f'{named(m)} {m["wo_fp"]:.1f}{small(m)} FP/g without' for m in picks) + ".")
+            if picks and others:
+                sec.append("")
+            if others:
+                sec += ["| Replacement | Pos | Games | Min without | Δ min | Starts | FP/g without | Baseline FP/g | L7 | L15 | L30 | League | Owned |",
+                        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|"]
+            for m in others:
                 sec.append(f'| {named(m)}{status(m)} | {m["pos"]} | {m["n_wo"]} | {m["wo_min"]:.1f} | '
                            f'{"—" if m["gain"] is None else signed(m["gain"], True)} | {m["wo_starts"]} | '
                            f'**{m["wo_fp"]:.1f}**{small(m)} | {fmt(m["base_fp"])} | ' + " | ".join(window_cells(m))
                            + f' | {league_label(m, teams)} | {m["owned"]:.0f}% |')
-                if available(m) and m["wo_min"] >= PICKUP_MIN and m["wo_fp"] >= args.pickup_fp:
-                    pickups.append({**m, "team": tid, "absent": split_on, "also": also})
         else:
             sec.append("No teammate has gained 3+ minutes in those games.")
         sections += sec + [""]
@@ -393,7 +397,8 @@ def main():
              f"Every injured free agent and waiver player rated {args.watch_rate:g}+, highest rate first: players to "
              f"watch and stash. **Back** marks an ESPN est. within {args.soon} days. Our five-lowest floor is "
              f"{floor:.1f}."
-             + (f" {len(loose) - len(watch)} more rated under {args.watch_rate:g} are in *Every injury*." if len(loose) > len(watch) else ""), ""]
+             + (f" {len(loose) - len(watch)} more rated under {args.watch_rate:g} are in the team sections or *Other injuries*."
+                if len(loose) > len(watch) else ""), ""]
     if watch:
         body += ["| Player | NBA | Status | Injury | ESPN est. | Days | Back | Season FP/g | L7 | L15 | L30 | Projected | 2026 | League | Owned | Games |",
                  "|---|---|---|---|---|---:|---|---:|---:|---:|---:|---:|---:|---|---:|---|"]
@@ -431,11 +436,16 @@ def main():
     body += [f'- {named(r, bold=True)} ({abbrev.get(r["pro"])}): {i["status"]}, {i["injury"]}; ESPN est. back {est(i)}.'
              for r, i in mine] or ["None."]
     body += ["", "## Who takes the minutes, team by team", "",
+             "Each team's **Out** line gives each absentee's injury, ESPN est., minutes a game and league. "
              "**†** marks FP/g without the absentees that rests on 1 or 2 games (small sample).", ""] + sections
 
-    body += ["## Every injury", "", f"All {len(feed)} players in ESPN's injury feed, longest expected absence first.", "",
+    rest = [i for pid, i in feed.items() if pid not in out_long]
+    body += ["## Other injuries", "", f"The {len(rest)} players in ESPN's injury feed that no team section lists "
+             f"(ESPN projects them under {args.min_proj:g} FP/g"
+             + (f", or expects them back within {args.min_days} days" if args.min_days > 0 else "")
+             + "), longest expected absence first.", "",
              "| Player | NBA | Status | Injury | ESPN est. | Days | League |", "|---|---|---|---|---|---:|---|"]
-    for i in sorted(feed.values(), key=lambda i: (i["return"] or dt.date.max, i["player"]), reverse=True):
+    for i in sorted(rest, key=lambda i: (i["return"] or dt.date.max, i["player"]), reverse=True):
         r = pool.get(i["id"], {})
         body.append(f'| {named(r, i["player"])} | {abbrev.get(i["team_id"], i["nba"])} | {i["status"]} | {i["injury"]} | '
                     f'{est(i)} | {"—" if back(i) is None else back(i)} | {league_label(r, teams)} |')
