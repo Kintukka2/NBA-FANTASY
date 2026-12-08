@@ -51,6 +51,8 @@ If something goes wrong:
 
 ## 2. Research: required
 
+Skip what this run has already researched, and carry forward reported timelines under 24 hours old (CLAUDE.md, *Research once*).
+
 Spawn research agents with the Agent tool (`general-purpose`), in parallel, one per trade (at most 4). Brief each with the trade's JSON entry, pasted or as a scratchpad file path, and these instructions:
 
 > Search the web, using `extended` mode for the last few days. Answer, each bullet with a link and the source's date:
@@ -99,4 +101,4 @@ In the report file:
   - give each traded player's new role in one line;
   - keep the CLAUDE.md rules on injury timelines, L7/L15/L30 and small samples.
 
-When the user asks to run all skills, run the trade watch with the news watch, before the matchup, so its overrides feed the plan.
+When the user asks to run all skills, follow the order in CLAUDE.md, *Run all skills*.

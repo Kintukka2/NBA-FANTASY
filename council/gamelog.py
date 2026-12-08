@@ -64,7 +64,7 @@ from slump_watch import ET, FANTASY, get  # noqa: E402
 HALF_LIFE = 8        # games: a game's weight halves this many games back
 PRIOR_GAMES = 3      # last season (or ESPN's projection) counts as this many games
 PRIOR_MIN_GP = 5     # last season is the prior only with this many games; under it, ESPN's projection
-REFRESH_DAYS = 3     # boxes from the last 3 days are re-read every run (ESPN's stat corrections)
+REFRESH_DAYS = 3     # boxes from the last 3 days are re-read once an hour at most (ESPN's stat corrections)
 TOTAL_TOLERANCE = 1.0  # FP: a log this far off ESPN's season total has its boxes re-read
 SMALL_SAMPLE = 2     # a rate resting on this many games or fewer is flagged
 TRIM = [1.0]         # the league exit trim of the last attach()
@@ -79,7 +79,8 @@ FIXED = []  # windows where ESPN's split disagreed with the box scores and the l
 def season_logs(now=None, refresh=None):
     """({player id: [(ET date, minutes, FP, game id)]}, last completed ET date) from final box scores.
 
-    Boxes from the last REFRESH_DAYS days, and any game id in `refresh`, are re-read from ESPN."""
+    Boxes from the last REFRESH_DAYS days, and any game id in `refresh`, are re-read from ESPN
+    unless an earlier script re-read them in the last hour."""
     from injury_watch import box  # imported here: injury_watch imports this module
     now = now or dt.datetime.now(dt.timezone.utc)
     stamp = now.timestamp() * 1000

@@ -67,6 +67,8 @@ If something goes wrong:
 
 ## 2. Research: required
 
+Skip what this run has already researched, and carry forward reported timelines under 24 hours old (CLAUDE.md, *Research once*).
+
 Search the web, in parallel batches of up to eight. Use `extended` mode for
 news from the last few days. For each item, find a source and write one or
 two bullets.

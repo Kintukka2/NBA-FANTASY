@@ -46,6 +46,8 @@ These windows are a hard rule (CLAUDE.md, "Recent form, always").
 
 ## 2. Add the news
 
+Skip what this run has already researched, and carry forward reported timelines under 24 hours old (CLAUDE.md, *Research once*).
+
 For each **flagged** player, each player in the **Last 7 days** lists, and
 each player in **our pending trades**, search the web for the latest
 injury, minutes-restriction and role news.

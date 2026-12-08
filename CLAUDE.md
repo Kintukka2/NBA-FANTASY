@@ -25,19 +25,37 @@ When the user asks for the news watch, what the news says, whether ESPN's
 injury dates are right, role or minutes changes, rest days, or uses
 `/news-watch`, follow `.claude/skills/news-watch/SKILL.md`. Run
 `council/news_watch.py`, then research agents check every flag on the web.
-When running all skills, run the news watch first so the matchup uses its
-overrides. It refuses to run while NBA games are live.
+It refuses to run while NBA games are live.
 
 When the user asks for the trade watch, about NBA trades, who benefits from
 a trade, or a traded player's new role, or uses `/trade-watch`, follow
 `.claude/skills/trade-watch/SKILL.md`. Run `council/trade_watch.py`, then
-research agents check each trade. When running all skills, run it with the
-news watch, before the matchup. It refuses to run while NBA games are live.
+research agents check each trade. It refuses to run while NBA games are live.
 
 When the user asks to prepare for the matchup, who to stream, who to pick up
 for particular days, or uses `/matchup`, follow
 `.claude/skills/matchup/SKILL.md`. Run `council/matchup.py`, then add
 research and a plan. It refuses to run while NBA games are live.
+
+**Run all skills: two script rounds, research once.** Each skill's own steps
+still apply; this sets the order:
+
+1. `python council/espn_sync.py`.
+2. Run `news_watch.py`, `trade_watch.py` and `slump_watch.py` side by side in
+   one shell command (none of them reads the overrides).
+3. One research round for those three reports: each flagged player once,
+   however many reports flag him, with every agent spawned in one message.
+4. Write the confirmed rows to `council/news_overrides.csv`. Then run
+   `injury_watch.py` and `matchup.py` side by side (both read the overrides).
+5. Research only what step 3 left open: new injury timelines and the top
+   streamers. Then write the shortlist and the plan.
+6. Build the run report once, and commit everything in one PR.
+
+**Research once.** Never search the web again for a finding that a report
+from the same run already holds: quote it with its link. A reported timeline
+from the previous run carries forward with its link while it is under 24
+hours old, unless ESPN's status or estimate has changed since or the reported
+date has passed.
 
 **Injury timelines, always.** Whenever a reply or a report names an injured
 player, give the expected return next to the name:

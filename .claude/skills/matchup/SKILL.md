@@ -58,30 +58,14 @@ Options:
 | `--opp` | — | what-if: value each game at the rate × the opponent factor. It is off by default until `python council/opponents.py --audit` certifies the factor. Label its figures as a what-if |
 | `--from YYYY-MM-DD` | — | count only days from this US date. With `--swap`, it prices a move that lands later in the week, such as a waiver claim. A swap that drops a player who has already played this week needs `--from` today, or it also erases his banked game |
 
-Both roster tables, the streamer table and every move carry **L7, L15 and
-L30** (FP/g over the last 7, 15 and 30 days, games in brackets). These are
-a hard rule (CLAUDE.md, "Recent form, always"). The rate the optimiser uses
-is v2 (`council/gamelog.py`): each game this season weighted half as much
-every 8 games back, last season (the projection when last season has under 5
-games or none) counted as 3 games, games
-cut short (`council/exits.py`) left out, times the league exit trim. A window
-shown as **A → B** had a game cut short dropped.
+Every table and move carries L7, L15 and L30, and the optimiser uses the v2
+rate (CLAUDE.md, *Recent form* and *The rate every plan uses*).
 
-**Opponents: information only.** Each game is valued at the plain rate.
-Beside it, the report shows the **opponent factor** (`council/opponents.py`):
-what opponents score against that team over their own averages, at the
-player's positions, shrunk toward even with 5 games of league-average defence
-and capped at ±15%.
-
-- The streamer table lists each game as `Wed @NY −6% b2b`, where `b2b`
-  marks a back-to-back's second night.
-- The roster grids mark soft and tough games as `x+` and `x−`.
-- The factor stays out of projections and gains until its audit certifies it.
-  The header's **Opponent factor audit** line gives the verdict, and
-  `python council/opponents.py --audit` gives the detail.
-- Until then, quote a matchup as context, never as a reason a plan's numbers changed.
-- Treat a `b2b` night as a rest risk for veterans and players on managed
-  minutes. The news watch records announced rests as `sit` overrides.
+**Opponents** (CLAUDE.md, *Opponent factor: information only*): the streamer
+table lists each game as `Wed @NY −6% b2b`, and the roster grids mark soft and
+tough games `x+` and `x−`. Quote a matchup as context, never as a reason a
+plan's numbers changed. A `b2b` night is a rest risk for veterans and players
+on managed minutes; announced rests are `sit` overrides.
 
 Still check:
 
@@ -128,6 +112,8 @@ If something goes wrong:
 - **A scoring mismatch:** the script exits without a report. Report it, and never patch the numbers.
 
 ## 3. Research: required
+
+Skip what this run has already researched, and carry forward reported timelines under 24 hours old (CLAUDE.md, *Research once*).
 
 Search the web in parallel batches of up to eight. Use `extended` mode for
 news from the last few days.
@@ -180,13 +166,9 @@ repeating it:
    - Drop **X** (rate) after his game at OPP ends (DAY, tip-off DAY, TIME Melbourne).
    - Add **Y** (rate) before DAY, TIME Melbourne, that day's first NBA tip-off.
 
-   The deadline is **the first NBA tip-off of the day the add lands**, not
-   the player's own game: ESPN locks this league's rosters then
-   (`rosterLocktimeType` FIRSTGAME_SCORINGPERIOD), and a player added later
-   counts only from the next day. Take it from the script's *By* line, or
-   from **First game of the day (adds lock)** under **Tip-off times**. A
-   fallback goes on the add line ("Otherwise add **Z** (rate)."). Leave
-   out the added player's own tip-off.
+   The deadline is the day's first NBA tip-off (CLAUDE.md, *Add deadlines*):
+   take it from the script's *By* line. A fallback goes on the add line
+   ("Otherwise add **Z** (rate).").
 4. `### Why not the others`: one bullet per plan in the calendar that was
    not chosen, with its gain and the reason. Include any two-add chain that
    was weighed, with its day and its cost (for example a player who matters
@@ -206,9 +188,6 @@ repeating it:
 
 Rules for the plan:
 
-- Write every player with his rate attached, in the calendar, the steps, the
-  players table and the reply: **Edey (27.0)**, **Bassey (33.9 ‡ (23.9))**
-  (CLAUDE.md, *Rate beside every name*). Take the rates from the report.
 - Prefer an add whose role outlasts the week. When two options are close,
   take the one that also helps next week.
 - A streamer is worth the gain the script shows, not his average. Never

@@ -42,7 +42,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from slump_watch import SITE, get  # noqa: E402
+from slump_watch import SITE, get, write_cache  # noqa: E402
 
 CACHE = ROOT / ".cache" / "exits"
 SHORT = 0.60          # a game cut short is under this share of his usual minutes
@@ -86,8 +86,7 @@ def summary(gid):
     out = {"players": players, "ejected": ejected}
     final = s["header"]["competitions"][0]["status"]["type"]["state"] == "post"
     if final:
-        CACHE.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(out))
+        write_cache(path, out)
     return out
 
 
