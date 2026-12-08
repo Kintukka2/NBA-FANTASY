@@ -22,6 +22,16 @@
 | Snow Time Lakers | 0 | Jalen Johnson (46.1) 44.9/50.0 · Jayson Tatum (45.3) 46.6/48.1 · Kyrie Irving (37.7) 38.2/44.2 |
 | Team Nic Kerr | 0 | Luka Doncic (58.8) 60.9/60.6 · Domantas Sabonis (40.6) 42.3/46.7 · Tyrese Maxey (42.8) 43.0/45.1 |
 
+## Since the last Slump Watch
+
+The last one ran at 05:46 UTC today. Research for this run was checked Tue 8 Dec, about 2:45 PM ET.
+
+- **Flagged list unchanged:** LaMelo Ball (35.2) and Josh Giddey (37.7) (both Cream Abdul-Yammar), with the same gaps (−12.1, −11.9). Giddey's ESPN status moved from out to day-to-day.
+- **No gap moved by 3 or more.**
+- **Near the line (us):** Matas Buzelis (28.9) left with his drop on 8 Dec (for Aaron Wiggins (23.2)); Payton Pritchard (27.6) joined at −5.6.
+- **Last 7 days:** Amen Thompson (37.7) joined the 10+ under list; Kevin Durant (35.8) and Austin Reaves (37.0) left it.
+- **Pending trades:** six offers now, up from four. New: Mobley (Matt Wright's Foxies) and McDaniels and Castle (Melbourne poopoo). The Team Nic Kerr offer that sent Buzelis ended with his drop.
+
 ## By team
 
 **Rank** is the player's rank on their fantasy roster by projection. **Min** is current / projected minutes. **Rate** is current FP/min as a share of projected FP/min. The driver line splits the gap into category shortfalls, in FP/g.
@@ -36,10 +46,14 @@
 - **LaMelo Ball** (35.2) (minutes): scoring −6.7, reb −1.2, ast −5.1, stocks +0.4, TO −0.0; bonus +0.7.
   - Current: 28.5 min, 17.3 pts, 6.2-15.3 FG, 1.6-2.1 FT, 4.4 reb, 5.7 ast, 1.6 stl, 0.2 blk, 3.3 TO
   - Projected: 32.9 min, 23.9 pts, 8.3-20.5 FG, 2.8-3.2 FT, 5.6 reb, 8.3 ast, 1.4 stl, 0.3 blk, 3.3 TO
+  - **Injury:** left ankle sprain since 25 Nov @OKC; five straight games missed. He did "very light parts of practice" Sat 5; Finch: "moving well… no definite answer" ([Basketnews, 7 Dec](https://basketnews.com/news-260819-timberwolves-earn-new-major-lamelo-ball-injury-update.html)). Listed day-to-day for Thu 10 @SAC ([FanDuel, 7 Dec](https://www.fanduel.com/research/nba/player-news/injuries/lamelo-ball-dtd-december-10-2026-against-kings-ankle)). **No timetable reported**; *ESPN est.* 10 Dec.
+  - **Why he is short:** minutes. Foul trouble first: through seven games he led the NBA with 30 fouls and had the second-fewest minutes of any starter who played all seven ([Zone Coverage, 1 Nov](https://zonecoverage.com/2026/timberwolves/lamelo-ball-must-stop-fouling-even-if-he-becomes-a-worse-defender/)); then the ankle. No minutes limit reported. His L15 36.0 (2) is a small sample.
 - **Josh Giddey** (37.7) (minutes): scoring −9.0, reb −2.9, ast −0.9, stocks −3.0, TO +1.2; bonus +2.8.
   - Current: 28.6 min, 10.3 pts, 4.0-9.7 FG, 1.1-1.8 FT, 6.3 reb, 9.2 ast, 0.4 stl, 0.7 blk, 3.2 TO
   - Last 7 days (2 GP): 28.5 min, 9.0 pts, 3.5-9.5 FG, 1.0-2.0 FT, 5.5 reb, 8.5 ast, 0.5 stl, 1.5 blk, 3.0 TO
   - Projected: 35.5 min, 18.5 pts, 6.6-14.5 FG, 3.4-4.4 FT, 9.2 reb, 9.6 ast, 1.2 stl, 0.6 blk, 3.8 TO
+  - **Injury:** a late scratch Mon 7 vs BKN with right hamstring tightness. Splitter calls him day-to-day; no strain diagnosed, and he is expected to travel and could play Thu 10 @ORL ([Bulls On SI via Yahoo, 8 Dec](https://sports.yahoo.com/nba/articles/bulls-injury-news-josh-giddey-023631224.html)). No timetable reported; *ESPN est.* 10 Dec.
+  - **Why he is short:** minutes. Splitter benches him late in games: he sat the final 7:59 vs WAS and is not guaranteed a closing role ([Hoops Rumors, 23 Nov](https://www.hoopsrumors.com/2026/11/bulls-notes-splitter-giddey-buzelis-hield-smith.html)). He also sat 28 Nov with soreness in the ankle operated on in May ([Hoops Rumors, 28 Nov](https://www.hoopsrumors.com/2026/11/bulls-notes-williams-giddey-swain-trade-market.html)). His L7 31.5 (2) is a small sample.
 - **Near the line:** Austin Reaves (37.0) −6.0 (#4, efficiency, L7 38.0), Desmond Bane (34.2) −5.2 (#8, efficiency, L7 35.0).
 
 ### Come-in Cider (us): 0
@@ -105,6 +119,20 @@ Players with 2+ games in the last 7 days whose L7 FP/g tells a different story f
 - **Flagged, but within 10 of projection over the last 7 days:** none.
 - **Not flagged, but 10+ under projection over the last 7 days:** Brandon Miller (28.6) (Matt Wright's Foxies, L7 17.5 in 2 vs projected 37.4, L7 gap −19.9, season gap −8.6), Ayo Dosunmu (31.2) (Cream Abdul-Yammar, L7 10.7 in 3 vs projected 30.4, L7 gap −19.7, season gap 3.9), Ty Jerome (33.2) (Melbourne poopoo, L7 27.3 in 3 vs projected 43.5, L7 gap −16.2, season gap −7.5), Domantas Sabonis (40.6) (Team Nic Kerr, L7 32.0 in 2 vs projected 46.7, L7 gap −14.7, season gap −4.4), Ja Morant (31.8) (Dr White Slong, L7 24.0 in 3 vs projected 37.5, L7 gap −13.5, season gap −6.0), James Harden (36.9) (Team Nic Kerr, L7 30.0 in 2 vs projected 42.1, L7 gap −12.1, season gap −7.5), Amen Thompson (37.7) (Matt Wright's Foxies, L7 29.5 in 2 vs projected 40.0, L7 gap −10.5, season gap −3.0), Devin Booker (37.6) (Snow Time Lakers, L7 33.0 in 3 vs projected 43.2, L7 gap −10.2, season gap −4.4), Kyrie Irving (37.7) (Snow Time Lakers, L7 34.0 in 2 vs projected 44.2, L7 gap −10.2, season gap −6.0).
 
+### Notes
+
+No game here was cut short. A window of 2 games is a small sample. Checked Tue 8 Dec, about 2:45 PM ET; only Jerome's status is new.
+
+- **Brandon Miller** (28.6) (CHA): a season-long jumper slump (35.6% FG, 27.9% from three) on full minutes: 12 on 5-18 in 35 min on 2 Dec, 18 on 5-12 with 4 turnovers in 29 min on 7 Dec ([CBS/RotoWire, 8 Dec](https://www.cbssports.com/fantasy/basketball/news/hornets-brandon-miller-posts-18-points-in-defeat/); [Yahoo/Roundtable, 7 Dec](https://sports.yahoo.com/nba/articles/hornets-brandon-miller-really-struggling-171302333.html)). Healthy. L7 is a small sample (2).
+- **Ayo Dosunmu** (31.2) (MIN, our opponent): shooting, not role: 10-of-36 over 3 games at 29–37 min ([CBS, 7 Dec](https://www.cbssports.com/fantasy/basketball/news/timberwolves-ayo-dosunmu-limited-to-10-points-in-victory/)). Healthy. His usage is at risk once LaMelo Ball (35.2) returns (no timetable reported, *ESPN est.* 10 Dec).
+- **Ty Jerome** (33.2) (MEM): cold shooting on steady 27–28 min, then **out** Tue 8 vs SA with a right hamstring strain, his first miss since 19 Nov ([CBS/RotoWire, 8 Dec](https://www.cbssports.com/fantasy/basketball/news/grizzlies-ty-jerome-ruled-out-tuesday/); [ESPN, 8 Dec](https://www.espn.com/nba/story/_/id/50723633/grizzlies-jerome-hamstring-miss-nba-cup-semi-vs-spurs)). **No timetable reported**; *ESPN est.* 11 Dec. Cam Spencer is expected to start.
+- **Domantas Sabonis** (40.6) (SAC, Team Nic Kerr): turnovers and shooting, not minutes: 6 turnovers on 2 Dec, 8 points on 2-7 with 4 fouls in 30 min @DEN on 6 Dec ([CBS, 7 Dec](https://www.cbssports.com/fantasy/basketball/news/kings-domantas-sabonis-grabs-13-boards-in-losing-effort/)). Mike Woodson is the interim coach after Doug Christie's firing on 3 Dec ([Yahoo, 6 Dec](https://sports.yahoo.com/nba/articles/kings-woodson-reveals-coaching-approach-014215911.html)). Healthy. L7 is a small sample (2).
+- **Ja Morant** (31.8) (POR): easing back from a Grade 2 hamstring strain (returned 29 Nov) with poor shooting: 29 and 26 min on 1 and 3 Dec, then 26 points in 33 min on 5 Dec ([CBS, 6 Dec](https://www.cbssports.com/fantasy/basketball/news/trail-blazers-ja-morant-plays-well-against-former-club/)). No formal minutes restriction. Healthy.
+- **James Harden** (36.9) (CLE, Team Nic Kerr): efficiency, 12 on 4-of-17 Sun 6 ([FanDuel, 6 Dec](https://www.fanduel.com/research/nba/player-news/game-recaps/james-harden-scores-12-points-in-loss-to-magic-dec-6-2026)). L7 is a small sample (2).
+- **Amen Thompson** (37.7) (HOU): thin box scores at normal minutes: 2 rebounds, 1 assist and 4 turnovers in 36 min on 1 Dec ([CBS game log](https://www.cbssports.com/nba/players/29005049/amen-thompson/game-log/)), then 31 min in a 20-point win on 6 Dec. No news. Healthy. L7 is a small sample (2).
+- **Devin Booker** (37.6) (PHX): one bad game, 13 on 5-16 on 1 Dec, then 31 and 31, with 0 rebounds @HOU ([Hoops Nightly, 8 Dec](https://hoopsnightly.com/players/devin-booker)). Healthy, 35–36 min.
+- **Kyrie Irving** (37.7) (DAL): shooting (2-14 from three over 2 games) and a back contusion from diving into the stands on 4 Dec ([Yardbarker, 5 Dec](https://www.yardbarker.com/nba/articles/mavericks_get_kyrie_irving_injury_update_after_spurs_loss/s1_17810_44666285)). Dusty May on Mon 7: "doing well", needed "a couple of days" ([Dallas Sports Journal via NewsBreak, 7 Dec](https://www.newsbreak.com/dallas-sports-journal-325793972/5053965945282-mavericks-get-important-kyrie-irving-update-on-monday)). **No timetable reported**; not in ESPN's injury feed. L7 is a small sample (2).
+
 ## Under 2026, not under projection
 
 10+ under last season's average, but within 10 of projection.
@@ -168,6 +196,19 @@ With **Team Nic Kerr**, proposed by us, expires 10 Dec 03:51 UTC.
 | Moussa Diabate (36.5) | we receive | 18 | 30.6 / 24.6 | 38.1 | 44.0 (2) | 43.4 (5) | 41.0 (9) | 24.0 | +14.1 | Active |
 | Trey Murphy III (36.1) | we send | 15 | 32.9 / 32.5 | 33.7 | 28.0 (2) | 37.6 (5) | 38.6 (7) | 36.8 | −3.1 | Active |
 | Jalen Smith (31.7) | we send | 19 | 25.5 / 19.5 | 35.1 | 27.3 (3) | 27.4 (5) | 39.3 (11) | 22.4 | +12.7 | Active |
+
+### Notes on the players in our pending trades
+
+Pending offers never block a drop (CLAUDE.md). Checked Tue 8 Dec, about 2:45 PM ET.
+
+- **Jaylen Brown** (41.6) (PHI, left hamstring): partial practice Tue 8: "some half court… Live work", but "still no full court yet… a couple steps to go"; Thursday is "all going to be medical" ([Sixers Wire/Yahoo, 8 Dec](https://sports.yahoo.com/nba/articles/sixers-injury-updates-nick-nurse-182618921.html)). **No timetable reported**; *ESPN est.* 10 Dec is a best case. If he misses Thu 10 and Sat 12, our week 8 gets nothing from him.
+- **Evan Mobley** (39.0) (CLE, left toe): cleared for full activities 30 Nov, back "over the next 1–2 weeks" ([Cavaliers, 30 Nov](https://www.nba.com/cavaliers/news/releases-mobley-tomlin-status-update-261130)); no update since. *ESPN est.* 10 Dec.
+- **Austin Reaves** (37.0) (LAL): healthy; 26 points in 39 min Sun 6 @OKC ([CBS, 6 Dec](https://www.cbssports.com/fantasy/basketball/news/lakers-austin-reaves-drops-26-points-in-road-victory/)). Thu 10 vs UTAH is LAL's only game in eight days.
+- **Keyonte George** (35.9) (UTAH): healthy; 14+ points in 10 straight ([CBS, 6 Dec](https://www.cbssports.com/fantasy/basketball/news/jazzs-keyonte-george-delivers-22-points-in-sundays-win/)). Markkanen's and Jackson's returns (re-evaluations this week) could cut his usage.
+- **Jaden McDaniels** (38.5) (MIN): day-to-day with an illness; ruled out Sun 6 vs LAC, his first miss of the season ([CBS/RotoWire, 6 Dec](https://www.cbssports.com/fantasy/basketball/news/timberwolves-jaden-mcdaniels-wont-play-sunday-542548/)). FanDuel lists him out for Thu 10 @SAC, likely carried over ([FanDuel, 7 Dec](https://www.fanduel.com/research/nba/player-news/injuries/jaden-mcdaniels-out-december-10-2026-against-kings-illness)). **No timetable reported**; *ESPN est.* 10 Dec.
+- **Stephon Castle** (40.8) (SA): healthy; not on the report for tonight's semifinal @MEM ([Basketnews, 8 Dec](https://basketnews.com/news-260919-final-spurs-injury-report-nba-cup-semifinal-vs-grizzlies.html)). He missed Wed 2 to manage his right hip.
+- **Moussa Diabate** (36.5) (CHA): healthy starting center; 19 points and 11 rebounds in 31 min Mon 7 ([CBS, 8 Dec](https://www.cbssports.com/fantasy/basketball/news/hornets-moussa-diabate-posts-double-double-in-losing-effort/)).
+- **Our side:** Kawhi Leonard (45.0 †), Jalen Smith (31.7) and Trey Murphy III (36.1): see the news watch.
 
 ## Sources
 

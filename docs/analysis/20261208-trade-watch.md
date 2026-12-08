@@ -52,7 +52,10 @@
 
 ### Research
 
-- _pending_
+- **Verdict: no debut yet; the `return 2026-12-10` row holds** (*ESPN est.* 10 Dec). He was out Sun 6 @HOU with return-to-competition reconditioning; his last game was 11 Nov (left ankle sprain). The likeliest debut is **Thu 10 vs OKC**, not confirmed ([Arizona Sports, 5–6 Dec](https://arizonasports.com/nba/phoenix-suns/dejounte-murray-out-rockets); [SI, ~7 Dec](https://www.si.com/nba/suns/onsi/phoenix-suns-dejounte-murray-timeline-now-clear)).
+- Whether he starts is undecided (SI); Arizona Sports expected him to "presumably start" beside Booker ([Arizona Sports, 3 Dec](https://arizonasports.com/nba/phoenix-suns/dejounte-murray-debut-suns)). No minutes limit reported, so no `role` row.
+- **PHX without Green (Sun 6 @HOU):** Collin Gillespie started (32 min) and Khaman Maluach started (25 min) ([box score](https://www.basketball-reference.com/boxscores/202612060HOU.html)). Gillespie is up until Murray debuts, then down.
+- **For this week's matchup:** he is on Cream Abdul-Yammar, our opponent. The plan counts him from Thu 10 (Thu 10, Sat 12).
 
 ## Jalen Green (23.8): PHX → NO (03 Dec)
 
@@ -103,7 +106,9 @@
 
 ### Research
 
-- _pending_
+- **Verdict: bench role, about the same minutes; one game is a small sample.** He debuted Mon 7 vs GS off the bench: 27:43, 19 points ([box score](https://www.basketball-reference.com/boxscores/202612070NOP.html); [On SI/Yahoo, 8 Dec](https://sports.yahoo.com/nba/articles/5-things-learned-jalen-greens-130004557.html)). He is the backup PG behind Jeremiah Fears and Trey Murphy III (36.1), with a possible path to a start ([Lindy's/Yahoo, 6 Dec](https://sports.yahoo.com/nba/articles/jalen-green-gets-candid-trade-170700176.html)).
+- **NO after Murray:** Murray had been out since 11 Nov, so NO had already moved his minutes. Green takes Jordan Poole's (22.6) backup minutes ([FanSided, 3 Dec](https://fansided.com/nba/analyzing-the-new-look-pelicans-starting-lineup-and-rotation-with-jalen-green)); Poole played 21 min and Saddiq Bey 27 on Mon 7.
+- **For us:** Murphy started Mon 7, so Green's minutes came from the bench, not from Murphy. At 23.8 Green is not a stream candidate.
 
 ## Nique Clifford (11.0): SAC → OKC (08 Nov)
 
@@ -159,8 +164,11 @@
 
 ### Research
 
-- _pending_
+- **Verdict (carried from the 8 Dec 05:57 UTC run, under 24 hours old; nothing newer found): role gone, not a pickup.** OKC sent him to the G League on Sat 5 Dec and recalled him the same day ([CBS/RotoWire, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/thunders-nique-clifford-assigned-to-g-league/); [Athlon via Yahoo, 6 Dec](https://sports.yahoo.com/nba/articles/thunder-recall-nique-clifford-first-142347644.html)). He was a DNP-CD Sun 6 vs LAL ([ESPN box score, 6 Dec](https://www.espn.com/nba/boxscore/_/gameId/401937101)).
+- **Other moves, 3–8 Dec:** no rotation player traded or released. Two non-rotation waivers: SAC waived Mason Plumlee ([RotoWire, 7 Dec](https://www.rotowire.com/basketball/headlines/mason-plumlee-news-waived-by-kings-542689)) and WSH waived two-way Reece Beekman. Many players become trade-eligible on 15 Dec.
 
 ## Sources
 
 - ESPN's NBA transactions feed (`site.api.espn.com/apis/site/v2/sports/basketball/nba/transactions`), ESPN's NBA injury feed, ESPN box scores (cached in `council/.cache/box`), and league 423671879 (`kona_player_info`, `mTeam`, `proTeamSchedules_wl`), read 2026-12-08 19:34 UTC.
+
+**Research (checked Tue 8 Dec 2026, about 2:45 PM ET):** links are inline above; the Clifford findings carry forward from the 05:57 UTC run.
