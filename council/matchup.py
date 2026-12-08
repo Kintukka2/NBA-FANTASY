@@ -336,6 +336,30 @@ def main():
     per = acq.get("matchupAcquisitionLimit", -1)
     limit = (per * len(in_matchup) if acq.get("matchupLimitPerScoringPeriod") else per) if per >= 0 else None
     used = (teams[TEAM_ID].get("transactionCounter") or {}).get("matchupAcquisitionTotals", {}).get(str(matchup), 0)
+    # The adds behind that count, from ESPN's transaction log: our executed free-agent and waiver adds whose
+    # scoring period is in this matchup (the run page shows them on the used pips).
+    add_log = []
+    named_log = lambda n, r: f"{n} ({r})" if r else n
+    if used and not args.next:
+        who = lambda i: (pool[i]["player"], tag(pool[i])) if i in pool else (f"player {i}", "")
+        for t in sorted(get(f"{LEAGUE}?view=mTransactions2", cookies=True).get("transactions", []),
+                        key=lambda t: t.get("proposedDate") or 0):
+            if (t.get("teamId") != TEAM_ID or t.get("status") != "EXECUTED" or t.get("type") not in ("FREEAGENT", "WAIVER")
+                    or t.get("scoringPeriodId") not in in_matchup):
+                continue
+            drops = [who(i["playerId"]) for i in t.get("items", []) if i.get("type") == "DROP"]
+            made = dt.datetime.fromtimestamp(t["proposedDate"] / 1000, local) if t.get("proposedDate") else None
+            for i in t.get("items", []):
+                if i.get("type") == "ADD":
+                    (a_, a_r), (d_, d_r) = who(i["playerId"]), (drops[0] if drops else ("", ""))
+                    # ESPN files the move under the day it was made; under the day lock it counts from the next
+                    # day whose first tip-off is still ahead of it (Pritchard, added during Mon 7's games: Tue 8).
+                    p_ = next((q for q in sorted(in_matchup) if made and first[q] > made), t["scoringPeriodId"]) \
+                        if day_lock else t["scoringPeriodId"]
+                    add_log.append({"day": f'{first[p_].astimezone(ET):%a %d %b}', "add": a_,
+                                    "add_rate": a_r, "drop": d_, "drop_rate": d_r,
+                                    "how": "waivers" if t["type"] == "WAIVER" else "free agent",
+                                    "made_mel": f"{made:%a %d %b, %I:%M %p}".replace(" 0", " ") if made else ""})
 
     names = {r["player"].lower(): r for r in ours}
     drops = ([names[n.lower()] for n in args.drop if n.lower() in names] if args.drop
@@ -392,6 +416,9 @@ def main():
             f"{end:%a %d %b} (US dates), with {len(days)} days left."),
            f"- **Adds:** {used} used this matchup"
            + (f" of {limit:g}, so **{limit - used:g} left**." if limit is not None else ", no limit.")
+           + (" Used: " + "; ".join(f'{x["day"]}, {named_log(x["add"], x["add_rate"])}'
+                                    + (f' for {named_log(x["drop"], x["drop_rate"])}' if x["drop"] else "")
+                                    + f' ({x["how"]})' for x in add_log) + "." if add_log else "")
            + (f" The what-if swap{'s are' if len(args.swap) > 1 else ' is a'} pre-load{'s' if len(args.swap) > 1 else ''} "
               f"made before this matchup starts, with last week's adds (`--preload`), so all "
               f"**{limit - used:g}** stay for the plan below."
@@ -444,7 +471,8 @@ def main():
     data = {  # the figures council/run_report.py reads (<report>.json)
         "title": f"Matchup {matchup}: {teams[TEAM_ID]['name'].strip()} vs {teams[opp]['name'].strip()}",
         "opponent": teams[opp]["name"].strip(), "score": None if args.next else [round(score_us), round(score_them)],
-        "adds": None if limit is None else {"used": int(used), "limit": int(limit), "left": int(limit - used)},
+        "adds": None if limit is None else {"used": int(used), "limit": int(limit), "left": int(limit - used),
+                                            "log": add_log},
         "swaps": [s.replace("=", " → ") for s in args.swap], "projection": None, "best": None, "moves": [],
         "holding": None, "lines": [], "days": [], "week": [], "streamers": {},
         "locks": {f"{first[p].astimezone(ET):%a %d}": loc(first[p]) for p in days} if day_lock else {},
