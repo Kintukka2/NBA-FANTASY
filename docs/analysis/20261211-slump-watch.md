@@ -22,6 +22,24 @@
 | Snow Time Lakers | 0 | Jalen Johnson (44.1) 43.6/50.0 · Jayson Tatum (46.5) 47.3/48.1 · Kyrie Irving (37.4) 37.9/44.2 |
 | Team Nic Kerr | 0 | Luka Doncic (58.8) 60.9/60.6 · Domantas Sabonis (38.9) 41.3/46.7 · Tyrese Maxey (42.0) 42.5/45.1 |
 
+## Since the last Slump Watch
+
+The last one ran Tue 8 Dec, 19:55 UTC. Research for this run was checked Fri 11 Dec, about 3 AM ET.
+
+- **Flagged list unchanged:** LaMelo Ball (35.2) and Josh Giddey (37.8), both on Cream Abdul-Yammar, with gaps of −12.1 and −11.8.
+  - Giddey is back from his hamstring and active.
+  - Ball is still out; *ESPN est.* 12 Dec.
+- **Near the line (us):**
+  - Dejounte Murray (30.6) joined at −9.0, on one 18-minute debut.
+  - Payton Pritchard (28.1) left when the claim dropped him (9 Dec), and Kawhi Leonard (45.0 †) left when we dropped him (11 Dec).
+  - Coby White (30.0) moved from −6.4 to −5.1.
+- **Last 7 days:**
+  - Paul George (33.3, ours) joined the 10+ under list, along with Sabonis, Jalen Johnson, Morant, Maxey, Miller, Rollins, Irving, Jokic, Booker, Garland and Gilgeous-Alexander. Most of these rest on 2 games, a small sample.
+  - Amen Thompson (37.4) left the list.
+- **Pending trades:**
+  - All six offers from 8 Dec have expired.
+  - One new offer, with Cream: Alperen Sengun (53.9) for Paul George (33.3) and Jalen Duren (43.4 †). It expires 13 Dec, 05:44 UTC (Sun 13, 4:44 PM Melbourne).
+
 ## By team
 
 **Rank** is the player's rank on their fantasy roster by projection. **Min** is current / projected minutes. **Rate** is current FP/min as a share of projected FP/min. The driver line splits the gap into category shortfalls, in FP/g.
@@ -36,10 +54,14 @@
 - **LaMelo Ball** (35.2) (minutes): scoring −6.7, reb −1.2, ast −5.1, stocks +0.4, TO −0.0; bonus +0.7.
   - Current: 28.5 min, 17.3 pts, 6.2-15.3 FG, 1.6-2.1 FT, 4.4 reb, 5.7 ast, 1.6 stl, 0.2 blk, 3.3 TO
   - Projected: 32.9 min, 23.9 pts, 8.3-20.5 FG, 2.8-3.2 FT, 5.6 reb, 8.3 ast, 1.4 stl, 0.3 blk, 3.3 TO
+  - **Injury:** left ankle sprain since 25 Nov @OKC, and Thu 10 @SAC was his sixth straight miss. No timetable reported; *ESPN est.* 12 Dec. ESPN's Anthony Slater watched a 30-minute full-intensity workout and said "you're going to see LaMelo Ball very soon" ([Heavy, 10 Dec](https://heavy.com/sports/nba/minnesota-timberwolves/timberwolves-lamelo-ball-injury-update-return/); [BasketNews, 11 Dec](https://basketnews.com/news-261047-timberwolves-gain-promising-lamelo-ball-return-update.html)). Minnesota next plays Sat 12 @PHX. He is in Cream's IR slot.
+  - **Why he is short:** minutes, because of foul trouble. Through seven games he led the NBA with 30 fouls and had the second-fewest minutes of the 17 starters who had played all seven ([Zone Coverage, 1 Nov](https://zonecoverage.com/2026/timberwolves/lamelo-ball-must-stop-fouling-even-if-he-becomes-a-worse-defender/)). L15 43.0 (1) is one game, so it is noise.
 - **Josh Giddey** (37.8) (minutes): scoring −8.5, reb −2.8, ast −1.4, stocks −3.0, TO +1.3; bonus +2.7.
   - Current: 28.7 min, 10.7 pts, 4.2-10.0 FG, 1.1-1.8 FT, 6.4 reb, 8.9 ast, 0.4 stl, 0.6 blk, 3.1 TO
   - Last 7 days (2 GP): 29.0 min, 15.0 pts, 6.0-13.0 FG, 0.5-0.5 FT, 7.5 reb, 4.5 ast, 0.5 stl, 1.0 blk, 3.0 TO
   - Projected: 35.5 min, 18.5 pts, 6.6-14.5 FG, 3.4-4.4 FT, 9.2 reb, 9.6 ast, 1.2 stl, 0.6 blk, 3.8 TO
+  - **Injury:** missed Mon 7 with right hamstring soreness and returned Thu 10 @ORL with 18/8/4 ([ClutchPoints, 10 Dec](https://clutchpoints.com/nba/chicago-bulls/bulls-news-josh-giddey-return-clutch-floater-magic)).
+  - **Why he is short:** minutes and shooting. Through 20 games he averaged a career-low 10.3 points on 41.8% FG and 28.0% from three, and Splitter benches him in close games ([Roundtable via Yahoo, 4 Dec](https://sports.yahoo.com/nba/articles/pressure-getting-bulls-josh-giddey-232514288.html)). He called it "as bad a 20 games as I've played in my career" ([ClutchPoints, 4 Dec](https://clutchpoints.com/nba/chicago-bulls/bulls-news-josh-giddey-admits-poor-season-promises-improvement)). Norman Powell (29.1) is back, which adds backcourt competition. L7 34.5 (2) matches his season average, a small sample.
 - **Near the line:** Mikal Bridges (29.8) −8.7 (#12, minutes, L7 37.0), Desmond Bane (33.6) −5.5 (#8, efficiency, L7 30.5).
 
 ### Come-in Cider (us): 0
@@ -105,6 +127,13 @@ Players with 2+ games in the last 7 days whose L7 FP/g tells a different story f
 - **Flagged, but within 10 of projection over the last 7 days:** none.
 - **Not flagged, but 10+ under projection over the last 7 days:** Paul George (33.3) (Come-in Cider (us), L7 23.5 in 2 vs projected 38.5, L7 gap −15.0, season gap −1.8), Domantas Sabonis (38.9) (Team Nic Kerr, L7 21.5 in 2 vs projected 46.7, L7 gap −25.2, season gap −5.4), Jalen Johnson (44.1) (Snow Time Lakers, L7 30.0 in 2 vs projected 50.0, L7 gap −20.0, season gap −6.3), Ja Morant (29.6) (Dr White Slong, L7 21.3 in 3 vs projected 37.5, L7 gap −16.2, season gap −8.4), Tyrese Maxey (42.0) (Team Nic Kerr, L7 29.5 in 2 vs projected 45.1, L7 gap −15.6, season gap −2.6), Brandon Miller (27.9) (Matt Wright's Foxies, L7 23.0 in 2 vs projected 37.4, L7 gap −14.4, season gap −9.2), Ryan Rollins (28.1) (Lauri Birds, L7 19.0 in 2 vs projected 31.9, L7 gap −12.9, season gap −6.8), Kyrie Irving (37.4) (Snow Time Lakers, L7 32.0 in 2 vs projected 44.2, L7 gap −12.2, season gap −6.3), Nikola Jokic (62.9) (Lauri Birds, L7 55.0 in 2 vs projected 67.2, L7 gap −12.2, season gap −4.6), Devin Booker (37.2) (Snow Time Lakers, L7 32.0 in 2 vs projected 43.2, L7 gap −11.2, season gap −4.7), Darius Garland (32.8) (Lauri Birds, L7 30.0 in 2 vs projected 40.4, L7 gap −10.4, season gap −7.7), Shai Gilgeous-Alexander (50.2) (Matt Wright's Foxies, L7 46.5 in 2 vs projected 56.8, L7 gap −10.3, season gap −7.9).
 
+
+### Notes
+
+- **Paul George** (33.3), ours: shooting, not minutes. He went 3-of-15 with 1-of-8 threes in 34 minutes on Tue 8, and has hit 19.0% of his threes in December ([CBS/RotoWire, 9 Dec](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-struggles-from-field-in-victory/)). His minutes held at 34. A small sample (2 games). He likely rests Mon 14 vs WSH (next week), the second night of a back-to-back, as every absence this season has been ([CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-resting-monday/)). No sit has been announced yet.
+- **Domantas Sabonis** (38.9) and **Tyrese Maxey** (42.0) (Team Nic Kerr, next week's opponent): each L7 rests on 2 games, so it is noise. Not researched this run.
+- The rest of the list is on other teams' rosters and was not researched this run.
+
 ## Under 2026, not under projection
 
 10+ under last season's average, but within 10 of projection.
@@ -128,6 +157,13 @@ With **Cream Abdul-Yammar**, proposed by us, expires 13 Dec 05:44 UTC.
 | Alperen Sengun (53.9) | we receive | 22 | 33.4 / 32.7 | 54.4 | 64.0 (2) | 56.5 (6) | 54.7 (13) → 58.4 (12) | 43.0 | +11.3 | Active |
 | Paul George (33.3) | we send | 20 | 30.6 / 33.2 | 36.7 | 23.5 (2) | 21.2 (5) | 32.9 (11) | 38.5 | −1.8 | Active |
 | Jalen Duren (43.4 †) | we send | 2 | 19.0 / 31.0 | 33.5 | — | — | — | 42.2 | −8.7 | **Out**, ESPN est. back 16 Dec |
+
+
+### Notes on the players in our pending trades
+
+- **Alperen Sengun** (53.9), we receive: healthy, and the West's Player of the Week for 30 Nov–6 Dec at 27.0/8.3/8.0 ([NBA.com, 8 Dec](https://www.nba.com/rockets/news/rockets-alperen-sengun-named-western-conference-player-of-the-week-2)). His L7 of 64.0 (2 games, small sample) comes from form, not minutes (35.0 against 33.4). No rest or role risk was found for Sun 13 @CHI or Mon 14 vs NY.
+- **Paul George** (33.3), we send: see the last-7-days note above, a cold shooting stretch and a likely rest night on Mon 14.
+- **Jalen Duren** (43.4 †), we send: week-to-week since the 30 Nov ankle sprain, ruled out of Thu 10 a day early ([CBS/RotoWire, 9 Dec](https://www.cbssports.com/fantasy/basketball/news/pistons-jalen-duren-not-ready-to-return-542926/)). No timetable reported; *ESPN est.* 16 Dec. His rate rests on one game (small sample).
 
 ## Sources
 

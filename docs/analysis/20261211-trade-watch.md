@@ -59,7 +59,7 @@
 
 ### Research
 
-- _pending_
+- **Research (verdict: role confirmed, bench now and expected to start once in game shape; no row):** In Phoenix, Dejounte Murray (30.6) takes point guard minutes from Collin Gillespie (25.6). Ott has the two splitting the 48 PG minutes for now ([SI, 10 Dec](https://www.si.com/nba/suns/onsi/phoenix-suns-reveal-starting-lineup-oklahoma-city-thunder-dejounte-murray-debut)). NBC expects Gillespie's minutes to hold for the first few games and then drop ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/dejounte-murray-to-be-under-minutes-limit-thursday)), and RotoWire sees Murray replacing him in the first unit ([CBS, 10 Dec](https://www.cbssports.com/fantasy/basketball/news/suns-dejounte-murray-coming-off-bench-in-suns-debut/)). Murray is not expected to score in volume, which leaves Devin Booker (37.2) more comfortable spots; that point comes from the writer's analysis, not a team source ([Roundtable, 9 Dec](https://roundtable.io/sports/nba/suns/news/phoenix-suns-coach-jordan-ott-offers-new-clue-on-dejounte-murrays-debut)). In New Orleans, Jeremiah Fears (30.4) still starts. On 7 Dec, though, Jalen Green (23.8), who came over in the deal, played the whole fourth quarter while Fears sat. Fears finished with 25 min after 19 straight games of 28+ ([NBC Sports, 7 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/jeremiah-fears-posts-14-points-three-blocks)).
 
 ## Jalen Green (23.8): PHX → NO (03 Dec)
 
@@ -110,7 +110,20 @@
 
 ### Research
 
-- _pending_
+- **Research (verdict: bench scorer at 28–31 minutes, not starting; no row on a 2-game sample):** Jalen Green (23.8) debuted for the Pelicans off the bench on 7 Dec: 19 points on 7-of-12 in 28 minutes, more than starter Jeremiah Fears (30.4) or Jordan Poole (21.9) played ([CBS/RotoWire, 8 Dec](https://www.cbssports.com/fantasy/basketball/news/pelicans-jalen-green-scores-19-in-pelicans-debut/)). Mosley closed that game with Green running the offense and Fears on the bench ([SI, 8 Dec](https://www.si.com/nba/pelicans/onsi/5-things-we-learned-from-jalen-green-s-pelicans-debut)). On 10 Dec Green played 31 minutes for 12 points on 5-of-14, and NBC wrote that Fears' starting spot "may be secure" ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/jalen-green-plays-31-minutes-vs-brooklyn)). The minutes came from Fears (34.9 → 24.5), Herbert Jones (17.5), Yves Missi (20.8) and Poole, while Trey Murphy III (36.3) kept his. His L7 is +3.9 on his season average (2 games, a small sample).
+
+## Not yet in ESPN's data at run time: Trey Murphy III to Brooklyn (10 Dec)
+
+ESPN listed Trey Murphy III (36.3) with NO when this script ran; by 08:10 UTC it showed him with BKN, so the matchup reports use Brooklyn's schedule. The deal: Murphy and Jordan Poole (21.9) to Brooklyn for Michael Porter Jr. (36.8), Terance Mann (8.5) and four picks ([NBA.com](https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade); [Yahoo Sports](https://sports.yahoo.com/nba/articles/nets-trading-michael-porter-jr-052900830.html)). Porter is on Team Nic Kerr, our opponent next week.
+
+### Research
+
+- **Research (verdict: ESPN corrected, now a Net; no row):**
+  - **The trade:** ESPN's Shams Charania reports Murphy and Jordan Poole (21.9) are going to Brooklyn for Michael Porter Jr. (36.8), Terance Mann and four picks ([NBC Sports, 11 Dec](https://www.nbcsports.com/nba/news/blockbuster-trade-sends-nets-porter-jr-poole-to-pelicans-for-murphy-two-first-round-picks)). The deal came hours after Murphy played @BKN Thu 10 ([Yardbarker, 11 Dec](https://www.yardbarker.com/nba/articles/grade_the_trade_nets_land_trey_murphy_iii_in_blockbuster_deal_including_michael_porter_jr/s1_16751_44695744)).
+  - **Debut:** the league still has to approve it. NetsDaily expects Murphy available Sun 13 vs BOS if it is approved Friday ([NetsDaily, 11 Dec](https://www.netsdaily.com/nets-free-agency-rumors-news/117263/blockbuster-nets-acquire-trey-murphy-iii-jordan-poole-for-michael-porter-jr-terance-mann-picks)).
+  - **Role:** he takes Porter's starting spot ([NBC Sports fantasy, 11 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/shams-nets-acquire-trey-murphy-jordan-poole)).
+  - **Schedule:** the Nets play on the same days the Pelicans would have (Sun 13; Mon 14, Wed 16, Fri 18, Sun 20) ([ESPN Nets schedule](https://www.espn.com/nba/team/schedule/_/name/bkn/brooklyn-nets)), so his game count does not change.
+  - **Rest:** his 21 Nov second-night absence was "bilateral patellar tendinopathy injury maintenance" ([Yahoo, 21 Nov](https://sports.yahoo.com/articles/pelicans-rest-trey-murphy-against-182359369.html)). If Brooklyn keeps that plan, he would likely sit Mon 14 @DET (next week). That has not been announced, and no reason was found for the 30 Nov absence.
 
 ## Sources
 
