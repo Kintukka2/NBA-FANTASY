@@ -1,0 +1,1887 @@
+{
+ "key": "20261211-0819",
+ "date": "20261211",
+ "when_utc": "2026-12-11T08:19:00+00:00",
+ "roster": [
+  {
+   "player": "Cade Cunningham",
+   "team": "DET",
+   "slot": "roster"
+  },
+  {
+   "player": "Scottie Barnes",
+   "team": "TOR",
+   "slot": "roster"
+  },
+  {
+   "player": "Jalen Duren",
+   "team": "DET",
+   "slot": "IR"
+  },
+  {
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "slot": "roster"
+  },
+  {
+   "player": "Paul George",
+   "team": "BOS",
+   "slot": "roster"
+  },
+  {
+   "player": "Yaxel Lendeborg",
+   "team": "GS",
+   "slot": "roster"
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "slot": "roster"
+  },
+  {
+   "player": "Trey Murphy III",
+   "team": "NO",
+   "slot": "roster"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "team": "UTAH",
+   "slot": "roster"
+  },
+  {
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "slot": "roster"
+  },
+  {
+   "player": "Coby White",
+   "team": "CHA",
+   "slot": "roster"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "NY",
+   "slot": "roster"
+  },
+  {
+   "player": "Dejounte Murray",
+   "team": "PHX",
+   "slot": "roster"
+  },
+  {
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "slot": "roster"
+  }
+ ],
+ "overrides": [
+  {
+   "player": "Kel'el Ware",
+   "kind": "role",
+   "value": "30",
+   "until": "2026-12-22",
+   "source": "https://hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+   "note": "Starting C while Myles Turner (MCL sprain) is 'expected to be out at least five more weeks' (Hoops Rumors, 6 Dec); 29, 30, 32 min in his three starts (ESPN boxes 30 Nov-6 Dec). 8 Dec: replaces the 29-min row to 19 Dec."
+  },
+  {
+   "player": "CJ McCollum",
+   "kind": "return",
+   "value": "2026-12-16",
+   "until": "",
+   "source": "https://www.nbcsports.com/nba/news/rough-hawks-injury-news-cj-mccollum-out-4-weeks-calf-strain-asa-newell-likely-out-for-season-toe",
+   "note": "Left calf strain; Hawks 17 Nov: re-evaluated in about four weeks (about 15 Dec); day after. Floor, not a clearance: he hopes to resume jumping and shooting Mon 7 Dec (Yahoo 5 Dec). ESPN est. 19 Dec."
+  },
+  {
+   "player": "Kawhi Leonard",
+   "kind": "return",
+   "value": "2026-12-26",
+   "until": "",
+   "source": "https://www.si.com/nba/raptors/onsi/raptors-send-kawhi-leonard-to-g-league-return-still-weeks-away",
+   "note": "Left knee. 8 Dec: Leonard said he doesn't expect to return before the 26 Dec game @ORL (SI, ClutchPoints 9 Dec); Charania 9 Dec: 'could return to action in 2-3 weeks' (NBC). Recalled from Raptors 905 Thu 10, no date (TSN 11 Dec). ESPN est. 22 Dec looks early. 11 Dec: replaces the 14 Dec row. Free agent since we dropped him 11 Dec."
+  },
+  {
+   "player": "Caleb Wilson",
+   "kind": "return",
+   "value": "2026-12-18",
+   "until": "",
+   "source": "https://sports.yahoo.com/nba/articles/bulls-rookie-caleb-wilson-hits-223300030.html",
+   "note": "Right hand fracture (11 Nov, surgery 12 Nov). Chicago Tribune 10 Dec: 'still isn't cleared for contact'; the 18-23 Dec trip (@SA Fri 18, @DAL Sat 19) is the likeliest re-entry point. Minutes restriction likely at first (Sun-Times 5 Dec). 11 Dec: replaces the 16 Dec row; fall back to ESPN est. 21 Dec if not cleared for contact by Tue 15."
+  },
+  {
+   "player": "Joan Beringer",
+   "kind": "role",
+   "value": "16",
+   "until": "2026-12-13",
+   "source": "https://www.espn.com/nba/boxscore/_/gameId/401937100",
+   "note": "Backup C again: Gobert (right foot soreness) back in the starting lineup Sun 6 vs LAC, 32 min; Beringer 16 min off the bench, 27 FP (ESPN box 6 Dec; Star Tribune 6 Dec). 16.2 min in his 21 games with Gobert playing. Remove if Gobert sits."
+  },
+  {
+   "player": "Cameron Boozer",
+   "kind": "return",
+   "value": "2026-12-22",
+   "until": "",
+   "source": "https://www.nba.com/news/memphis-cameron-boozer-to-miss-at-least-a-month-with-sprained-right-ankle",
+   "note": "Moderate right ankle sprain; MEM 23 Nov: re-evaluated in four weeks (about 21 Dec), out at least a month; still out on the 5 Dec report, no return date (Heavy 7 Dec). Day after the re-evaluation. Floor, not a clearance. ESPN est. 21 Dec."
+  },
+  {
+   "player": "Anthony Black",
+   "kind": "role",
+   "value": "27",
+   "until": "2026-12-22",
+   "source": "https://www.espn.com/nba/boxscore/_/gameId/401937108",
+   "note": "Bench while Goga Bitadze starts: 25 min Thu 10 vs CHI (ESPN box); four bench games since 29 Nov at 19, 32, 30, 25 min (ESPN game log), average 26.5. Kevin Porter Jr. ramping up; Banchero (ESPN est. 14 Dec) could cut it further. 11 Dec: replaces the 30-min row."
+  },
+  {
+   "player": "Zach LaVine",
+   "kind": "return",
+   "value": "2026-12-17",
+   "until": "",
+   "source": "https://www.hoopsrumors.com/2026/12/zach-lavine-to-be-reevaluated-in-two-weeks-for-pain-in-right-knee.html",
+   "note": "Right knee, patellar tendon pain; Kings 2 Dec: sidelined 'at least two more weeks', re-evaluated in two weeks (about 16 Dec), so the day after. A floor, not a clearance. No update since (8 Dec). ESPN est. 16 Dec."
+  },
+  {
+   "player": "Daniel Gafford",
+   "kind": "role",
+   "value": "28",
+   "until": "2026-12-21",
+   "source": "https://www.cbssports.com/fantasy/basketball/news/mavericks-daniel-gafford-big-double-double-against-spurs/",
+   "note": "Full-time starting C while Dereck Lively II (foot) is out: re-evaluated in two weeks from 7 Dec (Yahoo), team hopes for January (SI/Stein 10 Dec), ESPN est. 22 Dec. RotoWire: 27.3 min over his last seven (CBS 5 Dec); 33, 33, 31 in his last three (31 in a 34-point blowout). Added 11 Dec."
+  },
+  {
+   "player": "Isaiah Joe",
+   "kind": "role",
+   "value": "31",
+   "until": "2026-12-24",
+   "source": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/shams-cade-cunningham-out-at-least-two-more-weeks",
+   "note": "Starting SG while Cade Cunningham (right knee tendinopathy) is out at least two more weeks (Shams 10 Dec; ESPN est. 27 Dec). 30 min Thu 10 @PHI; 33.0, 32.0, 27.8 min over his last 3, 5, 10 (NBC minutes report via Yahoo 10 Dec). Added 11 Dec."
+  },
+  {
+   "player": "Coby White",
+   "kind": "role",
+   "value": "30",
+   "until": "2026-12-20",
+   "source": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/coby-white-back-upgraded-to-available-monday",
+   "note": "Starting PG; his calf-strain minutes limit (Hoops Rumors 20 Nov) has given way to 31, 31, 30, 31, 33 min since 28 Nov (ESPN boxes); 30.9 over his last three (NBC minutes report, 10 Dec). Risk: Dennis Schroder back from his hamstring on 7 Dec. Added 11 Dec."
+  }
+ ],
+ "reports": [
+  {
+   "kind": "matchup",
+   "file": "20261211-matchup9.md",
+   "title": "Matchup 9: Come-in Cider vs Team Nic Kerr",
+   "generated": "2026-12-11T08:18:00+00:00",
+   "versions": [
+    "20261211-matchup8.md"
+   ]
+  },
+  {
+   "kind": "news-watch",
+   "file": "20261211-news-watch.md",
+   "title": "News watch: 11 Dec 2026",
+   "generated": "2026-12-11T07:46:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "injury-watch",
+   "file": "20261211-injury-watch.md",
+   "title": "Injury Watch: 11 Dec 2026",
+   "generated": "2026-12-11T08:19:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "slump-watch",
+   "file": "20261211-slump-watch.md",
+   "title": "Slump Watch: 11 Dec 2026",
+   "generated": "2026-12-11T07:46:00+00:00",
+   "versions": []
+  },
+  {
+   "kind": "trade-watch",
+   "file": "20261211-trade-watch.md",
+   "title": "Trade watch: 11 Dec 2026",
+   "generated": "2026-12-11T07:46:00+00:00",
+   "versions": []
+  }
+ ],
+ "matchup": {
+  "title": "Matchup 9: Come-in Cider vs Team Nic Kerr",
+  "opponent": "Team Nic Kerr",
+  "score": null,
+  "adds": {
+   "used": 0,
+   "limit": 7,
+   "left": 7,
+   "log": []
+  },
+  "swaps": [],
+  "projection": [
+   1598,
+   1401
+  ],
+  "best": {
+   "adds": 7,
+   "gain": "+252.5"
+  },
+  "moves": [
+   {
+    "day": "Mon 14 Dec",
+    "drop": "Dominick Barlow",
+    "drop_rate": "28.1",
+    "add": "Kevin Porter Jr.",
+    "add_rate": "33.6",
+    "team": "ORL",
+    "by_et": "07:00PM ET",
+    "by_mel": "Tue 15 11:00AM",
+    "lock_mel": "Tue 15 11:00AM",
+    "drop_after": null,
+    "add_before": {
+     "day": "Mon 14 Dec",
+     "opp": "PHI",
+     "tip_mel": "Tue 15 11:00AM"
+    }
+   },
+   {
+    "day": "Tue 15 Dec",
+    "drop": "Kevin Porter Jr.",
+    "drop_rate": "33.6",
+    "add": "Jrue Holiday",
+    "add_rate": "30.5",
+    "team": "POR",
+    "by_et": "08:00PM ET",
+    "by_mel": "Wed 16 12:00PM",
+    "lock_mel": "Wed 16 12:00PM",
+    "drop_after": {
+     "day": "Mon 14 Dec",
+     "opp": "PHI",
+     "tip_mel": "Tue 15 11:00AM"
+    },
+    "add_before": {
+     "day": "Tue 15 Dec",
+     "opp": "DEN",
+     "tip_mel": "Wed 16 03:00PM"
+    }
+   },
+   {
+    "day": "Tue 15 Dec",
+    "drop": "OG Anunoby",
+    "drop_rate": "34.0",
+    "add": "Damian Lillard",
+    "add_rate": "32.9",
+    "team": "POR",
+    "by_et": "08:00PM ET",
+    "by_mel": "Wed 16 12:00PM",
+    "lock_mel": "Wed 16 12:00PM",
+    "drop_after": {
+     "day": "Mon 14 Dec",
+     "opp": "@HOU",
+     "tip_mel": "Tue 15 12:30PM"
+    },
+    "add_before": {
+     "day": "Tue 15 Dec",
+     "opp": "DEN",
+     "tip_mel": "Wed 16 03:00PM"
+    }
+   },
+   {
+    "day": "Wed 16 Dec",
+    "drop": "Jrue Holiday",
+    "drop_rate": "30.5",
+    "add": "Daniel Gafford",
+    "add_rate": "37.6 \u2021 (32.9)",
+    "team": "DAL",
+    "by_et": "07:00PM ET",
+    "by_mel": "Thu 17 11:00AM",
+    "lock_mel": "Thu 17 11:00AM",
+    "drop_after": {
+     "day": "Tue 15 Dec",
+     "opp": "DEN",
+     "tip_mel": "Wed 16 03:00PM"
+    },
+    "add_before": {
+     "day": "Wed 16 Dec",
+     "opp": "@BKN",
+     "tip_mel": "Thu 17 11:30AM"
+    }
+   },
+   {
+    "day": "Fri 18 Dec",
+    "drop": "Damian Lillard",
+    "drop_rate": "32.9",
+    "add": "Caleb Wilson",
+    "add_rate": "34.3",
+    "team": "CHI",
+    "by_et": "07:00PM ET",
+    "by_mel": "Sat 19 11:00AM",
+    "lock_mel": "Sat 19 11:00AM",
+    "drop_after": {
+     "day": "Thu 17 Dec",
+     "opp": "@IND",
+     "tip_mel": "Fri 18 11:00AM"
+    },
+    "add_before": {
+     "day": "Fri 18 Dec",
+     "opp": "@SA",
+     "tip_mel": "Sat 19 12:00PM"
+    }
+   },
+   {
+    "day": "Sun 20 Dec",
+    "drop": "Daniel Gafford",
+    "drop_rate": "37.6 \u2021 (32.9)",
+    "add": "Isaiah Joe",
+    "add_rate": "37.6 \u2021 (30.3)",
+    "team": "DET",
+    "by_et": "03:00PM ET",
+    "by_mel": "Mon 21 07:00AM",
+    "lock_mel": "Mon 21 07:00AM",
+    "drop_after": {
+     "day": "Sat 19 Dec",
+     "opp": "CHI",
+     "tip_mel": "Sun 20 12:00PM"
+    },
+    "add_before": {
+     "day": "Sun 20 Dec",
+     "opp": "@BOS",
+     "tip_mel": "Mon 21 12:00PM"
+    }
+   },
+   {
+    "day": "Sun 20 Dec",
+    "drop": "Caleb Wilson",
+    "drop_rate": "34.3",
+    "add": "Zach LaVine",
+    "add_rate": "30.5",
+    "team": "SAC",
+    "by_et": "03:00PM ET",
+    "by_mel": "Mon 21 07:00AM",
+    "lock_mel": "Mon 21 07:00AM",
+    "drop_after": {
+     "day": "Sat 19 Dec",
+     "opp": "@DAL",
+     "tip_mel": "Sun 20 12:00PM"
+    },
+    "add_before": {
+     "day": "Sun 20 Dec",
+     "opp": "@MIA",
+     "tip_mel": "Mon 21 10:00AM"
+    }
+   }
+  ],
+  "holding": "Isaiah Joe (37.6 \u2021 (30.3)) (DET, 4 games next week), Zach LaVine (30.5) (SAC, 3 games next week).",
+  "days": [
+   {
+    "day": "Mon 14 Dec",
+    "lineup": 369,
+    "gain": "+3.0",
+    "occ": [
+     {
+      "name": "Kevin Porter Jr.",
+      "rate": "33.6",
+      "team": "ORL",
+      "opp": "PHI"
+     },
+     {
+      "name": "OG Anunoby",
+      "rate": "34.0",
+      "team": "NY",
+      "opp": "@HOU"
+     }
+    ],
+    "sits": [
+     [
+      "Dejounte Murray",
+      "30.6"
+     ]
+    ]
+   },
+   {
+    "day": "Tue 15 Dec",
+    "lineup": 110,
+    "gain": "+63.4",
+    "occ": [
+     {
+      "name": "Jrue Holiday",
+      "rate": "30.5",
+      "team": "POR",
+      "opp": "DEN"
+     },
+     {
+      "name": "Damian Lillard",
+      "rate": "32.9",
+      "team": "POR",
+      "opp": "DEN"
+     }
+    ]
+   },
+   {
+    "day": "Wed 16 Dec",
+    "lineup": 369,
+    "gain": "+3.5",
+    "occ": [
+     {
+      "name": "Daniel Gafford",
+      "rate": "37.6 \u2021 (32.9)",
+      "team": "DAL",
+      "opp": "@BKN"
+     },
+     {
+      "name": "Damian Lillard",
+      "rate": "32.9",
+      "team": "POR",
+      "opp": null
+     }
+    ]
+   },
+   {
+    "day": "Thu 17 Dec",
+    "lineup": 117,
+    "gain": "+42.3",
+    "occ": [
+     {
+      "name": "Daniel Gafford",
+      "rate": "37.6 \u2021 (32.9)",
+      "team": "DAL",
+      "opp": "@PHI"
+     },
+     {
+      "name": "Damian Lillard",
+      "rate": "32.9",
+      "team": "POR",
+      "opp": "@IND"
+     }
+    ]
+   },
+   {
+    "day": "Fri 18 Dec",
+    "lineup": 366,
+    "gain": "+0.3",
+    "occ": [
+     {
+      "name": "Daniel Gafford",
+      "rate": "37.6 \u2021 (32.9)",
+      "team": "DAL",
+      "opp": null
+     },
+     {
+      "name": "Caleb Wilson",
+      "rate": "34.3",
+      "team": "CHI",
+      "opp": "@SA"
+     }
+    ]
+   },
+   {
+    "day": "Sat 19 Dec",
+    "lineup": 184,
+    "gain": "+71.9",
+    "occ": [
+     {
+      "name": "Daniel Gafford",
+      "rate": "37.6 \u2021 (32.9)",
+      "team": "DAL",
+      "opp": "CHI"
+     },
+     {
+      "name": "Caleb Wilson",
+      "rate": "34.3",
+      "team": "CHI",
+      "opp": "@DAL"
+     }
+    ]
+   },
+   {
+    "day": "Sun 20 Dec",
+    "lineup": 335,
+    "gain": "+68.2",
+    "occ": [
+     {
+      "name": "Isaiah Joe",
+      "rate": "37.6 \u2021 (30.3)",
+      "team": "DET",
+      "opp": "@BOS"
+     },
+     {
+      "name": "Zach LaVine",
+      "rate": "30.5",
+      "team": "SAC",
+      "opp": "@MIA"
+     }
+    ]
+   }
+  ],
+  "week": [
+   {
+    "day": "Mon 14 Dec",
+    "mel": "Tue 15",
+    "ours_n": 11,
+    "open": 0,
+    "overfull": true,
+    "our_lineup": 366,
+    "theirs_n": 8,
+    "their_lineup": 273
+   },
+   {
+    "day": "Tue 15 Dec",
+    "mel": "Wed 16",
+    "ours_n": 1,
+    "open": 9,
+    "overfull": false,
+    "our_lineup": 47,
+    "theirs_n": 2,
+    "their_lineup": 68
+   },
+   {
+    "day": "Wed 16 Dec",
+    "mel": "Thu 17",
+    "ours_n": 10,
+    "open": 0,
+    "overfull": false,
+    "our_lineup": 366,
+    "theirs_n": 11,
+    "their_lineup": 349
+   },
+   {
+    "day": "Thu 17 Dec",
+    "mel": "Fri 18",
+    "ours_n": 2,
+    "open": 8,
+    "overfull": false,
+    "our_lineup": 75,
+    "theirs_n": 1,
+    "their_lineup": 42
+   },
+   {
+    "day": "Fri 18 Dec",
+    "mel": "Sat 19",
+    "ours_n": 10,
+    "open": 0,
+    "overfull": false,
+    "our_lineup": 366,
+    "theirs_n": 11,
+    "their_lineup": 349
+   },
+   {
+    "day": "Sat 19 Dec",
+    "mel": "Sun 20",
+    "ours_n": 3,
+    "open": 7,
+    "overfull": false,
+    "our_lineup": 112,
+    "theirs_n": 2,
+    "their_lineup": 68
+   },
+   {
+    "day": "Sun 20 Dec",
+    "mel": "Mon 21",
+    "ours_n": 7,
+    "open": 3,
+    "overfull": false,
+    "our_lineup": 267,
+    "theirs_n": 7,
+    "their_lineup": 251
+   }
+  ],
+  "streamers": {
+   "Mon 14 Dec": [
+    {
+     "name": "Isaiah Joe",
+     "rate": "37.6 \u2021 (30.3)",
+     "team": "DET",
+     "gain": "+7"
+    },
+    {
+     "name": "Daniel Gafford",
+     "rate": "37.6 \u2021 (32.9)",
+     "team": "DAL",
+     "gain": "+7"
+    },
+    {
+     "name": "Kevin Porter Jr.",
+     "rate": "33.6",
+     "team": "ORL",
+     "gain": "+3"
+    }
+   ],
+   "Tue 15 Dec": [
+    {
+     "name": "Damian Lillard",
+     "rate": "32.9",
+     "team": "POR",
+     "gain": "+33"
+    },
+    {
+     "name": "Jrue Holiday",
+     "rate": "30.5",
+     "team": "POR",
+     "gain": "+31"
+    },
+    {
+     "name": "Christian Braun",
+     "rate": "29.1",
+     "team": "DEN",
+     "gain": "+29"
+    },
+    {
+     "name": "Toumani Camara",
+     "rate": "27.0",
+     "team": "POR",
+     "gain": "+27"
+    }
+   ],
+   "Wed 16 Dec": [
+    {
+     "name": "Isaiah Joe",
+     "rate": "37.6 \u2021 (30.3)",
+     "team": "DET",
+     "gain": "+7"
+    },
+    {
+     "name": "Daniel Gafford",
+     "rate": "37.6 \u2021 (32.9)",
+     "team": "DAL",
+     "gain": "+7"
+    },
+    {
+     "name": "Kevin Porter Jr.",
+     "rate": "33.6",
+     "team": "ORL",
+     "gain": "+3"
+    }
+   ],
+   "Thu 17 Dec": [
+    {
+     "name": "Daniel Gafford",
+     "rate": "37.6 \u2021 (32.9)",
+     "team": "DAL",
+     "gain": "+38"
+    },
+    {
+     "name": "Damian Lillard",
+     "rate": "32.9",
+     "team": "POR",
+     "gain": "+33"
+    },
+    {
+     "name": "Jrue Holiday",
+     "rate": "30.5",
+     "team": "POR",
+     "gain": "+31"
+    },
+    {
+     "name": "CJ McCollum",
+     "rate": "30.4",
+     "team": "ATL",
+     "gain": "+30"
+    }
+   ],
+   "Fri 18 Dec": [
+    {
+     "name": "Isaiah Joe",
+     "rate": "37.6 \u2021 (30.3)",
+     "team": "DET",
+     "gain": "+7"
+    },
+    {
+     "name": "Caleb Wilson",
+     "rate": "34.3",
+     "team": "CHI",
+     "gain": "+4"
+    },
+    {
+     "name": "Kevin Porter Jr.",
+     "rate": "33.6",
+     "team": "ORL",
+     "gain": "+3"
+    }
+   ],
+   "Sat 19 Dec": [
+    {
+     "name": "Daniel Gafford",
+     "rate": "37.6 \u2021 (32.9)",
+     "team": "DAL",
+     "gain": "+38"
+    },
+    {
+     "name": "Caleb Wilson",
+     "rate": "34.3",
+     "team": "CHI",
+     "gain": "+34"
+    },
+    {
+     "name": "Kevin Porter Jr.",
+     "rate": "33.6",
+     "team": "ORL",
+     "gain": "+34"
+    },
+    {
+     "name": "Damian Lillard",
+     "rate": "32.9",
+     "team": "POR",
+     "gain": "+33"
+    }
+   ],
+   "Sun 20 Dec": [
+    {
+     "name": "Isaiah Joe",
+     "rate": "37.6 \u2021 (30.3)",
+     "team": "DET",
+     "gain": "+38"
+    },
+    {
+     "name": "Zach LaVine",
+     "rate": "30.5",
+     "team": "SAC",
+     "gain": "+31"
+    },
+    {
+     "name": "CJ McCollum",
+     "rate": "30.4",
+     "team": "ATL",
+     "gain": "+30"
+    },
+    {
+     "name": "Derik Queen",
+     "rate": "28.6",
+     "team": "NO",
+     "gain": "+29"
+    }
+   ]
+  },
+  "locks": {
+   "Mon 14": "Tue 15 11:00AM",
+   "Tue 15": "Wed 16 12:00PM",
+   "Wed 16": "Thu 17 11:00AM",
+   "Thu 17": "Fri 18 11:00AM",
+   "Fri 18": "Sat 19 11:00AM",
+   "Sat 19": "Sun 20 10:00AM",
+   "Sun 20": "Mon 21 07:00AM"
+  },
+  "tips": {
+   "ATL|Mon 14": "Tue 15 01:00PM",
+   "ATL|Thu 17": "Fri 18 01:00PM",
+   "ATL|Sat 19": "Sun 20 11:00AM",
+   "ATL|Sun 20": "Mon 21 11:00AM",
+   "BKN|Mon 14": "Tue 15 11:00AM",
+   "BKN|Wed 16": "Thu 17 11:30AM",
+   "BKN|Fri 18": "Sat 19 11:30AM",
+   "BKN|Sun 20": "Mon 21 07:00AM",
+   "BOS|Mon 14": "Tue 15 11:30AM",
+   "BOS|Wed 16": "Thu 17 11:00AM",
+   "BOS|Fri 18": "Sat 19 11:30AM",
+   "BOS|Sun 20": "Mon 21 12:00PM",
+   "CHA|Mon 14": "Tue 15 11:00AM",
+   "CHA|Wed 16": "Thu 17 11:00AM",
+   "CHA|Fri 18": "Sat 19 11:00AM",
+   "CHA|Sat 19": "Sun 20 10:00AM",
+   "CHI|Mon 14": "Tue 15 12:00PM",
+   "CHI|Wed 16": "Thu 17 12:00PM",
+   "CHI|Fri 18": "Sat 19 12:00PM",
+   "CHI|Sat 19": "Sun 20 12:00PM",
+   "DAL|Mon 14": "Tue 15 12:00PM",
+   "DAL|Wed 16": "Thu 17 11:30AM",
+   "DAL|Thu 17": "Fri 18 11:00AM",
+   "DAL|Sat 19": "Sun 20 12:00PM",
+   "DEN|Tue 15": "Wed 16 03:00PM",
+   "DEN|Thu 17": "Fri 18 01:00PM",
+   "DEN|Sat 19": "Sun 20 01:00PM",
+   "DET|Mon 14": "Tue 15 11:00AM",
+   "DET|Wed 16": "Thu 17 11:00AM",
+   "DET|Fri 18": "Sat 19 11:30AM",
+   "DET|Sun 20": "Mon 21 12:00PM",
+   "GS|Mon 14": "Tue 15 12:00PM",
+   "GS|Wed 16": "Thu 17 11:00AM",
+   "GS|Fri 18": "Sat 19 11:30AM",
+   "GS|Sun 20": "Mon 21 12:00PM",
+   "MIL|Mon 14": "Tue 15 12:00PM",
+   "MIL|Wed 16": "Thu 17 12:30PM",
+   "MIL|Fri 18": "Sat 19 12:00PM",
+   "MIL|Sun 20": "Mon 21 12:00PM",
+   "NO|Mon 14": "Tue 15 02:00PM",
+   "NO|Wed 16": "Thu 17 12:00PM",
+   "NO|Fri 18": "Sat 19 12:00PM",
+   "NO|Sun 20": "Mon 21 11:00AM",
+   "NY|Mon 14": "Tue 15 12:30PM",
+   "NY|Wed 16": "Thu 17 12:00PM",
+   "NY|Fri 18": "Sat 19 11:00AM",
+   "ORL|Mon 14": "Tue 15 11:00AM",
+   "ORL|Wed 16": "Thu 17 11:00AM",
+   "ORL|Fri 18": "Sat 19 11:30AM",
+   "ORL|Sat 19": "Sun 20 11:00AM",
+   "PHI|Mon 14": "Tue 15 11:00AM",
+   "PHI|Thu 17": "Fri 18 11:00AM",
+   "PHX|Mon 14": "Tue 15 01:00PM",
+   "PHX|Wed 16": "Thu 17 11:00AM",
+   "PHX|Fri 18": "Sat 19 12:00PM",
+   "PHX|Sun 20": "Mon 21 08:00AM",
+   "POR|Tue 15": "Wed 16 03:00PM",
+   "POR|Thu 17": "Fri 18 11:00AM",
+   "POR|Sat 19": "Sun 20 10:00AM",
+   "SAC|Wed 16": "Thu 17 12:00PM",
+   "SAC|Fri 18": "Sat 19 12:00PM",
+   "SAC|Sun 20": "Mon 21 10:00AM",
+   "TOR|Mon 14": "Tue 15 11:00AM",
+   "TOR|Wed 16": "Thu 17 11:30AM",
+   "TOR|Fri 18": "Sat 19 11:30AM",
+   "TOR|Sun 20": "Mon 21 07:30AM",
+   "UTAH|Mon 14": "Tue 15 01:00PM",
+   "UTAH|Wed 16": "Thu 17 12:00PM",
+   "UTAH|Fri 18": "Sat 19 11:30AM",
+   "UTAH|Sun 20": "Mon 21 10:00AM"
+  },
+  "ours": [
+   {
+    "player": "Scottie Barnes",
+    "rate": "55.7",
+    "team": "TOR",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x\u2212",
+     "Fri 18": "x+",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Cade Cunningham",
+    "rate": "49.0",
+    "team": "DET",
+    "days": {
+     "Mon 14": "o",
+     "Wed 16": "o",
+     "Fri 18": "o",
+     "Sun 20": "o"
+    },
+    "status": "out, ESPN est. 27 Dec"
+   },
+   {
+    "player": "Jamal Murray",
+    "rate": "46.7",
+    "team": "DEN",
+    "days": {
+     "Tue 15": "x\u2212",
+     "Thu 17": "x+",
+     "Sat 19": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Kel'el Ware",
+    "rate": "42.7 \u2021",
+    "team": "MIL",
+    "days": {
+     "Mon 14": "x\u2212",
+     "Wed 16": "x\u2212",
+     "Fri 18": "x",
+     "Sun 20": "x\u2212"
+    },
+    "status": "news: 30 min through 22 Dec, role rate 42.7 \u2021 (rate 34.3)"
+   },
+   {
+    "player": "Trey Murphy III",
+    "rate": "36.3",
+    "team": "BKN",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x+",
+     "Fri 18": "x",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Yaxel Lendeborg",
+    "rate": "35.6",
+    "team": "GS",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x\u2212",
+     "Sun 20": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "OG Anunoby",
+    "rate": "34.0",
+    "team": "NY",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x"
+    },
+    "status": "day-to-day, ESPN est. 12 Dec"
+   },
+   {
+    "player": "Coby White",
+    "rate": "33.9 \u2021",
+    "team": "CHA",
+    "days": {
+     "Mon 14": "x\u2212",
+     "Wed 16": "x+",
+     "Fri 18": "x",
+     "Sat 19": "x\u2212"
+    },
+    "status": "news: 30 min through 20 Dec, role rate 33.9 \u2021 (rate 30.0)"
+   },
+   {
+    "player": "Paul George",
+    "rate": "33.3",
+    "team": "BOS",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jusuf Nurkic",
+    "rate": "32.7",
+    "team": "UTAH",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x\u2212",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jalen Smith",
+    "rate": "31.2",
+    "team": "CHI",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x",
+     "Sat 19": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dejounte Murray",
+    "rate": "30.6",
+    "team": "PHX",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x\u2212",
+     "Fri 18": "x+",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Dominick Barlow",
+    "rate": "28.1",
+    "team": "PHI",
+    "days": {
+     "Mon 14": "x",
+     "Thu 17": "x\u2212"
+    },
+    "status": ""
+   }
+  ],
+  "theirs": [
+   {
+    "player": "Tyrese Maxey",
+    "rate": "42.0",
+    "team": "PHI",
+    "days": {
+     "Mon 14": "x",
+     "Thu 17": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Trae Young",
+    "rate": "39.4",
+    "team": "WSH",
+    "days": {
+     "Mon 14": "x\u2212",
+     "Wed 16": "x\u2212",
+     "Fri 18": "x\u2212",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Domantas Sabonis",
+    "rate": "38.9",
+    "team": "SAC",
+    "days": {
+     "Wed 16": "x",
+     "Fri 18": "x+",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "James Harden",
+    "rate": "37.0",
+    "team": "CLE",
+    "days": {
+     "Tue 15": "x",
+     "Wed 16": "x",
+     "Fri 18": "x\u2212",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Michael Porter Jr.",
+    "rate": "36.8",
+    "team": "NO",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x",
+     "Sun 20": "x\u2212"
+    },
+    "status": ""
+   },
+   {
+    "player": "Moussa Diabate",
+    "rate": "36.7",
+    "team": "CHA",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x",
+     "Sat 19": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Darius Acuff Jr.",
+    "rate": "36.4",
+    "team": "SAC",
+    "days": {
+     "Wed 16": "x",
+     "Fri 18": "x+",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Wendell Carter Jr.",
+    "rate": "31.6",
+    "team": "ORL",
+    "days": {
+     "Mon 14": "x\u2212",
+     "Wed 16": "x",
+     "Fri 18": "x",
+     "Sat 19": "x+"
+    },
+    "status": ""
+   },
+   {
+    "player": "Jabari Smith Jr.",
+    "rate": "31.3",
+    "team": "HOU",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x+",
+     "Fri 18": "x",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Devin Vassell",
+    "rate": "30.7",
+    "team": "SA",
+    "days": {
+     "Tue 15": "x",
+     "Wed 16": "x",
+     "Fri 18": "x",
+     "Sun 20": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Rudy Gobert",
+    "rate": "30.4",
+    "team": "MIN",
+    "days": {
+     "Mon 14": "x\u2212",
+     "Wed 16": "x",
+     "Fri 18": "x"
+    },
+    "status": ""
+   },
+   {
+    "player": "Bones Hyland",
+    "rate": "25.1",
+    "team": "MIN",
+    "days": {
+     "Mon 14": "x",
+     "Wed 16": "x",
+     "Fri 18": "x"
+    },
+    "status": ""
+   }
+  ],
+  "rates": {
+   "Cade Cunningham": "49.0",
+   "Scottie Barnes": "55.7",
+   "Jamal Murray": "46.7",
+   "Paul George": "33.3",
+   "Yaxel Lendeborg": "35.6",
+   "Jalen Smith": "31.2",
+   "Trey Murphy III": "36.3",
+   "Jusuf Nurkic": "32.7",
+   "Kel'el Ware": "42.7 \u2021 (34.3)",
+   "Coby White": "33.9 \u2021 (30.0)",
+   "OG Anunoby": "34.0",
+   "Dejounte Murray": "30.6",
+   "Dominick Barlow": "28.1",
+   "Tyrese Maxey": "42.0",
+   "Domantas Sabonis": "38.9",
+   "James Harden": "37.0",
+   "Trae Young": "39.4",
+   "Michael Porter Jr.": "36.8",
+   "Darius Acuff Jr.": "36.4",
+   "Jabari Smith Jr.": "31.3",
+   "Moussa Diabate": "36.7",
+   "Wendell Carter Jr.": "31.6",
+   "Devin Vassell": "30.7",
+   "Rudy Gobert": "30.4",
+   "Bones Hyland": "25.1",
+   "Jalen Duren": "43.4 \u2020",
+   "Damian Lillard": "32.9",
+   "Jrue Holiday": "30.5",
+   "CJ McCollum": "30.4",
+   "Daniel Gafford": "37.6 \u2021 (32.9)",
+   "Christian Braun": "29.1",
+   "Toumani Camara": "27.0",
+   "Aaron Gordon": "24.5",
+   "Cameron Johnson": "23.8",
+   "Robert Williams III": "23.1",
+   "Aaron Wiggins": "23.0",
+   "Scoot Henderson": "21.3",
+   "DeMar DeRozan": "21.2",
+   "Isaiah Joe": "37.6 \u2021 (30.3)",
+   "Kevin Porter Jr.": "33.6",
+   "Caleb Wilson": "34.3",
+   "Zach LaVine": "30.5",
+   "Derik Queen": "28.6",
+   "Kawhi Leonard": "45.0 \u2020",
+   "Joan Beringer": "20.3 \u2021 (22.5)",
+   "Cameron Boozer": "38.3",
+   "Anthony Black": "28.1 \u2021 (29.5)"
+  },
+  "plan_title": "Plan",
+  "plan_md": "\n### The call\n\n**The call: Plan A. Rotate the slots of Barlow (28.1) and Anunoby (34.0) with 6 of the 7 adds, keeping one spare, +249.6 over no moves, for about 1,848\u20131,401.**\n\n- **Why these two:** Barlow (28.1) adds only 28.1 next week, and Anunoby (34.0) is the next lowest after Cade Cunningham (49.0), who is out until about 27 Dec and held. Both break-evens are above 63, so each slot turns over as soon as a better day comes.\n- **The light days decide it:** Tue 15, Thu 17 and Sat 19 have 9, 8 and 7 open slots. Each add is timed to land a streamer on one of them.\n  - **Barlow's slot:** Barlow plays Mon @ORL. Then Jrue Holiday (30.5) takes Tue, Daniel Gafford (37.6 \u2021 (32.9)) takes Thu and Sat, and Isaiah Joe (37.6 \u2021 (30.3)) takes Sun.\n  - **Anunoby's slot:** Anunoby plays Mon @HOU. Then Damian Lillard (32.9) takes Tue and Thu, Caleb Wilson (34.3) takes Sat, and Zach LaVine (30.5) takes Sun.\n- **Three returns are still open:**\n  - **Tue, the Portland pair:** Lillard (right calf) is not cleared, with no timetable reported; *ESPN est.* 12 Dec. Holiday (left shoulder) is questionable, with no timetable reported; *ESPN est.* 12 Dec. If Portland doesn't list them for Tue vs DEN, add Christian Braun (29.1) and Toumani Camara (27.0) instead (+238.6). The adds lock at Wed 16, 12:00 PM Melbourne.\n  - **Fri, Caleb Wilson:** right hand, not cleared for contact. The likeliest re-entry is Fri 18 @SA; *ESPN est.* 21 Dec, override 18 Dec. If he isn't cleared, add Kevin Porter Jr. (33.6) for Sat.\n  - **Sun, LaVine:** right knee, re-evaluated about 16 Dec; *ESPN est.* 16 Dec, override 17 Dec. If SAC doesn't list him, add CJ McCollum (30.4) or Derik Queen (28.6).\n- **Held:** Cade Cunningham (49.0) (out, re-evaluated about 24 Dec, *ESPN est.* 27 Dec), Dejounte Murray (30.6), and Nurkic (32.7), the user's call, until 21 Dec (see *Notes*). When Jalen Duren (43.4 \u2020) is cleared (*ESPN est.* 16 Dec), move Cade into the IR slot.\n- **At the end of the week we hold** Isaiah Joe (37.6 \u2021 (30.3)) (4 games the week after) and LaVine (30.5) (3), with one add unused.\n\n### Calendar\n\n| Plan | Mon 14 \u00b7 adds by Tue 15 11:00 AM | Tue 15 \u00b7 by Wed 16 12:00 PM | Wed 16 \u00b7 by Thu 17 11:00 AM | Thu 17 \u00b7 by Fri 18 11:00 AM | Fri 18 \u00b7 by Sat 19 11:00 AM | Sat 19 \u00b7 by Sun 20 10:00 AM | Sun 20 \u00b7 by Mon 21 7:00 AM | Lineup | Final |\n|---|---|---|---|---|---|---|---|---:|---|\n| **A: rotate Barlow (28.1) and Anunoby (34.0) (6 adds, 1 spare)** | \u2014 | Drop Barlow (28.1) after his game @ORL \u2192 add Holiday (30.5), if POR lists him; drop Anunoby (34.0) after his game @HOU \u2192 add Lillard (32.9), if POR clears him | Drop Holiday (30.5) after his game vs DEN \u2192 add Gafford (37.6 \u2021 (32.9)) | \u2014 | Drop Lillard (32.9) after his game @IND \u2192 add Caleb Wilson (34.3), if cleared | \u2014 | Drop Gafford (37.6 \u2021 (32.9)) after his game vs CHI \u2192 add Isaiah Joe (37.6 \u2021 (30.3)); drop Wilson (34.3) after his game @DAL \u2192 add LaVine (30.5), if SAC lists him | about 1,848 | about **1,848\u20131,401** |\n| A, Lillard (32.9) and Holiday (30.5) not listed Tue | \u2014 | Drop Barlow (28.1) after his game @ORL \u2192 add Camara (27.0); drop Anunoby (34.0) after his game @HOU \u2192 add Braun (29.1) | Drop Camara (27.0) after his game vs DEN \u2192 add Gafford (37.6 \u2021 (32.9)) | \u2014 | Drop Braun (29.1) after his game vs ATL \u2192 add Caleb Wilson (34.3) | \u2014 | Drop Gafford (37.6 \u2021 (32.9)) after his game vs CHI \u2192 add Isaiah Joe (37.6 \u2021 (30.3)); drop Wilson (34.3) after his game @DAL \u2192 add LaVine (30.5) | about 1,837 | about 1,837\u20131,401 |\n| B: all 7 adds | Drop Barlow (28.1) before his game @ORL \u2192 add Porter Jr. (33.6) | Drop Porter Jr. (33.6) after his game vs PHI \u2192 add Holiday (30.5); drop Anunoby (34.0) after his game @HOU \u2192 add Lillard (32.9) | Drop Holiday (30.5) after his game vs DEN \u2192 add Gafford (37.6 \u2021 (32.9)) | \u2014 | Drop Lillard (32.9) after his game @IND \u2192 add Caleb Wilson (34.3) | \u2014 | Drop Gafford (37.6 \u2021 (32.9)) after his game vs CHI \u2192 add Isaiah Joe (37.6 \u2021 (30.3)); drop Wilson (34.3) after his game @DAL \u2192 add LaVine (30.5) | 1,851 | about 1,851\u20131,401 |\n| C: one slot only, Barlow (28.1) (5 adds) | Drop Barlow (28.1) before his game @ORL \u2192 add Porter Jr. (33.6) | Drop Porter Jr. (33.6) after his game vs PHI \u2192 add Lillard (32.9) | Drop Lillard (32.9) after his game vs DEN \u2192 add Gafford (37.6 \u2021 (32.9)) | \u2014 | Drop Gafford (37.6 \u2021 (32.9)) after his game @PHI \u2192 add Caleb Wilson (34.3) | \u2014 | Drop Wilson (34.3) after his game @DAL \u2192 add Isaiah Joe (37.6 \u2021 (30.3)) | 1,726 | about 1,726\u20131,401 |\n| D: no moves | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1,598 | about 1,598\u20131,401 |\n\n**Lineup** is our lineup total from Mon 14 to Sun 20, from `matchup.py --next --rotate` (11 Dec, 08:18 UTC).\n- Plan A is the 6-add row of the two-slot table: 1,598 kept, plus 249.6.\n- The row without Lillard and Holiday sits them on Tue 15 and Thu 17 with `--sit`: 1,598 plus 238.6.\n- **Final** is against Team Nic Kerr's projected 1,401, which leaves out Luka Doncic (58.8) in their IR slot (see *Risks*).\n\n### Steps\n\n- **Tue 15**\n  - Drop **Dominick Barlow** (28.1) after his game at ORL ends (Mon 14 Dec, tip-off Tue 15, 11:00 AM Melbourne).\n  - Add **Jrue Holiday** (30.5) before Wed 16, 12:00 PM Melbourne, that day's first NBA tip-off, if Portland lists him for Tue vs DEN. Otherwise add **Toumani Camara** (27.0).\n  - Drop **OG Anunoby** (34.0) after his game at HOU ends (Mon 14 Dec, tip-off Tue 15, 12:30 PM Melbourne).\n  - Add **Damian Lillard** (32.9) before Wed 16, 12:00 PM Melbourne, that day's first NBA tip-off, if Portland clears him. Otherwise add **Christian Braun** (29.1).\n- **Wed 16**\n  - Drop **Jrue Holiday** (30.5) (or Camara (27.0)) after his game vs DEN ends (Tue 15 Dec, tip-off Wed 16, 3:00 PM Melbourne).\n  - Add **Daniel Gafford** (37.6 \u2021 (32.9)) before Thu 17, 11:00 AM Melbourne, that day's first NBA tip-off.\n- **Fri 18**\n  - Drop **Damian Lillard** (32.9) after his game at IND ends (Thu 17 Dec, tip-off Fri 18, 11:00 AM Melbourne), or Braun (29.1) after his game vs ATL (tip-off Fri 18, 1:00 PM).\n  - Add **Caleb Wilson** (34.3) before Sat 19, 11:00 AM Melbourne, that day's first NBA tip-off, if Chicago clears him. Otherwise add **Kevin Porter Jr.** (33.6).\n- **Sun 20**\n  - Drop **Daniel Gafford** (37.6 \u2021 (32.9)) after his game vs CHI ends (Sat 19 Dec, tip-off Sun 20, 12:00 PM Melbourne).\n  - Add **Isaiah Joe** (37.6 \u2021 (30.3)) before Mon 21, 7:00 AM Melbourne, that day's first NBA tip-off.\n  - Drop **Caleb Wilson** (34.3) after his game at DAL ends (Sat 19 Dec, tip-off Sun 20, 12:00 PM Melbourne).\n  - Add **Zach LaVine** (30.5) before Mon 21, 7:00 AM Melbourne, that day's first NBA tip-off, if Sacramento lists him. Otherwise add **CJ McCollum** (30.4).\n\n### Why not the others\n\n- **B, all 7 adds** (+252.5): the seventh add (Porter Jr. (33.6) on Mon) gains 2.9, because Monday is already overfull. Keeping it spare covers a late scratch.\n- **C, one slot only** (+128.0): rotating Anunoby's slot too is worth 121.6 more on the light days.\n- **Keep Anunoby (34.0) all week** (+128.0, 5 adds) or **through Fri 18** (+192.4): his games fall on full days, and his break-even is 64.3.\n- **Keep Barlow (28.1) through Thu 17** (+214.3, 5 adds): his Thursday game vs DAL is worth less than Gafford's (37.6 \u2021 (32.9)) in an open slot. His start also ends when Jaylen Brown (41.6) returns (no timetable reported, *ESPN est.* 12 Dec).\n- **Re-adding Kawhi Leonard (45.0 \u2020):** he is out until at least 26 Dec, so he would take an add and a bench spot for nothing next week.\n\n### Risks\n\n- **The Portland pair (Tue 15, Thu 17):**\n  - **Lillard** (32.9): missed his sixth straight game Thu 10, with no practice or clearance reported ([Heavy via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/portland-trail-blazers-announce-injury-192616039.html)); *ESPN est.* 12 Dec.\n  - **Holiday** (30.5): questionable for Sat 12 ([RotoWire, 9 Dec](https://www.rotowire.com/basketball/headlines/jrue-holiday-injury-ruled-out-for-thursday-542928)); *ESPN est.* 12 Dec.\n  - Their Sat 12 status is the first read. The fallback (Braun (29.1), Camara (27.0)) costs 11.\n- **Caleb Wilson** (34.3): \"still isn't cleared for contact\" ([Chicago Tribune via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/bulls-rookie-caleb-wilson-hits-223300030.html)), and a minutes limit is likely at first. If he has no contact clearance by Tue 15, plan on Porter Jr. (33.6) for Sat.\n- **LaVine** (30.5): re-evaluated about 16 Dec ([Hoops Rumors, 2 Dec](https://www.hoopsrumors.com/2026/12/zach-lavine-to-be-reevaluated-in-two-weeks-for-pain-in-right-knee.html)); *ESPN est.* 16 Dec. The fallback is McCollum (30.4) (re-evaluated about 15 Dec, *ESPN est.* 19 Dec) or Derik Queen (28.6).\n- **Gafford's role** (37.6 \u2021 (32.9)) lasts while Dereck Lively II (21.3) is out (re-evaluated in two weeks from 7 Dec, [Yahoo, 7 Dec](https://sports.yahoo.com/nba/breaking-news/article/dereck-lively-ii-injury-update-mavericks-to-re-evaluate-center-in-2-weeks-due-to-foot-injury-154109106.html); *ESPN est.* 22 Dec).\n- **Isaiah Joe's role** (37.6 \u2021 (30.3)) lasts while Cade Cunningham (49.0) is out ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/shams-cade-cunningham-out-at-least-two-more-weeks)); *ESPN est.* 27 Dec.\n- **Team Nic Kerr's upside:** Luka Doncic (58.8) is in their IR slot, so he is not in their 1,401. Mon 14 vs NO is his expected return (\"caution more so than concern\"); *ESPN est.* 14 Dec. Activated, he could add about four games. Michael Porter Jr. (36.8), their player, starts for New Orleans after the trade.\n- **Rest:** Paul George (33.3) likely rests Mon 14 vs WSH, and Trey Murphy III (36.3) may rest Mon 14 @DET. Monday is overfull, so a sit there costs nothing: Dejounte Murray (30.6) plays instead.\n\n### Lineups\n\n- **Mon 14, Wed 16 and Fri 18 are full** (11, 10 and 10 playing). On Mon, Dejounte Murray (30.6) sits, unless George (33.3) or Murphy (36.3) rests.\n- **Tue 15, Thu 17 and Sat 19 are light** (1, 2 and 3 playing), and the rotation fills two slots each day. **Sun 20** has 3 open.\n\n### Players\n\nFrom `council/form.py`, read 11 Dec 08:30 UTC. The table has a Rate column, so the names in it stand alone.\n\n| Player | Role in the plan | Rate | Season (GP) | L7 | L15 | L30 | Projected | Status |\n|---|---|---:|---|---:|---:|---:|---:|---|\n| Dominick Barlow (PHI) | plays Mon, dropped Tue | 28.1 | 31.7 (7) | 29.0 (2) \u2020 | 35.2 (5) | 31.7 (7) | \u2014 | active, starting while Brown is out |\n| OG Anunoby (NY) | plays Mon, dropped Tue | 34.0 | 32.5 (18) | \u2014 | 45.0 (3) | 35.3 (9) | 33.1 | day-to-day; no timetable reported; *ESPN est.* 12 Dec |\n| Jrue Holiday (POR) | Tue, if listed | 30.5 | 30.4 (22) | 15.0 (1) \u2020 | 26.8 (5) | 30.5 (13) | 28.1 | day-to-day (left shoulder); *ESPN est.* 12 Dec |\n| Damian Lillard (POR) | Tue and Thu, if cleared | 32.9 | 31.4 (18) | \u2014 | 49.0 (1) \u2020 | 32.3 (9) | 38.6 | out (right calf); no timetable reported; *ESPN est.* 12 Dec |\n| Daniel Gafford (DAL) | Thu and Sat | 37.6 \u2021 (32.9) | 31.6 (23) | 78.0 (2) \u2020 | 41.4 (5) | 32.6 (12) | 29.3 | active, starting |\n| Caleb Wilson (CHI) | Sat, if cleared | 34.3 | 34.9 (10) \u2192 35.9 (9) | \u2014 | \u2014 | 26.0 (1) \u2020 | 34.9 | out (right hand); *ESPN est.* 21 Dec, override 18 Dec |\n| Isaiah Joe (DET) | Sun, then held | 37.6 \u2021 (30.3) | 29.8 (13) \u2192 32.1 (12) | 38.0 (2) \u2020 | 42.5 (6) | 35.4 (10) | 20.1 | active, starting |\n| Zach LaVine (SAC) | Sun, then held | 30.5 | 32.6 (16) | \u2014 | \u2014 | 34.8 (6) | 32.0 | out (right knee); *ESPN est.* 16 Dec, override 17 Dec |\n| Christian Braun (DEN) | Tue and Thu, if Lillard is out | 29.1 | 31.7 (21) | 20.5 (2) \u2020 | 25.2 (5) | 33.7 (12) | 23.1 | active |\n| Toumani Camara (POR) | Tue, if Holiday is out | 27.0 | 25.9 (24) | 32.7 (3) | 31.6 (7) | 27.1 (15) | 23.8 | active |\n| Kevin Porter Jr. (ORL) | Sat, if Wilson is out | 33.6 | 22.3 (3) | 30.0 (2) \u2020 | 22.3 (3) | 22.3 (3) | 33.1 | active, bench |\n| CJ McCollum (ATL) | Sun, if LaVine is out | 30.4 | 28.9 (14) | \u2014 | \u2014 | 44.5 (2) \u2020 | 32.4 | out (left calf); *ESPN est.* 19 Dec, override 16 Dec |\n\n\u2020 small sample (2 games or fewer). \u2021 role rate (confirmed minutes \u00d7 his FP per minute), with the rate in brackets.\n\n- **L7 5+ off the season, with reasons:**\n  - **Gafford** (37.6 \u2021 (32.9)), +46.4 over 2 games, a small sample: starter minutes plus 12-of-17 and 9-of-11 shooting.\n  - **Isaiah Joe** (37.6 \u2021 (30.3)), +8.2 over 2 games, a small sample: starter minutes (31.5 against 24.7).\n  - **Holiday** (30.5), \u221215.4 over 1 game, a small sample: 27 min off the bench on 3 Dec before the shoulder flared.\n  - **Braun** (29.1), \u221211.2 over 2 games, a small sample: minutes are flat (32.0 against 33.2). No cause found.\n  - **Camara** (27.0), +6.8 over 3 games: minutes (34.3 against 31.0) while Lillard and Holiday are out.\n  - **Porter Jr.** (33.6), +7.7 over 2 games, a small sample: minutes rising as Orlando eases him in.\n\n### Research notes\n\n- Gafford (37.6 \u2021 (32.9)): full-time starting center ([ClutchPoints, 10 Dec](https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-daniel-gafford-huge-first-half-blazers-unlike-any-other-nba-history)); 27.3 min over his last seven ([CBS, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/mavericks-daniel-gafford-big-double-double-against-spurs/)).\n- Isaiah Joe (37.6 \u2021 (30.3)): started Thu 10 for 30 min; 33.0, 32.0 and 27.8 min over his last 3, 5 and 10 games ([Yahoo/NBC minutes report, 10 Dec](https://sports.yahoo.com/nba/articles/2026-27-nba-minutes-report-180135041.html)).\n- Caleb Wilson (34.3): not cleared for contact; 18\u201323 Dec trip the likeliest re-entry ([Chicago Tribune via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/bulls-rookie-caleb-wilson-hits-223300030.html)).\n- Lillard (32.9): sixth straight miss Thu 10, no clearance reported ([Heavy via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/portland-trail-blazers-announce-injury-192616039.html)).\n- Holiday (30.5): ruled out of Thu 10 early, questionable Sat 12 ([RotoWire, 9 Dec](https://www.rotowire.com/basketball/headlines/jrue-holiday-injury-ruled-out-for-thursday-542928)).\n- Porter Jr. (33.6): bench, 13\u201322 min, being eased in ([CBS Sports, 10 Dec](https://www.cbssports.com/fantasy/basketball/news/magics-kevin-porter-provides-spark-off-bench/)).\n- Doncic (58.8): calf contusion, Mon 14 vs NO the expected return (news watch, 11 Dec).\n- Paul George (33.3): every absence has come on a back-to-back's second night ([CBS/RotoWire, 30 Nov](https://www.cbssports.com/fantasy/basketball/news/celtics-paul-george-resting-monday/)).\n\n### Context\n\n- **The week:** matchup 9 vs Team Nic Kerr, Mon 14 to Sun 20 Dec, 7 game days.\n- **Adds:** 0 used of 7, so 7 left (`matchup.py --next`). This week's limit is used up, so the first add is possible on Mon 14 (US).\n- **No moves:** about 1,598\u20131,401.\n- **Rate:** v2 (`council/gamelog.py`).\n- **Standing calls:**\n  - Nurkic (32.7) is held to 21 Dec; Cade Cunningham (49.0) and Dejounte Murray (30.6) are held for the long term.\n  - Pending trade offers never block a move. The offer of Sengun (53.9) for George (33.3) and Duren (43.4 \u2020) expires Sun 13, 4:44 PM Melbourne.\n",
+  "alternatives": [
+   {
+    "plan": "A: rotate Barlow (28.1) and Anunoby (34.0) (6 adds, 1 spare)",
+    "lineup": 1848,
+    "chosen": true
+   },
+   {
+    "plan": "A, Lillard (32.9) and Holiday (30.5) not listed Tue",
+    "lineup": 1837,
+    "chosen": false
+   },
+   {
+    "plan": "B: all 7 adds",
+    "lineup": 1851,
+    "chosen": false
+   },
+   {
+    "plan": "C: one slot only, Barlow (28.1) (5 adds)",
+    "lineup": 1726,
+    "chosen": false
+   },
+   {
+    "plan": "D: no moves",
+    "lineup": 1598,
+    "chosen": false
+   }
+  ]
+ },
+ "news-watch": {
+  "flags": [
+   {
+    "player": "Jalen Duren",
+    "team": "DET",
+    "league": "us",
+    "flags": "injury",
+    "rate": "43.4 \u2020",
+    "status": "out, ESPN est. 16 Dec"
+   },
+   {
+    "player": "Kel'el Ware",
+    "team": "MIL",
+    "league": "us",
+    "flags": "role, minutes",
+    "rate": "34.3",
+    "status": "active"
+   },
+   {
+    "player": "Dejounte Murray",
+    "team": "PHX",
+    "league": "us",
+    "flags": "role, minutes",
+    "rate": "30.6",
+    "status": "active"
+   },
+   {
+    "player": "Coby White",
+    "team": "CHA",
+    "league": "us",
+    "flags": "minutes",
+    "rate": "30.0",
+    "status": "active"
+   },
+   {
+    "player": "Dominick Barlow",
+    "team": "PHI",
+    "league": "us",
+    "flags": "minutes",
+    "rate": "28.1",
+    "status": "active"
+   },
+   {
+    "player": "Scottie Barnes",
+    "team": "TOR",
+    "league": "us",
+    "flags": "rest",
+    "rate": "55.7",
+    "status": "active"
+   },
+   {
+    "player": "Trey Murphy III",
+    "team": "NO",
+    "league": "us",
+    "flags": "rest",
+    "rate": "36.3",
+    "status": "active"
+   },
+   {
+    "player": "Paul George",
+    "team": "BOS",
+    "league": "us",
+    "flags": "rest",
+    "rate": "33.3",
+    "status": "active"
+   },
+   {
+    "player": "Jalen Smith",
+    "team": "CHI",
+    "league": "us",
+    "flags": "rest",
+    "rate": "31.2",
+    "status": "active"
+   },
+   {
+    "player": "Kon Knueppel",
+    "team": "CHA",
+    "league": "free agent",
+    "flags": "injury",
+    "rate": "33.5 \u2020",
+    "status": "out, ESPN est. 18 Dec"
+   },
+   {
+    "player": "Zach LaVine",
+    "team": "SAC",
+    "league": "free agent",
+    "flags": "injury, gap",
+    "rate": "30.5",
+    "status": "out, ESPN est. 16 Dec"
+   },
+   {
+    "player": "Anthony Black",
+    "team": "ORL",
+    "league": "free agent",
+    "flags": "role, rest",
+    "rate": "29.5",
+    "status": "active"
+   },
+   {
+    "player": "Norman Powell",
+    "team": "CHI",
+    "league": "free agent",
+    "flags": "role, minutes",
+    "rate": "29.1",
+    "status": "active"
+   },
+   {
+    "player": "Tre Jones",
+    "team": "CHI",
+    "league": "free agent",
+    "flags": "role",
+    "rate": "28.2",
+    "status": "active"
+   },
+   {
+    "player": "Daniel Gafford",
+    "team": "DAL",
+    "league": "free agent",
+    "flags": "minutes",
+    "rate": "32.9",
+    "status": "active"
+   },
+   {
+    "player": "Isaiah Joe",
+    "team": "DET",
+    "league": "free agent",
+    "flags": "minutes",
+    "rate": "30.3",
+    "status": "active"
+   },
+   {
+    "player": "P.J. Washington",
+    "team": "DAL",
+    "league": "free agent",
+    "flags": "minutes",
+    "rate": "28.5",
+    "status": "active"
+   },
+   {
+    "player": "Neemias Queta",
+    "team": "BOS",
+    "league": "free agent",
+    "flags": "rest",
+    "rate": "27.8",
+    "status": "active"
+   },
+   {
+    "player": "Julian Reese",
+    "team": "NO",
+    "league": "free agent",
+    "flags": "rest",
+    "rate": "15.2",
+    "status": "day-to-day, ESPN est. 11 Dec"
+   },
+   {
+    "player": "CJ McCollum",
+    "team": "ATL",
+    "league": "free agent",
+    "flags": "gap",
+    "rate": "30.4",
+    "status": "out, ESPN est. 19 Dec"
+   },
+   {
+    "player": "Bones Hyland",
+    "team": "MIN",
+    "league": "Team Nic Kerr",
+    "flags": "minutes",
+    "rate": "25.1",
+    "status": "active"
+   },
+   {
+    "player": "Victor Wembanyama",
+    "team": "SA",
+    "league": "Cream Abdul-Yammar",
+    "flags": "rest",
+    "rate": "69.6",
+    "status": "day-to-day, ESPN est. 11 Dec"
+   },
+   {
+    "player": "Luka Doncic",
+    "team": "LAL",
+    "league": "Team Nic Kerr",
+    "flags": "rest",
+    "rate": "58.8",
+    "status": "day-to-day, ESPN est. 14 Dec"
+   },
+   {
+    "player": "Austin Reaves",
+    "team": "LAL",
+    "league": "Cream Abdul-Yammar",
+    "flags": "rest",
+    "rate": "38.7",
+    "status": "active"
+   },
+   {
+    "player": "Immanuel Quickley",
+    "team": "TOR",
+    "league": "Cream Abdul-Yammar",
+    "flags": "rest",
+    "rate": "37.9",
+    "status": "active"
+   },
+   {
+    "player": "James Harden",
+    "team": "CLE",
+    "league": "Team Nic Kerr",
+    "flags": "rest",
+    "rate": "37.0",
+    "status": "active"
+   },
+   {
+    "player": "Paolo Banchero",
+    "team": "ORL",
+    "league": "Dr White Slong",
+    "flags": "injury, gap",
+    "rate": "41.8 \u2020",
+    "status": "out, ESPN est. 14 Dec"
+   },
+   {
+    "player": "AJ Dybantsa",
+    "team": "WSH",
+    "league": "Dr White Slong",
+    "flags": "injury",
+    "rate": "33.8",
+    "status": "active"
+   },
+   {
+    "player": "Anthony Edwards",
+    "team": "MIN",
+    "league": "Melbourne poopoo",
+    "flags": "gap",
+    "rate": "48.6",
+    "status": "out, ESPN est. 21 Dec"
+   },
+   {
+    "player": "Cameron Boozer",
+    "team": "MEM",
+    "league": "Lauri Birds",
+    "flags": "gap",
+    "rate": "38.3",
+    "status": "out, ESPN est. 21 Dec"
+   }
+  ],
+  "changed_md": "\nAll 30 flags were checked on Fri 11 Dec, about 3 AM ET. The 8 Dec findings are over 24 hours old, so every flag was searched again (CLAUDE.md, *Research once*).\n\n- **Our players:**\n  - **Trey Murphy III** (36.3) was traded to Brooklyn with Jordan Poole (21.9), for Michael Porter Jr. (36.8), Terance Mann (8.5) and picks ([NBA.com](https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade)).\n    - He takes Porter's starting spot. The Nets play the same days New Orleans would have, so his game count does not change.\n    - If he keeps his tendinopathy plan, he likely sits Mon 14 @DET, the second night of a back-to-back. Nothing has been announced.\n  - **Dejounte Murray** (30.6) debuted Thu 10 off the bench: 18 min on an undisclosed minutes target, 12 points ([Arizona Sports, 10 Dec](https://arizonasports.com/nba/phoenix-suns/how-did-dejounte-murray-perform-suns-debut)). He splits point guard with Collin Gillespie (25.6), and RotoWire expects him to start once he is in game shape.\n  - **Kawhi Leonard** (45.0 \u2020) was dropped on 11 Dec for Dominick Barlow (28.1). Leonard said he doesn't expect to return before 26 Dec ([SI, 9 Dec](https://www.si.com/nba/raptors/onsi/raptors-send-kawhi-leonard-to-g-league-return-still-weeks-away)); *ESPN est.* 22 Dec. He is on waivers.\n  - **Cade Cunningham** (49.0) is out at least two more weeks and will be re-evaluated about 24 Dec ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/shams-cade-cunningham-out-at-least-two-more-weeks)); *ESPN est.* 27 Dec.\n  - **Jalen Duren** (43.4 \u2020) is week-to-week, no timetable reported; *ESPN est.* 16 Dec.\n  - **Coby White** (33.9 \u2021 (30.0)) has 30\u201333 min a game now that his calf limit is gone; a `role 30` row is added.\n  - **Dominick Barlow** (28.1) starts until Jaylen Brown (41.6) returns. Brown practised fully on Wed; no timetable reported, *ESPN est.* 12 Dec.\n  - **Rest:** Paul George (33.3) likely rests Mon 14 vs WSH (next week). There is no rest signal for Scottie Barnes (55.7) or Jalen Smith (31.2).\n- **Targets whose value moved:**\n  - **Isaiah Joe** (37.6 \u2021 (30.3)) keeps starting while Cade is out; `role 31` added.\n  - **Daniel Gafford** (37.6 \u2021 (32.9)) starts while Dereck Lively II (21.3) is out; `role 28` added.\n  - **Norman Powell** (29.1) is back: 26 min, 15 FP Thu 10, under a 22\u201326 min cap.\n  - **Tre Jones** (28.2) went back to the bench.\n  - **Anthony Black** (28.1 \u2021 (29.5)) is trimmed to 27 min off the bench.\n- **Overrides:**\n  - **Changed:** Kawhi Leonard (45.0 \u2020) `return 2026-12-14` \u2192 `2026-12-26`. Anthony Black (28.1 \u2021 (29.5)) `role 30` \u2192 `role 27`. Caleb Wilson (34.3) `return 2026-12-16` \u2192 `2026-12-18`, since he is not yet cleared for contact ([Chicago Tribune via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/bulls-rookie-caleb-wilson-hits-223300030.html)); this came from the injury research after the script ran.\n  - **Added:** Daniel Gafford (37.6 \u2021 (32.9)) `role 28` to 21 Dec, Isaiah Joe (37.6 \u2021 (30.3)) `role 31` to 24 Dec, Coby White (33.9 \u2021 (30.0)) `role 30` to 20 Dec.\n  - **Removed:** Dejounte Murray's (30.6) and Norman Powell's (29.1) expired return rows (both played Thu 10). Also Kon Knueppel's (33.5 \u2020) `return 2026-12-14`, since no report supports it and ESPN's 18 Dec stands.\n  - The table below shows the file as it stood when the script ran.\n"
+ },
+ "slump-watch": {
+  "headline": "2 rostered players are 10+",
+  "flagged": [
+   {
+    "player": "LaMelo Ball",
+    "rate": "35.2",
+    "fantasy": "Cream Abdul-Yammar",
+    "gap": "-12.1"
+   },
+   {
+    "player": "Josh Giddey",
+    "rate": "37.8",
+    "fantasy": "Cream Abdul-Yammar",
+    "gap": "-11.8"
+   }
+  ]
+ },
+ "injury-watch": {
+  "injuries": 87,
+  "loose": [
+   {
+    "player": "Kawhi Leonard",
+    "rate": "45.0 \u2020",
+    "team": "TOR",
+    "est": "22 Dec",
+    "days": 11,
+    "back": true,
+    "league": "Waivers"
+   },
+   {
+    "player": "Jimmy Butler III",
+    "rate": "41.6",
+    "team": "GS",
+    "est": "15 Jan",
+    "days": 35,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Chet Holmgren",
+    "rate": "39.4",
+    "team": "OKC",
+    "est": "02 Jan",
+    "days": 22,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Caleb Wilson",
+    "rate": "34.3",
+    "team": "CHI",
+    "est": "21 Dec",
+    "days": 10,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Kon Knueppel",
+    "rate": "33.5 \u2020",
+    "team": "CHA",
+    "est": "18 Dec",
+    "days": 7,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jaren Jackson Jr.",
+    "rate": "33.4",
+    "team": "UTAH",
+    "est": "23 Dec",
+    "days": 12,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Damian Lillard",
+    "rate": "32.9",
+    "team": "POR",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Kristaps Porzingis",
+    "rate": "32.3",
+    "team": "GS",
+    "est": "02 Jan",
+    "days": 22,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Mark Williams",
+    "rate": "31.9",
+    "team": "PHX",
+    "est": "03 Feb",
+    "days": 54,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Shaedon Sharpe",
+    "rate": "31.2",
+    "team": "POR",
+    "est": "02 Mar",
+    "days": 81,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jalen Williams",
+    "rate": "31.0",
+    "team": "OKC",
+    "est": "02 Mar",
+    "days": 81,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Zach LaVine",
+    "rate": "30.5",
+    "team": "SAC",
+    "est": "16 Dec",
+    "days": 5,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jrue Holiday",
+    "rate": "30.5",
+    "team": "POR",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "CJ McCollum",
+    "rate": "30.4",
+    "team": "ATL",
+    "est": "19 Dec",
+    "days": 8,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Donte DiVincenzo",
+    "rate": "29.4",
+    "team": "MIN",
+    "est": "03 Jan",
+    "days": 23,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Myles Turner",
+    "rate": "29.0",
+    "team": "MIL",
+    "est": "12 Jan",
+    "days": 32,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Tobias Harris",
+    "rate": "28.0",
+    "team": "SA",
+    "est": "13 Dec",
+    "days": 2,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Justin Champagnie",
+    "rate": "27.3",
+    "team": "WSH",
+    "est": "25 Feb",
+    "days": 76,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "De'Anthony Melton",
+    "rate": "25.4",
+    "team": "GS",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Moses Moody",
+    "rate": "24.8",
+    "team": "GS",
+    "est": "15 Jan",
+    "days": 35,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Meleek Thomas",
+    "rate": "23.6",
+    "team": "CLE",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jerami Grant",
+    "rate": "23.5",
+    "team": "MEM",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Cason Wallace",
+    "rate": "23.4 \u2020",
+    "team": "OKC",
+    "est": "02 Mar",
+    "days": 81,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Nolan Traore",
+    "rate": "23.2",
+    "team": "BKN",
+    "est": "27 Jan",
+    "days": 47,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Draymond Green",
+    "rate": "22.7",
+    "team": "GS",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Ben Simmons",
+    "rate": "22.0",
+    "team": "SAC",
+    "est": "01 Oct",
+    "days": 294,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Quenton Jackson",
+    "rate": "21.4",
+    "team": "IND",
+    "est": "02 Mar",
+    "days": 81,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Dereck Lively II",
+    "rate": "21.3",
+    "team": "DAL",
+    "est": "22 Dec",
+    "days": 11,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jordan Miller",
+    "rate": "20.4",
+    "team": "LAC",
+    "est": "02 Mar",
+    "days": 81,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Joan Beringer",
+    "rate": "20.3 \u2021 (22.5)",
+    "team": "MIN",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Luguentz Dort",
+    "rate": "20.3",
+    "team": "ATL",
+    "est": "17 Dec",
+    "days": 6,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Keldon Johnson",
+    "rate": "19.5",
+    "team": "SA",
+    "est": "01 Jan",
+    "days": 21,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Jamir Watkins",
+    "rate": "19.4",
+    "team": "WSH",
+    "est": "02 Apr",
+    "days": 112,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Dean Wade",
+    "rate": "18.6",
+    "team": "PHI",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "GG Jackson",
+    "rate": "18.5",
+    "team": "MEM",
+    "est": "18 Jan",
+    "days": 38,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Javonte Green",
+    "rate": "18.2",
+    "team": "DET",
+    "est": "13 Dec",
+    "days": 2,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Moritz Wagner",
+    "rate": "17.8",
+    "team": "BKN",
+    "est": "18 Dec",
+    "days": 7,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Tristan Vukcevic",
+    "rate": "17.3",
+    "team": "WSH",
+    "est": "14 Dec",
+    "days": 3,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Svi Mykhailiuk",
+    "rate": "16.9",
+    "team": "UTAH",
+    "est": "12 Dec",
+    "days": 1,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Luke Kornet",
+    "rate": "16.4",
+    "team": "SA",
+    "est": "13 Dec",
+    "days": 2,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Ben Sheppard",
+    "rate": "15.7 \u2020",
+    "team": "IND",
+    "est": "02 Jan",
+    "days": 22,
+    "back": false,
+    "league": "Free agent"
+   },
+   {
+    "player": "Mouhamed Gueye",
+    "rate": "15.3",
+    "team": "ATL",
+    "est": "19 Dec",
+    "days": 8,
+    "back": true,
+    "league": "Free agent"
+   },
+   {
+    "player": "Julian Reese",
+    "rate": "15.2",
+    "team": "NO",
+    "est": "11 Dec",
+    "days": 0,
+    "back": true,
+    "league": "Free agent"
+   }
+  ],
+  "shortlist": [
+   "Daniel Gafford",
+   "In the plan:",
+   "Isaiah Joe",
+   "Caleb Wilson",
+   "Kevin Porter Jr.",
+   "Damian Lillard"
+  ]
+ },
+ "trade-watch": {
+  "trades": [
+   {
+    "date": "03 Dec",
+    "player": "Dejounte Murray",
+    "move": "NO \u2192 PHX"
+   },
+   {
+    "date": "03 Dec",
+    "player": "Jalen Green",
+    "move": "PHX \u2192 NO"
+   }
+  ]
+ },
+ "files": [
+  "20261211-matchup9.md",
+  "20261211-news-watch.md",
+  "20261211-injury-watch.md",
+  "20261211-slump-watch.md",
+  "20261211-trade-watch.md"
+ ]
+}
