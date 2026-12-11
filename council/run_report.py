@@ -821,6 +821,7 @@ CSS += """
 :root[data-theme="dark"] { --us: #E07A3C; --them: #6E9AE6; }
 /* Sections link to each other; the sticky bar must not cover a heading it jumps to. */
 [id^="sec-"], details.report { scroll-margin-top: 116px; }
+#all-runs { scroll-margin-top: 72px; }
 .runbar .secnav { border-top: 1px solid var(--line); margin-left: 0; display: block; }
 .runbar .secnav .wrap { flex-wrap: nowrap; }
 .secnav .wrap { display: flex; gap: 2px; overflow-x: auto; padding-block: 4px; scrollbar-width: thin; }
@@ -1533,7 +1534,7 @@ def trim_report(kind, md, plan_title=None):
 def nav_html(prev, nxt):
     nav = (f'<a class="btn" href="{esc(prev["key"])}.html" data-run="{esc(prev["key"])}">← {esc(short_label(prev))}</a>' if prev
            else '<a class="btn" aria-disabled="true">← Older</a>')
-    nav += '<a class="btn" href="index.html" data-run="">All runs</a>'
+    nav += '<a class="btn" href="index.html#all-runs" data-run="">All runs</a>'
     nav += (f'<a class="btn" href="{esc(nxt["key"])}.html" data-run="{esc(nxt["key"])}">{esc(short_label(nxt))} →</a>' if nxt
             else '<a class="btn" aria-disabled="true">Newer →</a>')
     return f'<nav aria-label="Runs">{nav}</nav>'
@@ -1616,9 +1617,9 @@ def index_body(snaps, link):
         if lm:
             extra = chart_section(matchup_runs(snaps, latest), sid="") + week_section(lm, f"i{latest['key'].replace('-', '')}", sid="", statuses=player_status(latest))
     return (f'<div id="indexview"><header class="runbar"><div class="wrap"><span class="brand">Draft Council</span>'
-            f'<span class="when">{len(snaps)} runs, newest first</span></div></header>'
+            f'<span class="when">{len(snaps)} runs, newest first</span><nav aria-label="Runs"><a class="btn" href="#all-runs" data-list="">Every run ↓</a></nav></div></header>'
             f'<main class="wrap">{hero}{tiles(latest) if latest else ""}{extra}'
-            f'<section><h2 style="margin-bottom:12px">Every run</h2><ul class="runs">{"".join(rows)}</ul></section></main>'
+            f'<section id="all-runs"><h2 style="margin-bottom:12px">Every run</h2><ul class="runs">{"".join(rows)}</ul></section></main>'
             f'<footer class="wrap">Each run page shows the scoreboard, the projections across the matchup, the week day by day, the plan, '
             f'what changed since the run before and every report. The bar is the projected final margin with no more moves, to one scale across runs.</footer></div>')
 
@@ -1749,11 +1750,16 @@ VIEWER_JS = """
       a.removeAttribute('target');
     });
   }
-  function show(key) {
+  function toList() {
+    var t = document.getElementById('all-runs');
+    if (t) t.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  function show(key, list) {
     if (!key) {
       reader.hidden = true; index.hidden = false;
       RunPage.init(index);
-      window.scrollTo(0, 0); return;
+      if (list) toList(); else window.scrollTo(0, 0);
+      return;
     }
     reader.innerHTML = '<main class="wrap"><p class="quiet">Loading the run…</p></main>';
     reader.hidden = false; index.hidden = true;
@@ -1774,8 +1780,11 @@ VIEWER_JS = """
   }
   function route() {
     var h = location.hash.replace(/^#/, '');
-    show(/^r-\\d{8}-\\d{4}$/.test(h) ? h.slice(2) : '');
+    show(/^r-\\d{8}-\\d{4}$/.test(h) ? h.slice(2) : '', h === 'all');
   }
+  index.querySelectorAll('a[data-list]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); toList(); });
+  });
   wire(index);
   window.addEventListener('hashchange', route);
   route();
