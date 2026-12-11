@@ -1,6 +1,6 @@
 # Injury Watch: 11 Dec 2026
 
-- Generated 2026-12-11 08:09 UTC by `council/injury_watch.py`. This is **a report, not a council verdict**.
+- Generated 2026-12-11 08:19 UTC by `council/injury_watch.py`. This is **a report, not a council verdict**.
 - **Injuries:** 87 players in ESPN's injury feed. 75 of them are projected at 10+ FP/g by ESPN, whatever the expected absence, on 27 teams.
 - **Method:** each team's last 10 finished games, re-scored from ESPN's box scores. Each teammate's minutes and FP are split into games without the absentees against games with them, or against ESPN's projection when they have been out all season.
   - *Best placed* means 3+ minutes gained, ordered by FP/g in the games without the absentees.
@@ -9,6 +9,53 @@
 - **L7 / L15 / L30:** FP/g over the last 7, 15 and 30 days, games in brackets, from ESPN's rolling splits, re-scored with `scripts/league_scoring.py`. **A → B** means a game cut short (`council/exits.py`: under 60% of his usual minutes with an ejection, 5+ fouls, or leaving for good before the 4th outside a blowout) is left out of that window; B is the average without it.
 - **Games** is games left this week (07 Dec–13 Dec) / next week (14 Dec–20 Dec).
 - **ESPN est.** is ESPN's estimated return. The skill adds the reported timeline beside it.
+
+## Shortlist
+
+This is for next week's matchup 9 (Mon 14 to Sun 20 Dec, 7 adds). This week has no adds left. The plan is in [20261211-matchup9.md](20261211-matchup9.md). **Rate** is from `council/form.py`. A figure resting on 2 games or fewer is marked small sample.
+
+1. **Daniel Gafford** (37.6 ‡ (32.9)) (DAL, free agent)
+   - Form: season 31.6 (23) · L7 78.0 (2), small sample · L15 41.4 (5) · L30 32.6 (12) · projected 29.3.
+   - Role: full-time starting center while Dereck Lively II (21.3) is out. Lively is re-evaluated in two weeks from 7 Dec ([Yahoo, 7 Dec](https://sports.yahoo.com/nba/breaking-news/article/dereck-lively-ii-injury-update-mavericks-to-re-evaluate-center-in-2-weeks-due-to-foot-injury-154109106.html)); *ESPN est.* 22 Dec. Gafford has averaged 27.3 min over his last seven ([CBS, 5 Dec](https://www.cbssports.com/fantasy/basketball/news/mavericks-daniel-gafford-big-double-double-against-spurs/)), and a `role 28` row is added.
+   - **In the plan:** Wed 16 to Sat 19.
+2. **Isaiah Joe** (37.6 ‡ (30.3)) (DET, free agent)
+   - Form: season 29.8 (13) → 32.1 (12) · L7 38.0 (2), small sample · L15 42.5 (6) · L30 35.4 (10) · projected 20.1.
+   - Role: starts while Cade Cunningham (49.0) is out at least two more weeks ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/shams-cade-cunningham-out-at-least-two-more-weeks)), *ESPN est.* 27 Dec. A `role 31` row is added.
+   - **In the plan:** Sun 20, then held.
+3. **Caleb Wilson** (34.3) (CHI, free agent)
+   - Form: season 34.9 (10) → 35.9 (9) · L7 — · L15 — · L30 26.0 (1) → — · projected 34.9.
+   - Right hand fracture: "still isn't cleared for contact"; the 18–23 Dec trip is the likeliest re-entry ([Chicago Tribune via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/bulls-rookie-caleb-wilson-hits-223300030.html)). *ESPN est.* 21 Dec; the override is now `return 2026-12-18`. A minutes restriction is likely at first.
+   - **In the plan:** Fri 18 @SA and Sat 19 @DAL.
+4. **Kevin Porter Jr.** (33.6) (ORL, free agent)
+   - Form: season 22.3 (3) · L7 30.0 (2), small sample · L15 22.3 (3) · L30 22.3 (3) · projected 33.1.
+   - Role: off the bench at 13, 14 and 22 min while Orlando eases him in ([CBS Sports, 10 Dec](https://www.cbssports.com/fantasy/basketball/news/magics-kevin-porter-provides-spark-off-bench/)). His rate leans on last season's 44.1.
+   - **In the plan:** Mon 14 only.
+5. **Damian Lillard** (32.9) (POR, free agent)
+   - Form: season 31.4 (18) · L7 — · L15 49.0 (1), small sample · L30 32.3 (9) · projected 38.6.
+   - Right calf: not cleared. Thu 10 was his sixth straight miss, and **no timetable reported** ([Heavy via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/portland-trail-blazers-announce-injury-192616039.html)); *ESPN est.* 12 Dec.
+   - **In the plan:** Tue 15 and Thu 17, only if Portland clears him.
+
+## Since the last Injury Watch (8 Dec, 19:55 UTC)
+
+- **Our roster** (`espn_sync.py`):
+  - Payton Pritchard (28.1) out, Dejounte Murray (30.6) in, by waiver claim (9 Dec).
+  - Aaron Wiggins (23.0) out, OG Anunoby (34.0) in (9 Dec).
+  - Kawhi Leonard (45.0 †) out, Dominick Barlow (28.1) in (Thu 10).
+  - Trey Murphy III (36.3) was traded to Brooklyn ([NBA.com](https://www.nba.com/news/nets-pelicans-michael-porter-jr-trey-murphy-trade)).
+- **ESPN estimates moved:**
+  - **Cade Cunningham** (49.0), 10 → 27 Dec: to be re-evaluated in two weeks ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/shams-cade-cunningham-out-at-least-two-more-weeks)).
+  - **Kawhi Leonard** (45.0 †), 13 → 22 Dec: he said he doesn't expect to return before 26 Dec ([SI, 9 Dec](https://www.si.com/nba/raptors/onsi/raptors-send-kawhi-leonard-to-g-league-return-still-weeks-away)), and the override is now `return 2026-12-26`.
+  - **Jalen Duren** (43.4 †), 10 → 16 Dec: week-to-week, **no timetable reported** ([CBS/RotoWire, 9 Dec](https://www.cbssports.com/fantasy/basketball/news/pistons-jalen-duren-not-ready-to-return-542926/)).
+  - **Caleb Wilson** (34.3), 13 → 21 Dec: not cleared for contact; the override moves from 16 to 18 Dec.
+  - **Kon Knueppel** (33.5 †), 12 → 18 Dec: individual work only, **no timetable reported** ([Hornets PR, 8 Dec](https://x.com/HornetsPR/status/2130399610267197870)). The unsupported 14 Dec row is removed.
+  - **OG Anunoby** (34.0), **Damian Lillard** (32.9) and **Jrue Holiday** (30.5), 10 → 12 Dec: each missed Thu 10.
+  - **Jimmy Butler III** (41.6), 2 → 15 Jan.
+- **New in the feed:** Keldon Johnson (19.5) (SA, right hamstring strain, out "at least a few weeks" ([SI, 10 Dec](https://si.com/nba/spurs/onsi/keldon-johnson-out-wemby-and-harper-could-miss-spurs-nba-cup-final)), *ESPN est.* 1 Jan); Draymond Green (22.7) and De'Anthony Melton (25.4) (GS, both *ESPN est.* 12 Dec).
+- **Back:** Dejounte Murray (30.6) debuted Thu 10. Norman Powell (29.1) returned Thu 10 with 26 min. Jamal Murray (46.7) is active.
+- **Overrides:** see the news watch for 11 Dec.
+  - Changed: Kawhi Leonard, Anthony Black and Caleb Wilson.
+  - Added: Gafford, Isaiah Joe and Coby White.
+  - Removed: Dejounte Murray, Norman Powell and Kon Knueppel.
 
 ## Notes
 
@@ -62,6 +109,15 @@ Our five lowest current FP/g: Coby White (33.9 ‡ (30.0)) 27.8 (L7 32.0), Dejou
 | **Julian Strawther** (16.0) | DEN | Spencer Jones (10.5) (17 Dec) | 4 | 20.5 | +4.5 | **20.5** | 17.8 | 23.0 (2) | 17.8 (6) | 17.8 (6) | Free agent | 0% | 1 / 3 |
 | **Brandon Williams** (20.0) | GS | De'Anthony Melton (25.4) (12 Dec), Draymond Green (22.7) (12 Dec), Moses Moody (24.8) (15 Jan), Jimmy Butler III (41.6) (15 Jan), Kristaps Porzingis (32.3) (02 Jan) | 1 | 18.0 | +3.4 | **20.0** † | 18.4 | 20.0 (2) | 17.8 (6) | 17.8 (6) | Free agent | 1% | 1 / 4 |
 
+
+### Notes
+
+- **Jaxson Hayes** (27.7): he comes off the bench behind Jusuf Nurkic (32.7) but plays more, 25–26 min ([ESPN box, 10 Dec](https://www.espn.com/nba/boxscore/_/gameId/401937115)). His L7 44.7 (3) comes from 5-of-5 and 8-of-8 shooting nights, not a new role. Jaren Jackson Jr. (33.4) is in partial practice with no date ([Jazz, 8 Dec](https://www.nba.com/jazz/news/utah-jazz-injury-updates-2)); *ESPN est.* 23 Dec.
+- **Dillon Brooks** (27.5): the starting SF, with 36 min in both games since the trade and hot shooting ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/dillon-brooks-has-33-points-in-loss-vs-thunder)). His L7 40.0 (2) is a small sample.
+- **Julian Champagnie** (24.7) (waivers): he went back to the bench on 4 Dec ([ESPN box, 4 Dec](https://www.espn.com/nba/boxscore/_/gameId/401909451)) and played 32 min on 8 Dec after Dylan Harper left early. No report ties his role to Wembanyama's knee. Recheck Sun 13 vs LAC.
+- **Kelly Oubre Jr.** (28.1): 32–33 min off the bench ([CBS/RotoWire, 10 Dec](https://www.cbssports.com/fantasy/basketball/news/pacers-kelly-oubre-productive-off-bench-thursday/)). Tyrese Haliburton's (48.2) ramp-up could trim it.
+- **Isaiah Joe** and **Daniel Gafford**: see the *Shortlist*.
+
 ## Injured and available, back soon
 
 Free agents and waiver players ESPN expects back within 14 days, worth 25+ FP/g on their current, projected or last-season average.
@@ -85,6 +141,17 @@ Free agents and waiver players ESPN expects back within 14 days, worth 25+ FP/g 
 | **Bennedict Mathurin** (13.4) | NO | Left Foot | 13 Dec | 2 | 8.0 | — | -1.0 (1) → — | -2.0 (2) → -3.0 (1) | 25.1 | 27.6 | Free agent | 5% | 1 / 4 |
 | **Dereck Lively II** (21.3) | DAL | Right Foot Surgery | 22 Dec | 11 | — | — | — | — | 27.4 | 21.3 | Free agent | 4% | 0 / 4 |
 | **De'Anthony Melton** (25.4) | GS | Back Spasms | 12 Dec | 1 | 25.1 | 25.0 (1) | 34.4 (5) | 25.6 (11) | 24.0 | 24.7 | Free agent | 8% | 1 / 4 |
+
+
+### Notes
+
+- **Kawhi Leonard** (45.0 †) went on waivers after we dropped him on 11 Dec. He said he doesn't expect to play before 26 Dec @ORL ([SI, 9 Dec](https://www.si.com/nba/raptors/onsi/raptors-send-kawhi-leonard-to-g-league-return-still-weeks-away)), and Charania said "2-3 weeks" ([NBC Sports, 9 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-09/shams-kawhi-knee-ramping-up-for-return)). Re-adding him would cost an add next week and a bench spot that scores nothing until about 26 Dec, because our IR slot holds Duren. Small sample.
+- **Jaren Jackson Jr.** (33.4): in parts of practice, with no date ([Jazz, 8 Dec](https://www.nba.com/jazz/news/utah-jazz-injury-updates-2); [KUTV, 8 Dec](https://kutv.com/sports/utah-jazz/jaren-jackson-jr-lauri-markkanen-inch-closer-to-return-for-utah-jazz)). *ESPN est.* 23 Dec stands.
+- **Jrue Holiday** (30.5): questionable for Sat 12. Being ruled out early for Thursday is a worrying sign ([RotoWire, 9 Dec](https://www.rotowire.com/basketball/headlines/jrue-holiday-injury-ruled-out-for-thursday-542928)). No timetable reported; *ESPN est.* 12 Dec. His L7 15.0 is one game (small sample), 27 min off the bench on 3 Dec before the shoulder flared.
+- **Tobias Harris** (28.0): in full practice since 3–4 Dec but "not yet" ready for games ([NBC Sports, 7 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/tobias-harris-calf-remains-out-tuesday-vs-mem)). A debut is expected "soon" ([SI, 10 Dec](https://si.com/nba/spurs/onsi/keldon-johnson-out-wemby-and-harper-could-miss-spurs-nba-cup-final)); *ESPN est.* 13 Dec.
+- **Zach LaVine** (30.5): re-evaluated about 16 Dec; the override (`return 2026-12-17`) makes Fri 18 @NO his first game. *ESPN est.* 16 Dec.
+- **CJ McCollum** (30.4): re-evaluated about 15 Dec. Atlanta is idle on 16 Dec, so his first game is Thu 17 @DEN; override 16 Dec, *ESPN est.* 19 Dec.
+- **Caleb Wilson**, **Damian Lillard** and **Kon Knueppel**: see the *Shortlist* and *Since the last Injury Watch*.
 
 ## Injured and on no roster, by rate
 
@@ -156,6 +223,13 @@ Injured players with no game yet this season, worth 25+ FP/g on ESPN's projectio
 - **Cade Cunningham** (49.0) (DET): Out, Right Knee; ESPN est. back 27 Dec.
 - **Jalen Duren** (43.4 †) (DET): Out, Left Ankle Sprain; ESPN est. back 16 Dec.
 - **OG Anunoby** (34.0) (NY): Day-To-Day, Hamstring; ESPN est. back 12 Dec.
+
+
+### Notes
+
+- **Cade Cunningham** (49.0) (right knee tendinopathy): out at least two more weeks, re-evaluated about 24 Dec; Detroit's first games after that are Sat 26 @CHI and Sun 27 vs POR ([NBC Sports, 10 Dec](https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/shams-cade-cunningham-out-at-least-two-more-weeks)). *ESPN est.* 27 Dec. He scores nothing next week. When Duren is activated, move Cade into the IR slot.
+- **Jalen Duren** (43.4 †) (IR, left ankle): week-to-week since 30 Nov, and ruled out of Thu 10 a day early ([CBS/RotoWire, 9 Dec](https://www.cbssports.com/fantasy/basketball/news/pistons-jalen-duren-not-ready-to-return-542926/)). No timetable reported; *ESPN est.* 16 Dec. Small sample.
+- **OG Anunoby** (34.0) (right hamstring): missed Thu 10 @CHA despite full practices Tue and Wed ([CBS/RotoWire, 10 Dec](https://www.cbssports.com/fantasy/basketball/news/knicks-og-anunoby-downgraded-to-out-542977/)). Sat 12 @MIA is undecided; no timetable reported, *ESPN est.* 12 Dec.
 
 ## Who takes the minutes, team by team
 
@@ -518,4 +592,4 @@ The 12 players in ESPN's injury feed that no team section lists (ESPN projects t
 
 ## Sources
 
-- ESPN NBA injury feed and box scores (`site.api.espn.com`); ESPN fantasy API, league 423671879 (`kona_player_info`, `mTeam`, `mRoster`, `proTeamSchedules_wl`), read 2026-12-11 08:09 UTC.
+- ESPN NBA injury feed and box scores (`site.api.espn.com`); ESPN fantasy API, league 423671879 (`kona_player_info`, `mTeam`, `mRoster`, `proTeamSchedules_wl`), read 2026-12-11 08:19 UTC.

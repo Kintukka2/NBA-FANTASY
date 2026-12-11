@@ -27,7 +27,7 @@ All 30 flags were checked on Fri 11 Dec, about 3 AM ET. The 8 Dec findings are o
   - **Tre Jones** (28.2) went back to the bench.
   - **Anthony Black** (28.1 ‡ (29.5)) is trimmed to 27 min off the bench.
 - **Overrides:**
-  - **Changed:** Kawhi Leonard (45.0 †) `return 2026-12-14` → `2026-12-26`. Anthony Black (28.1 ‡ (29.5)) `role 30` → `role 27`.
+  - **Changed:** Kawhi Leonard (45.0 †) `return 2026-12-14` → `2026-12-26`. Anthony Black (28.1 ‡ (29.5)) `role 30` → `role 27`. Caleb Wilson (34.3) `return 2026-12-16` → `2026-12-18`, since he is not yet cleared for contact ([Chicago Tribune via Yahoo, 10 Dec](https://sports.yahoo.com/nba/articles/bulls-rookie-caleb-wilson-hits-223300030.html)); this came from the injury research after the script ran.
   - **Added:** Daniel Gafford (37.6 ‡ (32.9)) `role 28` to 21 Dec, Isaiah Joe (37.6 ‡ (30.3)) `role 31` to 24 Dec, Coby White (33.9 ‡ (30.0)) `role 30` to 20 Dec.
   - **Removed:** Dejounte Murray's (30.6) and Norman Powell's (29.1) expired return rows (both played Thu 10). Also Kon Knueppel's (33.5 †) `return 2026-12-14`, since no report supports it and ESPN's 18 Dec stands.
   - The table below shows the file as it stood when the script ran.
